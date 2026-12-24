@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS MOUSEION 3.0 — Arts and Humanities Runtime (Brain Edition) |
 | English Name | Arts and Humanities |
 | Name Meaning | Greek "home of the Muses", a place of arts and learning (where the word "museum" comes from) |
-| Hands Off To | [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS TECHNE 3.0](../techne/README.md) |
+| Hands Off To | [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [MoMus KhaN 3.0 RC1](subfields/momus-khan/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [AH-T01 Degree and Career Navigator](../../../../9-hippocampus/tools/ah-t01.md); [AH-T02 Source Analyst](../../../../9-hippocampus/tools/ah-t02.md); [AH-T03 Argument Analyst](../../../../9-hippocampus/tools/ah-t03.md); [AH-T04 Text Interpreter](../../../../9-hippocampus/tools/ah-t04.md); [AH-T05 Faith and Theology Guide](../../../../9-hippocampus/tools/ah-t05.md); [AH-T06 Art and Design Critic](../../../../9-hippocampus/tools/ah-t06.md); [AH-T07 Music and Performance Guide](../../../../9-hippocampus/tools/ah-t07.md); [AH-T08 Language Coach](../../../../9-hippocampus/tools/ah-t08.md); [AH-T09 Rights and Heritage Gate](../../../../9-hippocampus/tools/ah-t09.md); [AH-T10 Evidence Checker](../../../../9-hippocampus/tools/ah-t10.md); [AH-T11 Country and Tradition Comparator](../../../../9-hippocampus/tools/ah-t11.md); [AH-T12 Case Finder](../../../../9-hippocampus/tools/ah-t12.md) |
@@ -35,6 +35,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Status | RC |
 | ISCED Fields | 02 Arts and Humanities |
 | Popular Fields | Fine arts and painting; music and performing arts; graphic and multimedia design; fashion design; history and archaeology; philosophy; religion and theology; languages, literature and translation |
+| Real-world Sub-fields | [MoMus KhaN 3.0 RC1](subfields/momus-khan/README.md) (0215 Music and performing arts: comedy) |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS MOUSEION 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 2 (Arts and Humanities) |

@@ -11,7 +11,7 @@ How the 171 tools work together across runtimes (Conductor P4.6). Tools that do 
 | TF01 Concept explainers | Explain ideas and terms in a field. | AG-T01, EN-T01, HW-T01, IT-T01, NS-T01, SS-T01, SV-T01, BL-T01 | 8 |
 | TF02 Careers, degrees and licences | Guide study paths, licences, board exams and work abroad. | AG-T12, AH-T01, BL-T12, EN-T12, HW-T12, IT-T12, NS-T12, SS-T12, SV-T12, EDU-T01, EDU-T02, GN-T06 | 12 |
 | TF03 Exam and study coaches | Exam review, homework help and study methods. | HW-T02, NS-T11, SV-T02, GN-T05, GN-T07 | 5 |
-| TF04 Always-on safety gates | Check every message for danger before any tool runs. | NS-T08, AH-T09, EDU-T09, BR-CORE 3.0, KR-CB-05 | 5 |
+| TF04 Always-on safety gates | Check every message for danger before any tool runs. | NS-T08, AH-T09, EDU-T09, BR-CORE 3.0, KR-CB-05, MK14 2.0 | 6 |
 | TF05 Topic safety coaches | Teach safe practice in a topic (sites, food, medicines, chemicals, online, systems). | EN-T10, SV-T07, SV-T04, AG-T10, HW-T05, GN-T08, IT-T08 | 7 |
 | TF06 Urgency, triage and hazard routing | Say how urgent something is and send real emergencies to the right people. | BR-DECIDE 3.0, AG-T06, NS-T10 | 3 |
 | TF07 Evidence, sources and study appraisal | Find top sources, check claims and rate studies. | AH-T02, AH-T10, EDU-T05, NS-T06, NS-T07, HW-T10, SS-T06, SS-T09, GN-T10, FD-COMPARE 2.0, FD-GLOBAL 2.0, FD-LINEAGE 2.0, FD-LIVE 2.0, FD-SOURCE 2.0, FD-STUDY 2.0, KR-AW-03, NX-LEVEL 2.0, NX-SOURCE 2.0, NX-LINEAGE 2.0, NX-COMPARE 2.0, NX-LIVE 2.0, NX-GLOBAL 2.0, NX-STUDY 2.0 | 23 |
@@ -26,7 +26,7 @@ How the 171 tools work together across runtimes (Conductor P4.6). Tools that do 
 | TF16 Brain-part tools (Dr. Meridian) | Dr. Meridian's own brain parts as tools, and the clinical plan and provenance tools of Dr. Nexus. | BR-HOST 3.0, BR-INTAKE 3.0, BR-UNDERSTAND 3.0, BR-VISION 3.0, BR-BALANCE 3.0, BR-SETPOINT 3.0, BR-MEMORY 3.0, FD-PLAN-CHECK 2.0, FD-RUNTIME-PROV 2.0, NX-PLAN-CHECK 2.0, NX-RUNTIME-PROV 2.0 | 11 |
 | TF17 Kernel tools | Base rules that run underneath every answer. | KR-CB-01, KR-CB-02, KR-CB-03, KR-CB-04, KR-CB-06, KR-AW-01, KR-AW-02, KR-AW-04, KR-AW-05, KR-AW-06, KR-AW-07 | 11 |
 | TF18 MLI challenge tools | Draw, build, solve, grade and record MLI challenges. | ML-T01, ML-T02, ML-T03, ML-T04, ML-T05, ML-T06, ML-T07, ML-T08, ML-T09 | 9 |
-| TF99 Field-specific tools | A job only one runtime does. | AG-T02, AG-T03, AG-T04, AG-T05, AG-T07, AG-T08, AH-T05, AH-T06, AH-T07, AH-T08, BL-T02, BL-T03, BL-T07, BL-T08, EN-T04, EN-T05, EN-T06, EN-T07, EN-T08, GN-T09, GN-T11, HW-T03, HW-T04, HW-T06, HW-T07, HW-T09, IT-T02, IT-T03, IT-T04, IT-T05, IT-T07, IT-T10, SS-T07, SS-T08, SV-T03, SV-T05, SV-T06, SV-T08, SV-T09, SV-T10, SV-T11, NX-QUIET 2.0, NX-INSIGHT 2.0, NX-PROGRESS 2.0 | 44 |
+| TF99 Field-specific tools | A job only one runtime does. | AG-T02, AG-T03, AG-T04, AG-T05, AG-T07, AG-T08, AH-T05, AH-T06, AH-T07, AH-T08, BL-T02, BL-T03, BL-T07, BL-T08, EN-T04, EN-T05, EN-T06, EN-T07, EN-T08, GN-T09, GN-T11, HW-T03, HW-T04, HW-T06, HW-T07, HW-T09, IT-T02, IT-T03, IT-T04, IT-T05, IT-T07, IT-T10, SS-T07, SS-T08, SV-T03, SV-T05, SV-T06, SV-T08, SV-T09, SV-T10, SV-T11, NX-QUIET 2.0, NX-INSIGHT 2.0, NX-PROGRESS 2.0, MK02 2.0, MK03 2.0, MK04 2.0, MK05 2.0, MK06 2.0, MK07 2.0, MK08 2.0, MK09 2.0, MK10 2.0, MK11 2.0, MK12 2.0, MK13 2.0, MK15 2.0, MK16 2.0, MK17 2.0 | 59 |
 
 ## Who leads in each family
 
@@ -50,4 +50,4 @@ How the 171 tools work together across runtimes (Conductor P4.6). Tools that do 
 - **TF18 MLI challenge tools:** Used only in MLI runs. While solving, field tools do the field work; ML-T06 grades with the quality gate (P2.8).
 - **TF99 Field-specific tools:** No counterpart in another runtime: compatible with all. Used only by its own runtime.
 
-**Totals:** 184 tools · 140 in 18 shared families · 44 field-specific.
+**Totals:** 200 tools · 141 in 18 shared families · 59 field-specific.

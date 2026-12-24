@@ -206,7 +206,8 @@ SYSTEM (challenge and assessment; stage 6)
 FAITH
   [NF] ATLAS MEMRA - Bible study
 CREATIVE (live tests D04)
-  [NF] MOMUS KHAN - stand-up and personal comedy
+  [F]  MoMus KhaN 3.0 RC1 - jokes and a funny chat (MOUSEION
+       sub-field)
 BUSINESS
   [NF] ATLAS STRATEGOS - business strategy
   [NF] ATLAS VERITAS - will the project work?
