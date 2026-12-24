@@ -1,0 +1,30 @@
+# Dictionary
+
+The words used in ATLAS ARCHON, in plain language.
+
+| Word | Meaning |
+| --- | --- |
+| ATLAS ARCHON | The whole system: a library of AI runtimes plus the Conductor that runs them. |
+| Conductor | The big brain. Its rules decide how every question is handled. Also called START HERE. |
+| START HERE | The Conductor's nine parts, in `1-cerebrum/conductor/`. |
+| Runtime | A small brain: a set of AI instructions for one field, like science (PHYSIS) or health (ASKLEPION). |
+| Brain Edition | A runtime built in the nine brain parts, in Kurt's order. Every runtime here is one. |
+| Nine brain parts | Cerebrum, Cerebellum, Brain stem, Frontal lobe, Parietal lobe, Temporal lobe, Occipital lobe, Hypothalamus, Hippocampus. Each does one job. |
+| Brain Standard | The checklist of the nine parts and their sub-parts that every runtime must follow. |
+| Kernel | Always-on base rules under every answer (CBPR 1.5-U and ATLAS WORKS 2.0). They add rules but never change the Conductor. |
+| Card | A runtime's short description: what it does, when to use it, when not to. It is the `README.md` in each runtime folder. |
+| Tool | One job a runtime can do, like a unit checker or a lesson planner. Listed in `9-hippocampus/tools/`. |
+| Recipe | A proven mix of runtimes and tools for a kind of question that comes up again. |
+| Routing log | The record of every question handled: which runtimes were used, what was predicted, what happened. Kept as GitHub Issues. |
+| Inbox | Where new runtimes are pasted before they are filed. A GitHub Issues form. |
+| Lesson | A pattern learned from past answers. Only lessons Kurt approved are used. |
+| Lead / support runtime | The lead runs the answer; supports add their parts. |
+| Effort dial | How deep an answer goes (low, normal, high). |
+| RC | Release candidate: working and tested, still being improved. |
+| Archive | Old versions, kept for history and never used. |
+| Repository (repo) | The GitHub folder holding everything. |
+| Pull request (PR) | A proposed change waiting for Kurt's yes. Nothing changes until it is added. |
+| Issue (ticket) | A GitHub note with labels. Used for the routing log and the inbox. |
+| Checks | Automatic tests GitHub runs on every change. |
+| Health page | One page showing green or red for every part. |
+| Tag | A saved point in history, like v4.1-stage3, that can always be brought back. |

@@ -1,0 +1,26 @@
+name: Routing log entry
+description: One enquiry handled by ATLAS ARCHON (usually written by Claude).
+title: "Log: "
+labels: ["routing-log"]
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Enquiry summary (generic, no names or personal details)
+    validations:
+      required: true
+  - type: textarea
+    id: routing
+    attributes:
+      label: Routing
+      description: Mode, settings, scan coverage, lead / support / kernel runtimes and versions, percentages, tools and why
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Prediction, outcome and gap
+      description: Predicted outcome, stage reached, outcome, gap, surprise, verification evidence
+  - type: textarea
+    id: followup
+    attributes:
+      label: Feedback and follow-up
+      description: User feedback, defects and fixes, follow-up action

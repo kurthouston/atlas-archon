@@ -1,0 +1,210 @@
+"""Build the readable pages from the record files.
+
+    python scripts/build_pages.py          # rebuild the pages
+    python scripts/build_pages.py --check  # fail if a page is out of date
+
+Builds:
+  9-hippocampus/runtimes-table.md   from every runtime and kernel card
+  9-hippocampus/tools-table.md      from 9-hippocampus/tools/*.md
+  9-hippocampus/recipes-table.md    from 9-hippocampus/recipes/*.md
+  HEALTH.md                         green or red for every part
+The automatic checks run --check, so these pages never go out of date.
+"""
+import glob
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PARTS = ['cerebrum', 'cerebellum', 'brain-stem', 'frontal-lobe',
+         'parietal-lobe', 'temporal-lobe', 'occipital-lobe', 'hypothalamus',
+         'hippocampus']
+NOTE = ('<!-- Built automatically by scripts/build_pages.py from the record '
+        'files. Do not edit by hand. -->')
+
+
+def rel(path):
+    return os.path.relpath(path, ROOT).replace(os.sep, '/')
+
+
+def read_record(path):
+    """Return (title, {field: value}) from a record file's Field | Value table."""
+    text = open(path, encoding='utf-8').read()
+    title = re.search(r'^# (.+)$', text, re.M).group(1).strip()
+    fields, on = {}, False
+    for line in text.splitlines():
+        if line.strip() == '| --- | --- |':
+            on = True
+            continue
+        if on:
+            if not line.startswith('| '):
+                break
+            cells = re.split(r'(?<!\\)\|', line.strip())[1:-1]
+            if len(cells) >= 2:
+                fields[cells[0].strip()] = '|'.join(cells[1:]).strip()
+    return title, fields
+
+
+def link_from(page_dir, target, text):
+    return f'[{text}]({os.path.relpath(target, page_dir).replace(os.sep, "/")})'
+
+
+def short(s, n=110):
+    s = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', s).replace('<br>', ' ')
+    return s if len(s) <= n else s[:n - 1].rstrip() + '…'
+
+
+def cards():
+    out = []
+    for p in sorted(glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes/*/*/README.md'))):
+        out.append(('current', p) + read_record(p))
+    for p in sorted(glob.glob(os.path.join(ROOT, '3-brain-stem/kernels/card-*.md'))):
+        out.append(('kernel', p) + read_record(p))
+    for p in sorted(glob.glob(os.path.join(ROOT, '9-hippocampus/archive/records/*.md'))):
+        out.append(('retired', p) + read_record(p))
+    return out
+
+
+def runtimes_table():
+    here = os.path.join(ROOT, '9-hippocampus')
+    lines = ['# Runtimes table', '', NOTE, '',
+             'Every runtime in the library. Open a name to see its card and '
+             'its nine parts.', '']
+    groups = [('current', 'Runtimes in use'), ('kernel', 'Kernels (always on)'),
+              ('retired', 'Retired versions (never routed)')]
+    all_cards = cards()
+    for key, heading in groups:
+        rows = [c for c in all_cards if c[0] == key]
+        lines += [f'## {heading} ({len(rows)})', '',
+                  '| Runtime | ID | Version | Status | What it is for |',
+                  '| --- | --- | --- | --- | --- |']
+        for _, p, title, f in rows:
+            name = title.split(' — ')[0].replace('ARCHIVED — ', '')
+            lines.append(f"| {link_from(here, p, name)} | {f.get('Runtime ID', '')} | "
+                         f"{f.get('Version', '')} | {f.get('Status', '')} | "
+                         f"{short(f.get('Short Description') or f.get('Purpose', ''), 80)} |")
+        lines.append('')
+    return '\n'.join(lines)
+
+
+def tools_table():
+    here = os.path.join(ROOT, '9-hippocampus')
+    recs = [(p,) + read_record(p) for p in
+            sorted(glob.glob(os.path.join(here, 'tools/*.md')))]
+    groups = {}
+    for p, title, f in recs:
+        parent = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', f.get('Parent Runtime', '')) or 'No parent runtime'
+        groups.setdefault(parent, []).append((p, f))
+    lines = ['# Tools table', '', NOTE, '',
+             f'{len(recs)} tools, grouped by the runtime that owns them. '
+             'Open a tool for all its fields.', '']
+    for parent in sorted(groups):
+        rows = groups[parent]
+        lines += [f'## {parent} ({len(rows)})', '',
+                  '| Tool | Status | What it does |', '| --- | --- | --- |']
+        for p, f in rows:
+            lines.append(f"| {link_from(here, p, f.get('Tool ID', '') + ' ' + f.get('Tool Name', ''))} | "
+                         f"{f.get('Status', '')} | {short(f.get('What It Does', ''))} |")
+        lines.append('')
+    return '\n'.join(lines)
+
+
+def recipes_table():
+    here = os.path.join(ROOT, '9-hippocampus')
+    lines = ['# Recipes table', '', NOTE, '',
+             'Proven combinations of runtimes and tools for repeat kinds of '
+             'question. Open a recipe for all its fields.', '',
+             '| Recipe | Lead runtime | Status | Rating | Best for |',
+             '| --- | --- | --- | --- | --- |']
+    for p in sorted(glob.glob(os.path.join(here, 'recipes/*.md'))):
+        title, f = read_record(p)
+        lines.append(f"| {link_from(here, p, title)} | {short(f.get('Lead Runtime', ''), 40)} | "
+                     f"{f.get('Recipe Status', '')} | {f.get('Result Rating', '')} | "
+                     f"{short(f.get('Best For', ''), 90)} |")
+    return '\n'.join(lines) + '\n'
+
+
+def broken_links():
+    bad = []
+    for p in glob.glob(os.path.join(ROOT, '**/*.md'), recursive=True):
+        if '/.git/' in p or '/notion-backup/' in p or '/archive/' in p and '/records/' not in p:
+            continue
+        for target in re.findall(r'\]\(([^)#\s]+)', open(p, encoding='utf-8').read()):
+            if target.startswith(('http', 'mailto:')):
+                continue
+            if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), target))):
+                bad.append(f'{rel(p)} -> {target}')
+    return bad
+
+
+def health():
+    def status(ok):
+        return 'GREEN' if ok else 'RED'
+    conductor = all(os.path.exists(os.path.join(ROOT, f'1-cerebrum/conductor/part-{i}-{n}.txt'))
+                    for i, n in enumerate(PARTS, 1))
+    rts = sorted(glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes/*/*/')))
+    rt_ok = all(os.path.exists(os.path.join(d, f'part-{i}-{n}.txt')) and
+                os.path.exists(os.path.join(d, 'README.md'))
+                for d in rts for i, n in enumerate(PARTS, 1))
+    last_ok = True
+    for d in rts + [os.path.join(ROOT, '1-cerebrum/conductor/')]:
+        p9 = os.path.join(d, 'part-9-hippocampus.txt')
+        lines = [l.strip() for l in open(p9, encoding='utf-8') if l.strip()] if os.path.exists(p9) else []
+        last_ok = last_ok and bool(lines) and lines[-1] == 'INSTALL & ACTIVATE'
+    links = broken_links()
+    ntools = len(glob.glob(os.path.join(ROOT, '9-hippocampus/tools/*.md')))
+    nrec = len(glob.glob(os.path.join(ROOT, '9-hippocampus/recipes/*.md')))
+    results = os.path.join(ROOT, '2-cerebellum/tests/RESULTS.md')
+    last_run = 'not run yet'
+    if os.path.exists(results):
+        m = re.search(r'^Last run: (.+)$', open(results, encoding='utf-8').read(), re.M)
+        last_run = m.group(1).strip() if m else last_run
+    rows = [
+        ('Conductor, 9 parts', status(conductor)),
+        (f'Runtimes ({len(rts)}), 9 parts and a card each', status(rt_ok)),
+        ('INSTALL & ACTIVATE last everywhere', status(last_ok)),
+        (f'Tables: {len(rts)} runtimes, {ntools} tools, {nrec} recipes', status(ntools > 0 and nrec > 0)),
+        ('Links between records', status(not links)),
+        ('Test set', last_run),
+        ('Routing log and inbox', 'live in GitHub Issues (labels routing-log and inbox)'),
+    ]
+    lines = ['# Health', '', NOTE, '',
+             'Green means the part is complete and every check passes. '
+             'Red means something needs fixing.', '',
+             '| Part | State |', '| --- | --- |']
+    lines += [f'| {a} | {b} |' for a, b in rows]
+    if links:
+        lines += ['', '## Broken links', ''] + [f'- {b}' for b in links[:50]]
+    return '\n'.join(lines) + '\n'
+
+
+PAGES = {
+    '9-hippocampus/runtimes-table.md': runtimes_table,
+    '9-hippocampus/tools-table.md': tools_table,
+    '9-hippocampus/recipes-table.md': recipes_table,
+    'HEALTH.md': health,
+}
+
+
+def main():
+    check = '--check' in sys.argv
+    stale = []
+    for path, fn in PAGES.items():
+        full = os.path.join(ROOT, path)
+        new = fn().rstrip() + '\n'
+        old = open(full, encoding='utf-8').read() if os.path.exists(full) else ''
+        if new != old:
+            stale.append(path)
+            if not check:
+                open(full, 'w', encoding='utf-8').write(new)
+    if check and stale:
+        print('Out of date (run python scripts/build_pages.py): ' + ', '.join(stale))
+        sys.exit(1)
+    red = 'RED' in open(os.path.join(ROOT, 'HEALTH.md'), encoding='utf-8').read()
+    print('Pages ' + ('checked' if check else 'built') + ('; HEALTH has RED items' if red else '; all green'))
+    if red:
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()
