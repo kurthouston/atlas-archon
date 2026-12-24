@@ -34,6 +34,8 @@ Verification Evidence starts with: "ANSWER: [rating] | PROCESS: [ok or
 defects]" (P2.5), then "FULL USE: NEEDED [parts] | USED [parts] |
 NOT RUN [parts and why]" (P1.0). Tests start the Enquiry Summary with
 "TEST - ".
+When parts of an answer had different gate levels, add "GATE BY
+PART: part, owner, level, highest reading" for each (P1.6C, rule 6).
 Outcome: WORKED / PARTIAL / WRONG PICK / BLOCKED / UNRESOLVED.
 Since 4.0 also fill: Predicted Outcome (P2.7), Outcome Gap (P3.10) and
 Surprise (P3.11).

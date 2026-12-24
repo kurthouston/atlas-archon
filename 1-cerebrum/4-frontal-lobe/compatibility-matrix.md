@@ -2,7 +2,7 @@
 
 How every pair of runtimes works together (Conductor P4.7). The Frontal lobe reads it before LOAD; the anterior cingulate (4c) uses it to spot conflicts. **Static review, 2026-12-24:** built from every card and safety part; not yet live-tested, so a live clash always wins over this table (report it and fix the table by pull request).
 
-**Applies to every pair:** both kernels (CBPR 1.5-U, ATLAS WORKS 2.0) run underneath; every selected runtime's safety part runs; the strictest safety rule wins; gate levels are combined on the common gate scale (Conductor P1.6B); every runtime's own tag stays in the hand-back packet.
+**Applies to every pair:** both kernels (CBPR 1.5-U, ATLAS WORKS 2.0) run underneath; every selected runtime's safety part runs; gate levels are set part by part with a safety floor (Conductor P1.6B and P1.6C): real danger covers the whole answer, each part takes its owner's level, the others add their protections, and within one part the stricter rule applies; every runtime's own tag stays in the hand-back packet.
 
 **Labels (P4.7):** COMPATIBLE = no material clash found. CONDITIONALLY COMPATIBLE = fine when the stated rule is followed. OVERLAPPING = same job in part; the stated lead rule decides who does what. No pair is CONFLICTING or DEPENDENCY BLOCKED.
 
