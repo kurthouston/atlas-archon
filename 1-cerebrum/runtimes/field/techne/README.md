@@ -17,7 +17,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS TECHNE 3.0 — Information and Communication Technologies Runtime (Brain Edition) |
-| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS AGORA 3.0](../agora/README.md); [Dr. Meridian 3.1 RC1](../../clinical/dr-meridian/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
+| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS AGORA 3.0](../agora/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [IT-T01 Concept Explainer](../../../../9-hippocampus/tools/it-t01.md); [IT-T02 Code Writer](../../../../9-hippocampus/tools/it-t02.md); [IT-T03 Troubleshooter](../../../../9-hippocampus/tools/it-t03.md); [IT-T04 Code Reviewer](../../../../9-hippocampus/tools/it-t04.md); [IT-T05 System and Architecture Designer](../../../../9-hippocampus/tools/it-t05.md); [IT-T06 Database and Data Helper](../../../../9-hippocampus/tools/it-t06.md); [IT-T07 Network, Cloud and Operations Helper](../../../../9-hippocampus/tools/it-t07.md); [IT-T08 Security Hardening Coach](../../../../9-hippocampus/tools/it-t08.md); [IT-T09 Privacy and Compliance Checker](../../../../9-hippocampus/tools/it-t09.md); [IT-T10 AI and Machine Learning Project Guide](../../../../9-hippocampus/tools/it-t10.md); [IT-T11 Tech Choice Comparer](../../../../9-hippocampus/tools/it-t11.md); [IT-T12 Careers, Degrees and Certifications Guide](../../../../9-hippocampus/tools/it-t12.md) |
@@ -32,6 +32,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 06 ICT |
+| Popular Fields | Computer science; information technology; software development and programming; networks and cybersecurity; database and cloud systems; data science and AI |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS TECHNE 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 6 (Information and Communication Technologies); ATLAS Field Study 6; START HERE v3.0 |

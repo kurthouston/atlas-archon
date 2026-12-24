@@ -7,7 +7,7 @@
 | Folder | Brain part | What it holds |
 | --- | --- | --- |
 | [conductor/](conductor/) | 1a Cerebral cortex | START HERE: the Conductor's nine parts (load in order), plus the Master Index, Recipe Index, Discovery Summary and access instructions |
-| [runtimes/](runtimes/) | 1a Cerebral cortex | The 13 small brains: [field/](runtimes/field/) (11, ISCED 00 to 10), [clinical/](runtimes/clinical/) (Dr. Meridian), [system/](runtimes/system/) (ATLAS MLI) |
+| [runtimes/](runtimes/) | 1a Cerebral cortex | The 13 small brains: [field/](runtimes/field/) (11 main fields, ISCED 00 to 10, each with its sub-field runtimes inside: Dr. Meridian is under [asklepion/subfields/](runtimes/field/asklepion/subfields/)), [system/](runtimes/system/) (ATLAS MLI) |
 | (inside the Conductor) | 1b Corpus callosum | Hand-offs, the shared workspace and the wiring map (Conductor P1.6, P1.6A, P1.12) |
 | [4-frontal-lobe/](4-frontal-lobe/) | 4 Frontal lobe | Decision: how runtimes are picked and how changes are approved |
 | [5-parietal-lobe/](5-parietal-lobe/) | 5 Parietal lobe | Sensation: the inbox for new runtimes |

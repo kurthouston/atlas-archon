@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every message |
 | Overlaps With | BR-UNDERSTAND 3.0, BR-VISION 3.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Intake record; unread-input list |
 | Function | Read every input and miss nothing |
 | Inputs | Messages, files, session history |

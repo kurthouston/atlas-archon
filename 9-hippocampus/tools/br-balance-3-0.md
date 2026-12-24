@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every draft answer |
 | Overlaps With | FD-PLAN-CHECK 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Released draft or correction note |
 | Function | Quality-check the draft and send it back if needed |
 | Inputs | Goal record, draft, evidence and check states |

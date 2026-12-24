@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every clinical claim |
 | Overlaps With | BR-SETPOINT 3.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Checking level; source search order |
 | Function | Know where to look and how hard to check |
 | Inputs | Claim type, patient risk signals |

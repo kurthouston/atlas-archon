@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Level 2-3 claims (treatments, medicines, tests, thresholds, warning signs) |
 | Overlaps With | FD-LINEAGE 2.0, FD-GLOBAL 2.0, FD-STUDY 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Agreement state; evidence basis state; differences |
 | Function | Compare at least two independent sources |
 | Inputs | Claim, retrieved sources |

@@ -8,9 +8,9 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 
 | Runtime | ID | Version | Status | What it is for |
 | --- | --- | --- | --- | --- |
-| [Dr. Meridian 3.1 RC1](../1-cerebrum/runtimes/clinical/dr-meridian/README.md) | ARX-DRM-01 | 3.1 RC1 Brain Edition | RC | your own health |
 | [ATLAS AGORA 3.0](../1-cerebrum/runtimes/field/agora/README.md) | ARX-SSJ-01 | 3.0 Brain Edition (RC) | RC | society, economy, news, libraries |
 | [ATLAS ASKLEPION 3.0](../1-cerebrum/runtimes/field/asklepion/README.md) | ARX-HWF-01 | 3.0 Brain Edition (RC) | RC | health and care work |
+| [Dr. Meridian 3.1 RC1](../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) | ARX-DRM-01 | 3.1 RC1 Brain Edition | RC | your own health |
 | [ATLAS EMPORION 3.0](../1-cerebrum/runtimes/field/emporion/README.md) | ARX-BAL-01 | 3.0 Brain Edition (RC) | RC | business, money and law |
 | [ATLAS ENKYKLIOS 3.0](../1-cerebrum/runtimes/field/enkyklios/README.md) | ARX-GEN-01 | 3.0 Brain Edition (RC) | RC | basic skills and general studies |
 | [ATLAS GEORGOS 3.0](../1-cerebrum/runtimes/field/georgos/README.md) | ARX-AFV-01 | 3.0 Brain Edition (RC) | RC | farming, fishing, forests, animals |

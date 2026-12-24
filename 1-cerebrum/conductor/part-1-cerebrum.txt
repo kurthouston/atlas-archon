@@ -466,10 +466,12 @@ Home .................. README (the welcome page)
 START HERE ............ 1-cerebrum/conductor/ (this Conductor, 9 parts)
 Master Index, Recipe Index, Discovery Summary, access instructions
                         1-cerebrum/conductor/ (one file each)
-RUNTIMES .............. 1-cerebrum/runtimes/field/ and clinical/: one
+RUNTIMES .............. 1-cerebrum/runtimes/field/<main>/: one
                         folder per runtime = its 9 part files + its
                         card (README). Readable table:
                         9-hippocampus/runtimes-table
+SUB-FIELD RUNTIMES .... 1-cerebrum/runtimes/field/<main>/subfields/
+                        <name>/ (same layout; SUB-FIELD RULE below)
 SYSTEM RUNTIMES ....... 1-cerebrum/runtimes/system/ (ATLAS MLI, same
                         layout; stage 6). MLI records (results,
                         no-repeat register, schedule):
@@ -494,6 +496,18 @@ RUNTIME REPOSITORY .... 9-hippocampus/archive/ (old versions,
                         ARCHIVED, never routed)
 HEALTH ................ 3-brain-stem/HEALTH (green or red for every
                         part)
+SUB-FIELD RULE (2026-12-24 15:23, Kurt: "sub fields of study must
+be under its main fields of study"): a runtime for a narrower field
+(an ISCED-F narrow or detailed field, such as 0912 Medicine) is filed
+under the runtime of its main field, in runtimes/field/<main>/
+subfields/<name>/. Its card names its Parent Runtime and Field Level;
+the Master Index lists it right under its parent. Being under a parent
+changes only where it lives and is listed: each runtime keeps its own
+lead, safety and hand-off rules. Dr. Meridian (0912 Medicine, family
+medicine) sits under ATLAS ASKLEPION (09 Health and welfare). A
+runtime that fits no field of study stays in runtimes/system/.
+POPULAR FIELDS: every main field runtime card lists well-known
+fields of study it covers, in plain words (row Popular Fields).
 BRAIN LAYOUT (stage 7, 2026-12-24; Kurt's request): the folders follow
 P1.2. The four lobes sit inside the cerebrum (it "holds the lobes"):
 1-cerebrum/4-frontal-lobe/ to 7-occipital-lobe/. Each file lives in

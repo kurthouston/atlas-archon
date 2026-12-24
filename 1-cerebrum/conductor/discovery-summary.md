@@ -4,7 +4,7 @@ Short and current. The long Notion-era history of scans is kept in [notion-backu
 
 - **Last update:** 2026-12-24, after the declutter.
 - **Home:** GitHub only (since 2026-12-24 13:31). The old Notion pages are frozen and never edited or routed.
-- **Library:** 13 runtimes (11 field, 1 clinical, 1 system: ATLAS MLI) + 2 kernels · 171 tools · 15 recipes · 12 retired cards and 31 old versions in the archive (never routed).
+- **Library:** 13 runtimes (11 main field, 1 sub-field: Dr. Meridian under ATLAS ASKLEPION, 1 system: ATLAS MLI) + 2 kernels · 171 tools · 15 recipes · 12 retired cards and 31 old versions in the archive (never routed).
 - **Brain Edition:** 13 of 13 runtimes YES (kernels exempt).
 - **Layout:** brain-shaped (stage 7). Where each file lives: Conductor P1.8 BRAIN LAYOUT.
 - **Health:** see [HEALTH](../../3-brain-stem/HEALTH.md) (all green at this update).

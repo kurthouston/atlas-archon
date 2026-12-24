@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every consequential output |
 | Overlaps With | BR-MEMORY 3.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Runtime record; revalidation flag on version mismatch |
 | Function | Make every output traceable |
 | Inputs | Runtime, model, tool, evidence and patient-state versions |

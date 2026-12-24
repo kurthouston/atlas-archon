@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every reply (after urgent direction in emergencies) |
 | Overlaps With | FD-GLOBAL 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Live-check state and date; changes applied |
 | Function | Check what changed before every reply |
 | Inputs | Clinical question only, no identifiers |

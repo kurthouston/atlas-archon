@@ -6,7 +6,7 @@
 | --- | --- |
 | Source | old text: see `9-hippocampus/archive/` |
 | Name | ARCHIVED — ATLAS TEKTON 1.0 — Engineering, Manufacturing and Construction Runtime |
-| Hands Off To | [ATLAS PHYSIS 1.0 (retired)](atlas-physis-1-0.md); [ATLAS TECHNE 1.0 (retired)](atlas-techne-1-0.md); [ATLAS EMPORION 1.0 (retired)](atlas-emporion-1-0.md); [ATLAS MOUSEION 3.0](../../../1-cerebrum/runtimes/field/mouseion/README.md); [ATLAS PAIDEIA 3.0](../../../1-cerebrum/runtimes/field/paideia/README.md); [Dr. Meridian 3.1 RC1](../../../1-cerebrum/runtimes/clinical/dr-meridian/README.md); [ATLAS GEORGOS 1.0 (retired)](atlas-georgos-1-0.md); [ATLAS ASKLEPION 1.0 (retired)](atlas-asklepion-1-0.md); [ATLAS HERMES 1.0 (retired)](atlas-hermes-1-0.md) |
+| Hands Off To | [ATLAS PHYSIS 1.0 (retired)](atlas-physis-1-0.md); [ATLAS TECHNE 1.0 (retired)](atlas-techne-1-0.md); [ATLAS EMPORION 1.0 (retired)](atlas-emporion-1-0.md); [ATLAS MOUSEION 3.0](../../../1-cerebrum/runtimes/field/mouseion/README.md); [ATLAS PAIDEIA 3.0](../../../1-cerebrum/runtimes/field/paideia/README.md); [Dr. Meridian 3.1 RC1](../../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md); [ATLAS GEORGOS 1.0 (retired)](atlas-georgos-1-0.md); [ATLAS ASKLEPION 1.0 (retired)](atlas-asklepion-1-0.md); [ATLAS HERMES 1.0 (retired)](atlas-hermes-1-0.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | NO |
 | Runtime ID | ARX-EMC-01 |

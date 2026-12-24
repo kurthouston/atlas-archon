@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Any image or series of numbers |
 | Overlaps With | BR-UNDERSTAND 3.0, FD-LIVE 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Visual reading: quality, visible features, exact text, possible patterns, danger seen |
 | Function | Read photos and trends without imagining |
 | Inputs | Photos, scans, logs |

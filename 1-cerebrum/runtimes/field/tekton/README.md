@@ -17,7 +17,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS TEKTON 3.0 — Engineering, Manufacturing and Construction Runtime (Brain Edition) |
-| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [Dr. Meridian 3.1 RC1](../../clinical/dr-meridian/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS HERMES 3.0](../hermes/README.md) |
+| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS HERMES 3.0](../hermes/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [EN-T01 Concept Explainer](../../../../9-hippocampus/tools/en-t01.md); [EN-T02 Calculation Checker](../../../../9-hippocampus/tools/en-t02.md); [EN-T03 Code and Standard Navigator](../../../../9-hippocampus/tools/en-t03.md); [EN-T04 Design Review Coach](../../../../9-hippocampus/tools/en-t04.md); [EN-T05 Structural, Civil and Geotechnical Helper](../../../../9-hippocampus/tools/en-t05.md); [EN-T06 Electrical, Electronics and Mechanical Systems Helper](../../../../9-hippocampus/tools/en-t06.md); [EN-T07 Architecture and Planning Helper](../../../../9-hippocampus/tools/en-t07.md); [EN-T08 Manufacturing, Process and Quality Helper](../../../../9-hippocampus/tools/en-t08.md); [EN-T09 Cost, Schedule and Quantity Estimator](../../../../9-hippocampus/tools/en-t09.md); [EN-T10 Site and Workplace Safety Coach](../../../../9-hippocampus/tools/en-t10.md); [EN-T11 Permits and Compliance Guide](../../../../9-hippocampus/tools/en-t11.md); [EN-T12 Careers, Degrees and Licences Guide](../../../../9-hippocampus/tools/en-t12.md) |
@@ -32,6 +32,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 07 Engineering |
+| Popular Fields | Civil engineering; mechanical engineering; electrical and electronics engineering; chemical engineering; architecture; construction; automotive and aircraft mechanics; food processing; textiles and garments |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS TEKTON 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 7 (Engineering, Manufacturing and Construction); ATLAS Field Study 7; START HERE v3.0 |

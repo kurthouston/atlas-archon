@@ -55,14 +55,19 @@ PARTS = ['cerebrum', 'cerebellum', 'brain-stem', 'frontal-lobe',
          'hippocampus']
 
 
+RT_GLOBS = ('field/*/', 'field/*/subfields/*/', 'system/*/')  # SUB-FIELD RULE (P1.8)
+
+
+def runtime_dirs():
+    out = []
+    for g in RT_GLOBS:
+        out += [d.rstrip('/') for d in glob.glob(os.path.join(ROOT, '1-cerebrum', 'runtimes', g))
+                if not d.rstrip('/').endswith('/subfields')]
+    return sorted(out)
+
+
 def folders():
-    out = [os.path.join(ROOT, '1-cerebrum', 'conductor')]
-    for group in ('field', 'clinical', 'system'):
-        base = os.path.join(ROOT, '1-cerebrum', 'runtimes', group)
-        for name in sorted(os.listdir(base)):
-            if os.path.isdir(os.path.join(base, name)):
-                out.append(os.path.join(base, name))
-    return out
+    return [os.path.join(ROOT, '1-cerebrum', 'conductor')] + runtime_dirs()
 
 
 def part(folder, n):
@@ -125,10 +130,10 @@ LABELS = ('COMPATIBLE', 'CONDITIONALLY COMPATIBLE', 'OVERLAPPING',
 
 def compatibility():
     cards = {}
-    for group in ('field', 'clinical', 'system'):
-        base = os.path.join(ROOT, '1-cerebrum', 'runtimes', group)
-        for name in sorted(os.listdir(base)):
-            card = os.path.join(base, name, 'README.md')
+    for d in runtime_dirs():
+        group, name = os.path.relpath(os.path.dirname(d), os.path.join(ROOT, '1-cerebrum', 'runtimes')), os.path.basename(d)
+        card = os.path.join(d, 'README.md')
+        if True:
             if not os.path.exists(card):
                 continue
             text = open(card, encoding='utf-8').read()
@@ -189,7 +194,8 @@ def tool_families():
 
 def compatible_by_build():
     cards, labels = {}, {}
-    for p in glob.glob(os.path.join(ROOT, '1-cerebrum', 'runtimes', '*', '*', 'README.md')):
+    for p in [os.path.join(d, 'README.md') for d in runtime_dirs()
+              if os.path.exists(os.path.join(d, 'README.md'))]:
         text = open(p, encoding='utf-8').read()
         name = re.search(r'^\| Name \| (.+?) \|$', text, re.M)
         comp = re.search(r'^\| Compatibility \| (.+?) \|$', text, re.M)
@@ -231,8 +237,38 @@ def compatible_by_build():
                 errors.append(f'lessons.md: AUTO-ADOPTED lesson without "compat ok": {line[2:60]}')
 
 
+def subfield_rule():
+    """SUB-FIELD RULE (Kurt, 2026-12-24): sub-fields live under their main field."""
+    base = os.path.join(ROOT, '1-cerebrum', 'runtimes')
+    for name in sorted(os.listdir(base)):
+        if os.path.isdir(os.path.join(base, name)) and name not in ('field', 'system'):
+            errors.append(f'runtimes/{name}/: not allowed; put a runtime in field/<main>/, '
+                          'field/<main>/subfields/<name>/ or system/ (SUB-FIELD RULE)')
+
+    def row(text, field):
+        m = re.search(rf'^\| {field} \| (.+?) \|$', text, re.M)
+        return m.group(1) if m else ''
+    for main in sorted(glob.glob(os.path.join(base, 'field', '*', 'README.md'))):
+        mt = open(main, encoding='utf-8').read()
+        mname = row(mt, 'Name').split(' — ')[0]
+        rel = os.path.relpath(main, ROOT)
+        if not row(mt, 'Popular Fields'):
+            errors.append(f'{rel}: Popular Fields row missing (P1.8 POPULAR FIELDS)')
+        for sub in sorted(glob.glob(os.path.join(os.path.dirname(main), 'subfields', '*', 'README.md'))):
+            st = open(sub, encoding='utf-8').read()
+            sname = row(st, 'Name').split(' — ')[0]
+            srel = os.path.relpath(sub, ROOT)
+            if mname not in row(st, 'Parent Runtime'):
+                errors.append(f'{srel}: Parent Runtime must name {mname} (SUB-FIELD RULE)')
+            if not row(st, 'Field Level').startswith('Sub-field'):
+                errors.append(f'{srel}: Field Level row must start with "Sub-field" (SUB-FIELD RULE)')
+            if sname not in row(mt, 'Sub-field Runtimes'):
+                errors.append(f'{rel}: Sub-field Runtimes must list {sname} (SUB-FIELD RULE)')
+
+
 if __name__ == '__main__':
     structure()
+    subfield_rule()
     compatibility()
     tool_families()
     compatible_by_build()

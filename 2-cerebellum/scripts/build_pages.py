@@ -66,7 +66,8 @@ def short(s, n=110):
 
 def cards():
     out = []
-    for p in sorted(glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes/*/*/README.md'))):
+    for p in sorted(sum((glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes', g, 'README.md'))
+                         for g in ('field/*', 'field/*/subfields/*', 'system/*')), [])):
         out.append(('current', p) + read_record(p))
     for p in sorted(glob.glob(os.path.join(ROOT, '3-brain-stem/kernels/card-*.md'))):
         out.append(('kernel', p) + read_record(p))
@@ -165,7 +166,9 @@ def health():
         return 'GREEN' if ok else 'RED'
     conductor = all(os.path.exists(os.path.join(ROOT, f'1-cerebrum/conductor/part-{i}-{n}.txt'))
                     for i, n in enumerate(PARTS, 1))
-    rts = sorted(glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes/*/*/')))
+    rts = sorted(sum((glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes', g, ''))
+                      for g in ('field/*', 'field/*/subfields/*', 'system/*')), []))
+    rts = [d for d in rts if not d.rstrip('/').endswith('/subfields')]
     rt_ok = all(os.path.exists(os.path.join(d, f'part-{i}-{n}.txt')) and
                 os.path.exists(os.path.join(d, 'README.md'))
                 for d in rts for i, n in enumerate(PARTS, 1))

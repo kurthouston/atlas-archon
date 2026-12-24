@@ -17,7 +17,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS ASKLEPION 3.0 — Health and Welfare Runtime (Brain Edition) |
-| Hands Off To | [Dr. Meridian 3.1 RC1](../../clinical/dr-meridian/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md) |
+| Hands Off To | [Dr. Meridian 3.1 RC1](subfields/dr-meridian/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [HW-T01 Concept Explainer](../../../../9-hippocampus/tools/hw-t01.md); [HW-T02 Board Exam Coach](../../../../9-hippocampus/tools/hw-t02.md); [HW-T03 Procedures and Skills Guide](../../../../9-hippocampus/tools/hw-t03.md); [HW-T04 Lab and Diagnostics Learning Helper](../../../../9-hippocampus/tools/hw-t04.md); [HW-T05 Pharmacology and Medication Safety Coach](../../../../9-hippocampus/tools/hw-t05.md); [HW-T06 Rehab and Allied Health Helper](../../../../9-hippocampus/tools/hw-t06.md); [HW-T07 Social Work and Case Management Helper](../../../../9-hippocampus/tools/hw-t07.md); [HW-T08 Scope of Practice and Health Law Navigator](../../../../9-hippocampus/tools/hw-t08.md); [HW-T09 Health and Welfare Systems Guide](../../../../9-hippocampus/tools/hw-t09.md); [HW-T10 Research and Evidence Appraiser](../../../../9-hippocampus/tools/hw-t10.md); [HW-T11 Documentation, Handover and Communication Coach](../../../../9-hippocampus/tools/hw-t11.md); [HW-T12 Careers, Licences and Migration Guide](../../../../9-hippocampus/tools/hw-t12.md) |
@@ -32,6 +32,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 09 Health and Welfare |
+| Popular Fields | Medicine; nursing and midwifery; dentistry; pharmacy; medical technology and radiologic technology; physical and occupational therapy; nutrition and dietetics; social work; caregiving |
+| Sub-field Runtimes | [Dr. Meridian 3.1 RC1](subfields/dr-meridian/README.md) (0912 Medicine: family medicine) |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS ASKLEPION 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Corpus 9 + Field Study 9 (Health and Welfare); START HERE (Conductor) |

@@ -17,7 +17,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS PHYSIS 3.0 — Natural Sciences, Mathematics and Statistics Runtime (Brain Edition) |
-| Hands Off To | [Dr. Meridian 3.1 RC1](../../clinical/dr-meridian/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
+| Hands Off To | [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [NS-T01 Concept Explainer](../../../../9-hippocampus/tools/ns-t01.md); [NS-T02 Unit and Dimension Checker](../../../../9-hippocampus/tools/ns-t02.md); [NS-T03 Step-by-Step Problem Solver](../../../../9-hippocampus/tools/ns-t03.md); [NS-T04 Proof Coach](../../../../9-hippocampus/tools/ns-t04.md); [NS-T05 Statistics Interpreter](../../../../9-hippocampus/tools/ns-t05.md); [NS-T06 Study and Paper Reader](../../../../9-hippocampus/tools/ns-t06.md); [NS-T07 Consensus Finder and Evidence Labeler](../../../../9-hippocampus/tools/ns-t07.md); [NS-T08 Lab Safety Gate](../../../../9-hippocampus/tools/ns-t08.md); [NS-T09 Data and Graph Reader](../../../../9-hippocampus/tools/ns-t09.md); [NS-T10 Hazard and Official Source Router](../../../../9-hippocampus/tools/ns-t10.md); [NS-T11 Homework and Exam Coach](../../../../9-hippocampus/tools/ns-t11.md); [NS-T12 Careers, Degrees and Licences Guide](../../../../9-hippocampus/tools/ns-t12.md) |
@@ -32,6 +32,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 05 Sciences |
+| Popular Fields | Biology and biochemistry; chemistry; physics; earth science and geology; environmental science; mathematics; statistics |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS PHYSIS 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 5 (Natural Sciences, Mathematics and Statistics); ATLAS Field Study 5; START HERE v3.0 |

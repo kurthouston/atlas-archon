@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Any research step |
 | Overlaps With | FD-COMPARE 2.0, FD-LIVE 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Ranked sources by evidence type |
 | Function | Search the strongest sources first |
 | Inputs | Clinical question |

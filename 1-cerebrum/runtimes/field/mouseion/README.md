@@ -32,6 +32,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 02 Arts and Humanities |
+| Popular Fields | Fine arts and painting; music and performing arts; graphic and multimedia design; fashion design; history and archaeology; philosophy; religion and theology; languages, literature and translation |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS MOUSEION 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 2 (Arts and Humanities) |

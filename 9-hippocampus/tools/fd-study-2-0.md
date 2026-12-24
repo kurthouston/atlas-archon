@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Any study used as support |
 | Overlaps With | FD-LINEAGE 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Appraisal result: USE / USE WITH CAUTION / DO NOT USE |
 | Function | Judge study quality |
 | Inputs | Study citation and content |

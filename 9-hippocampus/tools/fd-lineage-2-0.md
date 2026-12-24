@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Any claim supported by more than one source |
 | Overlaps With | FD-COMPARE 2.0, FD-STUDY 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Independence state per source; effective independent count |
 | Function | Check whether sources are truly independent |
 | Inputs | Retrieved sources and their underlying studies |
