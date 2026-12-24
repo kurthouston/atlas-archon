@@ -4,6 +4,7 @@ Newest first. Earlier versions are archived in the Notion RUNTIME REPOSITORY; fr
 
 | Date | Change |
 | --- | --- |
+| 2026-12-24 | Notion map stories (Kurt, 15:10): `notion_map.py` adds a short narrative paragraph under every tree heading, generated from the same repository data (counts, names, BRAIN and RUNTIME lines), so it updates with the map. |
 | 2026-12-24 | Notion map (Kurt in chat, 14:30): `2-cerebellum/scripts/notion_map.py` (27 tree pages from the repository; never deletes pages; replaces only its own text blocks), workflow `.github/workflows/notion-map.yml` (on every push to main; needs secret NOTION_TOKEN, else skips green), setup guide `2-cerebellum/scripts/README.md`. Conductor additive lines: P1.8 NOTION MAP and map line, P3.8 rule 16 NOTION MAP. |
 | 2026-12-24 | HARD RULE 3 - COMPATIBLE BY BUILD (Kurt in chat, 14:23, his words in the rule): Conductor P1.0C and rank item 4a (P1.4); additive pointers in P9.4 (recipes), P9.8 (template), P9.12 (lessons need "compat ok"); MLI 9.8 and scheduled-run step 13; lessons legend. `check_atlas.py` check 9 (no UNVERIFIED runtime, recipes match pair labels and use filed runtimes, AUTO-ADOPTED lessons end with "compat ok"); proved to catch violations. |
 | 2026-12-24 | Stage 8b, tool compatibility (Kurt: "ALL"): `1-cerebrum/4-frontal-lobe/tool-families.md` (18 families, 130 tools; 41 field-specific); `Tool Family` row added to all 171 tool records; Conductor additive lines P4.6 TOOL FAMILIES and P1.8 map; `check_atlas.py` check 8. No runtime text changed. |

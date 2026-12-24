@@ -199,6 +199,34 @@ def part_node(n, defs, subs, extra=None):
     return (f'{num} {name.upper()} ({word})', kids)
 
 
+# ---------------------------------------------------------------- stories
+def lc(s):
+    s = plain(s).rstrip('. ')
+    return s[:1].lower() + s[1:] if s[:2] != s[:2].upper() else s
+
+
+def and_list(items):
+    items = [i for i in items if i]
+    return ', '.join(items[:-1]) + (' and ' if len(items) > 1 else '') + (items[-1] if items else '')
+
+
+def part_story(n, defs, subs):
+    """Short narrative for a brain part, from Kurt's BRAIN and RUNTIME lines."""
+    num, name, word, _ = PARTS[int(n) - 1]
+    brain, run = (lc(x) for x in defs.get(n, ('', '')))
+    if brain.startswith('it '):
+        brain = brain[3:]
+    if run.startswith('it '):
+        run = run[3:]
+    elif run.split(' ')[0] in ('a', 'an', 'the'):
+        run = 'is ' + run
+    s = f'In the human brain, the {name.lower()} {brain}. In ATLAS ARCHON, it {run}.'.replace('?".', '?"')
+    names = [x.split(':')[0][3:] for x in subs.get(n, [])]
+    if names:
+        s += f" Its sub-part{'s are' if len(names) > 1 else ' is'} the {and_list([x.lower() for x in names])}."
+    return s
+
+
 # ---------------------------------------------------------------- pages
 def build():
     defs, subs = definitions(), subparts()
@@ -260,8 +288,22 @@ def build():
     page('home', 'ATLAS ARCHON', None,
          'A map of ATLAS ARCHON as it is in GitHub, drawn as trees. Open a part below '
          'to see inside it. This is a read-only explainer: ATLAS ARCHON itself lives '
-         'and runs only in GitHub.', [('The brain', home), ('How it works', flow),
-                                      ('At a glance', numbers)])
+         'and runs only in GitHub.', [
+             ('The brain', home,
+              f'ATLAS ARCHON is one big brain holding {len(rts)} small brains, the runtimes. '
+              'The cerebrum does the thinking and holds the four lobes. The cerebellum checks '
+              'quality, the brain stem keeps safety always on, the hypothalamus keeps effort '
+              'and tone in range, and the hippocampus remembers and learns.'),
+             ('How it works', flow,
+              'Every question takes the same 14 steps: safety first, then reading and '
+              'understanding the input, recalling lessons, planning the effort, choosing the '
+              'runtimes, doing the work, checking it, shaping one answer, a last safety check, '
+              'and finally logging what was learned.'),
+             ('At a glance', numbers,
+              f'Today the library holds {len(rts)} runtimes, {ntools} tools and {len(recipes)} '
+              f'proven recipes. It keeps {len(approved)} approved lessons and {len(auto)} it '
+              f'adopted on its own. Self-learning is set to {mode.group(1) if mode else "unknown"}'
+              + (f', and MLI challenges run {lc(when.group(1)).split(": on ")[0]}.' if when else '.'))])
 
     # Cerebrum and its lobes
     cer = tree('1 CEREBRUM — 1-cerebrum/', [
@@ -279,19 +321,28 @@ def build():
         ('7-occipital-lobe/', ['image rules (in the Conductor, part 7)'])])
     page('p1', '1 · Cerebrum — thinking', 'home',
          'The thinking part. It hosts the Conductor and every runtime, and holds the four lobes.',
-         [('What it is', tree('1 CEREBRUM', part_node('1', defs, subs)[1])),
-          ('What lives here', cer)])
+         [('What it is', tree('1 CEREBRUM', part_node('1', defs, subs)[1]), part_story('1', defs, subs)),
+          ('What lives here', cer,
+           f'The cerebrum folder holds the Conductor (START HERE), all {len(rts)} runtimes '
+           'sorted into field, clinical and system, and the files of the four lobes.')])
     page('conductor', 'Conductor — START HERE', 'p1',
          'The big brain: nine parts, read in order, that decide how every question is handled.',
          [(f'Part {n} — {name}', tree(f'PART {n} {name.upper()} ({word})',
-                                      conductor_sections(n, slug) or ['(no sections)']))
+                                      conductor_sections(n, slug) or ['(no sections)']),
+           f'Part {n} is the Conductor\'s {name.lower()}. '
+           + part_story(n, defs, {}).split('. ', 1)[1].replace('In ATLAS ARCHON, it', 'It', 1)
+           + f' It is written in {len(conductor_sections(n, slug))} sections.')
           for n, name, word, slug in PARTS])
     page('runtimes', 'Runtimes — the small brains', 'p1',
          'Every runtime filed in ATLAS ARCHON. Each is built in the same nine brain parts.',
          [('All runtimes', tree(f'{len(rts)} RUNTIMES', [
              (g.title(), [(r['name'], [plain(r['f'].get('Short Description', '')),
                                        f"ID {r['f'].get('Runtime ID', '')} · {r['f'].get('Status', '')}"])
-                          for r in by_group[g]]) for g in ('field', 'clinical', 'system') if g in by_group]))])
+                          for r in by_group[g]]) for g in ('field', 'clinical', 'system') if g in by_group]),
+           f'ATLAS ARCHON has {len(rts)} runtimes: {len(by_group.get("field", []))} field runtimes '
+           f'that cover every area of study and work, {len(by_group.get("clinical", []))} clinical '
+           f'runtime for personal health, and {len(by_group.get("system", []))} system runtime that '
+           'trains and tests the brain itself. Each one has its own page below.')])
     for r in rts:
         f = r['f']
         rt_tools = tools.get(r['full'].split(' — ')[0], []) or \
@@ -306,8 +357,19 @@ def build():
             ('Hands off to', [x.strip() for x in plain(f.get('Hands Off To', '')).split(';') if x.strip()] or ['—']),
             ('Works with others', [plain(f.get('Compatibility', ''))]),
             (f'Tools ({len(rt_tools)})', rt_tools or ['—'])])
+        hands = list(dict.fromkeys(re.findall(r'ATLAS [A-Z]+|Dr\. Meridian', plain(f.get('Hands Off To', '')))))
+        nsec = sum(len(runtime_sections(r['folder'], n, slug)) for n, _, _, slug in PARTS)
+        about_story = (f"Use {r['name']} for {lc(f.get('Short Description', ''))}. "
+                       f"It has {len(rt_tools)} tools of its own" +
+                       ((f", and it passes work outside its field to {and_list(hands)}" if len(hands) <= 4 else
+                         f", and it passes work outside its field to {', '.join(hands[:4])} and others") if hands else '') +
+                       '. It works with every other runtime under the shared safety scale and lead rules.')
+        parts_story = (f"Like every runtime, {r['name']} is built in the same nine brain parts, "
+                       f"{nsec} sections in all. The tree shows what each part holds, from its "
+                       'thinking (part 1) to its memory (part 9).')
         page('rt-' + r['name'], r['name'], 'runtimes',
-             short(f.get('Purpose', ''), 300), [('About', about), ('Inside its nine parts', parts_tree)], icon='🧩')
+             short(f.get('Purpose', ''), 300), [('About', about, about_story),
+                                                ('Inside its nine parts', parts_tree, parts_story)], icon='🧩')
     for n in ('4', '5', '6', '7'):
         num, name, word, slug = PARTS[int(n) - 1]
         extra = {'4': [('Files', ['HOW-CHANGES-WORK.md — how changes are approved',
@@ -317,7 +379,8 @@ def build():
                  '6': [('Files', ['DICTIONARY.md — words explained simply'])],
                  '7': [('Files', ['none of its own; rules in Conductor part 7'])]}[n]
         page('p' + n, f'{num} · {name} — {word}', 'p1', f'Inside the cerebrum. {defs.get(n, ("", ""))[1]}',
-             [('What it is', tree(f'{num} {name.upper()}', part_node(n, defs, subs, extra)[1]))])
+             [('What it is', tree(f'{num} {name.upper()}', part_node(n, defs, subs, extra)[1]),
+               part_story(n, defs, subs))])
 
     # Compatibility and tool families (frontal lobe)
     m = read('1-cerebrum/4-frontal-lobe/compatibility-matrix.md')
@@ -330,8 +393,14 @@ def build():
                  f'{c[1].replace("ATLAS ", "").replace(" 3.0", "")}', [c[3]]))
     page('compat', 'Compatibility map', 'p4',
          'How every pair of runtimes works together, and who leads for what. None are in conflict.',
-         [(f'{k.title()} ({len(v)})', tree(k, v)) for k, v in
-          sorted(groups.items(), key=lambda x: ['OVERLAPPING', 'CONDITIONALLY COMPATIBLE', 'COMPATIBLE'].index(x[0]))])
+         [(f'{k.title()} ({len(v)})', tree(k, v), {
+             'OVERLAPPING': f'{len(v)} pairs cover some of the same ground. They never clash: '
+                            'the lead rule decides which one answers first, and the other adds its part.',
+             'CONDITIONALLY COMPATIBLE': f'{len(v)} pairs work well together on one condition: the right '
+                                         'one leads, and both follow the shared safety scale.',
+             'COMPATIBLE': f'{len(v)} pairs fit together freely, with no special rules.'}[k])
+          for k, v in sorted(groups.items(),
+                             key=lambda x: ['OVERLAPPING', 'CONDITIONALLY COMPATIBLE', 'COMPATIBLE'].index(x[0]))])
     tf = read('1-cerebrum/4-frontal-lobe/tool-families.md')
     fam = []
     for line in tf.splitlines():
@@ -340,7 +409,10 @@ def build():
             fam.append((f'{c[0]} ({c[3]})', [c[1], ('Tools', [x.strip() for x in c[2].split(',')])]))
     page('tools', 'Tool families map', 'p4',
          'The tools grouped by job. In each answer one tool per family leads; safety tools are never merged.',
-         [('Tool families', tree(f'{ntools} TOOLS', fam))])
+         [('Tool families', tree(f'{ntools} TOOLS', fam),
+           f'The {ntools} tools are grouped by the job they do, in {len(fam)} families. When several '
+           'tools in one family could help, only one leads, so answers do not repeat themselves. '
+           'Safety tools are never merged.')])
 
     # Other top-level parts
     page('p2', '2 · Cerebellum — balance', 'home', defs.get('2', ('', ''))[1],
@@ -349,7 +421,9 @@ def build():
                         'autonomy-tracker.md — self-learning decisions',
                         'brain-standard/ — the nine parts every runtime follows',
                         'tests/ — ten sample enquiries', 'routing-log.md — summary of the log',
-                        'scripts/ — automatic checks run on every change'])])[1])),
+                        'scripts/ — automatic checks run on every change'])])[1]),
+           part_story('2', defs, subs) + ' Its files hold the quality gate, the self-learning '
+           'tracker, the brain standard, the tests and the automatic checks.'),
           ('Quality gate and self-learning', tree('Every important answer', [
               ('Five hard gates', ['Safety', 'No made-up facts', 'Facts cited',
                                    'No rule broken', 'Every part answered']),
@@ -357,11 +431,18 @@ def build():
               'Below the mark: fix and retry (up to 2 times)',
               ('Self-learning (' + (mode.group(1) if mode else '?') + ')',
                ['Spot repeated mistakes', 'Test a lesson blind',
-                'Better: adopt it ("compat ok")', 'Worse: drop or undo'])]))])
+                'Better: adopt it ("compat ok")', 'Worse: drop or undo'])]),
+           'Every important answer must pass five hard gates and score at least 85 out of 100 '
+           '(90 for health, legal and money). If it falls short, it is fixed and retried up to '
+           f'twice. Self-learning is set to {mode.group(1) if mode else "unknown"}: it spots repeated '
+           'mistakes, tests a fix blind, and keeps it only if it does better and fits with everything else.')])
+    house = re.findall(r'^\d+\. (.+)$', read('1-cerebrum/conductor/part-3-brain-stem.txt')
+                       .split('P3.8 HOUSE RULES', 1)[-1].split('P3.9', 1)[0], re.M)
     page('p3', '3 · Brain stem — breathing', 'home', defs.get('3', ('', ''))[1],
          [('What it is', tree('3 BRAIN STEM', part_node('3', defs, subs, [
              ('Files', ['kernels/ — CBPR 1.5-U and ATLAS WORKS 2.0 (always on)',
-                        'HEALTH.md — green or red for every part'])])[1])),
+                        'HEALTH.md — green or red for every part'])])[1]),
+           part_story('3', defs, subs) + ' It also keeps the two always-on kernels and the health page.'),
           ('The rules that never bend', tree('RULES', [
               ('Hard Rules', ['1 Full utilization: use every needed part',
                               '2 Nine-part brain: every runtime in 9 parts',
@@ -369,11 +450,14 @@ def build():
               ('Common gate scale', ['GREEN', 'YELLOW', 'AMBER', 'RED', 'EMERGENCY']),
               ('House rules', [short(x, 70) for x in re.findall(
                   r'^\d+\. (.+)$', read('1-cerebrum/conductor/part-3-brain-stem.txt').split('P3.8 HOUSE RULES', 1)[-1]
-                  .split('P3.9', 1)[0], re.M)])]))])
+                  .split('P3.9', 1)[0], re.M)])]),
+           'These rules rank above everything else: three Hard Rules, one shared danger scale '
+           f'from GREEN to EMERGENCY, and {len(house)} house rules that every answer must keep.')])
     page('p8', '8 · Hypothalamus — internal balance', 'home', defs.get('8', ('', ''))[1],
          [('What it is', tree('8 HYPOTHALAMUS', part_node('8', defs, subs, [
              ('Files', ['AUTONOMY.md — learning mode, pass marks, limits',
-                        'how-to-use.md — menus, shortcuts, commands'])])[1])),
+                        'how-to-use.md — menus, shortcuts, commands'])])[1]),
+           part_story('8', defs, subs)),
           ('How to use', tree('HOW TO USE', [
               'Ask: "Atlas Archon, [your question]"',
               ('Opening menu', ['A Who decides', 'B Depth', 'C Approach', 'D Language',
@@ -381,18 +465,26 @@ def build():
               ('Shortcuts', ['5 Recap', '6 Change runtimes', '7 Simpler', '8 Deeper',
                              '9 More practical', '0 Reopen menu']),
               ('MLI commands', ['MLI run now', 'MLI schedule [when] [time]',
-                                'MLI pause / resume / stop', 'MLI status / history / report'])]))])
+                                'MLI pause / resume / stop', 'MLI status / history / report'])]),
+           'Start any question with "Atlas Archon". The opening menu sets who decides, how deep '
+           'to go, the approach, language, runtimes and place. Number shortcuts adjust an answer, '
+           'and the MLI commands control the challenge runs.')])
     page('p9', '9 · Hippocampus — memory formation', 'home', defs.get('9', ('', ''))[1],
          [('What it is', tree('9 HIPPOCAMPUS', part_node('9', defs, subs, [
              ('Files', ['lessons.md', 'tools/ and recipes/ (one file each)',
                         'mli/ — results, no-repeat register, schedule',
                         'WHATS-NEW.md and CHANGELOG.md — history',
                         'archive/ — old versions, never used',
-                        'notion-backup/ — leftovers from the Notion days'])])[1])),
+                        'notion-backup/ — leftovers from the Notion days'])])[1]),
+           part_story('9', defs, subs)),
           ('Lessons', tree(f'{len(approved) + len(auto)} ACTIVE LESSONS',
-                           [short(l.split('|')[2], 80) for l in approved + auto] or ['none'])),
+                           [short(l.split('|')[2], 80) for l in approved + auto] or ['none']),
+           f'These are the {len(approved) + len(auto)} lessons ATLAS ARCHON has learned and keeps '
+           f'using: {len(approved)} approved by Kurt and {len(auto)} adopted on its own.'),
           ('Recipes', tree(f'{len(recipes)} RECIPES',
-                           [(f'{i} {n}', [f'Lead: {lead}', f'Status: {st}']) for i, n, lead, st in recipes]))])
+                           [(f'{i} {n}', [f'Lead: {lead}', f'Status: {st}']) for i, n, lead, st in recipes]),
+           f'Recipes are proven teams of runtimes for common kinds of question. There are '
+           f'{len(recipes)}; each names the runtime that leads and how far it has been tested.')])
     return pages
 
 
@@ -433,9 +525,12 @@ def blocks_for(p, sha, stamp):
                           f'(commit {sha}, {stamp} Manila). Do not edit here: '
                           f'changes are made in GitHub and this page updates by itself.')}},
            {'object': 'block', 'type': 'paragraph', 'paragraph': {'rich_text': rich(p['intro'])}}]
-    for heading, text in p['trees']:
+    for heading, text, *story in p['trees']:
         out.append({'object': 'block', 'type': 'heading_3',
                     'heading_3': {'rich_text': rich(heading)}})
+        if story and story[0]:
+            out.append({'object': 'block', 'type': 'paragraph',
+                        'paragraph': {'rich_text': rich(story[0])}})
         out.append({'object': 'block', 'type': 'code',
                     'code': {'language': 'plain text', 'rich_text': rich(text)}})
     return out
@@ -484,8 +579,11 @@ def main():
     if '--preview' in sys.argv:
         for p in pages:
             print(f"\n=== {p['title']} (under {p['parent']}) ===\n{p['intro']}")
-            for h, t in p['trees']:
-                print(f'\n## {h}\n{t}')
+            for h, t, *story in p['trees']:
+                print(f'\n## {h}')
+                if story and story[0]:
+                    print(story[0])
+                print(t)
         return
     if '--json' in sys.argv:
         print(json.dumps({'sha': commit(), 'pages': pages,
