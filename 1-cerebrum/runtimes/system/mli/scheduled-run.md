@@ -84,6 +84,8 @@ Change Conductor rules, runtime text, safety parts, kernels, the quality gate or
 
 ## 6. Final message
 
+**Kurt decides and is told** (Conductor P9.14 item 9; Kurt 2026-12-25 04:12): every merge, runtime fix, new sub-field or reworded APPROVED lesson waiting for Kurt goes in the **first lines** of the final message as one yes/no question each, is opened as a GitHub issue labelled `needs-kurt`, and is listed on `9-hippocampus/waiting-for-kurt.md`. Questions still unanswered from earlier runs are asked again, every run. Nothing of these is merged without Kurt's yes.
+
 2 to 4 short plain lines for Kurt: run number, final grade, PASS or NOT_YET, retries, the learning result (what was adopted, tried with no gain, or held and why), any yes/no questions for APPROVED lessons, and anything he must know (for example "Shadow mode finished: AUTO is now on"). No challenge text.
 
 If a sub-field proposal was opened: add its short map and one-line explanation, and end with the same "Yes or no" question.

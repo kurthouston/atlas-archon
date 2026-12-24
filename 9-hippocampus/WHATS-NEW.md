@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-25 | Merges and other big changes always wait for your yes, and you are always told: the question comes first in the run's message, it is listed on a "Waiting for Kurt" page, and it is asked again every run until you answer. |
 | 2026-12-25 | Building new runtimes got smarter. Before building, Atlas Archon now tests a promising field with targeted MLI challenges, and challenge results count as evidence. Every sub-field runtime, including yours, gets the same 10-question blind test; one that falls short gets improved, never removed. Runtimes that overlap too much get merged (with your yes), and no runtime is retired for being unused. |
 | 2026-12-25 | No more lesson waiting list. After every MLI challenge, every waiting lesson is tested; look-alikes are merged first. Your approved lessons that stopped working get a better wording proposed each run, as a simple yes/no for you. The checks block any run that leaves lessons untested. |
 | 2026-12-25 | Lessons now grow with Atlas Archon, on their own. Every lesson is tagged with where it applies. A lesson that helps in 3 runs becomes a built-in check that every runtime runs before answering, including runtimes built in the future. Lessons that stop working are re-tested and retired, and a review runs every 30 days. All automatic; the weekly report lists every change so you can undo it. |
