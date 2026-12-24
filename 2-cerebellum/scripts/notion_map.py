@@ -155,7 +155,7 @@ def runtimes():
         english = plain(f.get('English Name', ''))
         return {'group': group, 'folder': os.path.dirname(card), 'parent': parent, 'kind': kind,
                 'name': name, 'full': f.get('Name', title), 'f': f, 'english': english,
-                'label': f'{english} ({name})' if english else name}
+                'label': f'{name} — {english}' if english else name}
     out = []
     base = os.path.join(ROOT, '1-cerebrum/runtimes')
     for card in sorted(glob.glob(os.path.join(base, 'field', '*', 'README.md'))):
@@ -383,9 +383,9 @@ def build():
               f"({and_list([s['name'] + ' under ' + s['parent'] + ', ' + s['kind'] for s in subrts])}), "
               if subrts else '')
            + f"and {len(systems)} system runtime{'s' if len(systems) != 1 else ''} that trains and "
-           'tests the brain itself. Each runtime is listed by its plain English name first, with '
-           'its ATLAS name in brackets and what that old name means. The popular fields under each '
-           'one show what it covers. '
+           'tests the brain itself. Each runtime is listed by its main name first, then its plain '
+           'English name and what the main name means. The popular fields under each one show what '
+           'it covers. '
            'Each runtime has its own page; a sub-field page sits inside its main field page.')])
     for r in rts:
         f = r['f']
@@ -427,11 +427,11 @@ def build():
         parts_story = (f"Like every runtime, {r['name']} is built in the same nine brain parts, "
                        f"{nsec} sections in all. The tree shows what each part holds, from its "
                        'thinking (part 1) to its memory (part 9).')
-        page('rt-' + r['name'], (f"{r['english']} — {r['name']}" if r['english'] else r['name']),
+        page('rt-' + r['name'], r['label'],
              'rt-' + r['parent'] if r['group'] == 'subfield' else 'runtimes',
              short(f.get('Purpose', ''), 300), [('About', about, about_story),
                                                 ('Inside its nine parts', parts_tree, parts_story)],
-             icon='🧩', aliases=[r['name']])
+             icon='🧩', aliases=[r['name'], f"{r['english']} — {r['name']}"])
     for n in ('4', '5', '6', '7'):
         num, name, word, slug = PARTS[int(n) - 1]
         extra = {'4': [('Files', ['HOW-CHANGES-WORK.md — how changes are approved',

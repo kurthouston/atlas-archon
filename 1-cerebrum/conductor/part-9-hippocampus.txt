@@ -229,7 +229,7 @@ runtime lists its Popular Fields.
 PLAIN NAMES (Kurt, 2026-12-24 16:12: "I'm confused with those ancient
 words"): every runtime card has an English Name (what it really is,
 in plain English) and a Name Meaning (what its name means). Maps and
-tables show the English Name first.
+tables show the main name first, then the English Name (Kurt, 16:19).
 Each part in its own doc and code block. Every old rule gets a named
 new home. Nothing is lost.
 
