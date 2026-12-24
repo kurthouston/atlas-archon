@@ -143,6 +143,10 @@ After the record update, run the Conductor's learning step:
     common gate scale, the tool families, the Hard Rules and every
     runtime's safety part (Hard Rule 3, Conductor P1.0C). Clash: it
     stays a CANDIDATE. Fits: the lesson line ends with "compat ok".
+ 4b. LESSONS FOR EXPANSION (Conductor P9.15, full auto): tag new
+    lessons; update proven counts; promote at proven 3 into
+    2-cerebellum/learned-checks.md; list defects that came back;
+    review lessons every 30 days (scheduled-run.md step 13a).
  5. Weekly report: if today is Sunday (Manila), or no weekly-report
     issue was opened in the last 7 days, open one, labelled
     weekly-report, in plain words, numbered so Kurt can reply

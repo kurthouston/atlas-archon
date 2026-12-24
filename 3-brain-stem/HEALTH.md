@@ -14,3 +14,4 @@ Green means the part is complete and every check passes. Red means something nee
 | Test set | 2026-12-24 (live run 2, after tidy-up steps 1-3; independent grader) |
 | Routing log and inbox | live in GitHub Issues (labels routing-log and inbox) |
 | Self-learning mode | AUTO |
+| Lessons for expansion | GREEN (last review 2026-12-25; 18 active, 0 promoted) |

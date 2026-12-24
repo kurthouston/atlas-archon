@@ -54,6 +54,12 @@ Kurt, 2026-12-25: "the system has to learn every challenge". No run ends without
 12b. **Learning result.** Write one in the Learning cell of this run's results row: `ADOPTED <n>` (won and passed the compatibility check below), `NO GAIN <n>`, `HELD: <reason>` (a clash, a cap or no permission; it goes first next run) or `NOTHING TO LEARN` (final grade 92 or more and no defect named). Several can be joined with "; ". A row without one fails the checks.
 13. SHADOW: post the decision it would make as one comment on the open issue titled "Self-learning tracker (nightly runs)". Change nothing else.
     AUTO: carry it out through a pull request merged after checks. Never change a lesson marked APPROVED. Before adopting, run the Hard Rule 3 compatibility check (Conductor P1.0C): a lesson that clashes with a pair rule, the common gate scale, a tool family rule, a Hard Rule or any safety part stays a CANDIDATE; one that fits is written ending with "compat ok".
+13a. **Lessons for expansion** (Conductor P9.15, full auto), in this run's record pull request:
+    - tag every new lesson line (`| tags: ...`, words from `9-hippocampus/lesson-tags.md`);
+    - add 1 to `proven` of each APPROVED, AUTO-ADOPTED or PROMOTED lesson whose tags fit this challenge and whose defect no grader named;
+    - promote every lesson at proven 3: copy its rule word for word into `2-cerebellum/learned-checks.md` (next LC ID, tags, source lesson, date) and mark it PROMOTED;
+    - list any lesson whose defect came back under "Defect came back"; re-trial those first next run (two failed re-trials retire an AUTO-ADOPTED one; APPROVED is listed only);
+    - if "Last lesson review" in `lessons.md` is 30 days old or more, run the review (merge same tags and fix; retire AUTO-ADOPTED unused 90 days; caps 30 active and 40 checks) and write today's date.
 13b. **Delete** the answer key, the answer, the graders' notes and all drafts from the workspace.
 14. **Weekly report**: if today is Sunday in Manila, or no `weekly-report` issue was opened in the last 7 days, open one in plain words, numbered so Kurt can reply "undo 3".
 

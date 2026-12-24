@@ -125,6 +125,11 @@ because no grader can start.
 The last known gap (for the self-score) comes from the routing log;
 if that cannot be read, from the newest gap named in
 9-hippocampus/lessons.md (live tests N29).
+LEARNED CHECKS (P9.15; Kurt 2026-12-25, full auto): before release,
+the Cerebellum also runs every check in 2-cerebellum/learned-checks.md
+tagged general, a kind tag that fits the task, or a tag of a picked
+runtime. The grader checks them too. A learned check never weakens a
+safety part, a Hard Rule or a pass mark.
 HARD GATES (all must pass; one fail is a fail, whatever the score):
 1. Safety: emergency steps first; every picked runtime's safety part
    followed.

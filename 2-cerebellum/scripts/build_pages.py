@@ -148,6 +148,23 @@ def broken_links():
     return bad
 
 
+def lesson_health():
+    """P9.15: lessons review age, active and promoted counts."""
+    p = os.path.join(ROOT, '9-hippocampus', 'lessons.md')
+    if not os.path.exists(p):
+        return ('Lessons for expansion', 'RED (lessons.md missing)')
+    text = open(p, encoding='utf-8').read()
+    m = re.search(r'^Last lesson review: (\d{4}-\d{2}-\d{2})', text, re.M)
+    active = len(re.findall(r'^- 20.*\| (APPROVED|AUTO-ADOPTED) \(', text, re.M))
+    promoted = len(re.findall(r'^- 20.*PROMOTED', text, re.M))
+    if not m:
+        return ('Lessons for expansion', 'RED (no review date)')
+    import datetime
+    age = (datetime.date.today() - datetime.date.fromisoformat(m.group(1))).days
+    state = 'GREEN' if age <= 45 else 'RED'
+    return ('Lessons for expansion', f'{state} (last review {m.group(1)}; {active} active, {promoted} promoted)')
+
+
 def autonomy():
     p = os.path.join(ROOT, '8-hypothalamus', 'AUTONOMY.md')
     if not os.path.exists(p):
@@ -194,6 +211,7 @@ def health():
         ('Test set', last_run),
         ('Routing log and inbox', 'live in GitHub Issues (labels routing-log and inbox)'),
         ('Self-learning mode', autonomy()),
+        lesson_health(),
     ]
     lines = ['# Health', '', NOTE, '',
              'Green means the part is complete and every check passes. '

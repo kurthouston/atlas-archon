@@ -321,12 +321,67 @@ def subfield_rule():
                     errors.append(f'{rel}: {listing} must list {sname} (SUB-FIELD RULE)')
 
 
+def lessons_for_expansion():
+    """LESSONS FOR EXPANSION (Conductor P9.15; Kurt 2026-12-25, full auto)."""
+    tagf = os.path.join(ROOT, '9-hippocampus', 'lesson-tags.md')
+    lessons = os.path.join(ROOT, '9-hippocampus', 'lessons.md')
+    checks = os.path.join(ROOT, '2-cerebellum', 'learned-checks.md')
+    for f in (tagf, lessons, checks):
+        if not os.path.exists(f):
+            errors.append(f'{os.path.relpath(f, ROOT)}: missing (P9.15)')
+            return
+    vocab = set(re.findall(r'^\| ([a-z-]+) \|', open(tagf, encoding='utf-8').read(), re.M)) - {'tag'}
+    def tag_ok(t):
+        return t in vocab or re.fullmatch(r'field \d{2,4}', t) or re.fullmatch(r'topic: .+', t)
+    promoted = []
+    text = open(lessons, encoding='utf-8').read()
+    if not re.search(r'^Last lesson review: \d{4}-\d{2}-\d{2}', text, re.M):
+        errors.append('lessons.md: no "Last lesson review: YYYY-MM-DD" line (P9.15)')
+    section = ''
+    for line in text.split('\n'):
+        if line.startswith('#'):
+            section = line
+        if not line.startswith('- 20') or 'Defect came back' in section or 'Retired' in section:
+            continue
+        m = re.search(r'\| tags: (.+)$', line)
+        if not m:
+            errors.append(f'lessons.md: lesson without tags: {line[2:60]}')
+            continue
+        bad = [t.strip() for t in m.group(1).split(',') if not tag_ok(t.strip())]
+        if bad:
+            errors.append(f'lessons.md: unknown tag(s) {bad}: {line[2:50]}')
+        active = any(k in line for k in ('| APPROVED', '| AUTO-ADOPTED', 'PROMOTED'))
+        if active and not re.search(r'\| proven \d+ \|', line):
+            errors.append(f'lessons.md: active lesson without "| proven N": {line[2:60]}')
+        if 'PROMOTED' in line:
+            promoted.append(line.split('|')[1].strip())
+    ctext = open(checks, encoding='utf-8').read()
+    rows = [r for r in re.findall(r'^\| (LC-\d{3}) \|(.+)$', ctext, re.M)]
+    if len(rows) > 40:
+        errors.append('learned-checks.md: more than 40 checks (P9.15 cap)')
+    for pat in promoted:
+        if pat not in ctext:
+            errors.append(f'learned-checks.md: PROMOTED lesson has no check: {pat[:50]}')
+    for lc, rest in rows:
+        src = rest.split('|')[2].strip() if rest.count('|') >= 3 else ''
+        if src and src not in text:
+            errors.append(f'learned-checks.md: {lc} source lesson not found in lessons.md')
+    for d in runtime_dirs():
+        p2 = os.path.join(d, 'part-2-cerebellum.txt')
+        if os.path.exists(p2) and 'INHERITED LESSONS' not in open(p2, encoding='utf-8').read():
+            errors.append(f'{os.path.relpath(p2, ROOT)}: no INHERITED LESSONS block (P9.15)')
+    c2 = os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-2-cerebellum.txt')
+    if 'LEARNED CHECKS' not in open(c2, encoding='utf-8').read():
+        errors.append('conductor part-2: no LEARNED CHECKS rule (P9.15)')
+
+
 if __name__ == '__main__':
     structure()
     subfield_rule()
     compatibility()
     tool_families()
     compatible_by_build()
+    lessons_for_expansion()
     if len(sys.argv) > 1:
         lost_rules(sys.argv[1])
     if errors:
