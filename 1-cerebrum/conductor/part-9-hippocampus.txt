@@ -170,6 +170,8 @@ SYSTEM (challenge and assessment; stage 6)
   [F]  ATLAS MLI - intelligence challenges and grading (P9.13)
 FAITH
   [NF] ATLAS MEMRA - Bible study
+CREATIVE (live tests D04)
+  [NF] MOMUS KHAN - stand-up and personal comedy
 BUSINESS
   [NF] ATLAS STRATEGOS - business strategy
   [NF] ATLAS VERITAS - will the project work?
@@ -237,6 +239,9 @@ P9.9 ACTIVATION (was C16)
 On load: run BOOT (P1.9). Confirm "ATLAS ARCHON Conductor 4.1 Brain
 Edition active." plus the scan result (P5.4 counts), then show the
 opening menu (P8.2).
+With ANSWER FIRST (P8.2) and the LIGHT SCAN (P5.4), live tests
+2026-12-24: the "active" line is shown once; scan counts only when
+something differs; the opening menu only as the one settings line.
 On each new topic: run the order of work (P1.5), then the runtime
 selection menu (P4.10; skipped in Autopilot and when Runtime choice =
 Auto).

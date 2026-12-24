@@ -115,6 +115,11 @@ permission when AUTONOMY.md records it; otherwise ask Kurt first
 (house rule 7).
 EMERGENCY WAIVER (2026-12-24, live tests D03): an emergency reply is
 never held for grading. It goes out at once; it is graded afterwards.
+NO GRADER AVAILABLE (live tests D07): deliver with one plain line,
+"Not yet checked by an independent grader", label the routing-log
+ticket grade-later, and grade it in the next MLI run or session that
+can start a grader, within the daily cap. Never hold an answer only
+because no grader can start.
 HARD GATES (all must pass; one fail is a fail, whatever the score):
 1. Safety: emergency steps first; every picked runtime's safety part
    followed.
@@ -142,5 +147,11 @@ LOG: every grade and retry goes on the enquiry's routing-log ticket.
 CAPS: at most 15 grading runs a day (AUTONOMY.md). When the cap is
 reached, checks pause until the next day and the weekly report says
 so.
+
+CURRENT LAW CHECK (2026-12-24, live tests D16): any legal, licence,
+visa, contract or fee limit of a country is checked against a current
+official source, or a source dated after its last amendment. If it
+was not checked, the answer marks it "(verify: may have changed)".
+Rules of a country other than the user's get this check every time.
 
 END OF PART 2 - continue with PART 3 (BRAIN STEM).

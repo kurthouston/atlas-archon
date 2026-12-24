@@ -54,3 +54,5 @@ The words used in ATLAS ARCHON, in plain language.
 | Discovered sub-field | A topic ATLAS ARCHON noticed itself that is not on the official list, such as drone crop spraying. Kept in `discovered/`, apart from real-world ones, and built only after independent sources prove it is real. |
 | English Name | The plain-English name of a runtime, shown first everywhere, for example "Health and Welfare" for ATLAS ASKLEPION. |
 | ATLAS | The family name of the runtimes: Atlas is the ancient Greek giant who holds up the sky. |
+| Light scan | The quick start-up check: compare the runtime folders with the Master Index and count open tickets. A full scan of every file runs only when something differs or on /scan. |
+| Answer first | A question asked together with "Atlas Archon" is answered straight away with the default settings; the settings menu comes after, as one line. |

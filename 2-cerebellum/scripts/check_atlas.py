@@ -110,6 +110,7 @@ def lost_rules(base):
     diff = git('diff', '-M', '--unified=0', base, '--', 'START-HERE', 'runtimes',
                '1-cerebrum')
     removed, added, current = [], set(), None
+    joined = {}  # added text per file, joined, so a re-wrapped line is not "lost" (live tests D13)
     for line in diff.splitlines():
         if line.startswith('+++ '):
             current = line[6:]
@@ -119,11 +120,14 @@ def lost_rules(base):
             removed.append((current, line[1:]))
         elif line.startswith('+') and not line.startswith('+++'):
             added.add(' '.join(line[1:].split()))
+            joined[current] = joined.get(current, '') + ' ' + ' '.join(line[1:].split())
             if len(line) - 1 > 72 and 'notion' not in line and 'collection' not in line:
                 errors.append(f'{current}: new line longer than 72 characters: {line[1:60]}...')
     for path, l in removed:
         s = ' '.join(l.split())
         if len(s) < 4 or set(s) <= set('=-') or VERSIONISH.search(s) or s in added:
+            continue
+        if s in joined.get(path, ''):  # same words, only re-wrapped
             continue
         errors.append(f'{path}: rule line removed: {s[:70]}')
 
@@ -166,9 +170,17 @@ def compatibility():
               encoding='utf-8').read()
     block = p1.split('P1.6B COMMON GATE SCALE', 1)[-1].split('P1.7 ', 1)[0]
     for short in names:
-        key = 'Dr. Meridian' if short.startswith('Dr. Meridian') else short.split()[1]
-        if key not in block:
-            errors.append(f'common gate scale (P1.6B): {short} is not named')
+        # name without version, without the ATLAS family prefix (live tests D13)
+        key = re.sub(r'\s+\d.*$', '', short)
+        key = key[len('ATLAS '):] if key.startswith('ATLAS ') else key
+        card = ''
+        for d in runtime_dirs():
+            p = os.path.join(d, 'README.md')
+            if os.path.exists(p) and f'| Name | {short}' in open(p, encoding='utf-8').read():
+                card = open(p, encoding='utf-8').read()
+        # a filed runtime may instead state how its levels read in its card ("Gate Levels" row)
+        if key not in block and not re.search(r'^\| Gate Levels \| \S', card, re.M):
+            errors.append(f'common gate scale (P1.6B): {short} is not named, and its card has no Gate Levels row')
 
 
 def tool_families():

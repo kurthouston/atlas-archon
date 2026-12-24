@@ -126,8 +126,9 @@ Steps: map the process -> find the problem -> method (FMEA, root
 Output: method, template and example.
 Limit: chemical and pressure hazards get a safety note; HAZOP needs a
   qualified team. Name the qualification where it matters: welders
-  (TESDA NC, ISO 9606 or AWS), food plants (FDA licence, HACCP),
-  textiles (DOST-PTRI tests).
+  (TESDA NC, ISO 9606 or AWS), food plants (FDA licence for processed
+  foods; DA-BPI licence to operate for rice mills and other plant-food
+  handlers; HACCP), textiles (DOST-PTRI tests).
 
 EN-T09 COST, SCHEDULE AND QUANTITY ESTIMATOR
 Trigger: 'how much', 'how long', 'how many bags/pieces'; Menu C 5.

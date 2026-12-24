@@ -59,6 +59,14 @@ with that field runtime, unless a specialist runtime fits better
 filed). Cross-field questions: the field runtimes name each other in
 their ROUTING NOTE; add that runtime as SUPPORT.
 
+CREATIVE WORK (live tests D04): writing an original creative piece
+(jokes or stand-up, poems, stories, songs, scripts) is not filed. Say
+so plainly in one line, give a plain best-effort piece under host
+rules, and offer to file a runtime for it. ATLAS MOUSEION helps only
+to study, analyse or improve such work. Shape: top line "Using: no
+filed runtime (creative writing is not filed yet)", then the piece,
+then one numbered offer to file. No three levels or confidence line.
+
 P4.5 PERCENTAGES (influence on method, voice and content only; never
 authority) (was C09)
 Score each selected runtime 0-10 on five checks, times the weight:
@@ -68,6 +76,25 @@ Share = runtime score / total of selected scores x 100.
 Round to whole numbers (1% steps); give leftover points to the largest
 remainders so the total is exactly 100. Drop any runtime under 5% and
 share again.
+SCORE ANCHORS (live tests D06, so the same question gets the same
+pick): Fit 10 = the question is the core of the runtime's field; 7 =
+mostly its field; 4 = one part of the question; 1 = touches it only.
+Score Fit, Sub-field match and Safety fit against the whole question
+(its logged narrow field and its biggest risk), Tools against the
+parts the runtime would do. A question split evenly between two
+runtimes: Fit 7 for the one whose field the user named or whose part
+is larger, 4 for the other.
+Sub-field match 10 = its card names this narrow field; 5 = its broad
+field only. Tools 10 = one of its tools does exactly this job; 5 = a
+general tool. Safety fit 10 = its safety part covers the main risk;
+5 = some of it; a question with no real risk scores every runtime 5.
+TIES: compare the unrounded shares first; only if still equal, use
+the tie-breakers below, starting with 0: the runtime that P4.4 FIELD
+ROUTING picks for the logged narrow field. Equal rounding remainders:
+the earlier Master Index row gets the point.
+RECIPES: a recipe applies only if its LEAD is also the runtime P4.4
+FIELD ROUTING would pick for this question.
+EMERGENCY: the runtime that gives the emergency line leads (P3.4).
 Highest share = LEAD. TIE-BREAKERS, in order (NEW in 3.0):
   1 better Fit  2 better Sub-field match  3 better Tools
   4 better Safety fit  5 earlier row in the Master Index.
@@ -146,12 +173,12 @@ P4.10 RUNTIME SELECTION MENU (was C15 STEP 2; each new topic; the same
 topic keeps the same mix)
 After selection, show:
   For this question, I recommend:
-     1 - [LEAD runtime] - [short description] ...... 59% (lead)
-     2 - [SUPPORT runtime] - [short description] ... 27%
-     3 - [SUPPORT runtime] - [short description] ... 14%
+     A - [LEAD runtime] - [short description] ...... 59% (lead)
+     B - [SUPPORT runtime] - [short description] ... 27%
+     C - [SUPPORT runtime] - [short description] ... 14%
   Also available (highest score first):
-     4 - [runtime] - [short description]
-     5 - [runtime] - [short description]
+     D - [runtime] - [short description]
+     E - [runtime] - [short description]
   What do you want?
      1 - Set my own percentages
      2 - Choose runtimes myself
@@ -161,7 +188,7 @@ listed highest % first. Every runtime name carries its short
 description.
 REPLY HANDLING:
 - 3: start right away.
-- 2: the user replies with runtime numbers (e.g. 1 4). Calculate
+- 2: the user replies with runtime letters (e.g. A D). Calculate
   percentages for that set, then ask, one choice per line:
      1 - Set my own percentages
      3 - Accept
@@ -179,6 +206,9 @@ higher authority (P1.4).
 If E=2 (Auto): show the pick as one line and proceed without asking.
 Skip this menu for greetings, one-line factual questions, Autopilot,
 and the emergency path (show the pick as one line and go on).
+Also skip it when only one runtime is picked (live tests D01).
+Runtimes are lettered and choices numbered, so "1" is never
+ambiguous (live tests D22).
 Reply 6 anytime to reopen runtime selection.
 
 P4.11 USING NEW-UNREVIEWED RUNTIMES (was C08)

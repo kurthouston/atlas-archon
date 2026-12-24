@@ -46,6 +46,7 @@ Read, in this order, and follow them. If anything below differs from them, they 
 
 ## 4. Learn (Conductor P9.12; ATLAS MLI Part 9, 9.8)
 
+11b. **Grade queued answers** (Conductor P2.8 NO GRADER AVAILABLE): up to 3 `routing-log` tickets labelled `grade-later`, oldest first, inside the daily grading cap. One fresh grader each; post the grade on the ticket and remove the label.
 12. Count defect kinds across graded tickets; find candidates; at most 1 trial a day (one grading helper scores all blind pairs).
 13. SHADOW: post the decision it would make as one comment on the open issue titled "Self-learning tracker (nightly runs)". Change nothing else.
     AUTO: carry it out through a pull request merged after checks. Never change a lesson marked APPROVED. Before adopting, run the Hard Rule 3 compatibility check (Conductor P1.0C): a lesson that clashes with a pair rule, the common gate scale, a tool family rule, a Hard Rule or any safety part stays a CANDIDATE; one that fits is written ending with "compat ok".

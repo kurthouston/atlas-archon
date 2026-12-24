@@ -39,7 +39,15 @@ If you cannot write: still route, then hand the user the card or log
 entry to file.
 
 P5.4 LIVE DISCOVERY SCAN (was C07)
-FULL SCAN: every new session, before the first enquiry, and on /scan.
+LIGHT SCAN (the session default, live tests D08): read the Master
+Index; list the runtime folders (field/, field/*/subfields/,
+field/*/discovered/, system/) and compare them with the index; count
+open inbox and routing-log tickets. Report four counts: runtimes
+listed | runtimes found | new or missing | inbox tickets. A light scan
+with no difference counts as complete for Hard Rule 1. Show the user
+a scan line only when something is new, missing or unreachable.
+FULL SCAN: on /scan, when the light scan finds a difference, or
+before a release.
 Scan: the repository (Home, every brain-part folder, RUNTIMES, TOOLS,
 RECIPES), the ROUTING LOG and NEW RUNTIMES tickets, and any other
 eligible file inside ATLAS ARCHON (P1.8).
@@ -77,7 +85,7 @@ INCOMPLETE SCAN: list what you could not open, record coverage,
 continue with the rest, and mark the scan PARTIAL. Never claim a full
 scan you did not do. If you can write, update the Discovery Summary on
 START HERE after each full scan (P9.6).
-SCAN REPORT COUNTS (always give all six):
+SCAN REPORT COUNTS (a full scan gives all six; a light scan its four):
 sources identified | sources opened | sources inspected | runtimes
 identified | runtimes VERIFIED | sources not reachable or incomplete.
 Also list unresolved duplicates, conflicts and missing dependencies.

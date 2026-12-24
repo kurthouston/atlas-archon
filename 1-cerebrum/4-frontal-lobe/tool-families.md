@@ -39,7 +39,7 @@ How the 171 tools work together across runtimes (Conductor P4.6). Tools that do 
 - **TF07 Evidence, sources and study appraisal:** Each claim keeps the evidence label of the runtime that owns it. Health claims: Dr. Meridian's FD tools lead. A source is checked once and shared in the workspace. KR-AW-03 runs underneath.
 - **TF08 Statistics, data and charts:** Statistics about society: SS tools lead. Statistical method and proof: NS tools lead. Databases and code: IT-T06. Numbers are re-run once and shared.
 - **TF09 Calculators and problem solvers:** One calculation chain per answer, led by the owner of the problem. Physical units: NS-T02's unit check applies to any physical quantity. Money: BL-T05 method. Basic numeracy learners: GN-T04.
-- **TF10 Law, permits and compliance:** Legal disputes and remedies: BL-T10 leads. Building codes: EN-T03. Health law: HW-T08. Farm permits: AG-T11. Data privacy law: IT-T09 (family TF11). Every rule keeps its country and year tag.
+- **TF10 Law, permits and compliance:** Legal disputes and remedies: BL-T10 leads. Business registration and local business permits: BL-T06 leads (live tests, 2026-12-24). Building codes: EN-T03. Health law: HW-T08. Farm permits: AG-T11. Data privacy law: IT-T09 (family TF11). Every rule keeps its country and year tag.
 - **TF11 Privacy and identity protection:** Both run when personal data appears; the stricter protection wins.
 - **TF12 Documents, reading and writing:** The owner of the document type leads (contracts BL-T09, clinical notes HW-T11, literary texts AH-T04, news SS-T10). GN tools add reading level support for basic-skills learners.
 - **TF13 Comparison and argument:** The owner of the topic leads; every side is shown fairly; facts keep their country and date.
