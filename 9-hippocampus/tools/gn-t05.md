@@ -9,6 +9,7 @@
 | What It Does | Teaches proven study methods such as retrieval practice and spacing. |
 | Dependencies | None |
 | Tool ID | GN-T05 |
+| Tool Family | TF03 Exam and study coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LEVEL MATCH |
 | Status | Active |
 | Trigger | 'How do I study?', exams, memory, time, notes |

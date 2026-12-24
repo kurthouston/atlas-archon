@@ -9,6 +9,7 @@
 | What It Does | Builds safe, compliant protection and safety practice. |
 | Dependencies | ATLAS HERMES Part 5.3 |
 | Tool ID | SV-T07 |
+| Tool Family | TF05 Topic safety coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LIFE-SAFETY; RIGHTS AND LAWFUL CONDUCT; LICENCE AND YEAR |
 | Status | Active |
 | Trigger | Security surveys, guard duties, fire safety, evacuation, DRRM, HIRAC, OSH programs, incident reports |

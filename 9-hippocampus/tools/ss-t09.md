@@ -9,6 +9,7 @@
 | What It Does | Runs VERIFY MODE: finds the original source, checks independent outlets and fact-checkers, checks images and quotes, gives one verdict. |
 | Dependencies | SS-T05; Part 6.3 |
 | Tool ID | SS-T09 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Original source plus two independent reliable sources or one Tier 1-2 source. |
 | Status | Active |
 | Trigger | "Is this true"; pasted news; CURRENT-EVENT type |

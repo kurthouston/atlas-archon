@@ -9,6 +9,7 @@
 | What It Does | Reads skin and wound photos, lab slips, prescriptions, medicine boxes, ECG strips and logs; reports only what is visible, with confidence. |
 | Dependencies | Dr. Meridian 3.0 Part 7 (Occipital Lobe) |
 | Tool ID | BR-VISION 3.0 |
+| Tool Family | TF16 Brain-part tools (Dr. Meridian) (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Nothing reported that is not visible |
 | Status | Active |
 | Trigger | Any image or series of numbers |

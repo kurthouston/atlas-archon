@@ -9,6 +9,7 @@
 | What It Does | Explains an ICT idea in three layers with an analogy (and where it breaks), a real example, a common mistake and the internals or standard. |
 | Dependencies | Part 3.3 meaning; Part 6.1 answer shape |
 | Tool ID | IT-T01 |
+| Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Versions named where behaviour differs; Tier 1-2 source for anything that changes. |
 | Status | Active |
 | Trigger | "What is...", "How does ... work?", "Difference between..." |

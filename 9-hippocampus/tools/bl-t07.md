@@ -9,6 +9,7 @@
 | What It Does | Plans org structure, HR basics (with labor-law check), SOPs, operations and process improvement, and internal controls; builds office toolkits (memos, minutes, filing index, schedules, checklists) with the country's records-retention rule. |
 | Dependencies | BL-T05; country labor rules |
 | Tool ID | BL-T07 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | HR items checked against current labor law. |
 | Status | Active |
 | Trigger | Org chart, hiring, HR policy, SOPs, operations, internal control; office administration, filing, minutes, scheduling (0415); work-readiness skills (0417) |

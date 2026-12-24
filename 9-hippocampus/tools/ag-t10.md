@@ -9,6 +9,7 @@
 | What It Does | Checks registration for the use, the banned and restricted list, label-based use, protective gear, storage and disposal, waiting interval 'check the label', and safer options. |
 | Dependencies | Part 5 sources (FPA, BAI lists). |
 | Tool ID | AG-T10 |
+| Tool Family | TF05 Topic safety coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LABEL CHECK; COUNTRY ALERT. |
 | Status | Active |
 | Trigger | Any named chemical, feed additive or animal drug; Menu C 6. |

@@ -9,6 +9,7 @@
 | What It Does | Defines the idea, gives an everyday picture, shows how farmers, fishers, foresters or vets use it, adds one small example and a common mistake. |
 | Dependencies | None. |
 | Tool ID | AG-T01 |
+| Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Quiet 12-check; LOCAL TAG 'general' for pure concepts. |
 | Status | Active |
 | Trigger | 'what is', 'why does', 'how does', 'explain'; Menu C 1. |

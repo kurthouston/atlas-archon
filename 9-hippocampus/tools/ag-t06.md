@@ -9,6 +9,7 @@
 | What It Does | Sets urgency (emergency, see vet today, see vet soon, monitor), gives safe first steps, runs the notifiable disease line when signs fit, and ends with the vet note. |
 | Dependencies | AG-T11 for reporting lines. |
 | Tool ID | AG-T06 |
+| Tool Family | TF06 Urgency, triage and hazard routing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | VET BOUNDARY; NOTIFIABLE DISEASE CHECK; BIOSECURITY CHECK. |
 | Status | Active |
 | Trigger | Sick, injured or dying animal; pet health; bites; Menu C 5. |

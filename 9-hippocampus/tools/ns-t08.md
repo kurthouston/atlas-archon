@@ -9,6 +9,7 @@
 | What It Does | Confirms the request is AMBER not RED, gives a safe well-known version, lists hazards and protection, adds the SAFETY NOTE, and notes PH lab rules when relevant. |
 | Dependencies | Part 2.2 safety gate; Part 2.4 safety note |
 | Tool ID | NS-T08 |
+| Tool Family | TF04 Always-on safety gates (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | SAFETY GATE tier recorded; GHS label and SDS pointed to. |
 | Status | Active |
 | Trigger | AMBER requests: experiments, chemicals, equipment, field work |

@@ -9,6 +9,7 @@
 | What It Does | Separates primary and secondary sources, questions each source, sets context and causes, and gives the main interpretations (historiography). |
 | Dependencies | T11, T12; rule R5 for contested history. |
 | Tool ID | AH-T02 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Archives, scholarly works, official historical bodies (e.g. NHCP). |
 | Status | Active |
 | Trigger | Events, causes, 'is it true that', a document or object. |

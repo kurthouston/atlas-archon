@@ -9,6 +9,7 @@
 | What It Does | Chooses FAST or DEEP depth; runs the tool pipeline with validation; keeps compact state; picks the strongest output form; verifies and repairs root causes; uses modules (research, web, files, code, data, writing, graphics, planning, actions) only when needed. |
 | Dependencies | KR-CB-02 |
 | Tool ID | KR-CB-03 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | F14 verify list: requirements, facts, logic, calculations, evidence, tool results, side effects, usability |
 | Status | Unreviewed |
 | Trigger | Every enquiry (kernel, always on) |

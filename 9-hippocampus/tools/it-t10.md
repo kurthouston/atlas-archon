@@ -9,6 +9,7 @@
 | What It Does | Checks problem fit, data rights and quality, approach and model options, evaluation on held-out data, deployment, monitoring and human oversight. |
 | Dependencies | IT-T09 (privacy); Part 6.2 AI claim format |
 | Tool ID | IT-T10 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | AI CLAIM CHECK: evidence level and date on any capability or productivity claim. |
 | Status | Active |
 | Trigger | "Build an AI/ML...", "Which model?", "Use an LLM for...", AI productivity questions |

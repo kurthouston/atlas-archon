@@ -9,6 +9,7 @@
 | What It Does | Silently scans every question for harm, abuse, neglect, self-harm, serious bullying, online risk, exploitation, improper adult-learner contact, exposed learner data, cheating or fake documents; when triggered, applies rules R1-R5, sets alert HIGH and writes the SAFETY NOTE. |
 | Dependencies | Part 2 rules R1-R5; country check for the local authority. |
 | Tool ID | EDU-T09 |
+| Tool Family | TF04 Always-on safety gates (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Official safeguarding policy and local reporting law for the country. |
 | Status | Active |
 | Trigger | Always on; speaks only when a concern is found. |

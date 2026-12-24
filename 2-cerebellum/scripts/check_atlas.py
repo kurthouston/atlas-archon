@@ -19,7 +19,11 @@ Checks:
    1-cerebrum/4-frontal-lobe/compatibility-matrix.md, every runtime card
    has a Compatibility value from Conductor P4.7, and every runtime is
    named in the common gate scale (Conductor P1.6B).
+8. Tool families (stage 8): every tool record has a Tool Family listed
+   on 1-cerebrum/4-frontal-lobe/tool-families.md, and every tool named
+   on that page exists.
 """
+import glob
 import os
 import re
 import subprocess
@@ -153,9 +157,36 @@ def compatibility():
             errors.append(f'common gate scale (P1.6B): {short} is not named')
 
 
+def tool_families():
+    page = os.path.join(ROOT, '1-cerebrum', '4-frontal-lobe', 'tool-families.md')
+    if not os.path.exists(page):
+        errors.append('tool-families.md is missing')
+        return
+    text = open(page, encoding='utf-8').read()
+    codes = set(re.findall(r'^\| (TF\d\d) ', text, re.M))
+    listed = set()
+    for row in re.findall(r'^\| TF\d\d [^|]+\| [^|]+\| ([^|]+) \| \d+ \|$', text, re.M):
+        listed |= {x.strip() for x in row.split(',')}
+    ids = set()
+    for p in sorted(glob.glob(os.path.join(ROOT, '9-hippocampus', 'tools', '*.md'))):
+        rec = open(p, encoding='utf-8').read()
+        tid = re.search(r'^\| Tool ID \| (.+?) \|$', rec, re.M)
+        fam = re.search(r'^\| Tool Family \| (TF\d\d) ', rec, re.M)
+        name = os.path.basename(p)
+        if tid:
+            ids.add(tid.group(1))
+        if not fam or fam.group(1) not in codes:
+            errors.append(f'tools/{name}: no Tool Family from tool-families.md')
+        elif tid and tid.group(1) not in listed:
+            errors.append(f'tools/{name}: not listed on tool-families.md')
+    for x in sorted(listed - ids):
+        errors.append(f'tool-families.md: {x} is not a tool record')
+
+
 if __name__ == '__main__':
     structure()
     compatibility()
+    tool_families()
     if len(sys.argv) > 1:
         lost_rules(sys.argv[1])
     if errors:

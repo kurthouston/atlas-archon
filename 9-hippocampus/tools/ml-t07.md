@@ -9,6 +9,7 @@
 | What It Does | On NOT_YET or a gate fail, fixes only what failed, keeps the rest, and sends the revision to a new fresh grader. |
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T07 |
+| Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | New grader each time. |
 | Status | Active |
 | Trigger | NOT_YET or a hard-gate fail |

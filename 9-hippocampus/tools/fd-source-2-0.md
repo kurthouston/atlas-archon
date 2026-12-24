@@ -9,6 +9,7 @@
 | What It Does | Source map SM-2.0 (global top tier, Philippine rows, area rows) plus checking levels 0-3 with auto-upgrade for high-risk patients. |
 | Dependencies | Dr. Meridian 3.0 Part 5 (P5.8, P5.9) and Part 8 (P8.3) |
 | Tool ID | FD-SOURCE 2.0 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Level matches clinical risk; patient told how well checked |
 | Status | Active |
 | Trigger | Every clinical claim |

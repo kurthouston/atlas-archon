@@ -9,6 +9,7 @@
 | What It Does | Helps write news stories, press releases, scripts and leads: 5Ws and H, inverted pyramid, attribution, SPJ ethics check, opinion and PR labelled. |
 | Dependencies | SS-T09, SS-T11 |
 | Tool ID | SS-T10 |
+| Tool Family | TF12 Documents, reading and writing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Every claim attributed; gaps marked for the user. |
 | Status | Active |
 | Trigger | "Write a news story / press release / script" |

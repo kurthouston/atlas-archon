@@ -9,6 +9,7 @@
 | What It Does | Plans a study: sharpens the question, picks a method, sample, instruments, analysis plan, ethics (consent, privacy, ethics review) and limits. |
 | Dependencies | SS-T01, SS-T03, SS-T06, SS-T11 |
 | Tool ID | SS-T07 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Method fits the question; ethics step included. |
 | Status | Active |
 | Trigger | "Help me design my study / survey / thesis" |

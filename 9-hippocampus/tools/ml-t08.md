@@ -9,6 +9,7 @@
 | What It Does | Writes the results ticket, opens and merges the record update (register row, results row, shadow count), runs the learning step and the weekly report when due. |
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T08 |
+| Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Record merged only after checks pass. |
 | Status | Active |
 | Trigger | End of every run |

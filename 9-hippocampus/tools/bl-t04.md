@@ -9,6 +9,7 @@
 | What It Does | Explains tax types and computes tax using the current confirmed rate, threshold and deadline from the tax agency (Philippines: BIR); lists filing steps and lawful options. |
 | Dependencies | Country required; fresh search (Part 5.1); Part 6.1, 6.4 |
 | Tool ID | BL-T04 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Current rule from the tax agency, dated. |
 | Status | Active |
 | Trigger | "How much tax", income tax, VAT, percentage tax, withholding, filing, deadlines |

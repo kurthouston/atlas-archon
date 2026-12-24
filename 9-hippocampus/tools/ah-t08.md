@@ -9,6 +9,7 @@
 | What It Does | Places the user on the CEFR scale, builds a four-skills plan with spaced review, names the official exam, and checks translations for meaning, tone and register. |
 | Dependencies | T10 (study-method evidence). |
 | Tool ID | AH-T08 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Council of Europe CEFR; official exam bodies. |
 | Status | Active |
 | Trigger | Learn a language, CEFR level, exam, translation. |

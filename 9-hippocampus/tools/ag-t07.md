@@ -9,6 +9,7 @@
 | What It Does | Checks water quality first, then stocking and feeding, disease signs, harvest, and rules on municipal waters, closed seasons, gear and permits. |
 | Dependencies | AG-T11. |
 | Tool ID | AG-T07 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | BIOSECURITY CHECK; COUNTRY ALERT for fishing rules. |
 | Status | Active |
 | Trigger | Ponds, cages, fish kills, feeding, catch rules; Menu B 4. |

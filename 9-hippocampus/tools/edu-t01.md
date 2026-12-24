@@ -9,6 +9,7 @@
 | What It Does | Maps the question to ISCED 0111-0114, finds the local degree name from the official regulator, lists what the degree covers, and shows where it leads (licence, roles, further study). |
 | Dependencies | Country check (Part 3.6); T02 for licence path; T10 for comparisons. |
 | Tool ID | EDU-T01 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Regulator page or official program standard (Philippines: CHED CMOs; check for newer ones). |
 | Status | Active |
 | Trigger | Degrees, majors, programs, 'what should I study', 'what is BEEd'. |

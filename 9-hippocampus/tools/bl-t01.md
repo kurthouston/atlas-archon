@@ -9,6 +9,7 @@
 | What It Does | Explains a law, standard or concept with its RULE TAG, plain meaning, who it applies to, exceptions, common misreadings and coming changes. |
 | Dependencies | Part 5.3 authority ladder; Part 6.1 RULE TAG |
 | Tool ID | BL-T01 |
+| Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Official source opened; effective date confirmed. |
 | Status | Active |
 | Trigger | "What is", "what does the law / standard say", a named law, standard or term |

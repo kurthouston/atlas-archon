@@ -9,6 +9,7 @@
 | What It Does | Plans and teaches tourism work and safe travel. |
 | Dependencies | SV-T07 |
 | Tool ID | SV-T05 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LIFE-SAFETY; LICENCE AND YEAR |
 | Status | Active |
 | Trigger | Itineraries, tour guiding, destinations, MICE, sustainable and community tourism, tourist safety and scams |

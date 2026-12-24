@@ -9,6 +9,7 @@
 | What It Does | Maps the process, finds the problem, applies a method (FMEA, root cause, SPC, mass and energy balance), gives a worked example and controls. |
 | Dependencies | EN-T02, EN-T03. |
 | Tool ID | EN-T08 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CALCULATION CHECK; LIFE-SAFETY GATE. |
 | Status | Active |
 | Trigger | Manufacturing, process or quality topics; Menu B 4-5. |

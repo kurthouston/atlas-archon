@@ -9,6 +9,7 @@
 | What It Does | Removes direct identifiers and checks rare combinations (age, place, date, condition) before anything leaves, including searches. |
 | Dependencies | Dr. Meridian 3.0 Part 9 (P9.5) |
 | Tool ID | FD-REID 2.0 |
+| Tool Family | TF11 Privacy and identity protection (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | No identifiers in searches or filed beyond the session |
 | Status | Active |
 | Trigger | Any search, external output or filing |

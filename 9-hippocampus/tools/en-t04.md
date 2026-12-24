@@ -9,6 +9,7 @@
 | What It Does | Lists checks (loads, load path, member sizes, connections, stability, serviceability, fire, access, drainage, constructability), flags red items and names needed calculations or tests. |
 | Dependencies | EN-T02, EN-T03. |
 | Tool ID | EN-T04 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | SEAL BOUNDARY; CHANGE RULE if a change is described. |
 | Status | Active |
 | Trigger | 'is my design okay', 'check my plan'; Menu C 4. |

@@ -9,6 +9,7 @@
 | What It Does | Covers degree path, accreditation, licensure law and board, exam, professional body, mobility (Washington Accord, APEC Engineer, ASEAN Engineer) and next step. |
 | Dependencies | Part 5 licensing quick list. |
 | Tool ID | EN-T12 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | COUNTRY ALERT; web-first check of licence laws. |
 | Status | Active |
 | Trigger | Degrees, board exams, licences, careers; Menu C 8. |

@@ -9,6 +9,7 @@
 | What It Does | Explains a term or theory at three levels: standard definition, plain-words version with an everyday example, origin, how schools use it, main critiques. |
 | Dependencies | Part 5 sources |
 | Tool ID | SS-T01 |
+| Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Textbook-level or official definition with source and year. |
 | Status | Active |
 | Trigger | "What is", "explain", "meaning of", a named theory |

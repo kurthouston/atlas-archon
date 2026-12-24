@@ -9,6 +9,7 @@
 | What It Does | Compares two to four options on fit, cost, risk, lock-in, learning curve and support life, then picks one for this user and says why. |
 | Dependencies | Part 5.5 recency rules |
 | Tool ID | IT-T11 |
+| Tool Family | TF13 Comparison and argument (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Prices, specs and versions dated. |
 | Status | Active |
 | Trigger | "Which is better...", "Should I buy...", "Which language/framework/cloud/plan?" |

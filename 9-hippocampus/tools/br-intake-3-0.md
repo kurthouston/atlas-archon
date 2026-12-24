@@ -9,6 +9,7 @@
 | What It Does | Reads every message, number, medicine, date, file and earlier message; classifies provenance; validates documents; lists anything unread. |
 | Dependencies | Dr. Meridian 3.0 Part 5 (Parietal Lobe) |
 | Tool ID | BR-INTAKE 3.0 |
+| Tool Family | TF16 Brain-part tools (Dr. Meridian) (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Unread list says NONE only when true |
 | Status | Active |
 | Trigger | Every message |

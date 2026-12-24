@@ -9,6 +9,7 @@
 | What It Does | Draws a random frame for Kurt's challenge class with code (1-cerebrum/runtimes/system/mli/mli_pick.py): 3-6 fields, scale levels, dimensions, time frame, region, archetype, twist and level 4 or 5, with the method and seed shown. |
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T01 |
+| Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Seed and method recorded with the results; draw re-runnable from the seed. |
 | Status | Active |
 | Trigger | Every new challenge; "MLI challenge", "MLI run now", "MLI seed [n]", each scheduled run |

@@ -9,6 +9,7 @@
 | What It Does | Searches for newer guidelines, medicine recalls and warnings, DOH/WHO alerts, source status and retractions before each reply. |
 | Dependencies | Dr. Meridian 3.0 Part 5 (P5.10); online search tool |
 | Tool ID | FD-LIVE 2.0 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Emergency: checked after; no tool: disclosed |
 | Status | Active |
 | Trigger | Every reply (after urgent direction in emergencies) |

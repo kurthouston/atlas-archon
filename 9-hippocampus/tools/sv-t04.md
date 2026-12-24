@@ -9,6 +9,7 @@
 | What It Does | Teaches safe, consistent food production. |
 | Dependencies | ATLAS HERMES Part 3.5 |
 | Tool ID | SV-T04 |
+| Tool Family | TF05 Topic safety coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LIFE-SAFETY; numbers checked |
 | Status | Active |
 | Trigger | Cooking methods, recipes in principle, HACCP, allergens, storage, food costing |

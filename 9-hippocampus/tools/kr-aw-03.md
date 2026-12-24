@@ -9,6 +9,7 @@
 | What It Does | Challenges weak assumptions, bad plans, unsupported conclusions and false completion; separates fact, inference, assumption and recommendation; judges evidence by quality, not confidence or freshness. |
 | Dependencies | KR-AW-01 |
 | Tool ID | KR-AW-03 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Claims proportionate to their support |
 | Status | Unreviewed |
 | Trigger | When the work or a claim is weak |

@@ -9,6 +9,7 @@
 | What It Does | Keeps internal routing, framework mechanics and runtime stages out of the answer; shows the work and the result; scales discipline to the size of the job. |
 | Dependencies | None |
 | Tool ID | KR-AW-07 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | No internals shown unless asked |
 | Status | Unreviewed |
 | Trigger | Every answer |

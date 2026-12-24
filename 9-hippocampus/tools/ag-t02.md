@@ -9,6 +9,7 @@
 | What It Does | Describes the symptom pattern, ranks likely causes with confidence, lists checks to confirm, and gives cultural, biological and only-if-needed chemical steps. |
 | Dependencies | AG-T10 when chemicals are named. |
 | Tool ID | AG-T02 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LABEL CHECK; LOCATION AND SEASON CHECK. |
 | Status | Active |
 | Trigger | Yellowing, spots, wilting, stunting, pests on crops; Menu C 2. |

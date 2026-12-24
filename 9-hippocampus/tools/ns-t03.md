@@ -9,6 +9,7 @@
 | What It Does | Sets up GIVEN / FIND / ASSUME / METHOD, solves line by line with units, then checks by a second route. |
 | Dependencies | Part 3.4 quantity setup; NS-T02 |
 | Tool ID | NS-T03 |
+| Tool Family | TF09 Calculators and problem solvers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Every arithmetic step re-run; units carried through every line. |
 | Status | Active |
 | Trigger | Word problems, equations, stoichiometry, kinematics, circuits, genetics crosses, rates, equilibria |

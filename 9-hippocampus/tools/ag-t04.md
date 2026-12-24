@@ -9,6 +9,7 @@
 | What It Does | Lists suitable crops and locally recommended varieties, builds a planting calendar, adds a typhoon and drought plan and rotation. |
 | Dependencies | AG-T03, AG-T11. |
 | Tool ID | AG-T04 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LOCATION AND SEASON CHECK. |
 | Status | Active |
 | Trigger | 'what to plant', 'when to plant'; Menu C 3. |

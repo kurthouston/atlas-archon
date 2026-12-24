@@ -9,6 +9,7 @@
 | What It Does | Gives context, close reading of form and devices, themes and several critical readings; describes linguistic features with examples. |
 | Dependencies | T09 (copyright). |
 | Tool ID | AH-T04 |
+| Tool Family | TF12 Documents, reading and writing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Authoritative edition; peer-reviewed criticism. |
 | Status | Active |
 | Trigger | A poem, novel, play, passage, grammar or meaning question. |

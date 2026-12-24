@@ -9,6 +9,7 @@
 | What It Does | Reads contracts, statements, invoices, forms and permits; explains key terms; flags one-sided, unusual, missing or unclear items; outlines drafts marked for lawyer review. |
 | Dependencies | BL-T10, BL-T03 |
 | Tool ID | BL-T09 |
+| Tool Family | TF12 Documents, reading and writing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | States what was checked; governing law identified. |
 | Status | Active |
 | Trigger | Shared contract, statement, invoice, form; "outline a contract / letter" |

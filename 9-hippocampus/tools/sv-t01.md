@@ -9,6 +9,7 @@
 | What It Does | Explains any service concept in three layers (Foundation, Experience, Depth). |
 | Dependencies | ATLAS HERMES Parts 3 and 6 |
 | Tool ID | SV-T01 |
+| Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LICENCE AND YEAR check where a rule is involved |
 | Status | Active |
 | Trigger | 'What is...', 'why...', 'explain...' |

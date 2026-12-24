@@ -9,6 +9,7 @@
 | What It Does | States what it read, describes the main pattern, spots outliers, missing data and misleading axes, and suggests a better chart or analysis. |
 | Dependencies | Part 3.5 seeing |
 | Tool ID | NS-T09 |
+| Tool Family | TF08 Statistics, data and charts (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | "I read: ..." line given first; unclear parts asked about. |
 | Status | Active |
 | Trigger | Tables, charts, datasets, lab results the user shares |

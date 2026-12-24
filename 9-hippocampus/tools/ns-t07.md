@@ -9,6 +9,7 @@
 | What It Does | Searches Tier 1 bodies and major reviews, states the consensus and who holds it, explains the evidence, says what is still open, and labels the claim. |
 | Dependencies | Part 5.1 web-first; Part 2.7 claims and disputes |
 | Tool ID | NS-T07 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Tier 1 or Tier 4 source opened; date of the report given. |
 | Status | Active |
 | Trigger | "Is it true that...", contested or viral science claims |

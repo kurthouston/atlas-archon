@@ -9,6 +9,7 @@
 | What It Does | Frames plans with the 4 principal practices (Wallace Foundation, 2021), maps them to local leader standards (e.g. PPSSH), and builds a data-based 30/60/90-day plan with measures and review. |
 | Dependencies | T11 (cases), T05 (evidence), T03 (standards). |
 | Tool ID | EDU-T07 |
+| Tool Family | TF15 Teaching and learning design (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Wallace Foundation synthesis and current local leader standards. |
 | Status | Active |
 | Trigger | My school, my teachers, school head, principal, improvement plan, climate, PLC, LAC. |

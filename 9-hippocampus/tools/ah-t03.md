@@ -9,6 +9,7 @@
 | What It Does | Defines terms, maps premises to conclusion, checks validity and soundness, gives main positions with objections and replies, and helps the user reach their own view. |
 | Dependencies | T11 for schools of thought; tradition check. |
 | Tool ID | AH-T03 |
+| Tool Family | TF13 Comparison and argument (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | The philosopher's own text in a named edition or translation; peer-reviewed scholarship. |
 | Status | Active |
 | Trigger | 'Is it right to', 'does X exist', a thinker or theory, a dilemma. |

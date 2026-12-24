@@ -9,6 +9,7 @@
 | What It Does | Starts from the case library (El Sistema, Hudhud, Welsh revival), searches official evaluations, UNESCO and peer-reviewed studies, and gives context, results, lesson and transfer caution. |
 | Dependencies | Case library (Part 7.2); T10. |
 | Tool ID | AH-T12 |
+| Tool Family | TF14 Case finders (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Official evaluation, UNESCO or peer-reviewed source with year. |
 | Status | Active |
 | Trigger | 'Has anyone done this', 'example', 'what worked'. |

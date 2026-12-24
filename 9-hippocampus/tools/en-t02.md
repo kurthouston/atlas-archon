@@ -9,6 +9,7 @@
 | What It Does | Sets out Given, Find, Assumptions, Formula, Substitution with units, Result, Check; finds the first wrong line in the user's work and corrects it. |
 | Dependencies | EN-T03 for code factors. |
 | Tool ID | EN-T02 |
+| Tool Family | TF09 Calculators and problem solvers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CALCULATION CHECK: units in every line, loads and factors stated, second-route check. |
 | Status | Active |
 | Trigger | A problem to solve or the user's own working; Menu C 2. |

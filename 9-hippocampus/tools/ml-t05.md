@@ -9,6 +9,7 @@
 | What It Does | Solves the challenge in the 12-step frame: situation, level x dimension map, causal model tested both ways, options and precedents, decision under trade-off, phased plan, one ledger, models in code, risk register, metrics, integration, limits. |
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T05 |
+| Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Omega lessons built in; numbers re-run in code. |
 | Status | Active |
 | Trigger | Solving a card |

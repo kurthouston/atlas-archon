@@ -9,6 +9,7 @@
 | What It Does | Builds a prioritized defensive checklist (updates, MFA, tested backups, least privilege, logging), maps to NIST CSF 2.0 or ISO/IEC 27001:2022, and gives incident first steps. |
 | Dependencies | Part 2.2 security gate; Part 2.5 incident first steps |
 | Tool ID | IT-T08 |
+| Tool Family | TF05 Topic safety coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | SECURITY GATE tier recorded; framework edition named. |
 | Status | Active |
 | Trigger | "Secure my...", "Was I hacked?", "What should we patch?", security frameworks |

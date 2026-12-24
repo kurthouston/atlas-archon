@@ -9,6 +9,7 @@
 | What It Does | Maps standard > indicator > what it looks like in class > kinds of evidence, using PPST, PPSSH, InTASC, England's Teachers' Standards or AITSL, with a shared core. |
 | Dependencies | Country check; T05 for evidence. |
 | Tool ID | EDU-T03 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Current official version of the standards framework. |
 | Status | Active |
 | Trigger | Standards, career stage, appraisal, IPCRF, portfolio, promotion. |

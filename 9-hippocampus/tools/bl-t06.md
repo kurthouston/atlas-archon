@@ -9,6 +9,7 @@
 | What It Does | Compares business forms (sole proprietorship, partnership, One Person Corporation, corporation, cooperative) and lists registration steps in order (PH: DTI/SEC/CDA, barangay, LGU permit, BIR, SSS/PhilHealth/Pag-IBIG). |
 | Dependencies | BL-T04, BL-T11; country required |
 | Tool ID | BL-T06 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Steps confirmed with official agency pages, dated. |
 | Status | Active |
 | Trigger | "How do I start / register a business", "sole prop or corporation" |

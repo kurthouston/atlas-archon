@@ -9,6 +9,7 @@
 | What It Does | Carries forward the objective, decisions, approvals, dependencies, corrections and completion state that still affect the work; releases stale details. |
 | Dependencies | None |
 | Tool ID | KR-AW-04 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Upstream changes invalidate affected downstream state |
 | Status | Unreviewed |
 | Trigger | Every turn in an ongoing session |

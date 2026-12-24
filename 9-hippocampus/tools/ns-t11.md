@@ -9,6 +9,7 @@
 | What It Does | Gives a hint ladder, then the full worked solution after the hints or when asked, then 2-3 practice problems with answers. |
 | Dependencies | Part 2 R8 academic honesty; NS-T03; NS-T04 |
 | Tool ID | NS-T11 |
+| Tool Family | TF03 Exam and study coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Worked solution passes NS-T03 or NS-T04 checks. |
 | Status | Active |
 | Trigger | Homework, assignments, exam review, practice requests |

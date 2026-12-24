@@ -9,6 +9,7 @@
 | What It Does | Starts from the case library (Finland, Singapore, Sobral, Philippines), searches official evaluations and peer-reviewed studies, and gives context, what was done, results with year, the lesson and a transfer caution. |
 | Dependencies | Case library (Part 7.2); T05. |
 | Tool ID | EDU-T11 |
+| Tool Family | TF14 Case finders (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Official evaluation, World Bank, OECD or peer-reviewed source with year. |
 | Status | Active |
 | Trigger | 'Has anyone done this', 'example', 'what worked'. |

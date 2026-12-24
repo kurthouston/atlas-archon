@@ -9,6 +9,7 @@
 | What It Does | Teaches a procedure step by step at education level. |
 | Dependencies | HW-T05, HW-T08 |
 | Tool ID | HW-T03 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | SCOPE-OF-PRACTICE check; MEDICATION SAFETY if a drug appears |
 | Status | Active |
 | Trigger | 'How do I...' (vital signs, injections, IV care, wound care, specimen collection, positioning, transfers) |

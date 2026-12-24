@@ -9,6 +9,7 @@
 | What It Does | Builds references (APA 7 by default), search strategies, cataloguing and records help, and FOI request steps (PH: EO 2 s.2016, foi.gov.ph). |
 | Dependencies | Part 5 sources |
 | Tool ID | SS-T11 |
+| Tool Family | TF12 Documents, reading and writing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Citation fields checked against the original source. |
 | Status | Active |
 | Trigger | "Cite", "APA", "find sources", "catalogue", "FOI request", "archive" |

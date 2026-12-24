@@ -9,6 +9,7 @@
 | What It Does | Covers film and media production (0211), fashion, interior and industrial design (0212), fine arts (0213) and handicrafts (0214). Describes, analyzes (composition, colour, line, form, space; for film: shot, edit, light, sound, story; for crafts: material, technique, tradition, maker's rights), interprets in context, and gives strengths, specific improvements and a next exercise. |
 | Dependencies | T09 (rights). |
 | Tool ID | AH-T06 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | The work itself, museum records, art-historical scholarship. |
 | Status | Active |
 | Trigger | An artwork, film or video, craft piece, style, movement, design brief or portfolio. |

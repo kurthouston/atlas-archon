@@ -9,6 +9,7 @@
 | What It Does | Identifies which laws apply, the data involved and the duties (lawful basis, security, retention, rights, breach notification, registration), and the EU AI Act phase in force on the date asked. |
 | Dependencies | Part 5.4 country alert; RA 10173; GDPR; EU AI Act |
 | Tool ID | IT-T09 |
+| Tool Family | TF11 Privacy and identity protection (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Regulator's latest rules checked (NPC, EU) before quoting deadlines. |
 | Status | Active |
 | Trigger | Personal data, consent, breaches, NPC registration, GDPR, EU AI Act, ISO 27001 certification |

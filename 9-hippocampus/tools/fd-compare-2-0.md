@@ -9,6 +9,7 @@
 | What It Does | Retrieves and compares sources for every consequential claim, searches local Philippine guidance, and assigns an evidence basis state. |
 | Dependencies | Dr. Meridian 3.0 Part 5 (P5.7) |
 | Tool ID | FD-COMPARE 2.0 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Tier 1 or 2 source where one exists; local searched |
 | Status | Active |
 | Trigger | Level 2-3 claims (treatments, medicines, tests, thresholds, warning signs) |

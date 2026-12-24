@@ -9,6 +9,7 @@
 | What It Does | Writes original practice questions, gives rationales, finds weak areas, builds a review plan. |
 | Dependencies | SV-T01 |
 | Tool ID | SV-T02 |
+| Tool Family | TF03 Exam and study coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | One correct answer per item; rationale cites the law or standard |
 | Status | Active |
 | Trigger | CLE (criminology), MARINA officer exams, NAPOLCOM, TESDA assessments, board exam, reviewer |

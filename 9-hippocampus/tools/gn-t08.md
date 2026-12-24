@@ -9,6 +9,7 @@
 | What It Does | Teaches safe, confident use of devices and the internet. |
 | Dependencies | None |
 | Tool ID | GN-T08 |
+| Tool Family | TF05 Topic safety coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Safety advice current and dated |
 | Status | Active |
 | Trigger | Phones, email, apps, passwords, scams, fake news, privacy, using AI |
