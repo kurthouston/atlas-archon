@@ -10,7 +10,7 @@
 | Recipe Status | Testing |
 | Kernel Runtimes | [CBPR 1.5-U](../../3-brain-stem/kernels/card-cbpr-1.5-u.md); [ATLAS WORKS 2.0](../../3-brain-stem/kernels/card-atlas-works-2.0.md) |
 | Recipe ID | ARX-RCP-10 |
-| Compatibility Status | UNVERIFIED |
+| Compatibility Status | CONDITIONALLY COMPATIBLE: follow the pair rules in the compatibility matrix (overlaps: GEORGOS+TEKTON, ENKYKLIOS+EMPORION, ENKYKLIOS+TECHNE, ENKYKLIOS+PAIDEIA, TECHNE+TEKTON, MOUSEION+TEKTON). Static review 2026-12-24 |
 | Support Runtimes | [ATLAS ENKYKLIOS 3.0](../../1-cerebrum/runtimes/field/enkyklios/README.md); [ATLAS EMPORION 3.0](../../1-cerebrum/runtimes/field/emporion/README.md); [ATLAS TECHNE 3.0](../../1-cerebrum/runtimes/field/techne/README.md); [ATLAS PAIDEIA 3.0](../../1-cerebrum/runtimes/field/paideia/README.md); [ATLAS MOUSEION 3.0](../../1-cerebrum/runtimes/field/mouseion/README.md); [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md) |
 | Result Rating | 0 |
 | Dependencies | Card mode; tie rule for equal Fit |

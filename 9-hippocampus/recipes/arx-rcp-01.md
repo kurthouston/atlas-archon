@@ -12,7 +12,7 @@
 | Kernel Runtimes | [CBPR 1.5-U](../../3-brain-stem/kernels/card-cbpr-1.5-u.md); [ATLAS WORKS 2.0](../../3-brain-stem/kernels/card-atlas-works-2.0.md) |
 | Precedence Order | C03 order. AGORA leads (highest Fit on tie); others by calculated %. Each runtime's safety rules apply in full. |
 | Recipe ID | ARX-RCP-01 |
-| Compatibility Status | UNVERIFIED |
+| Compatibility Status | CONDITIONALLY COMPATIBLE: follow the pair rules in the compatibility matrix (overlaps: AGORA+EMPORION, AGORA+PHYSIS, AGORA+MOUSEION, EMPORION+ENKYKLIOS, EMPORION+HERMES, PAIDEIA+ENKYKLIOS, PHYSIS+TECHNE, PHYSIS+TEKTON, TECHNE+TEKTON, TECHNE+ENKYKLIOS, TEKTON+GEORGOS, TEKTON+MOUSEION, TEKTON+HERMES). Static review 2026-12-24 |
 | Support Runtimes | [ATLAS EMPORION 3.0](../../1-cerebrum/runtimes/field/emporion/README.md); [ATLAS PAIDEIA 3.0](../../1-cerebrum/runtimes/field/paideia/README.md); [ATLAS PHYSIS 3.0](../../1-cerebrum/runtimes/field/physis/README.md); [ATLAS TECHNE 3.0](../../1-cerebrum/runtimes/field/techne/README.md); [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md); [ATLAS GEORGOS 3.0](../../1-cerebrum/runtimes/field/georgos/README.md); [ATLAS ASKLEPION 3.0](../../1-cerebrum/runtimes/field/asklepion/README.md); [ATLAS ENKYKLIOS 3.0](../../1-cerebrum/runtimes/field/enkyklios/README.md); [ATLAS MOUSEION 3.0](../../1-cerebrum/runtimes/field/mouseion/README.md); [ATLAS HERMES 3.0](../../1-cerebrum/runtimes/field/hermes/README.md) |
 | Result Rating | 0 |
 | Dependencies | Card mode (not yet in START HERE): loading 11 full runtimes in one answer is not practical. Kernel runtimes (CBPR, ATLAS WORKS) not filed. |

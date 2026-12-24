@@ -40,3 +40,5 @@ The words used in ATLAS ARCHON, in plain language.
 | Seed | The number that starts the random draw. Shown so the draw can be checked. |
 | Scheduled task | A run that starts by itself at the times Kurt sets, for example "MLI schedule daily 8pm". |
 | Brain layout | How the folders are arranged: like a brain, with the four lobes inside the cerebrum and each file in the part whose job it does. |
+| Compatibility matrix | A table of every pair of runtimes, saying whether they fit together and which one leads for what. |
+| Common gate scale | One shared safety scale (GREEN, YELLOW, AMBER, RED, EMERGENCY) so different runtimes' safety levels can be combined. The strictest one wins. |

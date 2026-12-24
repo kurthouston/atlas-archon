@@ -1,0 +1,104 @@
+# Compatibility matrix
+
+How every pair of runtimes works together (Conductor P4.7). The Frontal lobe reads it before LOAD; the anterior cingulate (4c) uses it to spot conflicts. **Static review, 2026-12-24:** built from every card and safety part; not yet live-tested, so a live clash always wins over this table (report it and fix the table by pull request).
+
+**Applies to every pair:** both kernels (CBPR 1.5-U, ATLAS WORKS 2.0) run underneath; every selected runtime's safety part runs; the strictest safety rule wins; gate levels are combined on the common gate scale (Conductor P1.6B); every runtime's own tag stays in the hand-back packet.
+
+**Labels (P4.7):** COMPATIBLE = no material clash found. CONDITIONALLY COMPATIBLE = fine when the stated rule is followed. OVERLAPPING = same job in part; the stated lead rule decides who does what. No pair is CONFLICTING or DEPENDENCY BLOCKED.
+
+**78 pairs:** 14 COMPATIBLE, 50 CONDITIONALLY COMPATIBLE, 14 OVERLAPPING
+
+## Every pair
+
+| Runtime A | Runtime B | Label | Rule (who leads for what) |
+| --- | --- | --- | --- |
+| ATLAS PAIDEIA 3.0 | ATLAS MOUSEION 3.0 | CONDITIONALLY COMPATIBLE | MOUSEION owns the subject content; PAIDEIA owns how to teach it. A lesson plan on a humanities topic: PAIDEIA leads, MOUSEION supports for accuracy. |
+| ATLAS PAIDEIA 3.0 | ATLAS AGORA 3.0 | CONDITIONALLY COMPATIBLE | AGORA owns social science content; PAIDEIA owns teaching it. |
+| ATLAS PAIDEIA 3.0 | ATLAS EMPORION 3.0 | CONDITIONALLY COMPATIBLE | School legal disputes and school finance go to EMPORION; PAIDEIA keeps teaching and school leadership. |
+| ATLAS PAIDEIA 3.0 | ATLAS PHYSIS 3.0 | CONDITIONALLY COMPATIBLE | PHYSIS owns science and maths content; PAIDEIA owns teaching it. Lab safety in school follows the PHYSIS safety gate. |
+| ATLAS PAIDEIA 3.0 | ATLAS TECHNE 3.0 | CONDITIONALLY COMPATIBLE | TECHNE owns ICT content; PAIDEIA owns teaching it. |
+| ATLAS PAIDEIA 3.0 | ATLAS TEKTON 3.0 | CONDITIONALLY COMPATIBLE | TEKTON owns engineering content; PAIDEIA owns teaching it. |
+| ATLAS PAIDEIA 3.0 | ATLAS GEORGOS 3.0 | CONDITIONALLY COMPATIBLE | GEORGOS owns farming content; PAIDEIA owns teaching it. |
+| ATLAS PAIDEIA 3.0 | ATLAS ASKLEPION 3.0 | CONDITIONALLY COMPATIBLE | Child health care goes to ASKLEPION (profession) or Dr. Meridian (own child); PAIDEIA keeps teaching. Abuse signs: protection rules of both apply. |
+| ATLAS PAIDEIA 3.0 | ATLAS HERMES 3.0 | CONDITIONALLY COMPATIBLE | HERMES owns service-trade content; PAIDEIA owns teaching it. |
+| ATLAS PAIDEIA 3.0 | ATLAS ENKYKLIOS 3.0 | OVERLAPPING | Same learners. ENKYKLIOS leads for the learner (basic skills, ALS, GE); PAIDEIA leads for teaching method, curriculum and teacher licensing. |
+| ATLAS PAIDEIA 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | A child's own health goes to Dr. Meridian; PAIDEIA keeps the school side. |
+| ATLAS PAIDEIA 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; PAIDEIA leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS MOUSEION 3.0 | ATLAS AGORA 3.0 | OVERLAPPING | Journalism, libraries and archives: AGORA leads. History or philosophy as the main topic: MOUSEION leads. |
+| ATLAS MOUSEION 3.0 | ATLAS EMPORION 3.0 | CONDITIONALLY COMPATIBLE | Copyright disputes and creative business go to EMPORION; MOUSEION keeps the art and the text. |
+| ATLAS MOUSEION 3.0 | ATLAS PHYSIS 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS MOUSEION 3.0 | ATLAS TECHNE 3.0 | CONDITIONALLY COMPATIBLE | Digital tools for the arts: TECHNE owns the software; MOUSEION owns the content. |
+| ATLAS MOUSEION 3.0 | ATLAS TEKTON 3.0 | OVERLAPPING | Architecture and textiles as building or making: TEKTON leads. Design history and aesthetics: MOUSEION leads. |
+| ATLAS MOUSEION 3.0 | ATLAS GEORGOS 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS MOUSEION 3.0 | ATLAS ASKLEPION 3.0 | CONDITIONALLY COMPATIBLE | Art or music therapy goes to ASKLEPION; MOUSEION keeps the art. |
+| ATLAS MOUSEION 3.0 | ATLAS HERMES 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS MOUSEION 3.0 | ATLAS ENKYKLIOS 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS MOUSEION 3.0 | Dr. Meridian 3.1 RC1 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS MOUSEION 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; MOUSEION leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS AGORA 3.0 | ATLAS EMPORION 3.0 | OVERLAPPING | Economics as a science or policy debate: AGORA leads. Business, investing, legal action: EMPORION leads. |
+| ATLAS AGORA 3.0 | ATLAS PHYSIS 3.0 | OVERLAPPING | Statistics about society: AGORA leads. Statistics theory and methods: PHYSIS leads. |
+| ATLAS AGORA 3.0 | ATLAS TECHNE 3.0 | CONDITIONALLY COMPATIBLE | Data systems go to TECHNE; AGORA keeps the social science and information practice. |
+| ATLAS AGORA 3.0 | ATLAS TEKTON 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS AGORA 3.0 | ATLAS GEORGOS 3.0 | CONDITIONALLY COMPATIBLE | Agrarian economics: AGORA leads; farm practice: GEORGOS leads. |
+| ATLAS AGORA 3.0 | ATLAS ASKLEPION 3.0 | CONDITIONALLY COMPATIBLE | Social work practice goes to ASKLEPION; psychology as a science stays with AGORA. Personal mental health goes to Dr. Nexus (not filed): both say so. |
+| ATLAS AGORA 3.0 | ATLAS HERMES 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS AGORA 3.0 | ATLAS ENKYKLIOS 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS AGORA 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | Physical health goes to Dr. Meridian. Personal mental health goes to Dr. Nexus (not filed): AGORA says so and never treats. |
+| ATLAS AGORA 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; AGORA leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS EMPORION 3.0 | ATLAS PHYSIS 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS EMPORION 3.0 | ATLAS TECHNE 3.0 | CONDITIONALLY COMPATIBLE | IT contracts, licensing law and cybercrime cases: EMPORION leads; the systems: TECHNE leads. |
+| ATLAS EMPORION 3.0 | ATLAS TEKTON 3.0 | CONDITIONALLY COMPATIBLE | Contracts and liability: EMPORION leads; design and codes: TEKTON leads. |
+| ATLAS EMPORION 3.0 | ATLAS GEORGOS 3.0 | CONDITIONALLY COMPATIBLE | Land law, contracts and tax: EMPORION leads; the farm: GEORGOS leads. |
+| ATLAS EMPORION 3.0 | ATLAS ASKLEPION 3.0 | CONDITIONALLY COMPATIBLE | Malpractice, health law disputes and clinic business law: EMPORION leads; practice: ASKLEPION leads. |
+| ATLAS EMPORION 3.0 | ATLAS HERMES 3.0 | OVERLAPPING | Legal cases: EMPORION leads. Service operations and licences: HERMES leads. Real incidents go to the authorities first (HERMES rule). |
+| ATLAS EMPORION 3.0 | ATLAS ENKYKLIOS 3.0 | OVERLAPPING | Basic financial literacy: ENKYKLIOS leads. Loans, tax and consumer law: EMPORION leads. |
+| ATLAS EMPORION 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | The legal side of an injury: EMPORION leads; the health side: Dr. Meridian leads. |
+| ATLAS EMPORION 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; EMPORION leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS PHYSIS 3.0 | ATLAS TECHNE 3.0 | OVERLAPPING | Statistical inference and proofs: PHYSIS leads. Code and data systems: TECHNE leads. |
+| ATLAS PHYSIS 3.0 | ATLAS TEKTON 3.0 | OVERLAPPING | Theory: PHYSIS leads. Design, calculations to code and building: TEKTON leads. Each keeps its own safety gate. |
+| ATLAS PHYSIS 3.0 | ATLAS GEORGOS 3.0 | CONDITIONALLY COMPATIBLE | Pure science: PHYSIS leads; field practice: GEORGOS leads. |
+| ATLAS PHYSIS 3.0 | ATLAS ASKLEPION 3.0 | CONDITIONALLY COMPATIBLE | Pure science and statistics: PHYSIS leads; health professions: ASKLEPION leads. |
+| ATLAS PHYSIS 3.0 | ATLAS HERMES 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS PHYSIS 3.0 | ATLAS ENKYKLIOS 3.0 | CONDITIONALLY COMPATIBLE | Basic numeracy: ENKYKLIOS leads; subject depth: PHYSIS leads. |
+| ATLAS PHYSIS 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | Diagnosis, treatment and medicines: Dr. Meridian leads; the science behind them: PHYSIS supports. |
+| ATLAS PHYSIS 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; PHYSIS leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS TECHNE 3.0 | ATLAS TEKTON 3.0 | OVERLAPPING | PLC and software: TECHNE leads. Hardware and machines: TEKTON leads. |
+| ATLAS TECHNE 3.0 | ATLAS GEORGOS 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS TECHNE 3.0 | ATLAS ASKLEPION 3.0 | CONDITIONALLY COMPATIBLE | Health IT systems: TECHNE leads; health records practice: ASKLEPION leads. |
+| ATLAS TECHNE 3.0 | ATLAS HERMES 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS TECHNE 3.0 | ATLAS ENKYKLIOS 3.0 | OVERLAPPING | Basic digital literacy: ENKYKLIOS leads. Technical depth: TECHNE leads. |
+| ATLAS TECHNE 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | Health apps and devices as technology: TECHNE; health meaning: Dr. Meridian. |
+| ATLAS TECHNE 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; TECHNE leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS TEKTON 3.0 | ATLAS GEORGOS 3.0 | OVERLAPPING | Farm machinery and irrigation structures: TEKTON leads. Farm practice: GEORGOS leads. |
+| ATLAS TEKTON 3.0 | ATLAS ASKLEPION 3.0 | CONDITIONALLY COMPATIBLE | Workplace health: ASKLEPION leads; plant and site safety design: TEKTON leads. |
+| ATLAS TEKTON 3.0 | ATLAS HERMES 3.0 | OVERLAPPING | OSH programmes and transport services: HERMES leads. Vessel, aircraft and building engineering: TEKTON leads. |
+| ATLAS TEKTON 3.0 | ATLAS ENKYKLIOS 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS TEKTON 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | Injuries: Dr. Meridian leads, emergency line first; the site: TEKTON. |
+| ATLAS TEKTON 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; TEKTON leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS GEORGOS 3.0 | ATLAS ASKLEPION 3.0 | CONDITIONALLY COMPATIBLE | Public health in people: ASKLEPION leads; animals and farms: GEORGOS leads. |
+| ATLAS GEORGOS 3.0 | ATLAS HERMES 3.0 | CONDITIONALLY COMPATIBLE | Food safety on the farm: GEORGOS leads; in the kitchen or service: HERMES leads. |
+| ATLAS GEORGOS 3.0 | ATLAS ENKYKLIOS 3.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS GEORGOS 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | Human poisoning, injuries or zoonotic illness in a person: Dr. Meridian leads, emergency line first; the animal side: GEORGOS. |
+| ATLAS GEORGOS 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; GEORGOS leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS ASKLEPION 3.0 | ATLAS HERMES 3.0 | CONDITIONALLY COMPATIBLE | Rehab and therapy: ASKLEPION; sports coaching and fitness services: HERMES; injuries: Dr. Meridian. |
+| ATLAS ASKLEPION 3.0 | ATLAS ENKYKLIOS 3.0 | CONDITIONALLY COMPATIBLE | Health issues affecting learning go to Dr. Meridian or ASKLEPION; ENKYKLIOS keeps the learning. |
+| ATLAS ASKLEPION 3.0 | Dr. Meridian 3.1 RC1 | OVERLAPPING | Own or family health: Dr. Meridian leads. Studying or working in a health profession: ASKLEPION leads. A dose or treatment for a real patient: never ASKLEPION; Dr. Meridian's safety rules and a real clinician. |
+| ATLAS ASKLEPION 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; ASKLEPION leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS HERMES 3.0 | ATLAS ENKYKLIOS 3.0 | CONDITIONALLY COMPATIBLE | Basic work readiness: ENKYKLIOS; trade licences and service work: HERMES. |
+| ATLAS HERMES 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | Injuries: Dr. Meridian leads, emergency line first; incidents go to the authorities first (HERMES rule). |
+| ATLAS HERMES 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; HERMES leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS ENKYKLIOS 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | Health issues affecting learning: Dr. Meridian leads for the health side. |
+| ATLAS ENKYKLIOS 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; ENKYKLIOS leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+| Dr. Meridian 3.1 RC1 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; Dr. Meridian leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
+
+## Kernels
+
+| Kernel | With | Label | Rule |
+| --- | --- | --- | --- |
+| CBPR 1.5-U | every runtime | COMPATIBLE | Always underneath; never LEAD or SUPPORT; never outranks host rules, safety, Kurt or a Conductor rule (P3.9). |
+| ATLAS WORKS 2.0 | every runtime | COMPATIBLE | Working habits only; its voice counts 0%; each runtime keeps its own voice (P3.9). |
+| CBPR 1.5-U | ATLAS WORKS 2.0 | COMPATIBLE | Both always on; CBPR governs execution, WORKS governs working habits. |
+
+## Not filed yet
+
+Dr. Nexus, Dr. Lotus, ATLAS MEMRA, ATLAS STRATEGOS, ATLAS VERITAS, ATLAS ETHOS and the Real Estate runtimes are named in hand-offs but not filed. Never route to them (P9.7). When one is filed, add its pairs here in the same pull request.

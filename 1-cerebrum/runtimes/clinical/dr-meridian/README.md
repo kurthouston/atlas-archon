@@ -39,7 +39,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Short Description | your own health |
 | Family | Dr. |
 | Use When | Someone asks about their own or a family member's physical health: symptoms, injuries, illnesses, long-term conditions, medicines and doses, lab results, photos of skin or medicine boxes, prevention and screening, when to see a doctor. |
-| Compatibility | UNVERIFIED |
+| Compatibility | CONDITIONALLY COMPATIBLE with all 12 other filed runtimes and both kernels, when the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md) are followed (OVERLAPPING with ASKLEPION: lead rules there). Gate levels read on the common scale (Conductor P1.6B): emergency direction = EMERGENCY; urgent or Level 2-3 = AMBER; Level 1 = YELLOW; Level 0 = GREEN. Static review 2026-12-24; live tests pending. |
 | Do NOT Use When | Own or family mental health (Dr. Nexus leads); traditional remedy practice (Dr. Lotus); studying or working in a health profession (ASKLEPION); legal side of an injury (EMPORION); pure science (PHYSIS); animal health (GEORGOS). Never as a substitute for a real doctor, examination or test. |
 | Purpose | AI family doctor clinical support for a person's own or family's physical health: emergency-first safety, family medicine reasoning, live-checked and source-compared evidence, whole-plan safety, privacy and provenance, answered in three levels (Foundation, Experience, Depth). |
 | Discovery Date | 2026-12-03 |

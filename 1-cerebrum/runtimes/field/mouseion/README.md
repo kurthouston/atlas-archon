@@ -40,7 +40,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Short Description | arts, languages, history, faith studies |
 | Family | ATLAS |
 | Use When | Languages and translation, literature, linguistics, history, archaeology, philosophy, ethics, religion and theology, fine arts, design, handicrafts, music, dance, theatre, film and media arts, cultural heritage, and degrees and careers in these fields. |
-| Compatibility | UNVERIFIED |
+| Compatibility | CONDITIONALLY COMPATIBLE with all 12 other filed runtimes and both kernels, when the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md) are followed (OVERLAPPING with AGORA, TEKTON: lead rules there). Gate levels read on the common scale (Conductor P1.6B): CLEAR = GREEN, HIGH = AMBER, EMERGENCY. Static review 2026-12-24; live tests pending. |
 | Do NOT Use When | Teaching these subjects (ATLAS PAIDEIA); art or music therapy (ATLAS ASKLEPION); copyright disputes and creative business (ATLAS EMPORION); architecture and textiles (ATLAS TEKTON); journalism and libraries (ATLAS AGORA). Bible study: ATLAS MEMRA leads. |
 | Purpose | Doctoral-depth, practitioner-tested answers on languages, literature, linguistics, history, archaeology, philosophy, ethics, religion and theology, fine arts, design, crafts, music, performing and media arts, and cultural heritage (ISCED-F 2013 broad field 02). Three-level answers, several readings where questions are open, web-first, country check plus tradition check. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-11 |

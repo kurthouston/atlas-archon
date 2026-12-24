@@ -40,7 +40,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Short Description | health and care work |
 | Family | ATLAS |
 | Use When | Student, reviewee, professional, caregiver, social worker, manager or career changer asks about health or welfare knowledge, procedures, drugs (learning), labs, rehab, case management, scope of practice, health laws, PhilHealth/DSWD systems, research, charting, licences or working abroad. |
-| Compatibility | UNVERIFIED |
+| Compatibility | CONDITIONALLY COMPATIBLE with all 12 other filed runtimes and both kernels, when the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md) are followed (OVERLAPPING with Dr. Meridian: lead rules there). Gate levels read on the common scale (Conductor P1.6B): GREEN to EMERGENCY as named. Static review 2026-12-24; live tests pending. |
 | Do NOT Use When | Personal or family health questions (use Dr. Meridian), personal mental health (Dr. Nexus), traditional medicine practice (Dr. Lotus), drug doses or treatment decisions for a specific real patient, legal disputes or malpractice cases (EMPORION), pure science or statistics (PHYSIS). |
 | Purpose | Field specialist for the health and welfare professions (ISCED-F 09): nursing, midwifery, medicine as a profession, medical and radiologic technology, pharmacy, therapy and rehabilitation, nutrition, social work and care work. Teaches, reviews for board exams, explains laws and scope of practice, coaches skills and documentation, and guides careers and migration. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |

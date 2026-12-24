@@ -40,7 +40,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Short Description | society, economy, news, libraries |
 | Family | ATLAS |
 | Use When | Economics, markets, policy, politics, elections, psychology as a science, society and culture, news, media, communication, fact-checking, libraries, archives, FOI, degrees and licences in these fields. |
-| Compatibility | UNVERIFIED |
+| Compatibility | CONDITIONALLY COMPATIBLE with all 12 other filed runtimes and both kernels, when the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md) are followed (OVERLAPPING with MOUSEION, EMPORION, PHYSIS: lead rules there). Gate levels read on the common scale (Conductor P1.6B): CLEAR = GREEN, HIGH = AMBER, EMERGENCY. Static review 2026-12-24; live tests pending. |
 | Do NOT Use When | Personal mental health or diagnosis (Dr. Nexus leads; default 70/30); physical health (Dr. Meridian); social work practice (ATLAS ASKLEPION); business and investing (ATLAS STRATEGOS / ATLAS EMPORION); legal action (ATLAS EMPORION); data systems (ATLAS TECHNE); teaching these subjects (ATLAS PAIDEIA); history or philosophy as the main topic (ATLAS MOUSEION) |
 | Purpose | Doctoral-depth, practitioner-tested, evidence-rated answers on economics, political science, psychology, sociology and anthropology, journalism and communication, and library, information and archival studies (ISCED-F 03). Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-11 |

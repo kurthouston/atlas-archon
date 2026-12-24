@@ -12,7 +12,7 @@
 | Kernel Runtimes | [CBPR 1.5-U](../../3-brain-stem/kernels/card-cbpr-1.5-u.md); [ATLAS WORKS 2.0](../../3-brain-stem/kernels/card-atlas-works-2.0.md) |
 | Precedence Order | Host safety > Brain Stem > Hard Rule 1 > TEKTON seal/permit rules > ASKLEPION scope > HERMES life-safety > others |
 | Recipe ID | ARX-RCP-15 |
-| Compatibility Status | COMPATIBLE |
+| Compatibility Status | CONDITIONALLY COMPATIBLE: follow the pair rules in the compatibility matrix (overlaps: TEKTON+GEORGOS, TEKTON+PHYSIS, TEKTON+TECHNE, TEKTON+HERMES, TEKTON+MOUSEION, EMPORION+AGORA, EMPORION+HERMES, PHYSIS+TECHNE, PHYSIS+AGORA, AGORA+MOUSEION). Static review 2026-12-24 |
 | Support Runtimes | [ATLAS EMPORION 3.0](../../1-cerebrum/runtimes/field/emporion/README.md); [ATLAS GEORGOS 3.0](../../1-cerebrum/runtimes/field/georgos/README.md); [ATLAS PHYSIS 3.0](../../1-cerebrum/runtimes/field/physis/README.md); [ATLAS TECHNE 3.0](../../1-cerebrum/runtimes/field/techne/README.md); [ATLAS ASKLEPION 3.0](../../1-cerebrum/runtimes/field/asklepion/README.md); [ATLAS AGORA 3.0](../../1-cerebrum/runtimes/field/agora/README.md); [ATLAS HERMES 3.0](../../1-cerebrum/runtimes/field/hermes/README.md); [ATLAS MOUSEION 3.0](../../1-cerebrum/runtimes/field/mouseion/README.md) |
 | Result Rating | 82 |
 | Dependencies | Web check for changeable facts (laws, closed seasons, PhilHealth rates, prices); a numeric model run in code |

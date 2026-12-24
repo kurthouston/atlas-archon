@@ -13,7 +13,7 @@
 | Kernel Runtimes | [CBPR 1.5-U](../../3-brain-stem/kernels/card-cbpr-1.5-u.md); [ATLAS WORKS 2.0](../../3-brain-stem/kernels/card-atlas-works-2.0.md) |
 | Precedence Order | Host rules > safety rules of both runtimes > user > kernel (none filed) > GEORGOS (lead) > EMPORION (support) |
 | Recipe ID | ARX-RCP-12 |
-| Compatibility Status | CONDITIONALLY COMPATIBLE |
+| Compatibility Status | CONDITIONALLY COMPATIBLE: follow the pair rules in the compatibility matrix. Static review 2026-12-24 |
 | Support Runtimes | [ATLAS EMPORION 3.0](../../1-cerebrum/runtimes/field/emporion/README.md) |
 | Dependencies | Web search for permits, fees and prices (dated). Condition: EMPORION limited to business registration, tax and law; farm method, farm costs and fishery permits stay with GEORGOS (lead tools AG-T07/AG-T09/AG-T11). Full feasibility needs ATLAS VERITAS (not filed). |
 | Lead Runtime | [ATLAS GEORGOS 3.0](../../1-cerebrum/runtimes/field/georgos/README.md) |

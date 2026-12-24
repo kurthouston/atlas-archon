@@ -13,7 +13,7 @@
 | Kernel Runtimes | [CBPR 1.5-U](../../3-brain-stem/kernels/card-cbpr-1.5-u.md); [ATLAS WORKS 2.0](../../3-brain-stem/kernels/card-atlas-works-2.0.md) |
 | Precedence Order | Host rules > safety rules of all three runtimes > user > kernel (CBPR 1.5-U, ATLAS WORKS 2.0; filed 2026-12-10, New-Unreviewed) > AGORA (lead) > TEKTON, TECHNE (support) |
 | Recipe ID | ARX-RCP-13 |
-| Compatibility Status | CONDITIONALLY COMPATIBLE |
+| Compatibility Status | CONDITIONALLY COMPATIBLE: follow the pair rules in the compatibility matrix (overlaps: TECHNE+TEKTON). Static review 2026-12-24 |
 | Support Runtimes | [ATLAS TECHNE 3.0](../../1-cerebrum/runtimes/field/techne/README.md); [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md) |
 | Dependencies | Web search for NLP affiliation rules, permits and prices. Condition: AGORA keeps the overall structure and library operation; TECHNE only the computer part; TEKTON only the building, permits and wiring (seal boundary note required). |
 | Lead Runtime | [ATLAS AGORA 3.0](../../1-cerebrum/runtimes/field/agora/README.md) |
