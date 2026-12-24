@@ -30,7 +30,7 @@ The words used in ATLAS ARCHON, in plain language.
 | Quality gate | The checks an important answer must pass: five hard gates and a score of at least 85 (90 for health, legal and money). |
 | Retry | Fixing only what failed and checking again, at most twice. |
 | Grader | A fresh helper that checks an answer without having seen how it was written. |
-| Shadow mode | The system checks, retries and works out lessons, but adopts nothing on its own. Runs for 10 graded challenges. |
+| Shadow mode | The system checks, retries and works out lessons, but adopts nothing on its own. Planned for 10 graded challenges; skipped, because Kurt switched to AUTO on 2026-12-24. |
 | Auto mode | The system adopts and retires lessons itself after blind tests. Rules, runtimes and safety still need Kurt's yes. |
 | Trial | A blind test of a lesson: the same tests run with and without it. |
 | Tag | A saved point in history, like v4.1-stage3, that can always be brought back. |
@@ -38,7 +38,7 @@ The words used in ATLAS ARCHON, in plain language.
 | MLI run | One full challenge cycle: draw, build, solve, grade, retry if needed, record results and lessons. |
 | Fingerprint | A short code for a challenge's make-up (fields, levels, time, region, problem type). Kept so no challenge repeats. It is not the challenge itself. |
 | Seed | The number that starts the random draw. Shown so the draw can be checked. |
-| Scheduled task | A run that starts by itself at the times Kurt sets, for example "MLI schedule daily 8pm". |
+| Scheduled task | A run that starts by itself at the times Kurt sets, for example the MLI challenge run every 2 days at 12:00 am Manila. |
 | Brain layout | How the folders are arranged: like a brain, with the four lobes inside the cerebrum and each file in the part whose job it does. |
 | Compatibility matrix | A table of every pair of runtimes, saying whether they fit together and which one leads for what. |
 | Common gate scale | One shared safety scale (GREEN, YELLOW, AMBER, RED, EMERGENCY) so different runtimes' safety levels can be combined. Real danger covers the whole answer; otherwise each part of the answer takes the level of the expert it belongs to (part by part, P1.6C). |

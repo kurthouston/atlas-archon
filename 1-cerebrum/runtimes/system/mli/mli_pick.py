@@ -9,11 +9,11 @@ dimensions, time frame, region, archetype, twist, difficulty) and
 checks the no-repeat rules against the fingerprint register.
 
 Usage:
-    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py                 # TOOL_RANDOM, fresh seed
-    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py --seed 12345    # TOOL_RANDOM, given seed
-    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py --user-seed 7   # USER_SEED formula (MLI 2.1)
-    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py --level 5       # Kurt names the level
-    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py --register FILE # other register file
+    python 1-cerebrum/runtimes/system/mli/mli_pick.py                 # TOOL_RANDOM, fresh seed
+    python 1-cerebrum/runtimes/system/mli/mli_pick.py --seed 12345    # TOOL_RANDOM, given seed
+    python 1-cerebrum/runtimes/system/mli/mli_pick.py --user-seed 7   # USER_SEED formula (MLI 2.1)
+    python 1-cerebrum/runtimes/system/mli/mli_pick.py --level 5       # Kurt names the level
+    python 1-cerebrum/runtimes/system/mli/mli_pick.py --register FILE # other register file
 
 Prints one JSON object: the frame, the seed, the method, the
 fingerprint line to add to the register, and the rules checked.

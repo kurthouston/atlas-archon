@@ -8,7 +8,7 @@ Each file starts with a note giving its Notion page link and when it was last ed
 
 | Group | Files |
 | --- | --- |
-| Conductor | conductor-2.0, conductor-2.1, conductor-3.0, conductor-4.0, start-here-2.0 |
+| Conductor | conductor-2.0, conductor-2.1, conductor-3.0, conductor-4.0, start-here-2.0, conductor-4.1-part-1-before-tidy (Part 1 word for word before the 2026-12-25 tidy-up) |
 | Brain Standard | brain-standard-1.0 |
 | Home page | home-page-before-brain-layout |
 | Field runtimes 1.0 | agora, asklepion, emporion, enkyklios, georgos, hermes, mouseion, paideia, physis, techne, tekton |
@@ -18,4 +18,4 @@ Each file starts with a note giving its Notion page link and when it was last ed
 | Education | ad-astra-cs-1.3 (original deposit of Ad Astra CS Engine, kept word for word; added 2026-12-24) |
 | System | mli-2.1 (pasted by Kurt, kept word for word; added 2026-12-24) |
 
-From now on, an old version stays in this repository's history and tags; a copy here is added only when Kurt asks.
+From now on, an old version stays in this repository's history and tags; a copy here is added when a runtime or Conductor part is rewritten (as above) or when Kurt asks.

@@ -507,8 +507,9 @@ including overlap too much, get merged"):
   old two are archived, never deleted.
 8 NO RETIRING FOR NON-USE: an unused runtime stays.
 9 KURT DECIDES AND IS TOLD (Kurt, 2026-12-25 04:12: "merging need my
-  permission. and I must be informed"): a merge, a runtime fix, a
-  new sub-field and a reworded APPROVED lesson each need Kurt's yes;
+  permission. and I must be informed"): an overlap merge (item 7),
+  a runtime fix, a new sub-field and a reworded APPROVED lesson each
+  need Kurt's yes;
   none is ever merged without it, in any mode. Each one is: (a) in
   the first lines of that run's final message, as one yes/no
   question; (b) on a GitHub issue labelled needs-kurt; (c) listed on

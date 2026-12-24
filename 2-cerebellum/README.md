@@ -6,10 +6,11 @@
 | --- | --- |
 | [brain-standard/](brain-standard/) | The nine parts and sub-parts every runtime must follow, checked before any runtime is filed |
 | [quality-gate.md](quality-gate.md) | The pass mark, hard gates and retry rules every important answer must meet |
-| [autonomy-tracker.md](autonomy-tracker.md) | Shadow-mode count (10 challenges), lesson decisions and automatic changes |
-| [tests/](tests/) | The test set: 10 sample enquiries and what a good answer must do |
+| [autonomy-tracker.md](autonomy-tracker.md) | Lesson decisions and automatic changes (shadow mode was skipped: AUTO since 2026-12-24) |
+| [learned-checks.md](learned-checks.md) | Checks every runtime runs before answering, promoted from proven lessons (Conductor P2.8) |
+| [tests/](tests/) | The test set: sample enquiries, what a good answer must do, and the live test results |
 | [routing-log.md](routing-log.md) | Summary of the routing log (the log itself is GitHub Issues, label `routing-log`) |
-| [scripts/](scripts/) | The automatic jobs: `check_atlas.py` (structure, no lost rules, compatibility), `build_pages.py` (tables, health page, links) and `notion_map.py` (rebuilds the read-only Notion map on every change). Setup: [scripts/README.md](scripts/README.md) |
+| [scripts/](scripts/) | The automatic jobs (checks, page builder, monthly check-up, shared rules, sub-field watch, Notion map). List and setup: [scripts/README.md](scripts/README.md) |
 
 **Sub-part:** none. Job added: predict first, then compare.
 

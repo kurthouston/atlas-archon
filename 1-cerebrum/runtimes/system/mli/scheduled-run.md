@@ -23,6 +23,7 @@ Read, in this order, and follow them. If anything below differs from them, they 
 
 ## 2. Run one full cycle (ATLAS MLI Part 4, 4.8)
 
+0. **Every 2 days, kept exact** (fix 2026-12-25): the schedule fires on odd calendar days, so after the 31st it would fire again on the 1st. A *scheduled* run whose Manila date is the day after the last run's date in `9-hippocampus/mli/results.md` (scheduled or "MLI run now") does nothing and ends with: "MLI run skipped: the last run was yesterday (keeps the every-2-days rhythm)." Kurt's "MLI run now" always runs.
 1. **Caps.** Count today's MLI runs and grading runs (Manila date; issues labelled `mli` and `graded`). Over the caps in `8-hypothalamus/AUTONOMY.md`: stop and say so.
 2. **Draw.** First the **probe check** (Conductor P9.14 item 1): if the last run in `9-hippocampus/mli/results.md` was not a probe, run the sub-field watch (step 15) now; if it prints `probe_mli_domains`, draw with `--probe <the first one>` and say "probe" in the results row. Then run `python -I 1-cerebrum/runtimes/system/mli/mli_pick.py` (fresh seed, plus `--probe` if any). If it prints BLOCKED, stop and report it.
 3. **Build** the card from the frame (ML-T03), in the layout of ATLAS MLI Part 4, 4.4A (Kurt's sample, Project Helios: classification, knowledge table, scenario, five levels, constraints, assessment, validation plan, execution requirements, completion gate, final mission). Check every minimum in Part 6, 6.2. Run the safety gate (Part 3, 3.9). Hash the title and core question (`sha256`, first 12 characters) and check the hash is not already in the register.
@@ -42,6 +43,8 @@ Read, in this order, and follow them. If anything below differs from them, they 
     - then run `python 2-cerebellum/scripts/build_pages.py` (it refreshes `3-brain-stem/HEALTH.md`) and `python 2-cerebellum/scripts/check_atlas.py`.
 
     Open a pull request "MLI run <n> records", wait for the checks to pass, then merge it. If the checks fail, do not merge; the run is PARTIAL.
+
+    **Tidy up** (2026-12-25 declutter): every branch this run opens (`mli-run-<n>`, `mli-run-<n>-lessons` ...) is deleted once its pull request is merged or closed, and the results ticket is closed once the run's records and lessons are merged. Nothing else is closed or deleted.
 11. **Keep** the answer and the graders' notes in the workspace until step 13 ends: the trials re-write its weak parts. They are never committed, posted or sent.
 
 ## 4. Learn from every run (Conductor P9.12 LEARN EVERY RUN; ATLAS MLI Part 9, 9.8)
@@ -85,8 +88,8 @@ Change Conductor rules, runtime text, safety parts, kernels, the quality gate or
 
 ## 6. Final message
 
-**Kurt decides and is told** (Conductor P9.14 item 9; Kurt 2026-12-25 04:12): every merge, runtime fix, new sub-field or reworded APPROVED lesson waiting for Kurt goes in the **first lines** of the final message as one yes/no question each, is opened as a GitHub issue labelled `needs-kurt`, and is listed on `9-hippocampus/waiting-for-kurt.md`. Questions still unanswered from earlier runs are asked again, every run. Nothing of these is merged without Kurt's yes.
+**Kurt decides and is told** (Conductor P9.14 item 9; Kurt 2026-12-25 04:12): every overlap merge of two runtimes, runtime fix, new sub-field or reworded APPROVED lesson waiting for Kurt goes in the **first lines** of the final message as one yes/no question each, is opened as a GitHub issue labelled `needs-kurt`, and is listed on `9-hippocampus/waiting-for-kurt.md`. Questions still unanswered from earlier runs are asked again, every run. Nothing of these is merged without Kurt's yes.
 
-2 to 4 short plain lines for Kurt: run number, final grade, PASS or NOT_YET, retries, the learning result (what was adopted, tried with no gain, or held and why), any yes/no questions for APPROVED lessons, and anything he must know (for example "Shadow mode finished: AUTO is now on"). No challenge text.
+2 to 4 short plain lines for Kurt: run number, final grade, PASS or NOT_YET, retries, the learning result (what was adopted, tried with no gain, or held and why), any yes/no questions for APPROVED lessons, and anything he must know (for example "Skipped today to keep the every-2-days rhythm"). No challenge text.
 
 If a sub-field proposal was opened: add its short map and one-line explanation, and end with the same "Yes or no" question.

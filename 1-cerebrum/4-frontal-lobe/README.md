@@ -5,8 +5,8 @@
 | Item | What it is |
 | --- | --- |
 | [HOW-CHANGES-WORK.md](HOW-CHANGES-WORK.md) | How a change is proposed, checked and approved |
-| [tool-families.md](tool-families.md) | How the 207 tools work together: 18 families, one tool leads per family, safety tools never merged |
-| [compatibility-matrix.md](compatibility-matrix.md) | How every pair of runtimes works together: label and who leads for what (78 pairs + kernels) |
+| [tool-families.md](tool-families.md) | How the <!-- fact:tools -->207<!-- /fact --> tools work together: <!-- fact:families -->18<!-- /fact --> families, one tool leads per family, safety tools never merged |
+| [compatibility-matrix.md](compatibility-matrix.md) | How every pair of runtimes works together: label and who leads for what (<!-- fact:pairs -->120<!-- /fact --> pairs + kernels) |
 
 **Sub-parts:** 4a Prefrontal cortex (plans and decides), 4b Basal ganglia (one runtime leads, the rest wait), 4c Anterior cingulate (spots conflicts before the decision is final).
 
