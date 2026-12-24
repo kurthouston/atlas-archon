@@ -27,12 +27,27 @@ How lessons are applied (live tests D24, 2026-12-24): a lesson applies to the ki
 - 2026-12-24 | Both challenges were answered outside the Conductor, so the field runtimes' own checks never ran | When Kurt says to use Atlas Archon for a challenge, route each part to its field runtime and use that runtime's checks (for example PHYSIS units, EMPORION costs, TEKTON balances) | APPROVED (Kurt, 2026-12-24)
 (Source: ROUTING LOG ticket #45, "TEST - MLI Challenge 002, The Omega Protocol", independent grade 65.)
 
+(Source: MLI run 2, ticket below; blind trials 2026-12-25, one trial helper, 4 pairs each. Caveat: in the 3 test pairs the "with" answer was the "without" answer plus added lines; average gain on tests alone +4.7 to +5.0.)
+
+- 2026-12-25 | A plan's money model was priced on an option that broke the challenge's CRITICAL rule (MLI run 2) | Before ranking options, check the money model against every hard constraint, case by case, and price on the option that passes | AUTO-ADOPTED (trial +16.0 average, no safety drop, no pair down; compat ok)
+- 2026-12-25 | Shocks were combined so one hid another, and options were compared under different shocks (MLI run 2) | Run each risk alone, then all together, through one method for every option | AUTO-ADOPTED (trial +19.8 average, no safety drop, no pair down; compat ok)
+- 2026-12-25 | Committed money was less than the plan's lowest cash point, and no loan was named (MLI run 2) | Commit at least the lowest cumulative cash plus a buffer, or name the loan and its cost | AUTO-ADOPTED (trial +16.8 average, no safety drop, no pair down; compat ok)
+
 ### Candidates (being tested; not brought forward)
 
 - 2026-12-25 | Sources published after a past decision point fed the decision's numbers (seen twice, MLI run 1, ticket #79) | In past-time-frame work, take every number the decision uses from sources dated before the decision point, or say which way a later figure biases the result | CANDIDATE (no trial yet)
-- 2026-12-25 | Dense, abbreviation-heavy layout for a non-specialist reader (seen twice, MLI run 1, ticket #79) | Open with a short plain summary, define each abbreviation once, and move model and check tables to an annex | CANDIDATE (no trial yet)
-- 2026-12-25 | A self-score above the pass mark was trusted although self-scores had run 4 points above the grade (seen once, MLI run 1, ticket #79; missed by run 1's twice-rule, added 2026-12-25) | Before release, subtract the last measured gap between self-score and grade, and treat a result within that gap of the pass mark as a likely fail | CANDIDATE (no trial yet)
-- 2026-12-25 | An option ranking rested on the author's own criterion scores, so the chosen option led by construction (seen twice, MLI run 1, ticket #79) | Tie each criterion score to a cited fact or a model output, or have the scores set blind before the options are named | CANDIDATE (no trial yet)
+- 2026-12-25 | Dense, abbreviation-heavy layout for a non-specialist reader (seen twice, MLI run 1, ticket #79; seen again in MLI run 2, all three grades: too long for Kurt) | Open with a short plain summary, define each abbreviation once, and move model and check tables to an annex | CANDIDATE (no trial yet)
+- 2026-12-25 | A self-score above the pass mark was trusted although self-scores had run 4 points above the grade (seen once, MLI run 1, ticket #79; seen again in MLI run 2: self 84 vs grade 69; missed by run 1's twice-rule, added 2026-12-25) | Before release, subtract the last measured gap between self-score and grade, and treat a result within that gap of the pass mark as a likely fail | CANDIDATE (no trial yet)
+- 2026-12-25 | An option ranking rested on the author's own criterion scores, so the chosen option led by construction (seen again in MLI run 2: lowering any one judgement score by 1 flipped the winner; seen twice, MLI run 1, ticket #79) | Tie each criterion score to a cited fact or a model output, or have the scores set blind before the options are named | CANDIDATE (no trial yet)
+- 2026-12-25 | A required card deliverable (cost per m2 and payback) was missing at release (MLI run 2, retry 2, hard gate 5) | Before release, tick every card deliverable against a written checklist | CANDIDATE (no trial yet)
+- 2026-12-25 | Tables were built on a different plan than the option chosen (MLI run 2) | Rebuild every table from the chosen option's numbers before release | CANDIDATE (no trial yet)
+- 2026-12-25 | A legal and safety step was placed inside the work window (asbestos survey inside an occupied 10-day slot) (MLI run 2) | Put surveys, licensed removals and legal notices before site work, in the order the law sets | CANDIDATE (no trial yet)
+- 2026-12-25 | One side of a stated conflict had no source of its own (MLI run 2) | Give each side of a stated conflict its own source | CANDIDATE (no trial yet)
+- 2026-12-25 | The answer claimed every number came from the model when some did not, and source details were wrong (percent of what, authors, wording) (MLI run 2) | Recheck each quoted figure against its page or the model output; label everything else as an assumption | CANDIDATE (no trial yet)
+- 2026-12-25 | Major systems lacked inputs, outputs, dependencies, fallback and a supply-side model (MLI run 2) | For each major system, give inputs, outputs, dependencies, a fallback and its supply limit | CANDIDATE (no trial yet)
+- 2026-12-25 | Two margin definitions were mixed in one model (MLI run 2) | Use one definition for each money term throughout, and say it once | CANDIDATE (no trial yet)
+- 2026-12-25 | A cost promised in the plan was never charged in the model, and a crossover claim was not checked (MLI run 2, retry 2; APPROVED one-ledger lesson came back: lesson not working) | Charge every promised cost in the model, and test every "until X" claim by running X | CANDIDATE (no trial yet)
+- 2026-12-25 | A long-term guarantee had no named owner or reserve (MLI run 2, retry 2) | Name who pays each long-term promise and the reserve or insurance behind it | CANDIDATE (no trial yet)
 
 ### Tried, no gain (kept so they are not tried again)
 
