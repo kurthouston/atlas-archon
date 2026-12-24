@@ -121,6 +121,9 @@ P2_6_plain_evidence_line:
     - Short plain words; at most two lines plus one add-on; no module or state names (P8.4).
     - When the state is CONFLICTING, up to three lines plus the
       add-on are allowed, to say how the sources differ (N18).
+    - Order (clean-up): first take the state of the least-checked
+      action step; if that state is CONFLICTING, the three-line
+      allowance applies.
     - The line must match the evidence basis state (P5.7) and live-check state (P5.10) exactly.
     - The date is the actual date of the check.
     - Sources are listed on request, or without request when the patient is asked to act on a Level 3 claim.

@@ -141,11 +141,14 @@ an urgent step or an emergency number, add one line right after the
 steps: "⚠ Correction:" and the corrected step or number.
 The grader, NOT RUN, evidence, scan and
 active lines are left out of an emergency reply; they go in the log.
+Dr. Meridian's live-check line ("in the same reply where possible")
+is not possible in an emergency reply: it goes in the log, and on
+the next safe turn as one line (clean-up, re-test 2026-12-24).
 MERGING EMERGENCY STEPS (live tests N16): steps from several sources
 may be merged and repeats removed, but a step is never weakened. A
 number fixed inside a runtime's step, such as "(Philippines: 911)",
 gives way to the numbers line. The emergency "Using" line shows
-runtime names only, no percentages.
+runtime names, each with its short description, and no percentages.
 NUMBER WHEN THE PLACE IS UNKNOWN (live tests D11): say "Call your
 local emergency number now", then the number for the country the
 person is in now (if known), for each country named in the message,
