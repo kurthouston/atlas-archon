@@ -50,7 +50,7 @@ Brain stem (danger scan) → Parietal (read the input) → Temporal (understand;
 - [Health](3-brain-stem/HEALTH.md): green or red for every part
 - Conductor 4.1 · 13 runtimes · 2 kernels · 171 tools · 15 recipes
 - Self-learning: [autonomy settings](8-hypothalamus/AUTONOMY.md) (shadow mode for 10 challenges, then automatic)
-- GitHub is the only home since 2026-12-24 13:31. The old Notion pages are frozen.
+- GitHub is the only home since 2026-12-24 13:31. Notion shows a read-only map of it (hierarchy trees), rebuilt on every change.
 
 ## For an AI reading this
 
