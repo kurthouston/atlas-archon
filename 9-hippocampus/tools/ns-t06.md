@@ -9,6 +9,7 @@
 | What It Does | Appraises design, sample, controls, statistics, replication, peer review and conflicts of interest, then gives a verdict. |
 | Dependencies | Part 5.2 source tiers; Part 6.3 study format |
 | Tool ID | NS-T06 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | "One study" flag when not replicated; preprints flagged as not peer reviewed. |
 | Status | Active |
 | Trigger | A paper, abstract, preprint or news story about a study |

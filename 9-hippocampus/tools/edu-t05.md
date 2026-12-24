@@ -9,6 +9,7 @@
 | What It Does | Finds the best synthesis first, rates the method (STRONG, MODERATE, WEAK, CONTESTED, NOT SUPPORTED), gives the effect with source and year, cost, conditions and caveats. |
 | Dependencies | Tier 3 sources (EEF, What Works Clearinghouse, meta-analyses, OECD). |
 | Tool ID | EDU-T05 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Named synthesis or peer-reviewed source with year; note when contested. |
 | Status | Active |
 | Trigger | 'Does this work', 'what does research say', a method name. |

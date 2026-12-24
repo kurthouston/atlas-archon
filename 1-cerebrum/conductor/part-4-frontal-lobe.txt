@@ -80,6 +80,14 @@ P4.6 FILTER TOOLS (was C09)
 Use only the tools the enquiry needs. On overlap, prefer the LEAD's
 tool unless another is clearly better. Keep all required dependencies
 and restrictions.
+TOOL FAMILIES (stage 8, 2026-12-24; Kurt's request): tools that do the
+same kind of job in different runtimes form a family
+(1-cerebrum/4-frontal-lobe/tool-families). In each answer one tool
+per family leads: the tool of the runtime that owns that part of the
+question (pair rules, P4.7). The others add only their field-specific
+checks. Safety gates and safety coaches are never merged: every
+selected runtime's safety tools run (P1.6B). A tool filed later joins
+a family in the same pull request.
 
 P4.7 COMPATIBILITY AND CONFLICTS (was C09)
 Before LOAD, label every pair of selected runtimes:

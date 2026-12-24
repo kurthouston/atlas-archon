@@ -9,6 +9,7 @@
 | What It Does | Turns the request into objective, deliverable, constraints and implied needs; classifies task type, risk and freshness need; loads only the minimum context that matters. |
 | Dependencies | KR-CB-01 |
 | Tool ID | KR-CB-02 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Every explicit instruction carried into the intent |
 | Status | Unreviewed |
 | Trigger | Every enquiry (kernel, always on) |

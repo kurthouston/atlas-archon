@@ -9,6 +9,7 @@
 | What It Does | Starts with the SITE SAFETY FIRST list, names hazards for the task, gives controls (remove, replace, engineer, admin, PPE), permit-to-work and the country's OSH rule. |
 | Dependencies | EN-T03. |
 | Tool ID | EN-T10 |
+| Tool Family | TF05 Topic safety coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LIFE-SAFETY GATE; COUNTRY ALERT for OSH rules. |
 | Status | Active |
 | Trigger | Safety topics; Menu C 6. |

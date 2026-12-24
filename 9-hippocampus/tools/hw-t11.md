@@ -9,6 +9,7 @@
 | What It Does | Teaches clear, legal, factual documentation and communication. |
 | Dependencies | HW-T03, HW-T07 |
 | Tool ID | HW-T11 |
+| Tool Family | TF12 Documents, reading and writing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | PATIENT BOUNDARY check |
 | Status | Active |
 | Trigger | Charting, nurses' notes, SOAP, SBAR, endorsement, incident reports, case notes, talking with patients and families |

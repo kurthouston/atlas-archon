@@ -9,6 +9,7 @@
 | What It Does | Confirms the country, fetches the latest official notice, lists the steps in order, gives dates and fees only from official pages with year, and flags recent changes. |
 | Dependencies | Country check always first (COUNTRY ALERT if missing); T01. |
 | Tool ID | EDU-T02 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Tier 1 official sources only (e.g. PRC, state agencies, GOV.UK, AITSL and state regulators). |
 | Status | Active |
 | Trigger | Licence, LEPT, board exam, QTS, Praxis, certification, registration. |

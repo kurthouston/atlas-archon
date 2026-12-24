@@ -9,6 +9,7 @@
 | What It Does | Teaches hotel and restaurant operations and guest service. |
 | Dependencies | SV-T04 |
 | Tool ID | SV-T03 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LIFE-SAFETY where relevant; standards named |
 | Status | Active |
 | Trigger | Front office, reservations, housekeeping, F&B service, banquets and events, guest complaints |

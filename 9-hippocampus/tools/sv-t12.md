@@ -9,6 +9,7 @@
 | What It Does | Maps honest career paths with dated facts. |
 | Dependencies | ATLAS HERMES Part 5 |
 | Tool ID | SV-T12 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | ANTI-EXPLOITATION; LICENCE AND YEAR |
 | Status | Active |
 | Trigger | Courses, licences, OJT, promotion exams, working abroad, agencies, contracts |

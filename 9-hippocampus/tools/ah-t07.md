@@ -9,6 +9,7 @@
 | What It Does | Analyzes form, harmony, melody, rhythm and context; builds practice plans; supports performance; reminds about rights for covers, samples and public performance. |
 | Dependencies | T09 (rights). |
 | Tool ID | AH-T07 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Score, recording, scholarly analysis. |
 | Status | Active |
 | Trigger | Theory, a piece, an instrument, practice, performance, dance or theatre. |

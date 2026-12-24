@@ -42,3 +42,4 @@ The words used in ATLAS ARCHON, in plain language.
 | Brain layout | How the folders are arranged: like a brain, with the four lobes inside the cerebrum and each file in the part whose job it does. |
 | Compatibility matrix | A table of every pair of runtimes, saying whether they fit together and which one leads for what. |
 | Common gate scale | One shared safety scale (GREEN, YELLOW, AMBER, RED, EMERGENCY) so different runtimes' safety levels can be combined. The strictest one wins. |
+| Tool family | Tools from different runtimes that do the same kind of job. In each answer one of them leads, so the job is not done twice. |

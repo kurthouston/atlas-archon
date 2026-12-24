@@ -9,6 +9,7 @@
 | What It Does | Reads charts and tables correctly, flags misleading design, and checks news images and video for editing or missing context. |
 | Dependencies | SS-T09 for news media |
 | Tool ID | SS-T05 |
+| Tool Family | TF08 Statistics, data and charts (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Title, axes, units, source and date checked. |
 | Status | Active |
 | Trigger | A shared visual or screenshot |

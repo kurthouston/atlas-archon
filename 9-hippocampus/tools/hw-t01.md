@@ -9,6 +9,7 @@
 | What It Does | Explains any health or welfare concept in three layers (Foundation, Experience, Depth). |
 | Dependencies | ATLAS ASKLEPION Parts 3 and 6 |
 | Tool ID | HW-T01 |
+| Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | GUIDELINE AND YEAR check |
 | Status | Active |
 | Trigger | 'What is...', 'why...', 'explain...' |

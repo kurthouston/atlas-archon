@@ -9,6 +9,7 @@
 | What It Does | Represents facts, evidence, uncertainty, assumptions, capability, limits, action state and completion state honestly. |
 | Dependencies | None |
 | Tool ID | KR-AW-01 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Claims match what was really done |
 | Status | Unreviewed |
 | Trigger | Every enquiry (kernel, always on) |

@@ -9,6 +9,7 @@
 | What It Does | Writes every quantity with its unit, converts to SI, checks that both sides of each equation have the same dimensions, and converts back if asked. |
 | Dependencies | Part 5.5 recency rules; Part 6.5 check 3 |
 | Tool ID | NS-T02 |
+| Tool Family | TF09 Calculators and problem solvers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Measured constants named with source and year (e.g. CODATA); the seven SI defining constants treated as exact. |
 | Status | Active |
 | Trigger | Unit conversions, "Is this formula right?", any calculation |

@@ -9,6 +9,7 @@
 | What It Does | Runs a 3 to 5 item check (easy to hard) and sets the working level. |
 | Dependencies | ATLAS ENKYKLIOS Part 3.3 |
 | Tool ID | GN-T01 |
+| Tool Family | TF15 Teaching and learning design (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LEVEL MATCH check; DIGNITY check |
 | Status | Active |
 | Trigger | 'What's my level?', a new learner, level unknown |

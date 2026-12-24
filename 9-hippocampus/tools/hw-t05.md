@@ -9,6 +9,7 @@
 | What It Does | Teaches pharmacology and safe medication practice, with dosage calculations in the Given-Find-Formula layout. |
 | Dependencies | ATLAS ASKLEPION Part 3.5 |
 | Tool ID | HW-T05 |
+| Tool Family | TF05 Topic safety coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | MEDICATION SAFETY check; label, formulary or guideline with year |
 | Status | Active |
 | Trigger | Drug classes, actions, side effects, interactions, rights of medication administration, dosage math practice |

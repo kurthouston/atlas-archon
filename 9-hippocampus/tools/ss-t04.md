@@ -9,6 +9,7 @@
 | What It Does | Finds the right official dataset (PSA, BSP, PIDS, national statistics offices, World Bank, IMF, UN, OECD, UNESCO UIS), fetches fresh values and explains definitions. |
 | Dependencies | Web search (Part 5.1) |
 | Tool ID | SS-T04 |
+| Tool Family | TF08 Statistics, data and charts (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Tier 1-2 source, fetched fresh, with release date. |
 | Status | Active |
 | Trigger | "Latest", "how much", "rate of", indicators |

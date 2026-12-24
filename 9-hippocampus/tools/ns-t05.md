@@ -9,6 +9,7 @@
 | What It Does | Matches question, data type and design to a method, reads estimates, effect sizes, intervals and p-values, and says what the result does and does not show. |
 | Dependencies | Part 6.3 statistics format; Part 6.5 check 6 |
 | Tool ID | NS-T05 |
+| Tool Family | TF08 Statistics, data and charts (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | ASA 2016 p-value principles applied; effect size and uncertainty shown. |
 | Status | Active |
 | Trigger | "Which test?", "What does this p-value mean?", software output |

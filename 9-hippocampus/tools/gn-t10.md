@@ -9,6 +9,7 @@
 | What It Does | Teaches how to check claims against evidence and sources. |
 | Dependencies | None |
 | Tool ID | GN-T10 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Sources named and dated |
 | Status | Active |
 | Trigger | 'Is this true?', arguments, ads, viral posts |

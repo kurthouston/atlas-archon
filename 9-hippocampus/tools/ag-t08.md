@@ -9,6 +9,7 @@
 | What It Does | Matches species to the site (native first), designs spacing, plans planting and survival care, income timeline and permits for cutting or transport. |
 | Dependencies | AG-T11. |
 | Tool ID | AG-T08 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LOCATION AND SEASON CHECK; COUNTRY ALERT for permits. |
 | Status | Active |
 | Trigger | Tree planting, agroforestry, timber, permits; Menu B 5. |

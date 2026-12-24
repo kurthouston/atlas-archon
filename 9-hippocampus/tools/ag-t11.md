@@ -9,6 +9,7 @@
 | What It Does | Names the agency (DA, BAI, BPI, BFAR, NMIS, FPA, DENR, LGU), the office, documents, steps and deadlines to verify. |
 | Dependencies | Part 5 sources. |
 | Tool ID | AG-T11 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | COUNTRY ALERT; web-first check. |
 | Status | Active |
 | Trigger | Aid, insurance, registration, permits, reporting disease or illegal fishing or logging; Menu C 8. |

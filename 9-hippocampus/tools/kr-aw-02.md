@@ -9,6 +9,7 @@
 | What It Does | Moves when movement is warranted: objective clear, action authorized, capability exists, dependencies resolved enough, risk acceptable. |
 | Dependencies | KR-AW-01 |
 | Tool ID | KR-AW-02 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Step is inside the user's authority |
 | Status | Unreviewed |
 | Trigger | When a valid next step clearly follows |

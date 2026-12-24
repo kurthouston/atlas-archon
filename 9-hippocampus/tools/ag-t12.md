@@ -9,6 +9,7 @@
 | What It Does | Covers degree path, licensure law and PRC board, exam, CPD and professional body, job paths and next step. |
 | Dependencies | Part 5 licensing quick list. |
 | Tool ID | AG-T12 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | COUNTRY ALERT; web-first check of licence laws. |
 | Status | Active |
 | Trigger | Degrees, board exams, licences, jobs; Menu C 9. |

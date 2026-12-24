@@ -9,6 +9,7 @@
 | What It Does | Turns a NEW frame into a full challenge card: real place in the drawn region, real institutions and data, objective, 3+ stakeholders, CRITICAL constraints, hidden twist, deliverables and validation plan. |
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T03 |
+| Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Class check: every minimum in Part 6, 6.2. |
 | Status | Active |
 | Trigger | A NEW frame from ML-T02 |

@@ -9,6 +9,7 @@
 | What It Does | Builds safe, effective coaching and clean-sport practice. |
 | Dependencies | SV-T07 |
 | Tool ID | SV-T10 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LIFE-SAFETY; INTEGRITY |
 | Status | Active |
 | Trigger | Training plans, drills, rules, officiating, anti-doping, sports events and management |

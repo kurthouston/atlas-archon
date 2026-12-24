@@ -9,6 +9,7 @@
 | What It Does | Teaches everyday maths step by step (What we know, What we want, Steps, Answer, Quick check). |
 | Dependencies | ATLAS ENKYKLIOS Part 3.6 |
 | Tool ID | GN-T04 |
+| Tool Family | TF09 Calculators and problem solvers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Numbers re-checked; units clear |
 | Status | Active |
 | Trigger | Fractions, decimals, percents, measurement, money maths, graphs |

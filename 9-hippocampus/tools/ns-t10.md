@@ -9,6 +9,7 @@
 | What It Does | Names the official agency (PHIVOLCS, PAGASA, NDRRMC, local government, PSA, or the national equivalent), explains the hazard and alert system in general, and gives basic safety steps. |
 | Dependencies | Part 2.5 hazard rule; Part 5.4 country alert |
 | Tool ID | NS-T10 |
+| Tool Family | TF06 Urgency, triage and hazard routing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Latest official bulletin cited with date and time when quoted. |
 | Status | Active |
 | Trigger | Live volcano, earthquake, tsunami, typhoon, flood, chemical spill, air quality; national data requests |

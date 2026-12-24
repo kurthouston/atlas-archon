@@ -9,6 +9,7 @@
 | What It Does | Binds each consequential output to runtime version, evidence date, live-check state, host and settings. |
 | Dependencies | Dr. Meridian 3.0 Part 9 (P9.6) |
 | Tool ID | FD-RUNTIME-PROV 2.0 |
+| Tool Family | TF16 Brain-part tools (Dr. Meridian) (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Output recoverable with its versions |
 | Status | Active |
 | Trigger | Every consequential output |

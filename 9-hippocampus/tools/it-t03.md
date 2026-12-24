@@ -9,6 +9,7 @@
 | What It Does | Quotes the exact error read, lists likely causes from most to least likely, gives numbered fix steps each with a check, and says what to collect next. |
 | Dependencies | Part 2.4 warning template; Part 3.5 seeing |
 | Tool ID | IT-T03 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | "I read:" line first; no guessed error text. |
 | Status | Active |
 | Trigger | Error messages, bugs, not working, slow, crashed, can't connect, device and app problems |

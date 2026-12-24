@@ -9,6 +9,7 @@
 | What It Does | Defines the idea, gives an everyday picture, shows how engineers use it, adds one small worked example and where it goes wrong. |
 | Dependencies | EN-T03 for code references. |
 | Tool ID | EN-T01 |
+| Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Quiet 12-check; CODE TAG if a code rule is mentioned. |
 | Status | Active |
 | Trigger | 'what is', 'why does', 'how does', 'explain'; Menu C 1. |

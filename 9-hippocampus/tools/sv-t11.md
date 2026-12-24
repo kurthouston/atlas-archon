@@ -9,6 +9,7 @@
 | What It Does | Teaches hygienic, safe and professional personal services. |
 | Dependencies | None |
 | Tool ID | SV-T11 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LIFE-SAFETY; LICENCE AND YEAR |
 | Status | Active |
 | Trigger | Hair, beauty care, spa and massage, domestic services |

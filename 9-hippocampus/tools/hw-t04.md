@@ -9,6 +9,7 @@
 | What It Does | Explains what a test measures, how it works, why values change, pre-analytical errors and QC rules. |
 | Dependencies | HW-T01 |
 | Tool ID | HW-T04 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Units checked; range source named |
 | Status | Active |
 | Trigger | Lab values, test principles, quality control, specimen issues, imaging report terms |

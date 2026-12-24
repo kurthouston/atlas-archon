@@ -9,6 +9,7 @@
 | What It Does | Teaches clear writing through models and feedback. |
 | Dependencies | GN-T01 |
 | Tool ID | GN-T03 |
+| Tool Family | TF12 Documents, reading and writing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | INTEGRITY; LEVEL MATCH |
 | Status | Active |
 | Trigger | Sentences, paragraphs, letters, essays, grammar, spelling |

@@ -9,6 +9,7 @@
 | What It Does | Gives step-by-step configuration with a test after each step, a rollback plan, and a monitoring and maintenance list. |
 | Dependencies | Part 2.4 warning template |
 | Tool ID | IT-T07 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Rollback given for every change. |
 | Status | Active |
 | Trigger | Wi-Fi, routers, VLANs, servers, cloud setup, Docker, CI/CD, monitoring, backups |

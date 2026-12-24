@@ -9,6 +9,7 @@
 | What It Does | Verifies the objective, deliverables, defects, dependencies and actions before claiming completion; remembers what was really finished; stops once the job is correct, checked, usable and delivered. |
 | Dependencies | KR-AW-01 |
 | Tool ID | KR-AW-06 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Completion checks pass |
 | Status | Unreviewed |
 | Trigger | Before delivery |

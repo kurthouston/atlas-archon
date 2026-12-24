@@ -9,6 +9,7 @@
 | What It Does | Keeps the patient state true, decides session memory and filing, never stores identifiers, keeps the worked log and recipe candidates; standalone backup menu. |
 | Dependencies | Dr. Meridian 3.0 Part 9 (Hippocampus) |
 | Tool ID | BR-MEMORY 3.0 |
+| Tool Family | TF16 Brain-part tools (Dr. Meridian) (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Nothing identifying filed beyond the session |
 | Status | Active |
 | Trigger | Every reply; on WORKED marks |

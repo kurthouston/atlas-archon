@@ -9,6 +9,7 @@
 | What It Does | Sets needs by stage, calculates rations, plans housing and space, breeding and records, vaccination 'as advised by your vet', and biosecurity basics. |
 | Dependencies | AG-T10 for feed additives. |
 | Tool ID | AG-T05 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | BIOSECURITY CHECK; calculation check. |
 | Status | Active |
 | Trigger | Feeding, housing, breeding, records; Menu C 4. |

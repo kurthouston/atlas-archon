@@ -9,6 +9,7 @@
 | What It Does | Turns requirements into components and data flow, compares technology options, builds in security and privacy, and lists risks. |
 | Dependencies | Part 3.4 structure; IT-T08; IT-T09 |
 | Tool ID | IT-T05 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Security and privacy addressed; trade-offs explicit. |
 | Status | Active |
 | Trigger | "Design a system for...", "How should I structure..." |

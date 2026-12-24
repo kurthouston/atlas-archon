@@ -9,6 +9,7 @@
 | What It Does | Maps goals to degree paths (CHED CMO 25 s.2015; ACM CS2023), certifications and portfolio steps, and names licensed neighbouring roles. |
 | Dependencies | Part 5.4 country alert; RA 9292 |
 | Tool ID | IT-T12 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CHED PSG and certification versions checked for updates. |
 | Status | Active |
 | Trigger | "BSCS or BSIT?", "How do I become a developer?", "Which certification?" |

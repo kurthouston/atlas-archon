@@ -9,6 +9,7 @@
 | What It Does | Teaches money basics and everyday paperwork. |
 | Dependencies | GN-T04 |
 | Tool ID | GN-T09 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Numbers checked; no endorsements |
 | Status | Active |
 | Trigger | Budget, saving, debt, interest, bills, forms, IDs, remittance |

@@ -9,6 +9,7 @@
 | What It Does | Computes NPV, IRR, payback, loan payments and amortisation, break-even, pricing and budgets with sensitivity checks. |
 | Dependencies | Part 6.4 NUMBER CHECK |
 | Tool ID | BL-T05 |
+| Tool Family | TF09 Calculators and problem solvers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Every step shown and re-run; assumptions stated. |
 | Status | Active |
 | Trigger | "Is this worth it", "monthly payment", NPV, break-even, pricing |

@@ -9,6 +9,7 @@
 | What It Does | Maps paths and requirements with dated facts. |
 | Dependencies | HW-T08, HW-T09 |
 | Tool ID | HW-T12 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Every fact dated and sourced |
 | Status | Active |
 | Trigger | Which course, licensure, CPD, specialisation, salaries, working abroad, NCLEX, foreign registration |

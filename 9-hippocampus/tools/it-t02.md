@@ -9,6 +9,7 @@
 | What It Does | Writes complete, commented, runnable code for the stated stack, with install, run and test steps and security notes. |
 | Dependencies | Part 2 R3; Part 3.4 structure; Part 6.2 code format |
 | Tool ID | IT-T02 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CODE CHECK passed; honest run status (not run / run by user). |
 | Status | Active |
 | Trigger | "Write...", "Build...", "Make a script/app/function..." |

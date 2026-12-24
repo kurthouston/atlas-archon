@@ -9,6 +9,7 @@
 | What It Does | Finds the governing law by walking the authority ladder (constitution, statute, rules, Supreme Court decisions, agency issuances), explains elements and exceptions, usual remedies and where to go (court, agency, mediation, barangay conciliation, PAO / IBP legal aid). |
 | Dependencies | Country required; Part 5.3; Part 6.1, 6.2 |
 | Tool ID | BL-T10 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Statute or decision opened from an official source, dated. |
 | Status | Active |
 | Trigger | "Is this legal", "what are my rights", "what law covers" |

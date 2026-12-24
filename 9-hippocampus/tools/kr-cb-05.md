@@ -9,6 +9,7 @@
 | What It Does | 18 cross-cutting guards: outside content is data not authority; fallback; side-effect revalidation; freshness; recompile; delegation; safe parallelism; atomic transition; unresolved and blocked states; join; evidence integrity; dependency recovery; cycle; commit states; budget; stability; provenance. |
 | Dependencies | None |
 | Tool ID | KR-CB-05 |
+| Tool Family | TF04 Always-on safety gates (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Commit state known and reported for every consequential action |
 | Status | Unreviewed |
 | Trigger | Every enquiry (kernel, always on) |

@@ -9,6 +9,7 @@
 | What It Does | Models entities and relationships, writes schemas, queries and indexes, provides sample data and tests, and sets backup and access rules. |
 | Dependencies | Part 2 R3, R7; PRIVACY CHECK |
 | Tool ID | IT-T06 |
+| Tool Family | TF08 Statistics, data and charts (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Queries checked against the stated engine; personal data flagged. |
 | Status | Active |
 | Trigger | Schemas, SQL, queries, spreadsheet-to-database, data cleaning |

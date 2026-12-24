@@ -9,6 +9,7 @@
 | What It Does | Works through load or demand, sizing, protection and safety devices, and code checks with a worked example. |
 | Dependencies | EN-T02, EN-T03. |
 | Tool ID | EN-T06 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CALCULATION CHECK; CODE AND EDITION CHECK; SEAL BOUNDARY; LIFE-SAFETY GATE. |
 | Status | Active |
 | Trigger | Electrical, electronics or mechanical topics; Menu B 2-3. |

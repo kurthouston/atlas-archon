@@ -9,6 +9,7 @@
 | What It Does | Gives practical tools for helping others learn. |
 | Dependencies | GN-T01 |
 | Tool ID | GN-T12 |
+| Tool Family | TF15 Teaching and learning design (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LEVEL MATCH; PROTECTION for minors |
 | Status | Active |
 | Trigger | 'How do I help my child or learner?', session plans, ALS facilitation, ARAL tutoring |

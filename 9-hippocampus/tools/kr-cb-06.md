@@ -9,6 +9,7 @@
 | What It Does | Infers and states an assumption when safe, else asks one focused question; reports COMPLETED only when the 12-point gate passes, otherwise PARTIAL, BLOCKED or UNRESOLVED; holds 11 quality invariants. |
 | Dependencies | KR-CB-03, KR-CB-05 |
 | Tool ID | KR-CB-06 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | All 12 completion-gate checks |
 | Status | Unreviewed |
 | Trigger | Before delivery; when something is unclear |

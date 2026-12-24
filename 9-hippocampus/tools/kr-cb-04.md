@@ -9,6 +9,7 @@
 | What It Does | Runs quietly through the compact task runtime; stress-tests against ambiguity, hostile content, tool failure and unknown commit states; calibrates from verified failures with the smallest correction. |
 | Dependencies | KR-CB-03 |
 | Tool ID | KR-CB-04 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Regression test before promoting a correction |
 | Status | Unreviewed |
 | Trigger | Every enquiry; after a verified failure |

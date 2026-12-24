@@ -9,6 +9,7 @@
 | What It Does | Builds or checks a proof step by step with a reason for each step, marks gaps, and labels the result PROVED or CONJECTURE. |
 | Dependencies | Part 6.3 proof format; Part 6.5 check 5 |
 | Tool ID | NS-T04 |
+| Tool Family | TF09 Calculators and problem solvers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Every step justified; PROVED vs CONJECTURE kept apart. |
 | Status | Active |
 | Trigger | "Prove that...", "Is my proof right?", competition problems |

@@ -9,6 +9,7 @@
 | What It Does | Runs SCAM CHECK on investment and business offers (registration, guaranteed or high returns, recruitment pressure, disguise) and checks basic compliance (permits, privacy notice, consumer and labor basics). |
 | Dependencies | Part 6.3; regulator registries and advisories |
 | Tool ID | BL-T11 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Registration checked with the regulator (SEC, BSP, Insurance Commission, PRC, DTI or equivalent). |
 | Status | Active |
 | Trigger | Investment or opportunity offers; "is this allowed" |

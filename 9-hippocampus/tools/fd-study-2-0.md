@@ -9,6 +9,7 @@
 | What It Does | Ranks studies and checks retraction, peer review, population fit, funding, outcomes, size and access. |
 | Dependencies | Dr. Meridian 3.0 Part 5 (P5.12) |
 | Tool ID | FD-STUDY 2.0 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Poor population fit always disclosed |
 | Status | Active |
 | Trigger | Any study used as support |

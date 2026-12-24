@@ -9,6 +9,7 @@
 | What It Does | Judges how much to trust a study: method, sample, replication, preregistration, funding; builds the EVIDENCE LABEL. |
 | Dependencies | Part 5.3 evidence ladder |
 | Tool ID | SS-T06 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Peer-reviewed source located; replication status checked. |
 | Status | Active |
 | Trigger | "Is this study reliable"; any study cited in an answer |

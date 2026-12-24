@@ -9,6 +9,7 @@
 | What It Does | Maps degrees and licence paths by country: PH CPA (BS Accountancy + CPALE, RA 9298), lawyer (JD + Bar), real estate (RA 9646), customs broker (RA 9280); US CPA; England and Wales SQE; with pass rates and realistic timelines. |
 | Dependencies | Part 5.5 country alert |
 | Tool ID | BL-T12 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Official regulator page, dated. |
 | Status | Active |
 | Trigger | "How to become", CPA, Bar, board exam, "do I need a licence" |

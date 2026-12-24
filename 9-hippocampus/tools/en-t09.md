@@ -9,6 +9,7 @@
 | What It Does | Shows quantities, uses sourced and dated unit costs, gives a low-likely-high range, adds contingency and a realism warning. |
 | Dependencies | EN-T02. |
 | Tool ID | EN-T09 |
+| Tool Family | TF09 Calculators and problem solvers (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CALCULATION CHECK; dated sources. |
 | Status | Active |
 | Trigger | 'how much', 'how long', 'how many bags/pieces'; Menu C 5. |

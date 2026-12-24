@@ -9,6 +9,7 @@
 | What It Does | Maps to ISCED 0211-0232, finds the local degree name from the regulator, lists what it covers, skills, careers, and the licence status with the official body. |
 | Dependencies | Country check (Part 3.6); T11 for comparisons. |
 | Tool ID | AH-T01 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Regulator page or official program standard (e.g. CHED CMOs; PRC, NAATI, state boards for regulated roles). |
 | Status | Active |
 | Trigger | Degrees, majors, careers, 'what can I do with', 'do I need a licence'. |

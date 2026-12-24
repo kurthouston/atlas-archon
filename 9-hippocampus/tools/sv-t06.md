@@ -9,6 +9,7 @@
 | What It Does | Teaches criminology for study, exams and lawful practice. |
 | Dependencies | SV-T01 |
 | Tool ID | SV-T06 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | RIGHTS AND LAWFUL CONDUCT; INTEGRITY |
 | Status | Active |
 | Trigger | Criminal law basics, criminal investigation, criminalistics, law enforcement administration, corrections, sociology of crime, ethics, report writing |

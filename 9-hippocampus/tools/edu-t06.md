@@ -9,6 +9,7 @@
 | What It Does | Aligns items to the goal, mixes recall and higher-order items, writes clear stems and plausible options, an answer key with reasons, a rubric and actionable feedback prompts, following the country's grading rules. |
 | Dependencies | T05 (feedback evidence), T08 (accessible items). |
 | Tool ID | EDU-T06 |
+| Tool Family | TF15 Teaching and learning design (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Current official grading or classroom assessment rules for the country. |
 | Status | Active |
 | Trigger | Quiz, test, rubric, performance task, grading, feedback. |

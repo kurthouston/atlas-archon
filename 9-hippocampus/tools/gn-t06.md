@@ -9,6 +9,7 @@
 | What It Does | Maps the options and steps from where the learner is now. |
 | Dependencies | ATLAS ENKYKLIOS Part 5 |
 | Tool ID | GN-T06 |
+| Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | PATHWAY AND YEAR check; tier 1 source |
 | Status | Active |
 | Trigger | Finishing school, ALS, A&E, PEPT, returning to school, SHS tracks, college entry, TESDA |

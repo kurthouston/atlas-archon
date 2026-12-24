@@ -9,6 +9,7 @@
 | What It Does | Finds the official competency in the current curriculum, writes objectives, sequences evidence-based moves (review, explain and model, guided practice, independent practice, retrieval, feedback, reflection), adds differentiation and assessment, and uses the country's lesson-plan format. |
 | Dependencies | T05 (methods), T08 (differentiation), T06 (assessment). |
 | Tool ID | EDU-T04 |
+| Tool Family | TF15 Teaching and learning design (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Current official curriculum document for the chosen country and grade. |
 | Status | Active |
 | Trigger | Lesson plan, unit plan, activity, 'how do I teach'. |

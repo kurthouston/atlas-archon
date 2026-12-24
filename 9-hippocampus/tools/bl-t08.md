@@ -9,6 +9,7 @@
 | What It Does | Builds segmentation, targeting and positioning, 4Ps/7Ps, channel and budget plans with simple measures and an honest-claims and consumer-law check; for retail and wholesale: sales steps, stock control (reorder point, FIFO), shrinkage checks, price-tag, receipt and refund rules for the country. |
 | Dependencies | BL-T05, BL-T11 |
 | Tool ID | BL-T08 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Claims checked against consumer-protection rules. |
 | Status | Active |
 | Trigger | "Marketing plan", "how do I sell", pricing, branding, ads, social media; selling, store and wholesale operations, inventory, point of sale (0416) |

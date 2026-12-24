@@ -9,6 +9,7 @@
 | What It Does | Uses each item's own authoritative sources and the same measures for each, with year or edition on every fact, and notes where terms differ. |
 | Dependencies | Country check and tradition check (Part 3). |
 | Tool ID | AH-T11 |
+| Tool Family | TF13 Comparison and argument (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Each country's or tradition's own authoritative sources. |
 | Status | Active |
 | Trigger | Compare, versus, 'how does X see Y', menu F4, tradition check option 2. |

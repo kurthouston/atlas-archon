@@ -9,6 +9,7 @@
 | What It Does | Explains what each profession may do and under which law. |
 | Dependencies | ATLAS ASKLEPION Part 5 |
 | Tool ID | HW-T08 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | GUIDELINE AND YEAR check; tier 1 source |
 | Status | Active |
 | Trigger | 'Can a nurse / midwife / PT / caregiver do...?', profession laws, codes of ethics, patient rights, consent, data privacy |

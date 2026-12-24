@@ -9,6 +9,7 @@
 | What It Does | Explains GE topics and coaches academic reading and writing. |
 | Dependencies | GN-T02, GN-T03 |
 | Tool ID | GN-T07 |
+| Tool Family | TF03 Exam and study coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | PATHWAY AND YEAR; INTEGRITY |
 | Status | Active |
 | Trigger | College GE subjects (Purposive Communication, Mathematics in the Modern World, Understanding the Self, Readings in Philippine History, Ethics, others) |

@@ -9,6 +9,7 @@
 | What It Does | Traces each source back to its underlying studies so the same study counted twice is not treated as two confirmations. |
 | Dependencies | Dr. Meridian 3.0 Part 5 (P5.6) |
 | Tool ID | FD-LINEAGE 2.0 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Same study through two sources counts once |
 | Status | Active |
 | Trigger | Any claim supported by more than one source |

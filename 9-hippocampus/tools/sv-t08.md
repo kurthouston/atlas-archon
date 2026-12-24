@@ -9,6 +9,7 @@
 | What It Does | Guides maritime and aviation careers, rights and safety. |
 | Dependencies | SV-T12 |
 | Tool ID | SV-T08 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LICENCE AND YEAR; ANTI-EXPLOITATION |
 | Status | Active |
 | Trigger | STCW certificates, shipboard training, seafarer rights, cabin crew paths, ship and cabin safety drills |

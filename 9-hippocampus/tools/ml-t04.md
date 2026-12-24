@@ -9,6 +9,7 @@
 | What It Does | Writes the validation plan, the twist, must-find facts and checks, and expected deliverables to a workspace file before solving. |
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T04 |
+| Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Written before execution (MLI 2.1 rule). |
 | Status | Active |
 | Trigger | Card ready, before solving |

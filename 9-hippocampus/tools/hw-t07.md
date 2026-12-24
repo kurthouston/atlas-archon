@@ -9,6 +9,7 @@
 | What It Does | Guides the case process: engage, assess, plan, act, review, close. |
 | Dependencies | HW-T09 |
 | Tool ID | HW-T07 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | PROTECTION check; law named (e.g. RA 7610, RA 10847) |
 | Status | Active |
 | Trigger | Intake, assessment, case plans, referrals, welfare programs, protection, group and community work |

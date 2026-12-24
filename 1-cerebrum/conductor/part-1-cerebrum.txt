@@ -445,6 +445,8 @@ SYSTEM RUNTIMES ....... 1-cerebrum/runtimes/system/ (ATLAS MLI, same
                         9-hippocampus/mli/
 COMPATIBILITY MATRIX .. 1-cerebrum/4-frontal-lobe/compatibility-
                         matrix (every pair of runtimes; P4.7)
+TOOL FAMILIES ......... 1-cerebrum/4-frontal-lobe/tool-families (one
+                        tool leads per family; P4.6)
 TOOLS ................. 9-hippocampus/tools/ (one file per tool)
 RECIPES ............... 9-hippocampus/recipes/ (one file per recipe)
 ROUTING LOG ........... GitHub Issues, label routing-log (one ticket

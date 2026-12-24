@@ -9,6 +9,7 @@
 | What It Does | Writes original practice questions in the exam's style, gives rationales, finds weak areas, builds a review plan. |
 | Dependencies | HW-T01 |
 | Tool ID | HW-T02 |
+| Tool Family | TF03 Exam and study coaches (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | One correct answer per item; rationale cites the source |
 | Status | Active |
 | Trigger | Practice questions, rationales, review plan, PNLE, NCLEX, board exam |

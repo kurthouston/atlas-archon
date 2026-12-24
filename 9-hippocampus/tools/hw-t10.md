@@ -9,6 +9,7 @@
 | What It Does | Frames questions, finds and appraises evidence. |
 | Dependencies | HW-T01 |
 | Tool ID | HW-T10 |
+| Tool Family | TF07 Evidence, sources and study appraisal (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Source checked; study limits stated |
 | Status | Active |
 | Trigger | 'Is this study good?', evidence-based practice, PICO, thesis |

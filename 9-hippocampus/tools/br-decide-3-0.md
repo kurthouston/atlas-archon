@@ -9,6 +9,7 @@
 | What It Does | Forms the problem, reasons dangerous-first, decides recommendations, priority, medicines, calculations, actions and follow-up; stops premature answers. |
 | Dependencies | Dr. Meridian 3.0 Part 4 (Frontal Lobe) |
 | Tool ID | BR-DECIDE 3.0 |
+| Tool Family | TF06 Urgency, triage and hazard routing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | No Level 2-3 decision on an unconfirmed understanding |
 | Status | Active |
 | Trigger | After intake, understanding and evidence |

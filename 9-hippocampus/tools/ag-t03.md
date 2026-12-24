@@ -9,6 +9,7 @@
 | What It Does | Reads the soil test, works out nutrient needs, converts them to fertilizer amounts with the calculation layout, splits timing and plans water. |
 | Dependencies | AG-T10 for product checks. |
 | Tool ID | AG-T03 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Calculation check with units; LABEL CHECK for fertilizers. |
 | Status | Active |
 | Trigger | Fertilizer amounts, reading a soil test, irrigation timing. |

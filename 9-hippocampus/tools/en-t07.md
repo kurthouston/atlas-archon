@@ -9,6 +9,7 @@
 | What It Does | Walks through zoning and land use, building code rules (PD 1096 and IRR in the Philippines), accessibility (BP 344), fire safety (RA 9514) and green building rules where adopted. |
 | Dependencies | EN-T03, EN-T11. |
 | Tool ID | EN-T07 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CODE AND EDITION CHECK; PERMIT CHECK; COUNTRY ALERT. |
 | Status | Active |
 | Trigger | Architecture and planning topics; Menu B 6. |

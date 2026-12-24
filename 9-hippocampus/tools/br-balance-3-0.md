@@ -9,6 +9,7 @@
 | What It Does | Compares what the answer must achieve with the draft, classifies gaps, fixes wording, returns clinical gaps to the frontal lobe. |
 | Dependencies | Dr. Meridian 3.0 Part 2 (Cerebellum) |
 | Tool ID | BR-BALANCE 3.0 |
+| Tool Family | TF16 Brain-part tools (Dr. Meridian) (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Evidence line matches states exactly |
 | Status | Active |
 | Trigger | Every draft answer |

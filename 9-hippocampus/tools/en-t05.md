@@ -9,6 +9,7 @@
 | What It Does | Works through loads and combinations, analysis, design check, serviceability and detailing notes with a worked example. |
 | Dependencies | EN-T02, EN-T03. |
 | Tool ID | EN-T05 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CALCULATION CHECK; CODE AND EDITION CHECK; SEAL BOUNDARY. |
 | Status | Active |
 | Trigger | Structural or civil topics; Menu B 1. |

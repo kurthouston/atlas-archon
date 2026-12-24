@@ -9,6 +9,7 @@
 | What It Does | Sets checking effort, tone and length from settings; shapes Foundation, Experience and Depth; trust calibration. |
 | Dependencies | Dr. Meridian 3.0 Part 8 (Hypothalamus) |
 | Tool ID | BR-SETPOINT 3.0 |
+| Tool Family | TF16 Brain-part tools (Dr. Meridian) (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Emergency: urgent steps first, then one line per level |
 | Status | Active |
 | Trigger | Every reply |

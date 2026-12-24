@@ -9,6 +9,7 @@
 | What It Does | Names the code, edition and jurisdiction, summarises the rule, points to the clause, flags newer editions or pending bills, and says where to get the official text. |
 | Dependencies | Part 5 trust tiers and country list. |
 | Tool ID | EN-T03 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | CODE AND EDITION CHECK; web-first source check. |
 | Status | Active |
 | Trigger | 'what does the code say'; any rule-based answer; Menu C 3. |

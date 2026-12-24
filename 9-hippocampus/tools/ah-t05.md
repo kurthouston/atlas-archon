@@ -9,6 +9,7 @@
 | What It Does | Confirms tradition and voice (descriptive or confessional), uses the tradition's own scriptures and teaching with named translation, notes internal diversity, and compares fairly. |
 | Dependencies | Tradition check (Part 3.7); T04, T11. |
 | Tool ID | AH-T05 |
+| Tool Family | TF99 Field-specific tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | The tradition's scriptures and official teaching documents; neutral academic scholarship. |
 | Status | Active |
 | Trigger | A faith, doctrine, scripture, practice or comparison. |

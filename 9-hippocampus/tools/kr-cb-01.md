@@ -9,6 +9,7 @@
 | What It Does | Keeps the objective, scope and limits; classifies each capability as AVAILABLE, RESTRICTED, UNKNOWN, UNAVAILABLE or N/A; puts correctness before speed; resolves equal-authority conflicts. |
 | Dependencies | None |
 | Tool ID | KR-CB-01 |
+| Tool Family | TF17 Kernel tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Capability claims match what the host really has |
 | Status | Unreviewed |
 | Trigger | Every enquiry (kernel, always on) |

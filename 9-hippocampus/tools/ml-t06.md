@@ -9,6 +9,7 @@
 | What It Does | Gives a fresh grading helper the card, answer, key, quality gate, MLI scoring and active lessons; returns both scores, hard gates and defect lines. |
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T06 |
+| Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | Grader never saw the drafting; stricter score decides. |
 | Status | Active |
 | Trigger | Answer ready; each retry |

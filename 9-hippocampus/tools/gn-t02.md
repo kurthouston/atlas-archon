@@ -9,6 +9,7 @@
 | What It Does | Builds decoding, fluency and comprehension at the right level. |
 | Dependencies | GN-T01 |
 | Tool ID | GN-T02 |
+| Tool Family | TF12 Documents, reading and writing (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | LEVEL MATCH; INTEGRITY |
 | Status | Active |
 | Trigger | Reading help, 'I don't understand this text', phonics, fluency |

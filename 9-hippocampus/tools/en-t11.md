@@ -9,6 +9,7 @@
 | What It Does | Lists permits (building, electrical, plumbing, excavation, demolition, occupancy, fire safety, environmental), the office, who signs and seals, usual documents and steps. |
 | Dependencies | EN-T03. |
 | Tool ID | EN-T11 |
+| Tool Family | TF10 Law, permits and compliance (1-cerebrum/4-frontal-lobe/tool-families.md) |
 | Validation Requirements | PERMIT CHECK; CODE AND EDITION CHECK; COUNTRY ALERT. |
 | Status | Active |
 | Trigger | 'do I need a permit', 'who approves'; Menu C 7. |
