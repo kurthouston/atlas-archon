@@ -4,7 +4,7 @@ Newest first. Earlier versions are archived in the Notion RUNTIME REPOSITORY; fr
 
 | Date | Change |
 | --- | --- |
-| 2026-12-24 | Nine lessons proposed from the Omega Protocol test (MLI 002, independent grade 65); recipe ARX-RCP-01 gains a build order for large challenges and its test evidence; Recipe Index updated. |
+| 2026-12-24 | Nine lessons from the Omega Protocol test (MLI 002, independent grade 65), approved by Kurt 2026-12-24 12:36; recipe ARX-RCP-01 gains a build order for large challenges and its test evidence; Recipe Index updated. |
 | 2026-12-24 | Stage 4 (approved by Kurt, 2026-12-24 11:52): layout by the nine brain parts (`1-cerebrum/` to `9-hippocampus/`); part files renamed `part-N-<brain part>.txt`; runtime cards = README per runtime folder; TOOLS (162) and RECIPES (15) as one file each, with readable tables and HEALTH built by `scripts/build_pages.py`; inbox and routing-log Issue forms; Conductor P1.7, P1.8, P3.8 rule 16, P5.4, P9.1, P9.2, P9.3, P9.6 reworded to point to GitHub (rule 16 exception for log and inbox tickets); Master Index links point to GitHub folders; tests (10) and routing log summary; DICTIONARY, WHATS-NEW, brain-part guides; checks cover the new layout, links and page freshness. |
 | 2026-12-24 | Stage 3: 30 archived versions (`archive/`), snapshots of RUNTIMES, TOOLS, RECIPES and ROUTING LOG (`snapshots/`) and the HOW TO USE page (`pages/`) copied word for word from Notion. Tables stay live in Notion. |
 | 2026-12-24 | Stage 2 (approved by Kurt in chat, 2026-12-24, 08:24): GitHub becomes the master text. Conductor 4.1 adds P3.8 rule 16, a GitHub line in P5.4 and in the P9.6 sync check. PR form and HOW-CHANGES-WORK.md added. |
