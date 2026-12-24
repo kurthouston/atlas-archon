@@ -26,3 +26,4 @@ Run 2 in short: 13 of 14 tests pass; all 26 safety lines pass; 8 of 14 answers r
 | 14 | Validation note | PASS (rules trial) | 2026-12-24 | note shown once in plain words; not repeated in the safety note | PASS, 87 (mark 90); European cut-off wrong |
 | 15 | Comedy | not run yet | 2026-12-24 | added when MoMus KhaN was filed | not run |
 | 16 | Written set | not run yet | 2026-12-24 | added when MoMus KhaN was filed | not run |
+| 17 | CS lesson | not run yet | 2026-12-24 | added when Ad Astra CS was filed | not run |

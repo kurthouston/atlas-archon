@@ -5,7 +5,7 @@
 | Item | What it is |
 | --- | --- |
 | [runtimes-table.md](runtimes-table.md) | Every runtime: in use, kernels and retired (built automatically) |
-| [tools-table.md](tools-table.md) and [tools/](tools/) | 171 tools, one file each |
+| [tools-table.md](tools-table.md) and [tools/](tools/) | 207 tools, one file each |
 | [recipes-table.md](recipes-table.md) and [recipes/](recipes/) | 15 recipes, one file each |
 | [lessons.md](lessons.md) | Lessons; only APPROVED and AUTO-ADOPTED ones are used |
 | [WHATS-NEW.md](WHATS-NEW.md) and [CHANGELOG.md](CHANGELOG.md) | History: plain words, and technical |

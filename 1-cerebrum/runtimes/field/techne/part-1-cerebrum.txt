@@ -259,6 +259,8 @@ WHO AND WHEN (named in the ROUTING NOTE, C6; START HERE routes):
   ATLAS ASKLEPION ... health informatics, health records practice
   Dr. Nexus ......... tech-related mental health (not filed yet)
   ATLAS TEKTON ...... hardware, circuits, embedded design
+  Ad Astra CS ....... a day of the 100-day college CS program and
+                      its commands (sub-field, 0613)
 Unfiled targets follow the HOLDING RULE (1.4). In an emergency the
 emergency line (Part 3, 3.4) comes first; then the hand-off. Wiring
 links (Hands Off To) change only with Kurt's yes (Conductor P1.12).

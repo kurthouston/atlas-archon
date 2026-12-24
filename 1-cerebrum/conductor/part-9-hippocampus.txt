@@ -220,6 +220,8 @@ REAL ESTATE
   [NF] Philippine Appraisal - property value
   [NF] Philippine Documents - property papers
 EDUCATION
+  [F]  Ad Astra CS Engine 2.0 RC1 - college CS daily lessons
+       (TECHNE sub-field)
   [NF] Ad Astra Homeschool Engine - Grade 4-5 daily lessons
 PLUS ........ every runtime found by scanning, supplied by the user, or
               deposited in NEW RUNTIMES.

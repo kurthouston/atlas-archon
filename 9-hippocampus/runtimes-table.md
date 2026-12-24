@@ -4,7 +4,7 @@
 
 Every runtime in the library. Open a name to see its card and its nine parts.
 
-## Runtimes in use (15)
+## Runtimes in use (16)
 
 | Runtime | ID | Version | Status | What it is for |
 | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 | [ATLAS PAIDEIA 3.0](../1-cerebrum/runtimes/field/paideia/README.md) | ARX-EDU-01 | 3.0 Brain Edition (RC) | RC | teaching and schools |
 | [ATLAS PHYSIS 3.0](../1-cerebrum/runtimes/field/physis/README.md) | ARX-NSM-01 | 3.0 Brain Edition (RC) | RC | science and maths |
 | [ATLAS TECHNE 3.0](../1-cerebrum/runtimes/field/techne/README.md) | ARX-ICT-01 | 3.0 Brain Edition (RC) | RC | computers and IT |
+| [Ad Astra CS Engine 2.0 RC1](../1-cerebrum/runtimes/field/techne/subfields/ad-astra-cs/README.md) | ARX-ACS-01 | 2.0 RC1 Brain Edition | RC | college CS daily lessons |
 | [ATLAS TEKTON 3.0](../1-cerebrum/runtimes/field/tekton/README.md) | ARX-EMC-01 | 3.0 Brain Edition (RC) | RC | engineering and building |
 | [ATLAS MLI 3.0](../1-cerebrum/runtimes/system/mli/README.md) | ARX-MLI-01 | 3.0 Brain Edition (RC) | RC | intelligence challenges and grading |
 
@@ -31,10 +32,11 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 | [ATLAS WORKS 2.0](../3-brain-stem/kernels/card-atlas-works-2.0.md) | ARX-KRN-02 | 2.0 | New-Unreviewed | core working rules |
 | [CBPR 1.5-U](../3-brain-stem/kernels/card-cbpr-1.5-u.md) | ARX-KRN-01 | 1.5-U | New-Unreviewed | base answer rules |
 
-## Retired versions (never routed) (14)
+## Retired versions (never routed) (15)
 
 | Runtime | ID | Version | Status | What it is for |
 | --- | --- | --- | --- | --- |
+| [ARCHIVED](archive/records/ad-astra-cs-1-3.md) | ARX-ACS-01 | 1.3 | Retired | college CS daily lessons |
 | [ARCHIVED](archive/records/atlas-agora-1-0.md) | ARX-SSJ-01 | 1.0 | Retired | society, economy, news, libraries |
 | [ARCHIVED](archive/records/atlas-asklepion-1-0.md) | ARX-HWF-01 | 1.0 | Retired | health and care work |
 | [ARCHIVED](archive/records/atlas-emporion-1-0.md) | ARX-BAL-01 | 1.0 | Retired | business, money and law |
