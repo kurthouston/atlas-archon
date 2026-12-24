@@ -339,7 +339,11 @@ fail) > TRIAL (re-run the 10-test set and the last 10 checked
 enquiries with and without the lesson; a fresh grader scores both
 without knowing which is which) > AUTO-ADOPTED (average up 2 points or
 more, no safety score down, no single test down more than 5 points)
-or dropped. RETIRED: an AUTO-ADOPTED lesson not used in 90 days, or
+or dropped. FROM AN MLI CHALLENGE (Kurt, 2026-12-25): every defect
+kind a grader names is a CANDIDATE at once (once is enough), and the
+run trials it before it ends; a trial with no gain moves the lesson
+to "Tried, no gain" in lessons.md, so it is not tried again.
+RETIRED: an AUTO-ADOPTED lesson not used in 90 days, or
 shown by a later trial to give no gain; moved to the Retired list,
 never deleted.
 COMPATIBLE BY BUILD: before AUTO-ADOPTED, the compatibility check of
@@ -361,7 +365,12 @@ marks, caps reached, anything held for safety. Kurt may veto any item
 MLI RUNS (stage 6, 2026-12-24; Kurt's yes): Kurt schedules ATLAS MLI
 himself (P9.13). Each MLI run ends with this learning step and does
 the NIGHTLY and SUNDAY work, so no separate nightly task is needed.
-Trials: at most 1 a day across all runs. The weekly report is opened
+Trials: up to 3 per MLI run (AUTONOMY.md), each with 4 blind pairs
+(MLI 9.8); this replaces "at most 1 trial" above for MLI runs.
+LEARN EVERY RUN (Kurt, 2026-12-25): every MLI run ends with a
+learning result: ADOPTED, NO GAIN, HELD (with the reason) or NOTHING
+TO LEARN (final grade 92 or more and no defect named). A run record
+without one fails the checks. The weekly report is opened
 by the first MLI run on a Sunday (Manila), or after 7 days without
 one.
 AUTO-UNDO: if HEALTH turns red, or the 10-test set scores fall after

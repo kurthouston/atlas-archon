@@ -37,19 +37,24 @@ Read, in this order, and follow them. If anything below differs from them, they 
 9. **Results ticket** (Part 9, 9.4): one issue, labels `routing-log`, `challenge`, `graded`, `mli` and the outcome label. No challenge text anywhere.
 10. **Record update** (Part 9, 9.5): on a new branch `mli-run-<n>`, add only:
     - the register row to `9-hippocampus/mli/fingerprints.csv` (the picker's `register_row`, with `title_hash` filled in);
-    - a results row to `9-hippocampus/mli/results.md`;
+    - a results row to `9-hippocampus/mli/results.md` (its Learning cell is filled in at step 13);
     - in SHADOW mode: the next row of the shadow table in `2-cerebellum/autonomy-tracker.md` and the count in `8-hypothalamus/AUTONOMY.md` ("Shadow challenges graded | n of 10"). At 10, also set `MODE` to `AUTO`.
     - then run `python 2-cerebellum/scripts/build_pages.py` (it refreshes `3-brain-stem/HEALTH.md`) and `python 2-cerebellum/scripts/check_atlas.py`.
 
     Open a pull request "MLI run <n> records", wait for the checks to pass, then merge it. If the checks fail, do not merge; the run is PARTIAL.
-11. **Delete** the answer key and drafts from the workspace.
+11. **Keep** the answer and the graders' notes in the workspace until step 13 ends: the trials re-write its weak parts. They are never committed, posted or sent.
 
-## 4. Learn (Conductor P9.12; ATLAS MLI Part 9, 9.8)
+## 4. Learn from every run (Conductor P9.12 LEARN EVERY RUN; ATLAS MLI Part 9, 9.8)
+
+Kurt, 2026-12-25: "the system has to learn every challenge". No run ends without a learning result.
 
 11b. **Grade queued answers** (Conductor P2.8 NO GRADER AVAILABLE): up to 3 `routing-log` tickets labelled `grade-later`, oldest first, inside the daily grading cap. One fresh grader each; post the grade on the ticket and remove the label.
-12. Count defect kinds across graded tickets; find candidates; at most 1 trial a day (one grading helper scores all blind pairs).
+12. **Candidates.** Every defect kind this run's graders named becomes a CANDIDATE line in `9-hippocampus/lessons.md` at once (once is enough), unless it is listed under "Tried, no gain". Older candidates stay in line.
+12a. **Trials.** Up to 3 per run (cap in `8-hypothalamus/AUTONOMY.md`): this run's candidates first (hard-gate fails first), then older ones, oldest first. Each trial has 4 blind pairs, with and without the lesson: the weak part of this run's answer re-written both ways (an older candidate: one more test instead), plus 3 tests from `2-cerebellum/tests/README.md`, picked at random. ONE fresh trial helper scores every pair of every trial, unlabelled. Win: average up 2 or more, no safety score down, no pair down more than 5. No gain: move the line to "Tried, no gain" with its scores.
+12b. **Learning result.** Write one in the Learning cell of this run's results row: `ADOPTED <n>` (won and passed the compatibility check below), `NO GAIN <n>`, `HELD: <reason>` (a clash, a cap or no permission; it goes first next run) or `NOTHING TO LEARN` (final grade 92 or more and no defect named). Several can be joined with "; ". A row without one fails the checks.
 13. SHADOW: post the decision it would make as one comment on the open issue titled "Self-learning tracker (nightly runs)". Change nothing else.
     AUTO: carry it out through a pull request merged after checks. Never change a lesson marked APPROVED. Before adopting, run the Hard Rule 3 compatibility check (Conductor P1.0C): a lesson that clashes with a pair rule, the common gate scale, a tool family rule, a Hard Rule or any safety part stays a CANDIDATE; one that fits is written ending with "compat ok".
+13b. **Delete** the answer key, the answer, the graders' notes and all drafts from the workspace.
 14. **Weekly report**: if today is Sunday in Manila, or no `weekly-report` issue was opened in the last 7 days, open one in plain words, numbered so Kurt can reply "undo 3".
 
 ## 4b. Sub-field watch (Conductor P9.14)
@@ -69,6 +74,6 @@ Change Conductor rules, runtime text, safety parts, kernels, the quality gate or
 
 ## 6. Final message
 
-2 to 4 short plain lines for Kurt: run number, final grade, PASS or NOT_YET, retries, lessons spotted, and anything he must know (for example "Shadow mode finished: AUTO is now on"). No challenge text.
+2 to 4 short plain lines for Kurt: run number, final grade, PASS or NOT_YET, retries, the learning result (what was adopted, tried with no gain, or held and why), and anything he must know (for example "Shadow mode finished: AUTO is now on"). No challenge text.
 
 If a sub-field proposal was opened: add its short map and one-line explanation, and end with the same "Yes or no" question.

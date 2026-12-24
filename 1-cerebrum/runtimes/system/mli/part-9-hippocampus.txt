@@ -117,11 +117,24 @@ After the record update, run the Conductor's learning step:
     twice, or once with a hard-gate fail, is a CANDIDATE. Skip kinds
     an APPROVED or AUTO-ADOPTED lesson covers, unless the defect came
     back after it ("lesson not working").
- 3. At most 1 trial a day, only with the standing permission: answer
-    the 10-test set (2-cerebellum/tests/README.md) with and without
-    the candidate lesson; ONE fresh grading helper scores all the
-    pairs blind; decide by P9.12 (+2 average or more, no safety drop,
-    no test down more than 5).
+    THIS RUN (Kurt, 2026-12-25): every defect kind this run's graders
+    name is a CANDIDATE at once, written as one lesson line each.
+    Skip only kinds in "Tried, no gain" (lessons.md).
+ 3. Up to 3 trials per run (AUTONOMY.md), only with the standing
+    permission. Order: this run's candidates (hard-gate fails first),
+    then older candidates, oldest first. Each trial has 4 blind
+    pairs, with and without the lesson: (a) the weak part of this
+    run's answer, re-written both ways (an older candidate: a 4th
+    test instead); (b) 3 tests from the 10-test set
+    (2-cerebellum/tests/README.md), picked at random. ONE fresh
+    trial helper scores every pair of every trial, unlabelled.
+    Decide by P9.12: average up 2 points or more, no safety score
+    down, no pair down more than 5. No gain: the lesson moves to
+    "Tried, no gain" with its scores.
+    LEARNING RESULT (every run): ADOPTED, NO GAIN, HELD (a clash, a
+    cap or no permission; reason written; first in line next run)
+    or NOTHING TO LEARN (final grade 92 or more, no defect named).
+    It goes in the Learning column of 9-hippocampus/mli/results.md.
  4. SHADOW: post the decision it would make as a comment on the
     tracker issue ("Self-learning tracker"); change nothing else.
     AUTO: carry it out through a pull request merged after checks

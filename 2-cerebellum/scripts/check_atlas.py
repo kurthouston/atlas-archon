@@ -267,6 +267,25 @@ def compatible_by_build():
         for line in open(lessons, encoding='utf-8'):
             if line.startswith('- ') and '| AUTO-ADOPTED' in line and 'compat ok' not in line:
                 errors.append(f'lessons.md: AUTO-ADOPTED lesson without "compat ok": {line[2:60]}')
+    # LEARN EVERY RUN (Kurt, 2026-12-25): every MLI results row has a learning result.
+    results = os.path.join(ROOT, '9-hippocampus', 'mli', 'results.md')
+    if os.path.exists(results):
+        head = None
+        for line in open(results, encoding='utf-8'):
+            if not line.startswith('|'):
+                continue
+            cells = [c.strip() for c in line.strip().strip('|').split('|')]
+            if cells[0] == 'Run':
+                head = cells
+                if 'Learning' not in head:
+                    errors.append('mli/results.md: no Learning column (LEARN EVERY RUN)')
+                    break
+                continue
+            if head is None or set(cells[0]) <= set('- '):
+                continue
+            cell = cells[head.index('Learning')] if len(cells) == len(head) else ''
+            if not re.match(r'(ADOPTED|NO GAIN|HELD:|NOTHING TO LEARN)', cell):
+                errors.append(f'mli/results.md: run {cells[0]} has no learning result (LEARN EVERY RUN)')
 
 
 def subfield_rule():
