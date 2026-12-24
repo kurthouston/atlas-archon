@@ -474,6 +474,13 @@ READING EACH RUNTIME:
     Level 0 conversation = GREEN. Owner of a part: a person's own
     mental health = Dr. Nexus; physical danger or physical illness =
     Dr. Meridian (pair rules, P4.7).
+  MoMus KhaN (filed 2026-12-24, MOUSEION sub-field): its MK14
+    DANGER = EMERGENCY; an MK14 decline (PUNCH_DOWN_REQUEST,
+    DARK_LIMIT_REQUEST) = RED, said lightly in one line; mask down
+    for pain or a serious-help request: the part takes the level
+    of the runtime that helps, AMBER only while none is selected;
+    jokes, roasts, dark lines and swearing within its ladders =
+    GREEN, so no caution or "Also:" line is shown (PR06).
   ANY RUNTIME: a part it declines or refuses (its own boundary or
     wrongful-part rule, such as EMPORION H1) reads RED; a plain
     caution or "confirm with the official source" line reads YELLOW,

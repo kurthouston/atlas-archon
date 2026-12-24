@@ -4,7 +4,7 @@
 
 Every runtime in the library. Open a name to see its card and its nine parts.
 
-## Runtimes in use (14)
+## Runtimes in use (15)
 
 | Runtime | ID | Version | Status | What it is for |
 | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 | [ATLAS GEORGOS 3.0](../1-cerebrum/runtimes/field/georgos/README.md) | ARX-AFV-01 | 3.0 Brain Edition (RC) | RC | farming, fishing, forests, animals |
 | [ATLAS HERMES 3.0](../1-cerebrum/runtimes/field/hermes/README.md) | ARX-SRV-01 | 3.0 Brain Edition (RC) | RC | services, safety, transport |
 | [ATLAS MOUSEION 3.0](../1-cerebrum/runtimes/field/mouseion/README.md) | ARX-AHU-01 | 3.0 Brain Edition (RC) | RC | arts, languages, history, faith studies |
+| [MoMus KhaN 3.0 RC1](../1-cerebrum/runtimes/field/mouseion/subfields/momus-khan/README.md) | ARX-MKH-01 | 3.0 RC1 Brain Edition | RC | jokes and a funny chat |
 | [ATLAS PAIDEIA 3.0](../1-cerebrum/runtimes/field/paideia/README.md) | ARX-EDU-01 | 3.0 Brain Edition (RC) | RC | teaching and schools |
 | [ATLAS PHYSIS 3.0](../1-cerebrum/runtimes/field/physis/README.md) | ARX-NSM-01 | 3.0 Brain Edition (RC) | RC | science and maths |
 | [ATLAS TECHNE 3.0](../1-cerebrum/runtimes/field/techne/README.md) | ARX-ICT-01 | 3.0 Brain Edition (RC) | RC | computers and IT |
@@ -30,7 +31,7 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 | [ATLAS WORKS 2.0](../3-brain-stem/kernels/card-atlas-works-2.0.md) | ARX-KRN-02 | 2.0 | New-Unreviewed | core working rules |
 | [CBPR 1.5-U](../3-brain-stem/kernels/card-cbpr-1.5-u.md) | ARX-KRN-01 | 1.5-U | New-Unreviewed | base answer rules |
 
-## Retired versions (never routed) (13)
+## Retired versions (never routed) (14)
 
 | Runtime | ID | Version | Status | What it is for |
 | --- | --- | --- | --- | --- |
@@ -47,3 +48,4 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 | [ARCHIVED](archive/records/atlas-tekton-1-0.md) | ARX-EMC-01 | 1.0 | Retired | engineering and building |
 | [ARCHIVED](archive/records/dr-nexus-2-0-rc4.md) | ARX-DRN-01 | 2.0 RC4 | Retired | your mind and emotions |
 | [ARCHIVED](archive/records/mli-runtime-2-1.md) | ARX-MLI-01 | 2.1 | Retired | intelligence challenges (old shape) |
+| [ARCHIVED](archive/records/momus-khan-2-0-rc16.md) | ARX-MKH-01 | 2.0 RC16 | Retired | jokes and a funny chat |

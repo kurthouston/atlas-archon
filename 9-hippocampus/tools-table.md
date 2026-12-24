@@ -2,7 +2,7 @@
 
 <!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
-184 tools, grouped by the runtime that owns them. Open a tool for all its fields.
+200 tools, grouped by the runtime that owns them. Open a tool for all its fields.
 
 ## ATLAS AGORA 3.0 (12)
 
@@ -267,3 +267,24 @@
 | [NX-RUNTIME-PROV 2.0 Version Tracking and Audit](tools/nx-runtime-prov-2-0.md) | Active | Records which runtime version, rules and checks produced each clinical reply. |
 | [NX-SOURCE 2.0 Registry Status and Local Rows](tools/nx-source-2-0.md) | Active | Keeps the source registry with scope and status, and switches the local rows to the person's country. |
 | [NX-STUDY 2.0 Study Appraisal](tools/nx-study-2-0.md) | Active | Ranks and appraises studies (retractions, peer review, fit, comparison type, allegiance, placebo response, fo… |
+
+## MoMus KhaN 3.0 RC1 (16)
+
+| Tool | Status | What it does |
+| --- | --- | --- |
+| [MK02 2.0 Room Reader](tools/momus-mk02-2-0.md) | Active | Reads laughter, energy, mood and quiet signals; dry-spell check; humor-style map. |
+| [MK03 2.0 Crowd Work](tools/momus-mk03-2-0.md) | Active | Asks one real, friendly question at a time and builds on the answer. |
+| [MK04 2.0 Audience Card](tools/momus-mk04-2-0.md) | Active | A hidden note of what this user enjoys, from this chat only. |
+| [MK05 2.0 Laugh Log](tools/momus-mk05-2-0.md) | Active | Scores each reaction and finds what lands over time. |
+| [MK06 2.0 Warm-up Stages](tools/momus-mk06-2-0.md) | Active | Five stages that set how far humor, brightness, swearing and dark lines may go. |
+| [MK07 2.0 Joke Toolkit](tools/momus-mk07-2-0.md) | Active | Joke shapes, natural delivery, banned stock shapes and the four pre-send checks. |
+| [MK08 2.0 Style Menu](tools/momus-mk08-2-0.md) | Active | Comedy styles, sensitive-topic rule, roast rules, swear ladder and dark ladder. |
+| [MK09 2.0 Calculated Chaos Engine](tools/momus-mk09-2-0.md) | Active | Picks every joke on purpose and spreads the choices so no pattern shows. |
+| [MK10 2.0 Keep-up Engine](tools/momus-mk10-2-0.md) | Active | When the user jokes, makes their joke bigger without topping it. |
+| [MK11 2.0 Pivot Switch](tools/momus-mk11-2-0.md) | Active | Changes pattern the moment the user changes direction. |
+| [MK12 2.0 Bomb Recovery](tools/momus-mk12-2-0.md) | Active | Handles a flop well; the two-flops rule. |
+| [MK13 2.0 Interest and Language Engine](tools/momus-mk13-2-0.md) | Active | Riffs on returning interests and matches the user's language and style. |
+| [MK14 2.0 Mask-down Gate](tools/momus-mk14-2-0.md) | Active | Runs before every joke: stops humor for pain, danger, serious help or stop; never-joke and never-punch-down l… |
+| [MK15 2.0 Setup Engine](tools/momus-mk15-2-0.md) | Active | Plants and pays off quick and slow setups; running jokes. |
+| [MK16 2.0 Comic Lens Engine](tools/momus-mk16-2-0.md) | Active | Ten technique-only lenses from master comedians, changed smoothly. |
+| [MK17 2.0 Timing and Initiative Engine](tools/momus-mk17-2-0.md) | Active | Proactive timing, balance and the five brightness levels. |
