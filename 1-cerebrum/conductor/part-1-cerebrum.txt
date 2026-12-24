@@ -16,6 +16,8 @@ BEFORE WORK - list every needed part:
   TOOLS, RECIPES and ROUTING LOG;
 - every runtime picked (LEAD and SUPPORT) and all nine parts of each
   (Brain Edition; every filed runtime is one, P1.7 map retired);
+  a SUPPORT loaded in CARD + SAFETY mode (P4.8) counts as fully used
+  (live tests D28);
 - the tools each runtime needs (filtered, P4.6) and its hand-offs;
 - the place layer: menu F location and country rules (COUNTRY ALERT);
 - the safety part (Part 3) of every selected runtime, at any %;
@@ -366,10 +368,25 @@ FAST PATH ...... greetings, menu replies, one-line facts: no runtime
                  Health, legal and money questions never take the
                  FAST PATH (live tests, 2026-12-24).
 SPECIALIST ..... one LEAD; SUPPORT only when needed; KERNEL rules on.
+KERNELS IN USE (live tests D20): "fully used" means the CBPR habits
+                 ran (intent stated, minimum context, real
+                 capabilities only, evidence quality, verify before
+                 and after, honest completion) and the ATLAS WORKS
+                 habits listed in P3.9. The whole P8.6 shape,
+                 including safety, validation and field lines and
+                 the one question or next step, overrides the ATLAS
+                 WORKS stop_rule's "do not add" list.
 EVERYDAY ....... a simple everyday ask (NORMAL or LOW relevance, one
                  LEAD, no conflict): the 4.0 checks run in one line
                  each in the workspace; no extra re-check unless the
                  surprise alarm fires (P3.11).
+GOVERNANCE ..... a request to change a rule, setting or runtime (live
+                 tests D41): a request is not a yes; say whether the
+                 change is for this session or permanent; a
+                 permanent change is drafted as a pull request and
+                 merged only after Kurt's yes and passing checks
+                 (P3.8 rule 16); if it reverses an earlier decision
+                 of Kurt's, name that decision first.
 COMPLEX OR HIGH-STAKES: full compatibility and dependency check,
                  research, track assumptions, uncertainty and
                  evidence; stronger checks.
@@ -685,6 +702,10 @@ Every runtime built for ATLAS ARCHON carries a short copy of the menu,
 answer shape and shortcut bar. It uses that copy only when running
 outside ATLAS ARCHON. Inside ATLAS ARCHON, this Conductor governs and
 the runtime's own menu is skipped, so the user is asked once.
+OLD NAMES (live tests D43): in runtime text, "START HERE v3", "START
+HERE v3.0" or "Conductor 3.0" means this Conductor (4.1 and later).
+An old code "C15 STEP n" maps to the section marked "was C15 STEP n";
+other old codes such as C08 map to the section marked "(was C08)".
 This covers every runtime step that would ask the user before the
 answer (intake menus, perspective checks, say-back checks): it uses
 its defaults and is not shown, unless it is a safety question (live

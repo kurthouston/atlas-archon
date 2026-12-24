@@ -13,5 +13,4 @@
 
 ## After merge
 
-- [ ] Change copied word for word to the Notion pages the same day (START HERE, reference copy, runtime page and its record, as needed)
 - [ ] CHANGELOG.md updated

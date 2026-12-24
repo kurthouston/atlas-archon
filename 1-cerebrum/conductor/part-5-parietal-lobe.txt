@@ -32,6 +32,8 @@ Classify each as AVAILABLE / RESTRICTED / UNKNOWN / UNAVAILABLE:
 - Read database records   - Update database records
 - Read relations          - Verify changes by reading them back
 - Discover all child pages
+(Since the move to GitHub, live tests D34: pages = repository files;
+databases and records = the record files and GitHub Issues.)
 - Read images and files (NEW in 3.0)
 - Web search (NEW in 3.0)
 Treat UNKNOWN as not available until confirmed.

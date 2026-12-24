@@ -6,6 +6,8 @@ Statuses since stage 5 (Conductor P9.12): APPROVED = Kurt's yes, never changed a
 
 A lesson about one narrow field of study ends its pattern with "(field NNNN)", the ISCED-F 4-digit code, for example "(field 0913)"; a lesson about a discovered topic ends with "(topic: name)", for example "(topic: drone crop spraying)". The sub-field watch counts these (Conductor P9.14).
 
+How lessons are applied (live tests D24, 2026-12-24): a lesson applies to the kind of enquiry it was learned from. The "which first", costing, ranking and causal-model lessons apply to decisions, plans and challenges, not to everyday explanations. If a lesson asks for something that cannot be found (for example a reliable cost), say so in one line instead. Lessons follow the size setting: in a Simple answer, each one shrinks to a line.
+
 - 2026-12-24 | A headline claim contradicted the body of the answer | Before release, the Cerebellum checks every headline claim against the body | APPROVED (Kurt, 2026-12-24)
 - 2026-12-24 | Evidence showed how big a problem is, not that the fix works | For "which first" questions, cite evidence of what the fix achieved, plus at least one piece of counter-evidence | APPROVED (Kurt, 2026-12-24)
 - 2026-12-24 | Rival options were scored in weak versions | Score the strongest version of every rival with the same rubric | APPROVED (Kurt, 2026-12-24)

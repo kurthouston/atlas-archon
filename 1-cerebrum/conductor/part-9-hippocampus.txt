@@ -57,6 +57,9 @@ every enquiry that used 2+ runtimes)
 1. COMBINATION = the LEAD + the set of SUPPORT runtimes (percentages
    may differ).
 2. Look it up in RECIPES.
+   TEST uses never create a recipe (live tests D23); a candidate
+   with the same LEAD and the same SUPPORT set as an existing recipe
+   is merged into it.
    Not there: create it. Recipe Status = Testing. Name it for the
    question type it served. Fill Lead, Support, Kernel, Best For,
    Activation Triggers, Compatibility Status, Dependencies.
@@ -81,9 +84,18 @@ every enquiry that used 2+ runtimes)
 8. No write access: give the user the complete Recipe entry to file.
 Single-runtime enquiries are not Recipes; ROUTING LOG tracks them.
 A Testing Recipe is a record, not an install (NEW).
+PARTIAL FIT (live tests D23): a recipe that fits only part of a
+question is used only for that part and named as partial; the P4.5
+RECIPES check then applies to that part.
 
 P9.5 AUTOMATIC RUNTIME CARDING (was C08)
 For every NEW or materially CHANGED runtime:
+FILING NOTES (live tests D40): Runtime ID = ARX-<3 letters of its
+field or role>-<2-digit number>, unique. Its library Status is
+NEW-UNREVIEWED until reviewed; the version header keeps the P9.8
+template wording. The original deposit's own card
+goes in 9-hippocampus/archive/records/. Commenting on an inbox
+ticket is allowed; rewriting the deposit is not.
 1. Open the original source and read all of it.
 2. Extract identity and structure.
 3. Build a Runtime Card (template below).
@@ -144,6 +156,13 @@ difference (P5.4).
 SWITCH-OVER DONE 2026-12-24 13:31 (Kurt): skip the Notion comparison;
 GitHub is the only home (P1.8).
 
+LESSON SCOPE (live tests D24): the "which first", costing, ranking
+and causal-model lessons apply to decisions, plans and challenges,
+not to everyday explanations; general lessons (look up checkable
+facts, check headline against body) apply everywhere. Lessons follow
+the size setting. If a lesson asks for something that cannot be
+found, the answer says so instead.
+
 P9.7 SEED INVENTORY (was C16; a starting list only, NOT the discovery
 boundary)
 Every name is shown with its short description (name - description) in
@@ -192,6 +211,9 @@ Report it as not yet filed. Never route to it.
 
 P9.8 BRAIN EDITION TEMPLATE (REQUIRED for every new runtime, upgrade
 and rebuild: Hard Rule 2, P1.0B)
+INSTALL LINE (live tests D35): the install steps sit at the end of
+Part 9; the very last line of the runtime, after the END OF PART 9
+line, is "INSTALL & ACTIVATE".
 Header .. name, ID, version "x.0 Brain Edition (RC)", field, family,
           layer, risk, built on, previous version (kept, archived).
 Part 1 CEREBRUM ..... identity, scope, hand-offs, brain map, START

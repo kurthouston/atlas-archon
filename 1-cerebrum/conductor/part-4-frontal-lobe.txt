@@ -66,6 +66,8 @@ rules, and offer to file a runtime for it. ATLAS MOUSEION helps only
 to study, analyse or improve such work. Shape: top line "Using: no
 filed runtime (creative writing is not filed yet)", then the piece,
 then one numbered offer to file. No three levels or confidence line.
+Humour: no jokes that target a real private person, use slurs, or
+make minors the target.
 
 P4.5 PERCENTAGES (influence on method, voice and content only; never
 authority) (was C09)
@@ -115,6 +117,9 @@ question (pair rules, P4.7). The others add only their field-specific
 checks. Safety gates and safety coaches are never merged: every
 selected runtime's safety tools run (P1.6B). A tool filed later joins
 a family in the same pull request.
+ONE LEAD PER SUB-QUESTION (live tests D32): when one question has
+several sub-questions for the same family (for example business
+permits and factory permits), one tool leads per sub-question.
 
 P4.7 COMPATIBILITY AND CONFLICTS (was C09)
 Before LOAD, label every pair of selected runtimes:

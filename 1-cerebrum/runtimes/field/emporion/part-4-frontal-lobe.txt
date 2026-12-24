@@ -32,6 +32,7 @@ PLAN (management)      BL-T07           BL-T05
 PLAN (office, skills)  BL-T07           BL-T09
 PLAN (marketing)       BL-T08           BL-T05, BL-T11
 PLAN (sales, retail)   BL-T08           BL-T05, BL-T02
+PLAN (stock control)   BL-T08           BL-T05 (reorder points)
 DRAFT-READ             BL-T09           BL-T10, BL-T03
 LEGAL-Q                BL-T10           BL-T09
 CAREER-LICENCE         BL-T12           -

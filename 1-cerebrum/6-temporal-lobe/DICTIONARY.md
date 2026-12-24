@@ -56,3 +56,5 @@ The words used in ATLAS ARCHON, in plain language.
 | ATLAS | The family name of the runtimes: Atlas is the ancient Greek giant who holds up the sky. |
 | Light scan | The quick start-up check: compare the runtime folders with the Master Index and count open tickets. A full scan of every file runs only when something differs or on /scan. |
 | Answer first | A question asked together with "Atlas Archon" is answered straight away with the default settings; the settings menu comes after, as one line. |
+| Slot is called | A SUPPORT runtime waits until the answer reaches the part it owns; then its slot is called and it adds that part (one-winner gate, P4.12). Its safety part is never held: it loads at selection. |
+| Load message | The one line a runtime shows the first time it is used in a session: its name and what it does. |
