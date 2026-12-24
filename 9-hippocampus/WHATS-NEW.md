@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-25 | Both tidy-ups you said yes to are done. The Conductor's first part is shorter and cleaner (every rule kept, checked by an independent grader). Rules that many runtimes share now have one master copy: change it once and every runtime updates, and the checks catch any copy that drifts. |
 | 2026-12-25 | Atlas Archon now gives itself a monthly check-up. The first one found the concept intact, fixed out-of-date numbers on 15 runtime cards, and asks you two yes/no questions about tidying the design. |
 | 2026-12-25 | The concept of Atlas Archon is now locked (Hard Rule 4): brains within a brain, nine brain parts everywhere, fields of study, safety first, GitHub as master, you decide, nothing deleted, plain words. No improvement can change it; only your clear yes can. |
 | 2026-12-25 | Merges and other big changes always wait for your yes, and you are always told: the question comes first in the run's message, it is listed on a "Waiting for Kurt" page, and it is asked again every run until you answer. |

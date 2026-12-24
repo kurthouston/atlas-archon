@@ -1,6 +1,8 @@
 ATLAS ARCHON BRAIN STANDARD 2.0 (Kurt's approval 2026-12-24)
 Copied from START HERE Conductor 4.1, sections P1.2 and P1.2A.
-If this file and START HERE ever differ, START HERE wins.
+If this file and START HERE ever differ, START HERE wins. Since the
+2026-12-25 tidy-up, this file is the only copy of the sub-part BRAIN
+definitions (Conductor P1.2A points here).
 
 P1.2 THE NINE PARTS (Kurt's definitions, word for word)
 1) Cerebrum (thinking):

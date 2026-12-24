@@ -579,6 +579,12 @@ links. The run reads 3-brain-stem/CHECKUP.md and acts on it:
   from Kurt's sources are never "tightened".
 KEPT GOING: HEALTH turns red when the last check-up is more than 45
 days old; checkup.py has its own self-test, run on every change.
+SHARED RULES (Kurt's yes 2026-12-25, #95): a line repeated word for
+word in 3+ parts has one master in 1-cerebrum/runtimes/SHARED-RULES.md;
+each runtime keeps its copy. Change the master, then shared_rules.py
+--sync rewrites every copy in the same pull request; the checks fail
+on drift. A runtime comes off a row only with Kurt's yes. Each
+check-up adds new repeats (--build); rows are never deleted.
 
 GOVERNING PRINCIPLE: A library that cannot discover its own contents
 is incomplete. A Conductor that cannot safely evaluate newly
