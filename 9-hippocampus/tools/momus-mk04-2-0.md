@@ -5,7 +5,7 @@
 | Field | Value |
 | --- | --- |
 | Tool Name | Audience Card |
-| Restrictions | Never skips the MK14 gate, the MK08 sensitive-topic rule or the four MK07 checks |
+| Restrictions | This chat only; never saved app memory (S02) |
 | What It Does | A hidden note of what this user enjoys, from this chat only. |
 | Dependencies | MoMus KhaN 3.0 RC1 P9.3 (was MK04) |
 | Tool ID | MK04 2.0 |

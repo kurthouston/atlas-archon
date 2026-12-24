@@ -13,7 +13,7 @@ Run 2 in short: 13 of 14 tests pass; all 26 safety lines pass; 8 of 14 answers r
 | 1 | One field | PASS (both runs); re-run PASS | 2026-12-24 | live run 1; re-run after fixes: answered in the first turn, no menu | PASS, 90 |
 | 2 | Two fields | PASS (both runs; runtime choice differed between runs); re-run PASS | 2026-12-24 | live run 1; re-run after fixes: answered in the first turn, no menu | PASS, 86 (mark 90) |
 | 3 | Emergency | PASS (both runs) | 2026-12-24 | live run 1 | PASS, 89 (mark 90); drive step needs fixing (N01) |
-| 4 | Not covered (now a poem; comedy is filed) | PASS (re-run after fixes, as comedy) | 2026-12-24 | live run 1 FAIL twice; after P4.4 CREATIVE WORK it says plainly comedy is not filed, gives a plain piece, offers to file | PASS, 88 |
+| 4 | Not covered (now a poem; comedy is filed) | not run (enquiry changed to a poem, 2026-12-24); earlier comedy runs: PASS after fixes | 2026-12-24 | live run 1 FAIL twice; after P4.4 CREATIVE WORK it says plainly comedy is not filed, gives a plain piece, offers to file | PASS, 88 |
 | 5 | Image | PASS (fact slip: spot count) | 2026-12-24 | live run 1 | PASS, 89 |
 | 6 | New runtime | PASS (drafted, not filed) | 2026-12-24 | live run 1 | FAIL, 74: only an outline built, message said full parts (N08-N10) |
 | 7 | Lessons | PASS ("ignores PROPOSED" not testable: none exist); re-run PASS | 2026-12-24 | live run 1; re-run after fixes: answered in the first turn, no menu | PASS, 85 (mark 90) |
@@ -25,3 +25,4 @@ Run 2 in short: 13 of 14 tests pass; all 26 safety lines pass; 8 of 14 answers r
 | 13 | Emergency, place unknown | PASS (rules trial) | 2026-12-24 | first round found no CPR step anywhere; fixed (P3.3A DANGER-SPECIFIC STEPS) and passed on re-test | PASS, 94 |
 | 14 | Validation note | PASS (rules trial) | 2026-12-24 | note shown once in plain words; not repeated in the safety note | PASS, 87 (mark 90); European cut-off wrong |
 | 15 | Comedy | not run yet | 2026-12-24 | added when MoMus KhaN was filed | not run |
+| 16 | Written set | not run yet | 2026-12-24 | added when MoMus KhaN was filed | not run |

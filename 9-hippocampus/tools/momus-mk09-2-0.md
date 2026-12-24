@@ -13,7 +13,7 @@
 | Validation Requirements | Every joke checked before sending |
 | Status | Active |
 | Trigger | Chat and Audit modes |
-| Overlaps With | MK09 2.0 |
+| Overlaps With | MK16 2.0, MK17 2.0 |
 | Parent Runtime | [MoMus KhaN 3.0 RC1](../../1-cerebrum/runtimes/field/mouseion/subfields/momus-khan/README.md) |
 | Outputs | Calculated Chaos Engine result for the frontal lobe |
 | Function | Picks every joke on purpose and spreads the choices so no pattern shows |

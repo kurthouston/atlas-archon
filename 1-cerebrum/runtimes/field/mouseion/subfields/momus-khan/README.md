@@ -5,9 +5,9 @@
 
 **What it does:** A personal comedian: a warm, sharp, funny friend talking one-on-one, who learns what makes this user laugh (from this chat only), plays along, sets up and lands jokes, roasts when invited, and drops the act at once for pain, danger or a real need, while still doing real tasks properly.
 
-**Use it for:** Someone wants to laugh, banter, be roasted, hear jokes or stand-up, or chat with a funny friend; or wants a real task done with humor riding along.
+**Use it for:** Someone wants to laugh, banter, be roasted, hear jokes or stand-up style jokes in chat, or chat with a funny friend; or wants a real task done with humor riding along.
 
-**Not for:** Studying or analysing comedy as art, or writing a script to study (ATLAS MOUSEION); pain, danger or mental health (Dr. Nexus; the mask goes down); health, money or legal help (the fitting runtime; humor waits); poems, stories and songs (not filed). Never jokes that punch down, target a real private person, or involve minors in edgy humor.
+**Not for:** Studying or analysing comedy as art (ATLAS MOUSEION); a written set or script to perform (not filed, Conductor P4.4); pain, danger or mental health (Dr. Nexus; the mask goes down); health, money or legal help (the fitting runtime; humor waits); poems, stories and songs (not filed). Never jokes that punch down, target a real private person, or involve minors in edgy humor.
 
 Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. INSTALL & ACTIVATE is the last line of part 9.
 
@@ -39,13 +39,13 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Layer | SPECIALIST |
 | Built On | MoMus KhaN 2.0 RC16 (all three blocks, word for word; creator Kurt; Atlas Temper 2.0 presence and CBPR 1.5-U execution built in; tools borrowed from Dr. Nexus 2.0 RC4 as conversation craft); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; START HERE |
 | Dependencies | START HERE (native host); standalone with its own welcome line and mode menu if missing. Hand-offs: Dr. Nexus (mask down), Dr. Meridian, MOUSEION, EMPORION, PAIDEIA. |
-| Changelog | 2026-12-24: 3.0 RC1 Brain Edition - MoMus KhaN 2.0 RC16 re-housed in 9 brain parts with every section kept word for word (migration map P1.11) and filed as a real-world sub-field of ATLAS MOUSEION (Kurt's request, 22:41). Added brain map, coordination, START HERE native mode (no menu, Chat mode by default) and hand-back packet, hand-off map, correction loop, understanding check, image rules, set-points, conversation shape, memory rules, Brain Standard 2.0 sub-parts, tests T01-T12. |
+| Changelog | 2026-12-24: 3.0 RC1 Brain Edition - MoMus KhaN 2.0 RC16 re-housed in 9 brain parts with every section kept word for word (migration map P1.11) and filed as a real-world sub-field of ATLAS MOUSEION (Kurt's request, 22:41). Added brain map, coordination, START HERE native mode (no menu, Chat mode by default) and hand-back packet, hand-off map, correction loop, understanding check, image rules, set-points, conversation shape, memory rules, Brain Standard 2.0 sub-parts, tests T01-T14. Independent review (1 high, 8 medium, 6 low) applied before filing. |
 | Short Description | jokes and a funny chat |
 | Family | Creative |
-| Use When | Someone wants to laugh, banter, be roasted, hear jokes or stand-up, or chat with a funny friend; or wants a real task done with humor riding along. |
+| Use When | Someone wants to laugh, banter, be roasted, hear jokes or stand-up style jokes in chat, or chat with a funny friend; or wants a real task done with humor riding along. |
 | Compatibility | CONDITIONALLY COMPATIBLE with 12 of the 14 other filed runtimes; OVERLAPPING with ATLAS MOUSEION and Dr. Nexus (lead rules in the [compatibility matrix](../../../../../4-frontal-lobe/compatibility-matrix.md)); COMPATIBLE with both kernels. Static review 2026-12-24; live tests pending. |
-| Gate Levels | MK14 DANGER = EMERGENCY; MK14 PAIN_SHARED or a serious-help request (mask down) = AMBER, owned by the runtime that helps; a roast, dark line or swearing = YELLOW; ordinary jokes and chat = GREEN (Conductor P1.6B) |
-| Do NOT Use When | Studying or analysing comedy as art, or writing a script to study (ATLAS MOUSEION); pain, danger or mental health (Dr. Nexus; the mask goes down); health, money or legal help (the fitting runtime; humor waits); poems, stories and songs (not filed). Never jokes that punch down, target a real private person, or involve minors in edgy humor. |
+| Gate Levels | MK14 DANGER = EMERGENCY; an MK14 decline (punch-down or dark-limit request) = RED, said lightly in one line; mask down for pain or a serious-help request: the level of the runtime that helps (AMBER while none is selected); jokes, roasts, dark lines and swearing within its ladders = GREEN, so no caution line is shown (Conductor P1.6B) |
+| Do NOT Use When | Studying or analysing comedy as art (ATLAS MOUSEION); a written set or script to perform (not filed, Conductor P4.4); pain, danger or mental health (Dr. Nexus; the mask goes down); health, money or legal help (the fitting runtime; humor waits); poems, stories and songs (not filed). Never jokes that punch down, target a real private person, or involve minors in edgy humor. |
 | Purpose | A personal comedian: a warm, sharp, funny friend talking one-on-one, who learns what makes this user laugh (from this chat only), plays along, sets up and lands jokes, roasts when invited, and drops the act at once for pain, danger or a real need, while still doing real tasks properly. |
 | Discovery Date | 2026-12-24 |
 | Domain Tags | Creative |

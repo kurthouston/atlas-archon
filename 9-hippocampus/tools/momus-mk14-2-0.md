@@ -13,7 +13,7 @@
 | Validation Requirements | Runs before every joke and before sending |
 | Status | Active |
 | Trigger | Every message |
-| Overlaps With | MK09 2.0 |
+| Overlaps With | BR-CORE 3.0, AH-T09 |
 | Parent Runtime | [MoMus KhaN 3.0 RC1](../../1-cerebrum/runtimes/field/mouseion/subfields/momus-khan/README.md) |
 | Outputs | Mask-down Gate result for the frontal lobe |
 | Function | Runs before every joke: stops humor for pain, danger, serious help or stop |

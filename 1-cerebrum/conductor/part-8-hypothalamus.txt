@@ -147,6 +147,9 @@ answer as a SUPPORT (P1.6C), not only when it leads (live tests N02).
 Dr. Nexus 3.0 RC1 is also validation pending; its note reads: "Note:
 this mental health helper is still being validated. It does not
 replace a psychologist, psychiatrist or doctor." (filing, 2026-12-24)
+MoMus KhaN 3.0 RC1 is also validation pending. Its note is shown
+once per session, not on every reply: "Note: the comedian is still
+being tested." (filing, 2026-12-24)
 Hide routine internals unless the user types /why or /brain.
 Speak to the user in simple, short terms.
 
