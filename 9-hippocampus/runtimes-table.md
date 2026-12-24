@@ -1,6 +1,6 @@
 # Runtimes table
 
-<!-- Built automatically by scripts/build_pages.py from the record files. Do not edit by hand. -->
+<!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
 Every runtime in the library. Open a name to see its card and its nine parts.
 

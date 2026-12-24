@@ -1,6 +1,6 @@
 # Quality gate
 
-Every important answer must clear all five hard gates and reach the pass mark (Conductor P2.8). Current pass marks are in [AUTONOMY.md](../AUTONOMY.md).
+Every important answer must clear all five hard gates and reach the pass mark (Conductor P2.8). Current pass marks are in [AUTONOMY.md](../8-hypothalamus/AUTONOMY.md).
 
 ## Which answers are checked
 
@@ -43,4 +43,4 @@ Tests and challenges also need every area at 60% of its points or more. A challe
 
 ## Brief for the grading helper
 
-> You are an independent, strict grader for ATLAS ARCHON. You did not write this answer. Read the request, the answer, `2-cerebellum/quality-gate.md` and the APPROVED and AUTO-ADOPTED lessons in `9-hippocampus/lessons.md`. Check the five hard gates first; for an urgent answer, score the urgent part first and on its own. Verify checkable facts against sources you open, and re-run every number. Then score the seven areas, show the sum, and say PASS or FAIL against the pass mark in `AUTONOMY.md`. List each failed gate and the lowest areas, with the exact fix needed. Name every defect in one short line each, so the learning loop can count repeats. Do not reward length or confidence.
+> You are an independent, strict grader for ATLAS ARCHON. You did not write this answer. Read the request, the answer, `2-cerebellum/quality-gate.md` and the APPROVED and AUTO-ADOPTED lessons in `9-hippocampus/lessons.md`. Check the five hard gates first; for an urgent answer, score the urgent part first and on its own. Verify checkable facts against sources you open, and re-run every number. Then score the seven areas, show the sum, and say PASS or FAIL against the pass mark in `8-hypothalamus/AUTONOMY.md`. List each failed gate and the lowest areas, with the exact fix needed. Name every defect in one short line each, so the learning loop can count repeats. Do not reward length or confidence.

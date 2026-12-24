@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-24 | Stage 7: ATLAS ARCHON now looks like a brain in GitHub. The four lobes sit inside the cerebrum, and every loose file moved into the brain part whose job it does (settings to the hypothalamus, health page to the brain stem, dictionary to the temporal lobe, history to the hippocampus, checks to the cerebellum). The front page shows the brain as a map. Part numbers and the order of work did not change. |
 | 2026-12-24 | GitHub is now the only home of ATLAS ARCHON (Kurt, 13:31). The Notion pages are frozen and will not be edited again. MLI is listed in every guide page, with its commands on the Hypothalamus page. |
 | 2026-12-24 | Stage 6: ATLAS MLI, the challenge runtime. It makes deep, random strategic challenges that never repeat, solves them, has them graded, retries if they fall short, and keeps only the results and lessons. Kurt starts or schedules it by chat (for example "MLI schedule daily 8pm"). Learning now happens at the end of each MLI run, so no separate nightly task is needed. |
 | 2026-12-24 | Stage 5: ATLAS ARCHON checks its important answers against a high pass mark, retries when they fall short, and learns lessons by itself. It starts in shadow mode for 10 challenges, then switches to automatic learning. |

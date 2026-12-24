@@ -70,7 +70,7 @@ BRAIN EDITION: YES (9 parts)
   - Rebuilt in the nine brain parts (Hard Rule 2).
   - Kurt's challenge class is fixed for every challenge (1.4).
   - Random draw by code with the seed shown (ML-T01,
-    scripts/mli_pick.py).
+    mli_pick.py in this folder).
   - No-repeat guard with a fingerprint register (3.5, ML-T02).
   - Only results and lessons are kept; the challenge text and the
     answer are never kept (3.6, Part 9).

@@ -35,8 +35,8 @@ KURT'S CLASS (NEW in 3.0): field count is drawn from 3 to 6 (never
 3_MODEL_PICK: No seed and no tool: the model chooses, and the
   challenge card MUST label the selection "model-picked, not verified
   random".
-NEW in 3.0: TOOL_RANDOM is scripts/mli_pick.py (ML-T01). It also
-  runs USER_SEED ("--user-seed"). Scheduled runs always use
+NEW in 3.0: TOOL_RANDOM is mli_pick.py in this folder (ML-T01). It
+  also runs USER_SEED ("--user-seed"). Scheduled runs always use
   TOOL_RANDOM with a fresh seed. MODEL_PICK is used only when no code
   tool exists, and then the no-repeat check is done by hand against
   the register and said so.
@@ -148,7 +148,7 @@ NEW in 3.0: under Kurt's class the level is drawn at random between 4
 4.7 TOOLS (NEW in 3.0; full records in 9-hippocampus/tools/)
 ---------------------------------------------------------------------
 ML-T01 CHALLENGE DRAW - trigger: every new challenge. Steps: run
-  scripts/mli_pick.py (fresh seed, or Kurt's seed or level); read
+  mli_pick.py in this folder (fresh seed, or Kurt's seed or level); read
   the frame. Output: frame, seed, method. Limit: picks the frame
   only, never writes the challenge.
 ML-T02 NO-REPEAT GUARD - trigger: every draw and every built card.

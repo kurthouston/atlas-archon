@@ -20,7 +20,7 @@ This GitHub repository holds the **master text** of ATLAS ARCHON. Until the swit
 
 - In **shadow mode** (the first 10 graded challenges), the system checks and retries answers and works out lessons, but adopts nothing.
 - In **auto mode**, it also adopts and retires lessons and updates records itself, through pull requests it merges after the checks pass. Each one is listed in the Sunday report, where Kurt can undo it.
-- Settings and the stop switch: [AUTONOMY.md](AUTONOMY.md). Rules: Conductor P2.8 and P9.12.
+- Settings and the stop switch: [AUTONOMY.md](../../8-hypothalamus/AUTONOMY.md). Rules: Conductor P2.8 and P9.12.
 
 ## Rules
 

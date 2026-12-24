@@ -1,6 +1,6 @@
 # Tools table
 
-<!-- Built automatically by scripts/build_pages.py from the record files. Do not edit by hand. -->
+<!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
 171 tools, grouped by the runtime that owns them. Open a tool for all its fields.
 
@@ -110,7 +110,7 @@
 
 | Tool | Status | What it does |
 | --- | --- | --- |
-| [ML-T01 Challenge Draw](tools/ml-t01.md) | Active | Draws a random frame for Kurt's challenge class with code (scripts/mli_pick.py): 3-6 fields, scale levels, di… |
+| [ML-T01 Challenge Draw](tools/ml-t01.md) | Active | Draws a random frame for Kurt's challenge class with code (1-cerebrum/runtimes/system/mli/mli_pick.py): 3-6 f… |
 | [ML-T02 No-Repeat Guard](tools/ml-t02.md) | Active | Checks every draw and every built card against the fingerprint register: rules R1-R5 and a one-way hash of th… |
 | [ML-T03 Challenge Card Builder](tools/ml-t03.md) | Active | Turns a NEW frame into a full challenge card: real place in the drawn region, real institutions and data, obj… |
 | [ML-T04 Answer Key Writer](tools/ml-t04.md) | Active | Writes the validation plan, the twist, must-find facts and checks, and expected deliverables to a workspace f… |

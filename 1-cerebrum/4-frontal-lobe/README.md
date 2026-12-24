@@ -1,0 +1,13 @@
+# 4 Frontal lobe (decision)
+
+**Brain:** it plans, decides and stops impulses. **Runtime:** the decision-maker. Only this part decides.
+
+| Item | What it is |
+| --- | --- |
+| [HOW-CHANGES-WORK.md](HOW-CHANGES-WORK.md) | How a change is proposed, checked and approved |
+
+**Sub-parts:** 4a Prefrontal cortex (plans and decides), 4b Basal ganglia (one runtime leads, the rest wait), 4c Anterior cingulate (spots conflicts before the decision is final).
+
+It picks runtimes using the [Master Index](../conductor/master-index.md), the runtime cards and the [recipes](../../9-hippocampus/recipes-table.md).
+
+Rules: Conductor part 4 (`../conductor/part-4-frontal-lobe.txt`): selection, percentages, tie-breakers, one-winner gate, conflict check.

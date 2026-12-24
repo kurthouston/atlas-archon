@@ -8,6 +8,6 @@ Memory for [ATLAS MLI 3.0](../../1-cerebrum/runtimes/system/mli/README.md), the 
 | [fingerprints.csv](fingerprints.csv) | The no-repeat register: the coded frame of every challenge (fields, levels, dimensions, time frame, region, problem type, twist) and its seed. Not the challenge itself |
 | [schedule.md](schedule.md) | Whether MLI is scheduled, and when |
 
-**How it works, in short:** a run draws a random frame with code ([scripts/mli_pick.py](../../scripts/mli_pick.py)), checks it was never used, builds a deep strategic challenge, solves it, has a fresh helper grade it, retries up to 2 times if it falls short, then keeps only the results and the lessons.
+**How it works, in short:** a run draws a random frame with code ([1-cerebrum/runtimes/system/mli/mli_pick.py](../../1-cerebrum/runtimes/system/mli/mli_pick.py)), checks it was never used, builds a deep strategic challenge, solves it, has a fresh helper grade it, retries up to 2 times if it falls short, then keeps only the results and the lessons.
 
 The picker was tested on 400 runs in a row: every frame was new.

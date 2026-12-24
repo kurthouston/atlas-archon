@@ -1,3 +1,4 @@
+# RETIRED 2026-12-24: Notion is frozen (switch-over). Kept for history only; do not run.
 """One-time import (stage 4, 2026-12-24): turn the Notion table snapshots
 into one record file per row.
 

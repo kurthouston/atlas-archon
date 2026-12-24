@@ -35,7 +35,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Risk Level | Medium |
 | Layer | TRAINER |
 | Built On | MLI-RUNTIME 2.1 (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; Kurt's challenge class (2026-12-24); the Omega lessons |
-| Dependencies | START HERE (Conductor) P2.8, P9.12, P9.13; AUTONOMY.md; 9-hippocampus/mli/ (register, results, schedule); scripts/mli_pick.py; CBPR 1.5-U kernel |
+| Dependencies | START HERE (Conductor) P2.8, P9.12, P9.13; AUTONOMY.md; 9-hippocampus/mli/ (register, results, schedule); 1-cerebrum/runtimes/system/mli/mli_pick.py; CBPR 1.5-U kernel |
 | Changelog | 2026-12-24: 3.0 Brain Edition (RC) - MLI-RUNTIME 2.1 rebuilt in the nine brain parts with every rule kept; Kurt's fixed challenge class; random draw by code; no-repeat register; only results and lessons kept; ATLAS quality gate and retry; learning step after every run; schedule by Kurt's chat commands. |
 | Short Description | intelligence challenges and grading |
 | Family | ATLAS |

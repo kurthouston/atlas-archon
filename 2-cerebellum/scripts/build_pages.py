@@ -1,13 +1,13 @@
 """Build the readable pages from the record files.
 
-    python scripts/build_pages.py          # rebuild the pages
-    python scripts/build_pages.py --check  # fail if a page is out of date
+    python 2-cerebellum/scripts/build_pages.py          # rebuild the pages
+    python 2-cerebellum/scripts/build_pages.py --check  # fail if a page is out of date
 
 Builds:
   9-hippocampus/runtimes-table.md   from every runtime and kernel card
   9-hippocampus/tools-table.md      from 9-hippocampus/tools/*.md
   9-hippocampus/recipes-table.md    from 9-hippocampus/recipes/*.md
-  HEALTH.md                         green or red for every part
+  3-brain-stem/HEALTH.md            green or red for every part
 The automatic checks run --check, so these pages never go out of date.
 """
 import glob
@@ -15,11 +15,21 @@ import os
 import re
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def _find_root():
+    d = os.path.dirname(os.path.abspath(__file__))
+    while not os.path.isdir(os.path.join(d, '.github')):
+        parent = os.path.dirname(d)
+        if parent == d:
+            raise SystemExit('ATLAS ARCHON root not found')
+        d = parent
+    return d
+
+
+ROOT = _find_root()
 PARTS = ['cerebrum', 'cerebellum', 'brain-stem', 'frontal-lobe',
          'parietal-lobe', 'temporal-lobe', 'occipital-lobe', 'hypothalamus',
          'hippocampus']
-NOTE = ('<!-- Built automatically by scripts/build_pages.py from the record '
+NOTE = ('<!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record '
         'files. Do not edit by hand. -->')
 
 
@@ -138,7 +148,7 @@ def broken_links():
 
 
 def autonomy():
-    p = os.path.join(ROOT, 'AUTONOMY.md')
+    p = os.path.join(ROOT, '8-hypothalamus', 'AUTONOMY.md')
     if not os.path.exists(p):
         return 'OFF'
     text = open(p, encoding='utf-8').read()
@@ -196,7 +206,7 @@ PAGES = {
     '9-hippocampus/runtimes-table.md': runtimes_table,
     '9-hippocampus/tools-table.md': tools_table,
     '9-hippocampus/recipes-table.md': recipes_table,
-    'HEALTH.md': health,
+    '3-brain-stem/HEALTH.md': health,
 }
 
 
@@ -212,9 +222,9 @@ def main():
             if not check:
                 open(full, 'w', encoding='utf-8').write(new)
     if check and stale:
-        print('Out of date (run python scripts/build_pages.py): ' + ', '.join(stale))
+        print('Out of date (run python 2-cerebellum/scripts/build_pages.py): ' + ', '.join(stale))
         sys.exit(1)
-    red = 'RED' in open(os.path.join(ROOT, 'HEALTH.md'), encoding='utf-8').read()
+    red = 'RED' in open(os.path.join(ROOT, '3-brain-stem', 'HEALTH.md'), encoding='utf-8').read()
     print('Pages ' + ('checked' if check else 'built') + ('; HEALTH has RED items' if red else '; all green'))
     if red:
         sys.exit(1)

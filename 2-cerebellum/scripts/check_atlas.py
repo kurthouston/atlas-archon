@@ -1,8 +1,8 @@
 """ATLAS ARCHON automatic checks.
 
 Runs on every change (GitHub Actions) and can be run by hand:
-    python scripts/check_atlas.py            # structure checks
-    python scripts/check_atlas.py BASE_SHA   # also the "no lost rules" check
+    python 2-cerebellum/scripts/check_atlas.py            # structure checks
+    python 2-cerebellum/scripts/check_atlas.py BASE_SHA   # also the "no lost rules" check
 
 Checks:
 1. The Conductor and every runtime folder have part-1-cerebrum.txt to
@@ -21,7 +21,17 @@ import re
 import subprocess
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def _find_root():
+    d = os.path.dirname(os.path.abspath(__file__))
+    while not os.path.isdir(os.path.join(d, '.github')):
+        parent = os.path.dirname(d)
+        if parent == d:
+            raise SystemExit('ATLAS ARCHON root not found')
+        d = parent
+    return d
+
+
+ROOT = _find_root()
 VERSIONISH = re.compile(
     r'(\d\.\d|Version|Built on|Previous|Brain Standard|Conductor|END OF PART'
     r'|BRAIN EDITION|Brain Edition|RC1|\(RC\)|release_date)')

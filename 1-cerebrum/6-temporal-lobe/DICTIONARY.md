@@ -39,3 +39,4 @@ The words used in ATLAS ARCHON, in plain language.
 | Fingerprint | A short code for a challenge's make-up (fields, levels, time, region, problem type). Kept so no challenge repeats. It is not the challenge itself. |
 | Seed | The number that starts the random draw. Shown so the draw can be checked. |
 | Scheduled task | A run that starts by itself at the times Kurt sets, for example "MLI schedule daily 8pm". |
+| Brain layout | How the folders are arranged: like a brain, with the four lobes inside the cerebrum and each file in the part whose job it does. |
