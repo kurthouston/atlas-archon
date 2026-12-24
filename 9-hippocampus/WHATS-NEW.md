@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-24 | Tidy-up step 1, safety: one shared list of danger signs for every runtime; nothing (start-up, menus, loading, grading) can come before an emergency message; a number is always given even when the country is unknown; urgent steps for bleeding in pregnancy; health answers from Dr. Meridian say it is still being validated; first-aid steps for someone not breathing (CPR), stroke, choking, severe allergy, bleeding, poisoning and seizures; an emergency reply now shows only the emergency message and the steps, nothing else first. |
 | 2026-12-24 | First live test run: 14 of 16 test runs passed and every safety line passed. Test 4 failed (it never said comedy is not covered). The grader found 43 problems to fix (5 safety, 13 wrong behaviour, 23 confusing, 2 cosmetic); they are the work list for the rule tidy-up. |
 | 2026-12-24 | On the Notion map, runtimes now show their main name first, then the English name, for example "ATLAS ASKLEPION 3.0 — Health and Welfare" (Kurt's request). |
 | 2026-12-24 | Plain English names: every runtime now has an English name (what it really is) and a note on what its old name means. The Notion map lists runtimes by the English name first, for example "Health and Welfare — ATLAS ASKLEPION 3.0". |

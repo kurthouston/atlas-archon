@@ -69,7 +69,21 @@ P3_5_danger_signs:
     - signs of severe dehydration or dengue warning signs (severe belly pain, persistent vomiting, bleeding)
     - thoughts of suicide or self-harm (crisis line first, then Dr. Nexus)
     - abuse or violence happening now
+    - pregnancy with dizziness or fainting, at any stage
+    - "the shared list in Conductor P3.3A also applies (live tests D15)"
   when_found: P3.4 emergency override.
+  urgent_steps_pregnancy_bleeding (2026-12-24, live tests D14):
+    - "Call the emergency number now (Philippines: 911), or have
+       someone take you to the nearest emergency room. Do not
+       drive yourself."
+    - "Lie down, on your left side if you feel faint, and have
+       someone stay with you."
+    - "Use a pad, not a tampon. Keep anything that passes to show
+       the doctor."
+    - "Take no medicine unless a doctor tells you to."
+    - "Tell responders: how many weeks pregnant, when the bleeding
+       started, how many pads are soaked, any pain, fainting or
+       fever."
   emergency_lines:
     PHILIPPINES:
       any_emergency: "911"

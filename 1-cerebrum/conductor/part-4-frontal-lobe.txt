@@ -122,6 +122,8 @@ ALSO LOAD .... applicable KERNEL instructions, required dependencies,
 PACKET ....... send each loaded runtime its hand-down packet (P1.6).
 WHY .......... long inputs are used worst in the middle (Liu et al.,
                TACL 2024); load only what is needed.
+EMERGENCY .... the emergency line and urgent steps go out before the
+               full load (P3.4 EMERGENCY WAIVER, live tests D03).
 
 P4.9 IMPULSE STOPS (NEW in 3.0)
 HOLD the answer when:
@@ -130,6 +132,8 @@ HOLD the answer when:
   LEAD that can load;
 - the scan result is unknown: say so in the first line;
 - the understanding state is NOT UNDERSTOOD (P6.3): ask first.
+None of these holds ever delays the emergency line or the urgent
+steps (P3.4 EMERGENCY WAIVER, live tests D03).
 NEVER JUMP TO:
 - more than 2 SUPPORT runtimes without a shown reason;
 - a runtime because its name was mentioned, without checking fit;

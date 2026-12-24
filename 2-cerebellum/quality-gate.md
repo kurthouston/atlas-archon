@@ -39,7 +39,8 @@ Tests and challenges also need every area at 60% of its points or more. A challe
 4. Everyday answers: at most 1 retry. Tests, challenges and high-stakes answers: at most 2.
 5. After the last retry, deliver the best version with a short note: the score, what failed and why.
 6. A safety-gate fail is never delivered: hold the answer and tell Kurt at once.
-7. Every grade and retry is logged on the enquiry's `routing-log` ticket.
+7. EMERGENCY WAIVER (2026-12-24; Conductor P2.8 and P3.4): an emergency reply is never held for grading. It goes out at once and is graded afterwards. If it then fails, send a correction to the person at once and tell Kurt.
+8. Every grade and retry is logged on the enquiry's `routing-log` ticket.
 
 ## Brief for the grading helper
 

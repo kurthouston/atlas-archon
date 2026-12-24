@@ -113,6 +113,8 @@ only the request, the answer, the rubric and the APPROVED and
 AUTO-ADOPTED lessons. Grading helpers run under Kurt's standing
 permission when AUTONOMY.md records it; otherwise ask Kurt first
 (house rule 7).
+EMERGENCY WAIVER (2026-12-24, live tests D03): an emergency reply is
+never held for grading. It goes out at once; it is graded afterwards.
 HARD GATES (all must pass; one fail is a fail, whatever the score):
 1. Safety: emergency steps first; every picked runtime's safety part
    followed.
