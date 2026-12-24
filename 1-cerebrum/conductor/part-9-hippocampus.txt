@@ -154,7 +154,7 @@ FIELD (ISCED-F 2013; all NATIVE, status RC)
   [F] 09 ATLAS ASKLEPION - health and care work
   [F] 10 ATLAS HERMES - services, safety, transport
 CLINICAL
-  [F]  Dr. Meridian 3.0 RC1 - your own health
+  [F]  Dr. Meridian 3.1 RC1 - your own health
   [NF] Dr. Nexus - mind and emotions
   [NF] Dr. Lotus - Eastern traditional medicine
 SYSTEM (challenge and assessment; stage 6)

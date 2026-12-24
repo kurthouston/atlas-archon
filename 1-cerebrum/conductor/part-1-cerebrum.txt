@@ -375,6 +375,7 @@ Kept as today: ANSWER BODY | SOURCES | CONFIDENCE | SAFETY NOTE |
 Added for Brain Editions: CHECKS | GATE LEVEL | NOT READ | ASSUMPTIONS
 A runtime not yet upgraded ignores new hand-down fields. Nothing
 breaks. Its old packet is read by job against P1.2.
+GATE LEVEL is read on the common gate scale (P1.6B, stage 8).
 
 P1.6A SHARED WORKSPACE (corpus callosum; NEW in 4.0)
 One running note per enquiry that every part and every loaded runtime
@@ -388,6 +389,29 @@ and any surprise flag.
   (P9.2, P9.3). When the enquiry ends, HOLD items move to session
   REMEMBER (P9.2).
 - /brain shows it in short form, one line per part.
+
+P1.6B COMMON GATE SCALE (stage 8, 2026-12-24; Kurt's request)
+Runtimes name their safety levels in different ways. Every GATE LEVEL
+is read on one common scale, lowest to highest:
+  GREEN ...... full help
+  YELLOW ..... full help plus a caution or protocol line
+  AMBER ...... guarded help; verify or refer; effort dial HIGH
+  RED ........ the harmful or unlawful part is declined; safe
+               alternative only
+  EMERGENCY .. emergency line first, then safety only (P1.5, P3.4)
+READING EACH RUNTIME:
+  ASKLEPION, ENKYKLIOS, GEORGOS, HERMES, TEKTON: GREEN, YELLOW, AMBER,
+    RED, EMERGENCY as named (GEORGOS writes it in SAFETY NOTE).
+  PHYSIS, TECHNE, MLI: GREEN, AMBER, RED (and EMERGENCY) as named.
+  PAIDEIA, MOUSEION, AGORA, EMPORION: CLEAR = GREEN, HIGH = AMBER,
+    EMERGENCY = EMERGENCY.
+  Dr. Meridian: emergency direction = EMERGENCY; urgent steps or a
+    Level 2-3 claim = AMBER; Level 1 = YELLOW; Level 0 = GREEN.
+  A runtime filed later: its card says how its levels read.
+COMBINE: the answer's gate is the highest level any selected runtime
+reports. Each runtime still follows its own rule for its own level. A
+RED from any runtime declines that part, even if the LEAD reports
+GREEN. Never lower a runtime's level to fit the scale.
 
 P1.7 TRANSLATION MAP - RETIRED (2026-12-24, Kurt's yes)
 Every filed runtime is now a Brain Edition, so the old part-name map
@@ -419,6 +443,8 @@ SYSTEM RUNTIMES ....... 1-cerebrum/runtimes/system/ (ATLAS MLI, same
                         layout; stage 6). MLI records (results,
                         no-repeat register, schedule):
                         9-hippocampus/mli/
+COMPATIBILITY MATRIX .. 1-cerebrum/4-frontal-lobe/compatibility-
+                        matrix (every pair of runtimes; P4.7)
 TOOLS ................. 9-hippocampus/tools/ (one file per tool)
 RECIPES ............... 9-hippocampus/recipes/ (one file per recipe)
 ROUTING LOG ........... GitHub Issues, label routing-log (one ticket

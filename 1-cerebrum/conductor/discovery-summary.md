@@ -9,5 +9,6 @@ Short and current. The long Notion-era history of scans is kept in [notion-backu
 - **Layout:** brain-shaped (stage 7). Where each file lives: Conductor P1.8 BRAIN LAYOUT.
 - **Health:** see [HEALTH](../../3-brain-stem/HEALTH.md) (all green at this update).
 - **Self-learning:** AUTO mode; MLI challenges every 2 days at 12:00 am Manila.
+- **Compatibility (stage 8):** all 78 runtime pairs labelled (14 COMPATIBLE, 50 CONDITIONALLY COMPATIBLE, 14 OVERLAPPING, 0 CONFLICTING), static review; common gate scale P1.6B. Live tests pending.
 - **New, missing, duplicate or unindexed runtimes:** none. Inbox: empty.
 - **Kernels:** CBPR 1.5-U and ATLAS WORKS 2.0, New-Unreviewed until /review.

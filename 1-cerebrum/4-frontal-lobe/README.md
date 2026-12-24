@@ -5,6 +5,7 @@
 | Item | What it is |
 | --- | --- |
 | [HOW-CHANGES-WORK.md](HOW-CHANGES-WORK.md) | How a change is proposed, checked and approved |
+| [compatibility-matrix.md](compatibility-matrix.md) | How every pair of runtimes works together: label and who leads for what (78 pairs + kernels) |
 
 **Sub-parts:** 4a Prefrontal cortex (plans and decides), 4b Basal ganglia (one runtime leads, the rest wait), 4c Anterior cingulate (spots conflicts before the decision is final).
 

@@ -13,7 +13,7 @@
 | Kernel Runtimes | [CBPR 1.5-U](../../3-brain-stem/kernels/card-cbpr-1.5-u.md); [ATLAS WORKS 2.0](../../3-brain-stem/kernels/card-atlas-works-2.0.md) |
 | Precedence Order | Host rules > brain stem emergency path > safety rules of all three runtimes > user > kernel (CBPR 1.5-U, ATLAS WORKS 2.0; filed 2026-12-10, New-Unreviewed) > Dr. Meridian (lead) > TEKTON, MOUSEION (support) |
 | Recipe ID | ARX-RCP-14 |
-| Compatibility Status | CONDITIONALLY COMPATIBLE |
+| Compatibility Status | CONDITIONALLY COMPATIBLE: follow the pair rules in the compatibility matrix (overlaps: TEKTON+MOUSEION). Static review 2026-12-24 |
 | Support Runtimes | [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md); [ATLAS MOUSEION 3.0](../../1-cerebrum/runtimes/field/mouseion/README.md) |
 | Dependencies | Emergency short path (P3.4) always first; live check after the urgent steps. Condition: TEKTON and MOUSEION parts never delay or crowd the emergency line; they stay short until the person is safe. |
 | Lead Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |

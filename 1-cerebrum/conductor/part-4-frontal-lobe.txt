@@ -97,6 +97,12 @@ UNVERIFIED ................. not tested yet ("None known" counts as
 No known conflict is not proof of compatibility. Load no redundant
 capability.
 RESOLVE CONFLICTS: apply P1.4. Keep every applicable safety rule.
+PAIR RULES (stage 8, 2026-12-24; Kurt's request): every pair of filed
+runtimes is pre-labelled, with its lead rule, in
+1-cerebrum/4-frontal-lobe/compatibility-matrix (static review). Use
+that label and rule; a clash found live wins: report it and fix the
+matrix by pull request. A runtime filed later gets its pairs in the
+same pull request that files it.
 
 P4.8 LOAD (was C09 LOAD + card mode, NEW in 3.0)
 LEAD ......... always loaded in FULL before the answer is built.

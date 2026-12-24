@@ -40,7 +40,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Short Description | teaching and schools |
 | Family | ATLAS |
 | Use When | Teaching, learning, lessons, assessment, grading, classrooms, curriculum, teacher degrees, teacher licensing, teacher and leader standards, inclusion, school leadership and improvement, education policy and systems, homeschooling. |
-| Compatibility | UNVERIFIED |
+| Compatibility | CONDITIONALLY COMPATIBLE with all 12 other filed runtimes and both kernels, when the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md) are followed (OVERLAPPING with ENKYKLIOS: lead rules there). Gate levels read on the common scale (Conductor P1.6B): CLEAR = GREEN, HIGH = AMBER, EMERGENCY. Static review 2026-12-24; live tests pending. |
 | Do NOT Use When | Child medical care (ATLAS ASKLEPION); child mental health (Dr. Nexus); school legal disputes and school finance (ATLAS EMPORION); basic literacy and numeracy (ATLAS ENKYKLIOS). |
 | Purpose | Doctoral-depth, practitioner-tested answers on teaching, learning, assessment, teacher education and licensing, and school leadership (ISCED-F 2013 broad field 01 Education). Every answer has three levels: Foundation, Experience, Depth. Web-first, international, country-aware. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-10 |

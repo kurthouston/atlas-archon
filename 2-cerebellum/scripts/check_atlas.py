@@ -15,6 +15,10 @@ Checks:
 6. With a base commit: no rule line was removed from the Conductor or a
    runtime, except version, header and banner lines. Removals need a
    pull request labelled "kurt-approved-removal".
+7. Compatibility (stage 8): every pair of filed runtimes has a row in
+   1-cerebrum/4-frontal-lobe/compatibility-matrix.md, every runtime card
+   has a Compatibility value from Conductor P4.7, and every runtime is
+   named in the common gate scale (Conductor P1.6B).
 """
 import os
 import re
@@ -106,8 +110,52 @@ def lost_rules(base):
         errors.append(f'{path}: rule line removed: {s[:70]}')
 
 
+
+LABELS = ('COMPATIBLE', 'CONDITIONALLY COMPATIBLE', 'OVERLAPPING',
+          'CONFLICTING', 'DEPENDENCY BLOCKED', 'UNVERIFIED')
+
+
+def compatibility():
+    cards = {}
+    for group in ('field', 'clinical', 'system'):
+        base = os.path.join(ROOT, '1-cerebrum', 'runtimes', group)
+        for name in sorted(os.listdir(base)):
+            card = os.path.join(base, name, 'README.md')
+            if not os.path.exists(card):
+                continue
+            text = open(card, encoding='utf-8').read()
+            full = re.search(r'^\| Name \| (.+?) \|$', text, re.M)
+            comp = re.search(r'^\| Compatibility \| (.+?) \|$', text, re.M)
+            short = full.group(1).split(' — ')[0] if full else name
+            cards[short] = name
+            if not comp or not comp.group(1).startswith(LABELS):
+                errors.append(f'{group}/{name}/README.md: Compatibility is not a P4.7 label')
+    mpath = os.path.join(ROOT, '1-cerebrum', '4-frontal-lobe', 'compatibility-matrix.md')
+    if not os.path.exists(mpath):
+        errors.append('compatibility-matrix.md is missing')
+        return
+    rows = set()
+    for line in open(mpath, encoding='utf-8'):
+        cells = [c.strip() for c in line.strip().strip('|').split('|')]
+        if len(cells) >= 3 and cells[2] in LABELS:
+            rows.add(frozenset(cells[:2]))
+    names = sorted(cards)
+    for i, a in enumerate(names):
+        for b in names[i + 1:]:
+            if frozenset((a, b)) not in rows:
+                errors.append(f'compatibility matrix: no row for {a} + {b}')
+    p1 = open(os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-1-cerebrum.txt'),
+              encoding='utf-8').read()
+    block = p1.split('P1.6B COMMON GATE SCALE', 1)[-1].split('P1.7 ', 1)[0]
+    for short in names:
+        key = 'Dr. Meridian' if short.startswith('Dr. Meridian') else short.split()[1]
+        if key not in block:
+            errors.append(f'common gate scale (P1.6B): {short} is not named')
+
+
 if __name__ == '__main__':
     structure()
+    compatibility()
     if len(sys.argv) > 1:
         lost_rules(sys.argv[1])
     if errors:

@@ -10,7 +10,7 @@
 | Recipe Status | Testing |
 | Kernel Runtimes | [CBPR 1.5-U](../../3-brain-stem/kernels/card-cbpr-1.5-u.md); [ATLAS WORKS 2.0](../../3-brain-stem/kernels/card-atlas-works-2.0.md) |
 | Recipe ID | ARX-RCP-07 |
-| Compatibility Status | UNVERIFIED |
+| Compatibility Status | CONDITIONALLY COMPATIBLE: follow the pair rules in the compatibility matrix (overlaps: MOUSEION+TEKTON, PHYSIS+TEKTON). Static review 2026-12-24 |
 | Support Runtimes | [ATLAS PHYSIS 3.0](../../1-cerebrum/runtimes/field/physis/README.md); [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md); [ATLAS EMPORION 3.0](../../1-cerebrum/runtimes/field/emporion/README.md) |
 | Result Rating | 0 |
 | Dependencies | Card mode |

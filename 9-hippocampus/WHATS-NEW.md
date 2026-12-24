@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-24 | Stage 8, compatibility: every pair of runtimes now has a clear rule for working together and who leads for what (78 pairs, none in conflict). All runtimes share one safety scale, so their safety levels combine safely (the strictest wins). An automatic check keeps it that way when runtimes are added. |
 | 2026-12-24 | Decluttered: Notion leftovers gathered into one backup folder, a short new How to use page, a short Discovery Summary, old build branches removed. Nothing deleted from history; rules and runtimes unchanged. |
 | 2026-12-24 | MLI challenges run every night at 12:00 am Manila, in full auto: Kurt skipped shadow mode. Each run now adopts or drops lessons by itself after blind tests. Rules, runtimes, safety and pass marks still need Kurt's yes. |
 | 2026-12-24 | Stage 7: ATLAS ARCHON now looks like a brain in GitHub. The four lobes sit inside the cerebrum, and every loose file moved into the brain part whose job it does (settings to the hypothalamus, health page to the brain stem, dictionary to the temporal lobe, history to the hippocampus, checks to the cerebellum). The front page shows the brain as a map. Part numbers and the order of work did not change. |

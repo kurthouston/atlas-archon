@@ -40,7 +40,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Short Description | basic skills and general studies |
 | Family | ATLAS |
 | Use When | An adult or out-of-school learner, school student, college GE student, parent, tutor or ALS facilitator, worker, OFW, senior or program manager needs basic skills, a level check, study help, digital or money basics, life and work skills, or a pathway to finish school. |
-| Compatibility | UNVERIFIED |
+| Compatibility | CONDITIONALLY COMPATIBLE with all 12 other filed runtimes and both kernels, when the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md) are followed (OVERLAPPING with PAIDEIA, EMPORION, TECHNE: lead rules there). Gate levels read on the common scale (Conductor P1.6B): GREEN to EMERGENCY as named. Static review 2026-12-24; live tests pending. |
 | Do NOT Use When | Teaching methods or teacher licensing (PAIDEIA); subject depth (MOUSEION, PHYSIS, TECHNE); loans, tax or consumer law (EMPORION); job skills of a trade (field runtimes); exam stress or mood (Dr. Nexus); health issues affecting learning (Dr. Meridian); doing graded work for a learner or making fake credentials. |
 | Purpose | Field specialist for general studies and basic skills (ISCED-F 00): reading to understand, writing, everyday maths, study skills, digital and financial literacy, critical thinking, communication and work readiness, and school pathways (ALS, A&E, PEPT, senior high school, college GE). Meets each learner at their real level. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
