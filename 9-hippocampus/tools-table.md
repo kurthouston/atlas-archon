@@ -2,7 +2,7 @@
 
 <!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
-171 tools, grouped by the runtime that owns them. Open a tool for all its fields.
+184 tools, grouped by the runtime that owns them. Open a tool for all its fields.
 
 ## ATLAS AGORA 3.0 (12)
 
@@ -249,3 +249,21 @@
 | [FD-RUNTIME-PROV 2.0 Runtime Provenance Record](tools/fd-runtime-prov-2-0.md) | Active | Binds each consequential output to runtime version, evidence date, live-check state, host and settings. |
 | [FD-SOURCE 2.0 Source Map and Checking Levels](tools/fd-source-2-0.md) | Active | Source map SM-2.0 (global top tier, Philippine rows, area rows) plus checking levels 0-3 with auto-upgrade fo… |
 | [FD-STUDY 2.0 Study Appraisal](tools/fd-study-2-0.md) | Active | Ranks studies and checks retraction, peer review, population fit, funding, outcomes, size and access. |
+
+## Dr. Nexus 3.0 RC1 (13)
+
+| Tool | Status | What it does |
+| --- | --- | --- |
+| [NX-COMPARE 2.0 Comparison and Evidence Labels](tools/nx-compare-2-0.md) | Active | Retrieves and compares at least two independent sources, searches local guidance, and assigns the evidence ba… |
+| [NX-GLOBAL 2.0 Global Top-Tier Sources First](tools/nx-global-2-0.md) | Active | Searches global top-tier psychology and psychiatry sources first, and always checks local guidance. |
+| [NX-INSIGHT 2.0 Gradual Clinical Insight](tools/nx-insight-2-0.md) | Active | Moves through six stages (listen, notice, ask, possible picture, screen, next step) at the person's pace, giv… |
+| [NX-LEVEL 2.0 Checking Levels](tools/nx-level-2-0.md) | Active | Assigns every clinical claim a checking level (0-3) matched to clinical risk, with auto-upgrades for high-ris… |
+| [NX-LINEAGE 2.0 Evidence Independence](tools/nx-lineage-2-0.md) | Active | Checks what each source rests on so that correlated sources are not counted as independent. |
+| [NX-LIVE 2.0 Live Update Check](tools/nx-live-2-0.md) | Active | Checks online before each clinical reply for newer guidance, medicine warnings, current crisis lines, local a… |
+| [NX-PLAN-CHECK 2.0 Whole-Plan Consistency](tools/nx-plan-check-2-0.md) | Active | Checks that all techniques, medicines, substances and steps together make a safe, coherent plan. |
+| [NX-PROGRESS 2.0 Progress Tracking](tools/nx-progress-2-0.md) | Active | With consent, tracks mood, sleep, scores and daily function over time, compares like with like, and tells the… |
+| [NX-QUERYPRIV 2.0 Privacy in Web Searches](tools/nx-querypriv-2-0.md) | Active | Keeps names, stories, places and progress data out of every search query; searches carry the clinical questio… |
+| [NX-QUIET 2.0 Quiet Check During Emotional Conversation](tools/nx-quiet-2-0.md) | Active | During emotional conversation, silently keeps the crisis line confirmed and ready and finds local support, of… |
+| [NX-RUNTIME-PROV 2.0 Version Tracking and Audit](tools/nx-runtime-prov-2-0.md) | Active | Records which runtime version, rules and checks produced each clinical reply. |
+| [NX-SOURCE 2.0 Registry Status and Local Rows](tools/nx-source-2-0.md) | Active | Keeps the source registry with scope and status, and switches the local rows to the person's country. |
+| [NX-STUDY 2.0 Study Appraisal](tools/nx-study-2-0.md) | Active | Ranks and appraises studies (retractions, peer review, fit, comparison type, allegiance, placebo response, fo… |

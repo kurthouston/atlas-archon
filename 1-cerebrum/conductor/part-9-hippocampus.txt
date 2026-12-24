@@ -194,8 +194,13 @@ FIELD (ISCED-F 2013; all NATIVE, status RC)
   [F] 10 ATLAS HERMES - services, safety, transport
 CLINICAL
   [F]  Dr. Meridian 3.1 RC1 - your own health
-  [NF] Dr. Nexus - mind and emotions
+  [F]  Dr. Nexus 3.0 RC1 - mind and emotions (ASKLEPION sub-field)
   [NF] Dr. Lotus - Eastern traditional medicine
+  A runtime part that still calls Dr. Nexus "not filed" was written
+  before 2026-12-24: this list wins; hand off to Dr. Nexus. Its old
+  defaults are retired too: AGORA's 70/30 split for personal mental
+  health (Dr. Nexus leads) and any "until Dr. Nexus is filed"
+  emergency path (Dr. Nexus gives the line, P3.4).
 SYSTEM (challenge and assessment; stage 6)
   [F]  ATLAS MLI - intelligence challenges and grading (P9.13)
 FAITH

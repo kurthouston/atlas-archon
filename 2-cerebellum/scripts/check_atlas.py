@@ -134,7 +134,8 @@ def lost_rules(base):
         elif line.startswith('+') and not line.startswith('+++'):
             added.add(' '.join(line[1:].split()))
             joined[current] = joined.get(current, '') + ' ' + ' '.join(line[1:].split())
-            if len(line) - 1 > 72 and 'notion' not in line and 'collection' not in line:
+            if len(line) - 1 > 72 and 'notion' not in line and 'collection' not in line \
+                    and 'http' not in line:  # a web address cannot be wrapped (Dr. Nexus filing)
                 errors.append(f'{current}: new line longer than 72 characters: {line[1:60]}...')
     for path, l in removed:
         s = ' '.join(l.split())

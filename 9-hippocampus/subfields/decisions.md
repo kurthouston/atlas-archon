@@ -7,6 +7,7 @@ One row per proposal (Conductor P9.14), in two separate tables. Decision: PROPOS
 | Field | Main runtime | Date | Decision | Note |
 | --- | --- | --- | --- | --- |
 | 0912 Medicine | ATLAS ASKLEPION 3.0 | 2026-12-24 | YES | Dr. Meridian, moved under ASKLEPION by Kurt's request (before the watch existed) |
+| 0912 Medicine (psychiatry, with clinical psychology) | ATLAS ASKLEPION 3.0 | 2026-12-24 | YES | Dr. Nexus, filed under ASKLEPION by Kurt's request (22:04), built from his Dr. Nexus 2.0 RC4 (not through the watch) |
 
 ## Discovered sub-fields (found by ATLAS ARCHON, not on the official list)
 

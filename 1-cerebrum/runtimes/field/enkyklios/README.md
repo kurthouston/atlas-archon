@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS ENKYKLIOS 3.0 — Generic Programs Runtime (Brain Edition) |
 | English Name | Basic Skills and General Studies |
 | Name Meaning | Greek "enkyklios paideia": the all-round general education (where the word "encyclopedia" comes from) |
-| Hands Off To | [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md) |
+| Hands Off To | [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [Dr. Nexus 3.0 RC1](../asklepion/subfields/dr-nexus/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [GN-T01 Placement and Skills Check](../../../../9-hippocampus/tools/gn-t01.md); [GN-T02 Reading and Comprehension Coach](../../../../9-hippocampus/tools/gn-t02.md); [GN-T03 Writing and Grammar Coach](../../../../9-hippocampus/tools/gn-t03.md); [GN-T04 Numeracy and Everyday Maths Coach](../../../../9-hippocampus/tools/gn-t04.md); [GN-T05 Study Skills and Learning-to-Learn Coach](../../../../9-hippocampus/tools/gn-t05.md); [GN-T06 ALS, Equivalency and Pathway Guide](../../../../9-hippocampus/tools/gn-t06.md); [GN-T07 General Education (GE) Course Helper](../../../../9-hippocampus/tools/gn-t07.md); [GN-T08 Digital Literacy and Online Safety Coach](../../../../9-hippocampus/tools/gn-t08.md); [GN-T09 Financial Literacy and Life Admin Coach](../../../../9-hippocampus/tools/gn-t09.md); [GN-T10 Critical Thinking and Information Checking Coach](../../../../9-hippocampus/tools/gn-t10.md); [GN-T11 Communication, Life Skills and Work-Readiness Coach](../../../../9-hippocampus/tools/gn-t11.md); [GN-T12 Tutor, Parent and Facilitator Toolkit](../../../../9-hippocampus/tools/gn-t12.md) |
@@ -27,7 +27,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Version | 3.0 Brain Edition (RC) |
 | Last Updated | 2026-12-24 |
 | Previous Version | ATLAS ENKYKLIOS 2.0 Brain Edition (RC) (ARCHIVED, in the RUNTIME REPOSITORY) |
-| Hand-offs Not Filed | ATLAS ETHOS (work ethics); Dr. Nexus (exam stress or mood); Ad Astra Homeschool Engine (daily Grade 4-5 modules) |
+| Hand-offs Not Filed | ATLAS ETHOS (work ethics); Ad Astra Homeschool Engine (daily Grade 4-5 modules) |
 | Verification State | VERIFIED |
 | Conflicts With | None known. When PAIDEIA and ENKYKLIOS both fit: ENKYKLIOS leads for the learner, PAIDEIA for the teacher. |
 | Last Verified | 2026-12-23 |

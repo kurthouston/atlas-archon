@@ -468,6 +468,12 @@ READING EACH RUNTIME:
     Level 2-3 claim = AMBER; Level 1 = YELLOW; Level 0 = GREEN.
     (Levels 0-3 are its checking levels, Dr. Meridian P8.3, not its
     three answer depths. A medicine question in pregnancy is Level 3.)
+  Dr. Nexus (filed 2026-12-24, ASKLEPION sub-field): danger now or a
+    crisis = EMERGENCY; Level 2-3 claims, insight Stages 4-5,
+    medicines or a worsening safety trend = AMBER; Level 1 = YELLOW;
+    Level 0 conversation = GREEN. Owner of a part: a person's own
+    mental health = Dr. Nexus; physical danger or physical illness =
+    Dr. Meridian (pair rules, P4.7).
   ANY RUNTIME: a part it declines or refuses (its own boundary or
     wrongful-part rule, such as EMPORION H1) reads RED; a plain
     caution or "confirm with the official source" line reads YELLOW,
@@ -500,7 +506,8 @@ appropriate", not just "strictest wins", and synergistic)
 2 THE OWNER SETS ITS PART: split the answer into parts, one per
   question or topic. Each part's OWNER is the runtime whose field
   that risk belongs to (pair rules, P4.7; a person's own health:
-  Dr. Meridian). The part takes its owner's level. Other runtimes'
+  Dr. Meridian; a person's own mental health: Dr. Nexus). The part
+  takes its owner's level. Other runtimes'
   levels apply to their own parts only.
   SPLIT RISKS: a question with two risks becomes two parts (for
   example "what vaccines does a nurse need" and "is each safe in my

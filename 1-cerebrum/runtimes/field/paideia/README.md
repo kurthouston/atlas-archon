@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS PAIDEIA 3.0 — Education Runtime (Brain Edition) |
 | English Name | Education and Teaching |
 | Name Meaning | Greek for the education and upbringing of a child |
-| Hands Off To | [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md) |
+| Hands Off To | [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md); [Dr. Nexus 3.0 RC1](../asklepion/subfields/dr-nexus/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [EDU-T01 Degree Navigator](../../../../9-hippocampus/tools/edu-t01.md); [EDU-T02 Licensure Guide](../../../../9-hippocampus/tools/edu-t02.md); [EDU-T03 Standards Mapper](../../../../9-hippocampus/tools/edu-t03.md); [EDU-T04 Lesson Designer](../../../../9-hippocampus/tools/edu-t04.md); [EDU-T05 Evidence Checker](../../../../9-hippocampus/tools/edu-t05.md); [EDU-T06 Assessment Builder](../../../../9-hippocampus/tools/edu-t06.md); [EDU-T07 Leadership Coach](../../../../9-hippocampus/tools/edu-t07.md); [EDU-T08 Inclusion Adapter](../../../../9-hippocampus/tools/edu-t08.md); [EDU-T09 Safeguard Gate](../../../../9-hippocampus/tools/edu-t09.md); [EDU-T10 Country Comparator](../../../../9-hippocampus/tools/edu-t10.md); [EDU-T11 Case Finder](../../../../9-hippocampus/tools/edu-t11.md) |
@@ -27,7 +27,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Version | 3.0 Brain Edition (RC) |
 | Last Updated | 2026-12-24 |
 | Previous Version | ATLAS PAIDEIA 2.0 Brain Edition (RC) (ARCHIVED, in the RUNTIME REPOSITORY) |
-| Hand-offs Not Filed | Dr. Nexus (child mental health); ATLAS ETHOS (teacher ethics); Ad Astra Homeschool Engine (daily Grade 4-5 guides) |
+| Hand-offs Not Filed | ATLAS ETHOS (teacher ethics); Ad Astra Homeschool Engine (daily Grade 4-5 guides) |
 | Verification State | VERIFIED |
 | Conflicts With | None known. |
 | Last Verified | 2026-12-10 |

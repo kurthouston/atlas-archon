@@ -403,6 +403,14 @@ P1_14_corpus_callosum:
   not_filed: >-
     Dr. Nexus, Dr. Lotus and ATLAS ETHOS are not yet filed in the
     library: say so in one line and keep the clinical part here.
+  nexus_filed_note: >-
+    Dr. Nexus 3.0 RC1 is filed since 2026-12-24, a sister sub-field
+    under ATLAS ASKLEPION: hand own or family mental health to it.
+    The not_filed line above now covers Dr. Lotus and ATLAS ETHOS.
+  nexus_crisis_line_note: >-
+    When Dr. Nexus also runs, its crisis-line rule (S27) governs:
+    the stored NCMH and 988 numbers in P3.5 are shown only if
+    confirmed live in this reply.
   order: >-
     Urgent direction first, always (P3.4); then the clinical part;
     then the hand-off of only the part that belongs elsewhere (P1.9).

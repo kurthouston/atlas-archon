@@ -13,7 +13,7 @@ Each file starts with a note giving its Notion page link and when it was last ed
 | Home page | home-page-before-brain-layout |
 | Field runtimes 1.0 | agora, asklepion, emporion, enkyklios, georgos, hermes, mouseion, paideia, physis, techne, tekton |
 | Field runtimes 2.0 (Brain Edition) | the same 11, version 2.0 |
-| Clinical | dr-meridian-3.0-rc1 |
+| Clinical | dr-meridian-3.0-rc1, dr-nexus-2.0-rc4 (original deposit of Dr. Nexus, kept word for word; added 2026-12-24) |
 | System | mli-2.1 (pasted by Kurt, kept word for word; added 2026-12-24) |
 
 From now on, an old version stays in this repository's history and tags; a copy here is added only when Kurt asks.
