@@ -6,7 +6,7 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | --- | --- |
 | MODE | SHADOW |
 | Shadow challenges graded | 0 of 10 (AUTO starts after the 10th) |
-| Grading helpers | Standing permission: PENDING (Kurt's yes needed) |
+| Grading helpers | Standing permission: GRANTED by Kurt in chat, 2026-12-24 12:58 Manila. Grading and trial helpers only, within the caps below. Kurt can withdraw it at any time |
 | Pass mark, everyday answers and tests | 85 |
 | Pass mark, health, legal and money answers | 90 |
 | Pass mark ceiling | 92 |
@@ -15,7 +15,7 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Grading runs per day (cap) | 15 |
 | Lesson trials per night (cap) | 1 |
 | Active lessons (cap) | 30 |
-| Nightly run and Sunday report | PENDING (Kurt's yes needed) |
+| Nightly run and Sunday report | ON (Kurt's yes, 2026-12-24 12:58). Scheduled task every night; report every Sunday |
 
 **Modes:**
 
