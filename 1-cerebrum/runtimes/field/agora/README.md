@@ -17,7 +17,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS AGORA 3.0 — Social Sciences, Journalism and Information Runtime (Brain Edition) |
-| Hands Off To | [Dr. Meridian 3.1 RC1](../../clinical/dr-meridian/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md) |
+| Hands Off To | [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [SS-T01 Concept Explainer](../../../../9-hippocampus/tools/ss-t01.md); [SS-T02 Theory Comparer](../../../../9-hippocampus/tools/ss-t02.md); [SS-T03 Stats Helper](../../../../9-hippocampus/tools/ss-t03.md); [SS-T04 Data Finder](../../../../9-hippocampus/tools/ss-t04.md); [SS-T05 Chart and Media Reader](../../../../9-hippocampus/tools/ss-t05.md); [SS-T06 Study Appraiser](../../../../9-hippocampus/tools/ss-t06.md); [SS-T07 Research Design Helper](../../../../9-hippocampus/tools/ss-t07.md); [SS-T08 Policy Brief Builder](../../../../9-hippocampus/tools/ss-t08.md); [SS-T09 Verify Checker](../../../../9-hippocampus/tools/ss-t09.md); [SS-T10 News and Release Writer](../../../../9-hippocampus/tools/ss-t10.md); [SS-T11 Citation and Library Helper](../../../../9-hippocampus/tools/ss-t11.md); [SS-T12 Career and Licence Guide](../../../../9-hippocampus/tools/ss-t12.md) |
@@ -32,6 +32,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 03 Social Sciences |
+| Popular Fields | Economics; political science; psychology (as a science); sociology and anthropology; journalism and mass communication; library and information science; archives and records |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS AGORA 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 3 (Social Sciences, Journalism and Information); ATLAS Field Study 3 |

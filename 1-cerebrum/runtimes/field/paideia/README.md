@@ -32,6 +32,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 01 Education |
+| Popular Fields | Teacher education (BEEd, BSEd); early childhood education (preschool); special and inclusive education (SPED); subject teaching (English, maths, science); educational leadership and school management; curriculum and assessment; guidance and counselling in schools |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS PAIDEIA 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 1 (Education) |

@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every enquiry |
 | Overlaps With | All BR tools |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Hand-back packet (answer, confidence, safety note, next step, evidence line, check tag, routing note) |
 | Function | Coordinate the brain parts and work with START HERE |
 | Inputs | Outputs of all brain parts; START HERE settings |

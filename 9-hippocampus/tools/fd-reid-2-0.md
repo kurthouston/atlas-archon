@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Any search, external output or filing |
 | Overlaps With | BR-MEMORY 3.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Minimized data; re-identification risk state |
 | Function | Keep patients from being identified |
 | Inputs | Clinical content and identifiers |

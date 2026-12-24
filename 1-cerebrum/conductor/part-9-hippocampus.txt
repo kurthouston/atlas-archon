@@ -216,6 +216,9 @@ listed as "not used in this field" with the reason.
 Hard Rule 3 (P1.0C): every new runtime or upgrade is filed together
 with its compatibility matrix pairs, its common gate scale reading
 (P1.6B), its tool families and a real Compatibility label.
+SUB-FIELD: a new runtime for a narrower field of study is filed under
+its main field runtime (P1.8 SUB-FIELD RULE). A new main field
+runtime lists its Popular Fields.
 Each part in its own doc and code block. Every old rule gets a named
 new home. Nothing is lost.
 

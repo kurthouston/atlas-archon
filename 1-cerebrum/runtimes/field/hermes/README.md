@@ -17,7 +17,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS HERMES 3.0 — Services Runtime (Brain Edition) |
-| Hands Off To | [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md); [Dr. Meridian 3.1 RC1](../../clinical/dr-meridian/README.md) |
+| Hands Off To | [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [SV-T01 Concept Explainer](../../../../9-hippocampus/tools/sv-t01.md); [SV-T02 Board and Certification Exam Coach](../../../../9-hippocampus/tools/sv-t02.md); [SV-T03 Hospitality Operations Coach](../../../../9-hippocampus/tools/sv-t03.md); [SV-T04 Culinary and Food Safety Guide](../../../../9-hippocampus/tools/sv-t04.md); [SV-T05 Tourism and Travel Guide](../../../../9-hippocampus/tools/sv-t05.md); [SV-T06 Criminology and Criminal Justice Study Guide](../../../../9-hippocampus/tools/sv-t06.md); [SV-T07 Security, Fire, Disaster and OSH Helper](../../../../9-hippocampus/tools/sv-t07.md); [SV-T08 Maritime and Aviation Guide](../../../../9-hippocampus/tools/sv-t08.md); [SV-T09 Land Transport and Logistics Helper](../../../../9-hippocampus/tools/sv-t09.md); [SV-T10 Sports Coaching, Officiating and Fitness Helper](../../../../9-hippocampus/tools/sv-t10.md); [SV-T11 Beauty, Wellness and Personal Services Helper](../../../../9-hippocampus/tools/sv-t11.md); [SV-T12 Careers, Licences and Overseas Work Guide](../../../../9-hippocampus/tools/sv-t12.md) |
@@ -32,6 +32,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 10 Services |
+| Popular Fields | Hotel and restaurant management; tourism and travel; culinary arts; criminology and police work; fire and safety (DRRM, OSH); maritime (seafaring) and aviation services; transport and logistics; sports and fitness; beauty and wellness |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS HERMES 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Corpus 11 + Field Study 11 (Services); START HERE (Conductor) |

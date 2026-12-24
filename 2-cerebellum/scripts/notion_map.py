@@ -148,14 +148,25 @@ def runtime_sections(folder, n, slug):
 
 
 def runtimes():
+    """Main field runtimes, each followed by its sub-field runtimes (SUB-FIELD RULE), then system."""
+    def rec(card, group, parent=None):
+        title, f = record(card)
+        return {'group': group, 'folder': os.path.dirname(card), 'parent': parent,
+                'name': f.get('Name', title).split(' — ')[0], 'full': f.get('Name', title), 'f': f}
     out = []
-    for group in ('field', 'clinical', 'system'):
-        for card in sorted(glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes', group, '*', 'README.md'))):
-            title, f = record(card)
-            out.append({'group': group, 'folder': os.path.dirname(card),
-                        'name': f.get('Name', title).split(' — ')[0],
-                        'full': f.get('Name', title), 'f': f})
+    base = os.path.join(ROOT, '1-cerebrum/runtimes')
+    for card in sorted(glob.glob(os.path.join(base, 'field', '*', 'README.md'))):
+        main = rec(card, 'field')
+        out.append(main)
+        for sub in sorted(glob.glob(os.path.join(os.path.dirname(card), 'subfields', '*', 'README.md'))):
+            out.append(rec(sub, 'subfield', main['name']))
+    for card in sorted(glob.glob(os.path.join(base, 'system', '*', 'README.md'))):
+        out.append(rec(card, 'system'))
     return out
+
+
+def popular(r):
+    return [x.strip()[:1].upper() + x.strip()[1:] for x in plain(r['f'].get('Popular Fields', '')).split(';') if x.strip()]
 
 
 def tools_by_parent():
@@ -252,11 +263,16 @@ def build():
         pages.append({'key': key, 'title': title, 'parent': parent,
                       'intro': intro, 'trees': trees, 'icon': icon})
 
-    by_group = {}
-    for r in rts:
-        by_group.setdefault(r['group'], []).append(r)
-    rt_nodes = [(g.title() + ' runtimes', [r['name'] + ' — ' + plain(r['f'].get('Short Description', ''))
-                                         for r in by_group[g]]) for g in ('field', 'clinical', 'system') if g in by_group]
+    mains = [r for r in rts if r['group'] == 'field']
+    subrts = [r for r in rts if r['group'] == 'subfield']
+    systems = [r for r in rts if r['group'] == 'system']
+    subs_of = {m['name']: [r for r in subrts if r['parent'] == m['name']] for m in mains}
+
+    def desc(r):
+        return r['name'] + ' — ' + plain(r['f'].get('Short Description', ''))
+    rt_nodes = [('Main field runtimes (sub-fields inside)',
+                 [(desc(m), [desc(s) + ' (sub-field)' for s in subs_of[m['name']]]) for m in mains]),
+                ('System runtimes', [desc(r) for r in systems])]
 
     # Home
     home = tree('🧠 ATLAS ARCHON (GitHub: kurthouston/atlas-archon)', [
@@ -312,8 +328,12 @@ def build():
                                      'recipe-index.md — proven runtime combinations',
                                      'discovery-summary.md — current state',
                                      'access-instructions.md — how an AI connects']),
-        ('runtimes/', [(g + '/', [r['name'] for r in by_group[g]])
-                       for g in ('field', 'clinical', 'system') if g in by_group]),
+        ('runtimes/', [('field/ — main fields', [
+            (os.path.basename(m['folder']) + '/ — ' + m['name'],
+             [('subfields/', [os.path.basename(s['folder']) + '/ — ' + s['name']
+                              for s in subs_of[m['name']]])] if subs_of[m['name']] else [])
+            for m in mains]),
+            ('system/', [os.path.basename(r['folder']) + '/ — ' + r['name'] for r in systems])]),
         ('4-frontal-lobe/', ['HOW-CHANGES-WORK.md', 'compatibility-matrix.md',
                              'tool-families.md']),
         ('5-parietal-lobe/', ['inbox for new runtimes (GitHub Issues)']),
@@ -324,7 +344,8 @@ def build():
          [('What it is', tree('1 CEREBRUM', part_node('1', defs, subs)[1]), part_story('1', defs, subs)),
           ('What lives here', cer,
            f'The cerebrum folder holds the Conductor (START HERE), all {len(rts)} runtimes '
-           'sorted into field, clinical and system, and the files of the four lobes.')])
+           'sorted by main field of study, with each sub-field runtime inside its main field, '
+           'plus the system runtimes and the files of the four lobes.')])
     page('conductor', 'Conductor — START HERE', 'p1',
          'The big brain: nine parts, read in order, that decide how every question is handled.',
          [(f'Part {n} — {name}', tree(f'PART {n} {name.upper()} ({word})',
@@ -336,13 +357,25 @@ def build():
     page('runtimes', 'Runtimes — the small brains', 'p1',
          'Every runtime filed in ATLAS ARCHON. Each is built in the same nine brain parts.',
          [('All runtimes', tree(f'{len(rts)} RUNTIMES', [
-             (g.title(), [(r['name'], [plain(r['f'].get('Short Description', '')),
-                                       f"ID {r['f'].get('Runtime ID', '')} · {r['f'].get('Status', '')}"])
-                          for r in by_group[g]]) for g in ('field', 'clinical', 'system') if g in by_group]),
-           f'ATLAS ARCHON has {len(rts)} runtimes: {len(by_group.get("field", []))} field runtimes '
-           f'that cover every area of study and work, {len(by_group.get("clinical", []))} clinical '
-           f'runtime for personal health, and {len(by_group.get("system", []))} system runtime that '
-           'trains and tests the brain itself. Each one has its own page below.')])
+             ('Main fields of study', [
+                 (m['name'], [plain(m['f'].get('Short Description', '')),
+                              f"ID {m['f'].get('Runtime ID', '')} · {m['f'].get('Status', '')}",
+                              ('Popular fields', popular(m) or ['—'])] +
+                  ([('Sub-field runtimes', [(s['name'], [plain(s['f'].get('Field Level', '')),
+                                                         plain(s['f'].get('Short Description', ''))])
+                                            for s in subs_of[m['name']]])] if subs_of[m['name']] else []))
+                 for m in mains]),
+             ('System', [(r['name'], [plain(r['f'].get('Short Description', '')),
+                                      f"ID {r['f'].get('Runtime ID', '')} · {r['f'].get('Status', '')}"])
+                         for r in systems])]),
+           f'ATLAS ARCHON has {len(rts)} runtimes: {len(mains)} main field runtimes that cover '
+           'every area of study and work, '
+           + (f"{len(subrts)} sub-field runtime{'s' if len(subrts) != 1 else ''} filed under "
+              f"{'their' if len(subrts) != 1 else 'its'} main field "
+              f"({and_list([s['name'] + ' under ' + s['parent'] for s in subrts])}), " if subrts else '')
+           + f"and {len(systems)} system runtime{'s' if len(systems) != 1 else ''} that trains and "
+           'tests the brain itself. The popular fields under each name show what it covers. '
+           'Each runtime has its own page; a sub-field page sits inside its main field page.')])
     for r in rts:
         f = r['f']
         rt_tools = tools.get(r['full'].split(' — ')[0], []) or \
@@ -356,18 +389,30 @@ def build():
             ('Not for', [plain(f.get('Do NOT Use When', ''))]),
             ('Hands off to', [x.strip() for x in plain(f.get('Hands Off To', '')).split(';') if x.strip()] or ['—']),
             ('Works with others', [plain(f.get('Compatibility', ''))]),
-            (f'Tools ({len(rt_tools)})', rt_tools or ['—'])])
+            (f'Tools ({len(rt_tools)})', rt_tools or ['—'])] +
+            ([('Popular fields of study', popular(r))] if popular(r) else []) +
+            ([('Sub-field runtimes', [s['name'] for s in subs_of.get(r['name'], [])])]
+             if subs_of.get(r['name']) else []) +
+            ([('Main field', [f"{r['parent']} — {plain(f.get('Field Level', ''))}"])]
+             if r['group'] == 'subfield' else []))
         hands = list(dict.fromkeys(re.findall(r'ATLAS [A-Z]+|Dr\. Meridian', plain(f.get('Hands Off To', '')))))
         nsec = sum(len(runtime_sections(r['folder'], n, slug)) for n, _, _, slug in PARTS)
-        about_story = (f"Use {r['name']} for {lc(f.get('Short Description', ''))}. "
+        about_story = ((f"{r['name']} is a sub-field runtime under {r['parent']}. Its field is "
+                        f"{plain(f.get('Field Level', '')).replace('Sub-field: ', '')}. ")
+                       if r['group'] == 'subfield' else '') + (f"Use {r['name']} for {lc(f.get('Short Description', ''))}. "
                        f"It has {len(rt_tools)} tools of its own" +
                        ((f", and it passes work outside its field to {and_list(hands)}" if len(hands) <= 4 else
                          f", and it passes work outside its field to {', '.join(hands[:4])} and others") if hands else '') +
-                       '. It works with every other runtime under the shared safety scale and lead rules.')
+                       '. It works with every other runtime under the shared safety scale and lead rules.'
+                       + (f" Popular fields it covers include {and_list([lc(x) for x in popular(r)[:4]])}."
+                          if popular(r) else '')
+                       + (f" Its sub-field runtime{'s are' if len(subs_of[r['name']]) > 1 else ' is'} "
+                          f"{and_list([s['name'] for s in subs_of[r['name']]])}."
+                          if subs_of.get(r['name']) else ''))
         parts_story = (f"Like every runtime, {r['name']} is built in the same nine brain parts, "
                        f"{nsec} sections in all. The tree shows what each part holds, from its "
                        'thinking (part 1) to its memory (part 9).')
-        page('rt-' + r['name'], r['name'], 'runtimes',
+        page('rt-' + r['name'], r['name'], 'rt-' + r['parent'] if r['group'] == 'subfield' else 'runtimes',
              short(f.get('Purpose', ''), 300), [('About', about, about_story),
                                                 ('Inside its nine parts', parts_tree, parts_story)], icon='🧩')
     for n in ('4', '5', '6', '7'):

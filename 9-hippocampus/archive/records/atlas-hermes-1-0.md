@@ -6,7 +6,7 @@
 | --- | --- |
 | Source | old text: see `9-hippocampus/archive/` |
 | Name | ARCHIVED — ATLAS HERMES 1.0 — Services Runtime |
-| Hands Off To | [ATLAS EMPORION 1.0 (retired)](atlas-emporion-1-0.md); [ATLAS TEKTON 1.0 (retired)](atlas-tekton-1-0.md); [ATLAS AGORA 3.0](../../../1-cerebrum/runtimes/field/agora/README.md); [ATLAS MOUSEION 3.0](../../../1-cerebrum/runtimes/field/mouseion/README.md); [ATLAS TECHNE 1.0 (retired)](atlas-techne-1-0.md); [ATLAS GEORGOS 1.0 (retired)](atlas-georgos-1-0.md); [ATLAS PAIDEIA 3.0](../../../1-cerebrum/runtimes/field/paideia/README.md); [ATLAS ENKYKLIOS 1.0 (retired)](atlas-enkyklios-1-0.md); [Dr. Meridian 3.1 RC1](../../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Hands Off To | [ATLAS EMPORION 1.0 (retired)](atlas-emporion-1-0.md); [ATLAS TEKTON 1.0 (retired)](atlas-tekton-1-0.md); [ATLAS AGORA 3.0](../../../1-cerebrum/runtimes/field/agora/README.md); [ATLAS MOUSEION 3.0](../../../1-cerebrum/runtimes/field/mouseion/README.md); [ATLAS TECHNE 1.0 (retired)](atlas-techne-1-0.md); [ATLAS GEORGOS 1.0 (retired)](atlas-georgos-1-0.md); [ATLAS PAIDEIA 3.0](../../../1-cerebrum/runtimes/field/paideia/README.md); [ATLAS ENKYKLIOS 1.0 (retired)](atlas-enkyklios-1-0.md); [Dr. Meridian 3.1 RC1](../../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | NO |
 | Runtime ID | ARX-SRV-01 |

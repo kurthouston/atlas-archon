@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every enquiry; say-back for unclear, Level 2-3 or high-risk cases |
 | Overlaps With | BR-INTAKE 3.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Understanding state, subject record, unit status, open questions |
 | Function | Make sure the meaning is right |
 | Inputs | Intake record |

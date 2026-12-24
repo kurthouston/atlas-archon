@@ -6,7 +6,7 @@
 | --- | --- |
 | Source | old text: see `9-hippocampus/archive/` |
 | Name | ARCHIVED — ATLAS GEORGOS 1.0 — Agriculture, Forestry, Fisheries and Veterinary Runtime |
-| Hands Off To | [ATLAS TEKTON 1.0 (retired)](atlas-tekton-1-0.md); [ATLAS PHYSIS 1.0 (retired)](atlas-physis-1-0.md); [ATLAS EMPORION 1.0 (retired)](atlas-emporion-1-0.md); [ATLAS AGORA 3.0](../../../1-cerebrum/runtimes/field/agora/README.md); [ATLAS PAIDEIA 3.0](../../../1-cerebrum/runtimes/field/paideia/README.md); [Dr. Meridian 3.1 RC1](../../../1-cerebrum/runtimes/clinical/dr-meridian/README.md); [ATLAS ASKLEPION 1.0 (retired)](atlas-asklepion-1-0.md) |
+| Hands Off To | [ATLAS TEKTON 1.0 (retired)](atlas-tekton-1-0.md); [ATLAS PHYSIS 1.0 (retired)](atlas-physis-1-0.md); [ATLAS EMPORION 1.0 (retired)](atlas-emporion-1-0.md); [ATLAS AGORA 3.0](../../../1-cerebrum/runtimes/field/agora/README.md); [ATLAS PAIDEIA 3.0](../../../1-cerebrum/runtimes/field/paideia/README.md); [Dr. Meridian 3.1 RC1](../../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md); [ATLAS ASKLEPION 1.0 (retired)](atlas-asklepion-1-0.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | NO |
 | Runtime ID | ARX-AFV-01 |

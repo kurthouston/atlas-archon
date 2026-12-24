@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every reply |
 | Overlaps With | FD-SOURCE 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Sized three-level answer with confidence, safety note and next step |
 | Function | Keep effort, tone and length in range |
 | Inputs | Checking level, START HERE settings, draft |

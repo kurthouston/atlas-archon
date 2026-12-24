@@ -17,7 +17,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS GEORGOS 3.0 — Agriculture, Forestry, Fisheries and Veterinary Runtime (Brain Edition) |
-| Hands Off To | [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [Dr. Meridian 3.1 RC1](../../clinical/dr-meridian/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
+| Hands Off To | [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [AG-T01 Concept Explainer](../../../../9-hippocampus/tools/ag-t01.md); [AG-T02 Crop Doctor](../../../../9-hippocampus/tools/ag-t02.md); [AG-T03 Soil, Fertilizer and Water Planner](../../../../9-hippocampus/tools/ag-t03.md); [AG-T04 Crop Planner and Calendar](../../../../9-hippocampus/tools/ag-t04.md); [AG-T05 Livestock and Poultry Manager](../../../../9-hippocampus/tools/ag-t05.md); [AG-T06 Animal Health Triage](../../../../9-hippocampus/tools/ag-t06.md); [AG-T07 Aquaculture and Fisheries Helper](../../../../9-hippocampus/tools/ag-t07.md); [AG-T08 Forestry and Agroforestry Helper](../../../../9-hippocampus/tools/ag-t08.md); [AG-T09 Farm Business and Cost Calculator](../../../../9-hippocampus/tools/ag-t09.md); [AG-T10 Pesticide, Drug and Food Safety Checker](../../../../9-hippocampus/tools/ag-t10.md); [AG-T11 Programs, Permits and Reporting Guide](../../../../9-hippocampus/tools/ag-t11.md); [AG-T12 Careers, Degrees and Licences Guide](../../../../9-hippocampus/tools/ag-t12.md) |
@@ -32,6 +32,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Card Source | Auto-built by AI |
 | Status | RC |
 | ISCED Fields | 08 Agriculture |
+| Popular Fields | Crop farming and agronomy; animal (livestock and poultry) science; horticulture; forestry; fisheries and aquaculture; veterinary medicine |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS GEORGOS 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 8 (Agriculture, Forestry, Fisheries and Veterinary); ATLAS Field Study 8; START HERE v3.0 |

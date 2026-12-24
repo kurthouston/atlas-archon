@@ -16,5 +16,5 @@
 | Compatibility Status | CONDITIONALLY COMPATIBLE: follow the pair rules in the compatibility matrix (overlaps: TEKTON+MOUSEION). Static review 2026-12-24 |
 | Support Runtimes | [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md); [ATLAS MOUSEION 3.0](../../1-cerebrum/runtimes/field/mouseion/README.md) |
 | Dependencies | Emergency short path (P3.4) always first; live check after the urgent steps. Condition: TEKTON and MOUSEION parts never delay or crowd the emergency line; they stay short until the person is safe. |
-| Lead Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Lead Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Best For | A message mixing a live medical emergency with event planning (equipment/permits and music): emergency line first, other asks short and deferred |

@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | After intake, understanding and evidence |
 | Overlaps With | FD-PLAN-CHECK 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Decision state and draft recommendations |
 | Function | Make the clinical decision |
 | Inputs | Facts, meaning, images, state, checking level |

@@ -14,7 +14,7 @@
 | Status | Active |
 | Trigger | Every reply; on WORKED marks |
 | Overlaps With | FD-REID 2.0, FD-RUNTIME-PROV 2.0 |
-| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
+| Parent Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) |
 | Outputs | Committed state; worked log; recipe candidate after 3 WORKED |
 | Function | Decide what is remembered and filed |
 | Inputs | Patient state, settings, check results |
