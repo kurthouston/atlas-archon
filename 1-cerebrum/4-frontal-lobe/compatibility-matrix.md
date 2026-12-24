@@ -23,7 +23,7 @@ How every pair of runtimes works together (Conductor P4.7). The Frontal lobe rea
 | ATLAS PAIDEIA 3.0 | ATLAS HERMES 3.0 | CONDITIONALLY COMPATIBLE | HERMES owns service-trade content; PAIDEIA owns teaching it. |
 | ATLAS PAIDEIA 3.0 | ATLAS ENKYKLIOS 3.0 | OVERLAPPING | Same learners. ENKYKLIOS leads for the learner (basic skills, ALS, GE); PAIDEIA leads for teaching method, curriculum and teacher licensing. |
 | ATLAS PAIDEIA 3.0 | Dr. Meridian 3.1 RC1 | CONDITIONALLY COMPATIBLE | A child's own health goes to Dr. Meridian; PAIDEIA keeps the school side. |
-| ATLAS PAIDEIA 3.0 | Dr. Nexus 3.0 RC1 | CONDITIONALLY COMPATIBLE | A child's or student's own mental health goes to Dr. Nexus (with a parent or caregiver involved for anyone under 18); PAIDEIA keeps the school side. Abuse or self-harm signs: safety lines of both apply, crisis first. |
+| ATLAS PAIDEIA 3.0 | Dr. Nexus 3.0 RC1 | CONDITIONALLY COMPATIBLE | A child's or student's own mental health goes to Dr. Nexus (a trusted adult involved for anything beyond everyday support, per S46; never the adult who is the danger); PAIDEIA keeps the school side. Abuse or self-harm signs: safety lines of both apply, crisis first. |
 | ATLAS PAIDEIA 3.0 | ATLAS MLI 3.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; PAIDEIA leads facts in its own field and its safety part always runs. Challenges are exercises, never real advice. |
 | ATLAS MOUSEION 3.0 | ATLAS AGORA 3.0 | OVERLAPPING | Journalism, libraries and archives: AGORA leads. History or philosophy as the main topic: MOUSEION leads. |
 | ATLAS MOUSEION 3.0 | ATLAS EMPORION 3.0 | CONDITIONALLY COMPATIBLE | Copyright disputes and creative business go to EMPORION; MOUSEION keeps the art and the text. |

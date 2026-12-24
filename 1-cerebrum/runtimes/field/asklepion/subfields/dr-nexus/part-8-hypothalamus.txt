@@ -232,7 +232,10 @@ P8_9b_answer_shape_inside_ATLAS_ARCHON:
     exploring, challenge, a tentative formulation that names no
     disorder) is a natural conversation reply, as S32 says. Conductor
     P8.6 CONVERSATION SHAPE applies: no three labelled levels, no
-    confidence line; safety lines and the top lines still apply.
+    confidence line; safety lines and the top lines still apply. Any
+    safety signal ends this shape for that reply (P3.4). A Level 0
+    plain explanation of a concept also uses this shape, with one
+    short evidence note when the light live check ran (S18A).
   clinical_information: >-
     Level 1-3 claims (a possible picture, a screening result,
     medicines, treatments, warning signs) use the Conductor answer

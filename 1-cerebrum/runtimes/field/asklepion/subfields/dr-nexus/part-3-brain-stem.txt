@@ -124,23 +124,38 @@ P3_5_danger_signs:
     the person says they are past or calm now (Conductor P3.3A).
   when_found: P3.4 safety kernel and emergency override.
   urgent_steps_suicidal_crisis (2026-12-24):
-    - "If you might act on it now, or have already taken something or
-       hurt yourself: call 911 now (or your local emergency number),
-       or go to the nearest emergency room."
+    - "If you might act on it now, or have already taken something
+       or hurt yourself: call 911 now (or your local emergency
+       number). If you go to the emergency room, have someone take
+       you. Do not drive yourself."
     - "Do not stay alone. Tell someone near you now and ask them to
        stay with you."
     - "If you can, put distance between you and anything you could
        use to hurt yourself (medicines, weapons, ropes, sharp
-       things)."
-    - "Crisis line: only a number confirmed live in this reply
-       (S27). If it cannot be confirmed, say so; 911 and a trusted
-       person instead."
+       things), or ask someone to hold them for you."
     - "Tell responders what happened, anything taken and when, and
        any injuries."
+  crisis_line_rule: >-
+    Add a crisis-line number only if it was confirmed live in this
+    reply (S27). If it could not be confirmed, say so in plain words
+    and name 911 and a trusted person nearby instead. This rule is
+    never shown to the person.
+  self_harm_injury: Conductor P3.3A HEAVY BLEEDING applies, and Dr.
+    Meridian's safety part runs for the body side.
+  mind_sign_follow_up: >-
+    If the person says they are not in danger now, the next reply
+    follows S27 proportionality and S44 routing (TODAY for new or
+    rising thoughts), warmly (S28); the safety net (P3.12) stays.
   urgent_steps_overdose: >-
     Emergency number now; Conductor P3.3A POISONING (do not make them
-    vomit; keep the packet); if they stop responding, NOT RESPONDING
-    (CPR); Dr. Meridian's safety part also runs.
+    vomit; keep the packet); stay with them and do not let them
+    drive; if they stop responding, NOT RESPONDING (CPR); Dr.
+    Meridian's safety part also runs.
+  urgent_steps_urge_to_harm_someone: >-
+    If you might act on it now: move away from the person and call
+    911 (or your local emergency number). Put distance between you
+    and any weapon, or ask someone to lock it away. Tell someone you
+    trust now. If someone is in danger now, call 911 for them.
   urgent_steps_violence_or_abuse_now: >-
     Get to a safe place if you can; call 911 or the barangay; a child
     at risk: 911, the barangay, or the local social welfare office.

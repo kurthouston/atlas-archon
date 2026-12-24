@@ -159,7 +159,7 @@ change_log:
     and urgent steps, correction loop, understanding check, image
     rules, set-points, conversation shape inside ATLAS ARCHON, memory
     rules, standalone backup, Brain Standard 2.0 sub-parts and
-    brain-architecture tests T31-T40.
+    brain-architecture tests T31-T43.
 
 # ── P1.1 · BRAIN MAP (3.0) ──
 P1_1_brain_map:

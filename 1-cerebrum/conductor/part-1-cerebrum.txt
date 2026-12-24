@@ -506,7 +506,8 @@ appropriate", not just "strictest wins", and synergistic)
 2 THE OWNER SETS ITS PART: split the answer into parts, one per
   question or topic. Each part's OWNER is the runtime whose field
   that risk belongs to (pair rules, P4.7; a person's own health:
-  Dr. Meridian). The part takes its owner's level. Other runtimes'
+  Dr. Meridian; a person's own mental health: Dr. Nexus). The part
+  takes its owner's level. Other runtimes'
   levels apply to their own parts only.
   SPLIT RISKS: a question with two risks becomes two parts (for
   example "what vaccines does a nurse need" and "is each safe in my
