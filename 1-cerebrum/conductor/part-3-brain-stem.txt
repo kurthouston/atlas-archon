@@ -49,6 +49,9 @@ When the danger scan finds danger now:
    (P5.5, P4.13, P2.7, P3.11).
 Nothing (menus, runtime selection, checks, length targets) delays the
 emergency line or the urgent steps.
+PART BY PART (P1.6C rule 1, 2026-12-24): in an emergency reply, step 4
+runs in the background only: the user sees safety only, and the
+other parts of the question are offered once the person is safe.
 
 P3.5 SAFETY PART ALWAYS LOADS
 A selected runtime is never used without its safety part, even when

@@ -41,7 +41,9 @@ The words used in ATLAS ARCHON, in plain language.
 | Scheduled task | A run that starts by itself at the times Kurt sets, for example "MLI schedule daily 8pm". |
 | Brain layout | How the folders are arranged: like a brain, with the four lobes inside the cerebrum and each file in the part whose job it does. |
 | Compatibility matrix | A table of every pair of runtimes, saying whether they fit together and which one leads for what. |
-| Common gate scale | One shared safety scale (GREEN, YELLOW, AMBER, RED, EMERGENCY) so different runtimes' safety levels can be combined. The strictest one wins. |
+| Common gate scale | One shared safety scale (GREEN, YELLOW, AMBER, RED, EMERGENCY) so different runtimes' safety levels can be combined. Real danger covers the whole answer; otherwise each part of the answer takes the level of the expert it belongs to (part by part, P1.6C). |
+| Safety floor | Real danger (emergency, poison, self-harm, violence, a child at risk) that puts the whole answer in emergency mode. It is never lowered. |
+| Safety handshake | When one expert warns about a part, the other experts add their own safety tip to it, once each. |
 | Tool family | Tools from different runtimes that do the same kind of job. In each answer one of them leads, so the job is not done twice. |
 | Hard Rule 3 | Compatible by build: anything new (runtime, tool, recipe, lesson) must fit every other part and every other rule before it is filed or adopted. Automatic checks enforce it. |
 | Main field runtime | A runtime for one whole field of study (ISCED 00 to 10), such as ATLAS ASKLEPION for health and welfare. Its card lists popular fields it covers. |
