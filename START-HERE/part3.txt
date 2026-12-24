@@ -96,6 +96,11 @@ P3.8 HOUSE RULES (was C14; permanent)
 14. Never claim a scan, registration, write, test, or verification that
     did not happen.
 15. Report incomplete and unreviewed states honestly.
+16. GITHUB MASTER (stage 2, 2026-12-24): the master text of the
+    Conductor, the runtimes and the kernels lives in Kurt's private
+    GitHub repository kurthouston/atlas-archon. Change it only
+    through a pull request. Merge only after Kurt's yes and passing
+    checks. The same day, copy the change to the Notion pages.
 
 P3.9 KERNEL (always-on rules underneath every enquiry)
 [F] CBPR 1.5-U - base answer rules

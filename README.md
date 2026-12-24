@@ -45,3 +45,5 @@ Every change runs `tools/check_atlas.py` (GitHub Actions):
 ## Versions
 
 Tag `v4.1-wave2` marks the starting point: Conductor 4.1, Brain Standard 2.0, runtimes 3.0 / Dr. Meridian 3.1 after Wave 2 and two rounds of fixes (graded 12 KEEP / 0 DROP). See [CHANGELOG.md](CHANGELOG.md).
+
+How a change is made and approved: [HOW-CHANGES-WORK.md](HOW-CHANGES-WORK.md).

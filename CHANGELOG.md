@@ -4,6 +4,7 @@ Newest first. Earlier versions are archived in the Notion RUNTIME REPOSITORY; fr
 
 | Date | Change |
 | --- | --- |
+| 2026-12-24 | Stage 2 (approved by Kurt in chat, 2026-12-24, 08:24): GitHub becomes the master text. Conductor 4.1 adds P3.8 rule 16, a GitHub line in P5.4 and in the P9.6 sync check. PR form and HOW-CHANGES-WORK.md added. |
 | 2026-12-24 | Kernels CBPR 1.5-U and ATLAS WORKS 2.0 copied word for word into `kernels/`. |
 | 2026-12-24 | Migration stage 1: master text moved to this repository (tag `v4.1-wave2`). Tables stay in Notion. |
 | 2026-12-24 | 6 lessons approved by Kurt (from the Project Aether Challenge 01 grading). |
