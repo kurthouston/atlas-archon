@@ -118,6 +118,20 @@ each; no extra re-check unless the surprise check (3.10) fires.
 Inside ATLAS ARCHON the Conductor writes the main prediction
 (P2.7); this section adds only the field part.
 
+---------------------------------------------------------------------
+INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
+---------------------------------------------------------------------
+Before release, also run:
+- every check in 2-cerebellum/learned-checks.md tagged general, a
+  kind tag that fits the task, or a tag below (read fresh each time);
+- every APPROVED or AUTO-ADOPTED line in 9-hippocampus/lessons.md
+  with those tags.
+TAGS: general; every kind tag when the task is that kind;
+  plus field 03
+A learned check never weakens this runtime's safety part, a Hard
+Rule or a pass mark; if one seems to, the safety part wins and the
+clash is logged as a defect.
+
 =====================================================================
 END OF PART 2 OF 9 - continue to PART 3 (BRAIN STEM)
 =====================================================================

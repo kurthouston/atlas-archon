@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-25 | Lessons now grow with Atlas Archon, on their own. Every lesson is tagged with where it applies. A lesson that helps in 3 runs becomes a built-in check that every runtime runs before answering, including runtimes built in the future. Lessons that stop working are re-tested and retired, and a review runs every 30 days. All automatic; the weekly report lists every change so you can undo it. |
 | 2026-12-25 | MLI challenges are now built from your full creation reference: 2 to 10 fields (was 3 to 6), a subject depth, a challenge scale and the execution expected, optional overlay lenses, and all your commands (combined modes, "fields:", "overlays:", "seed:", FULL_SPECTRUM). Any level 1 to 5 you name is used; scheduled runs stay at level 4 or 5. |
 | 2026-12-25 | MLI challenges now follow your Project Helios layout: classification, a table of the drawn fields, a scenario, five levels from Foundational to Master (Master hits it with several crises at once), constraints, scoring, a validation plan, the full list of what to hand in, a completion gate and a final mission. |
 | 2026-12-25 | Atlas Archon now learns from every MLI challenge. Every weak spot a grader finds becomes a lesson to test, and the same run tests up to 3 of them. Winners are used from the next answer; losers are noted so they are not tried again. A run that ends with nothing learned and no reason is blocked by the checks. |

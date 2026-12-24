@@ -241,7 +241,8 @@ Header .. name, ID, version "x.0 Brain Edition (RC)", field, family,
 Part 1 CEREBRUM ..... identity, scope, hand-offs, brain map, START
                       HERE compatibility (native, no own menu),
                       hand-back packet.
-Part 2 CEREBELLUM ... quiet 12-check + field checks; gap fix rule.
+Part 2 CEREBELLUM ... quiet 12-check + field checks; gap fix rule;
+                      INHERITED LESSONS block with its TAGS (P9.15).
 Part 3 BRAIN STEM ... rules that never bend; safety gate; emergency
                       lines; refusal style.
 Part 4 FRONTAL ...... tools (ID, trigger, steps, output, limits).
@@ -357,6 +358,9 @@ lessons, recipe and tool notes, the health page. Always through a
 pull request with passing checks, which it merges itself (P3.8 rule
 16). Never alone: Conductor rules, runtime text, safety parts,
 kernels, the quality gate, lower pass marks, or any deletion.
+Exception (P9.15, Kurt 2026-12-25 03:35, full auto): learned checks
+in 2-cerebellum/learned-checks.md are added, merged and retired
+alone; they only add care and never weaken safety or pass marks.
 NIGHTLY: a scheduled run reads new tickets, finds candidates, runs at
 most 1 trial, and in AUTO adopts or retires. SUNDAY: a plain weekly
 report to Kurt: passes, retries, lessons adopted or retired, pass
@@ -467,6 +471,35 @@ LIMITS: one proposal of each kind open at a time (cap in
 AUTONOMY.md). A new runtime is never merged without Kurt's yes, in
 any mode. Nothing is deleted. Lessons about one narrow field end with
 "(field NNNN)"; about a discovered topic, "(topic: name)".
+
+P9.15 LESSONS FOR EXPANSION (NEW, 2026-12-25; Kurt: "make sure this
+can be perpetuated. I want it in full auto.")
+Lessons must serve every runtime, including ones built later.
+1 TAGS: every lesson line ends with "| tags: ..." using only words
+  in 9-hippocampus/lesson-tags.md (kinds of work, plus field codes).
+  New lessons are tagged when written.
+2 PROVEN COUNT: APPROVED, AUTO-ADOPTED and PROMOTED lines carry
+  "| proven N". After each graded run, every active lesson whose tags
+  fit the task gains 1 if the grader named no defect of its kind.
+3 PROMOTE AT 3: a lesson at proven 3 becomes PROMOTED; its rule is
+  copied, word for word, into 2-cerebellum/learned-checks.md with an
+  ID (LC-001 ...), its tags and its source lesson. APPROVED lines
+  keep their status and gain only the PROMOTED note.
+4 INHERIT: every runtime's Part 2 has an INHERITED LESSONS block with
+  its TAGS (general, the kind tags of its task, its field codes). A
+  new runtime or sub-field is built with this block (P9.8, P9.14);
+  the checks refuse a runtime without it.
+5 DEFECT CAME BACK: if a lesson's defect returns after adoption, it
+  is listed under "Defect came back" and re-trialled first in the
+  next run; two failed re-trials retire it (APPROVED: listed only).
+6 REVIEW EVERY 30 DAYS (by the next MLI run): merge lessons with the
+  same tags and fix; retire AUTO-ADOPTED lessons unused for 90 days;
+  keep at most 30 active lessons and 40 learned checks; write the
+  date on "Last lesson review". HEALTH turns red after 45 days.
+7 FULL AUTO: all of this runs without Kurt's yes, through pull
+  requests that pass every check, and is listed in the weekly report
+  so Kurt can undo any item ("undo 3"). Nothing here may weaken a
+  safety part, a Hard Rule, a house rule or a pass mark.
 
 GOVERNING PRINCIPLE: A library that cannot discover its own contents
 is incomplete. A Conductor that cannot safely evaluate newly
