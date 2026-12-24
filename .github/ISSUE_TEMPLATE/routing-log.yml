@@ -9,6 +9,29 @@ body:
       label: Enquiry summary (generic, no names or personal details)
     validations:
       required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field of study (ISCED-F code and name)
+      description: The narrowest field the enquiry belongs to, 4 digits, for example "0913 Nursing and midwifery". Feeds the sub-field watch (Conductor P9.14)
+  - type: input
+    id: topic
+    attributes:
+      label: Discovered topic (only if no official field fits)
+      description: Leave empty when the official field above fits. Otherwise a short plain name for the new topic, reusing the exact name already in 9-hippocampus/subfields/watch.md if it is the same topic. The field above then holds the closest official field
+  - type: input
+    id: grade
+    attributes:
+      label: Final grade (0 to 100)
+      description: The quality-gate score of the final answer, if it was graded
+  - type: dropdown
+    id: ownrules
+    attributes:
+      label: Needs its own rules, tools or sources?
+      description: Did a good answer need rules, tools or sources the lead runtime does not have? If yes, say what in the outcome box
+      options:
+        - "No"
+        - "Yes"
   - type: textarea
     id: routing
     attributes:

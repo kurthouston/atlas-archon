@@ -472,6 +472,8 @@ RUNTIMES .............. 1-cerebrum/runtimes/field/<main>/: one
                         9-hippocampus/runtimes-table
 SUB-FIELD RUNTIMES .... 1-cerebrum/runtimes/field/<main>/subfields/
                         <name>/ (same layout; SUB-FIELD RULE below)
+DISCOVERED SUB-FIELDS . 1-cerebrum/runtimes/field/<main>/discovered/
+                        <name>/ (same layout; P9.14)
 SYSTEM RUNTIMES ....... 1-cerebrum/runtimes/system/ (ATLAS MLI, same
                         layout; stage 6). MLI records (results,
                         no-repeat register, schedule):
@@ -508,6 +510,12 @@ medicine) sits under ATLAS ASKLEPION (09 Health and welfare). A
 runtime that fits no field of study stays in runtimes/system/.
 POPULAR FIELDS: every main field runtime card lists well-known
 fields of study it covers, in plain words (row Popular Fields).
+SUB-FIELD GROWTH: when a new sub-field runtime is due is decided by
+the four-sign watch in P9.14; Kurt says yes or no to each one.
+TWO KINDS (Kurt, 2026-12-24 15:43): real-world sub-fields (on the
+official ISCED-F list) live in subfields/; discovered sub-fields
+(found by ATLAS ARCHON, not on the list) live in discovered/, inside
+the same main field. They are kept in separate tables (P9.14).
 BRAIN LAYOUT (stage 7, 2026-12-24; Kurt's request): the folders follow
 P1.2. The four lobes sit inside the cerebrum (it "holds the lobes"):
 1-cerebrum/4-frontal-lobe/ to 7-occipital-lobe/. Each file lives in

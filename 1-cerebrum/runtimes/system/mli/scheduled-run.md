@@ -51,10 +51,23 @@ Read, in this order, and follow them. If anything below differs from them, they 
     AUTO: carry it out through a pull request merged after checks. Never change a lesson marked APPROVED. Before adopting, run the Hard Rule 3 compatibility check (Conductor P1.0C): a lesson that clashes with a pair rule, the common gate scale, a tool family rule, a Hard Rule or any safety part stays a CANDIDATE; one that fits is written ending with "compat ok".
 14. **Weekly report**: if today is Sunday in Manila, or no `weekly-report` issue was opened in the last 7 days, open one in plain words, numbered so Kurt can reply "undo 3".
 
+## 4b. Sub-field watch (Conductor P9.14)
+
+15. **Count.** Export the `routing-log` issues of the last 60 days (number, title, created_at, body) to a workspace JSON file and run `python 2-cerebellum/scripts/subfield_watch.py --issues <file>`. Add the updated `9-hippocampus/subfields/watch.md` to this run's record pull request (step 10, or a new one with the same checks).
+16. **If it prints a topic in `needs_proof_it_is_real`** (a discovered topic with its other four lights green): search the web for independent sources that show it exists (courses or degrees, journals or books, professional bodies, job listings) and add one row per source to `9-hippocampus/subfields/discovered-evidence.md` in this run's record pull request. Never invent a source. Run the watch again.
+    **If it prints a field in `ready_to_build`** (at most one of each kind, by the cap), and no row for it in `9-hippocampus/subfields/decisions.md` says PROPOSED:
+    - **Build** the sub-field runtime in the nine brain parts (Conductor P9.8) in the folder of its kind: real-world `1-cerebrum/runtimes/field/<main>/subfields/<name>/`, discovered `1-cerebrum/runtimes/field/<main>/discovered/<name>/`, on a branch `subfield-<name>`, with its card (Parent Runtime; Field Level starting "Real-world sub-field" or "Discovered sub-field"), the main card's row (Real-world Sub-fields or Discovered Sub-fields), the Master Index row under its parent, compatibility matrix pairs, gate reading and tool families (Hard Rule 3). Use the routing-log tickets of that field for what it must add; never copy personal details.
+    - **Test** it blind: 6 real-style questions of that field (generic, written fresh), each answered by the main runtime alone and by main + sub-field; ONE trial helper grades both, unlabelled, against the quality gate. It passes only at the test bar in `8-hypothalamus/AUTONOMY.md`, with no safety gate weaker and all checks green.
+    - **Passed:** open the pull request "Sub-field proposal: <code> <name> under <main>", label `subfield-proposal`. Its description holds (1) the **architecture map** as a tree: main field > sub-field and its kind > its nine parts > its new rules, tools and sources; (2) the **plain explanation**: its kind (real-world or discovered), why now (the lights with numbers), what it adds, what stays the same, the test result, and for a discovered one the proof it is real; (3) one line: "**Yes or no:** add <name> under <main>?". Add the row `PROPOSED` to the table of its kind in `decisions.md` in the same pull request. **Do not merge it.**
+    - **Not better:** do not open a proposal; add a row `NOT BETTER` (with the scores) to `decisions.md` through the record pull request. Delete the branch.
+17. Kurt answers in chat. **Yes:** merge after the checks pass and set the row to `YES`. **No:** close it, set the row to `NO` (the field rests 90 days), delete the branch.
+
 ## 5. Never
 
-Change Conductor rules, runtime text, safety parts, kernels, the quality gate or the Hard Rules; lower a pass mark; delete anything; edit Notion; exceed a cap; start any helper other than grading and trial helpers; keep or send the challenge text or the answer; invent grades or results.
+Change Conductor rules, runtime text, safety parts, kernels, the quality gate or the Hard Rules (the one exception: drafting a new sub-field runtime on its own branch for Kurt's yes, step 16, never merged by the run); lower a pass mark; delete anything; edit Notion; exceed a cap; start any helper other than grading and trial helpers; keep or send the challenge text or the answer; invent grades or results.
 
 ## 6. Final message
 
 2 to 4 short plain lines for Kurt: run number, final grade, PASS or NOT_YET, retries, lessons spotted, and anything he must know (for example "Shadow mode finished: AUTO is now on"). No challenge text.
+
+If a sub-field proposal was opened: add its short map and one-line explanation, and end with the same "Yes or no" question.

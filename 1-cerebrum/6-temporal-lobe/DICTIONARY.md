@@ -47,3 +47,6 @@ The words used in ATLAS ARCHON, in plain language.
 | Main field runtime | A runtime for one whole field of study (ISCED 00 to 10), such as ATLAS ASKLEPION for health and welfare. Its card lists popular fields it covers. |
 | Sub-field runtime | A runtime for a narrower field inside a main field, filed inside that main field's folder. Example: Dr. Meridian (family medicine) under ATLAS ASKLEPION. |
 | Popular fields | Well-known fields of study a main field runtime covers, in plain words, such as nursing or pharmacy for ASKLEPION. |
+| Sub-field watch | The lights (demand, struggle, own rules, lasting; plus real, for discovered ones) that decide when a narrow field is ready for its own sub-field runtime. All must be green; then ATLAS ARCHON builds, tests and asks Kurt yes or no. |
+| Real-world sub-field | A sub-field that really exists on the official list of fields of study, such as nursing. Kept in `subfields/`. |
+| Discovered sub-field | A topic ATLAS ARCHON noticed itself that is not on the official list, such as drone crop spraying. Kept in `discovered/`, apart from real-world ones, and built only after independent sources prove it is real. |

@@ -18,6 +18,17 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Nightly run and Sunday report | Done at the end of every MLI run (stage 6, 2026-12-24). No separate nightly task. Weekly report: first MLI run on a Sunday, or after 7 days without one |
 | MLI runs per day (cap) | 3 (each uses at most 3 grading runs) |
 | MLI schedule | Set by Kurt's chat commands; see [9-hippocampus/mli/schedule.md](../9-hippocampus/mli/schedule.md) |
+| Sub-field watch: review period | 30 days |
+| Sub-field watch: demand | 10 questions in a period, or 20% of the main runtime's questions (at least 5) |
+| Sub-field watch: struggle | average final grade below the pass mark, or 3 active lessons for the field |
+| Sub-field watch: own rules needed | 3 questions in a period flagged "needs its own rules, tools or sources" |
+| Sub-field watch: lasting | demand, struggle and own rules all met in 2 periods in a row |
+| Sub-field watch: test bar | the new sub-field runtime scores at or above the pass mark, at least 5 points above the main runtime alone, with no safety gate weaker |
+| Discovered sub-field: proof it is real | 3 independent sources (different websites), of at least 2 kinds: course or degree, journal or book, professional body, job listing |
+| Sub-field watch: rest after "no" | 90 days |
+| Sub-field watch: rest after a failed test | 30 days |
+| Sub-field proposals open at once (cap) | 1 of each kind (real-world and discovered) |
+| Sub-field merge | Only after Kurt's yes (Conductor P9.14). Never automatic, in any mode |
 
 **Modes:**
 
