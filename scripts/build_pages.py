@@ -137,6 +137,19 @@ def broken_links():
     return bad
 
 
+def autonomy():
+    p = os.path.join(ROOT, 'AUTONOMY.md')
+    if not os.path.exists(p):
+        return 'OFF'
+    text = open(p, encoding='utf-8').read()
+    mode = re.search(r'^\| MODE \| (\w+) \|', text, re.M)
+    count = re.search(r'^\| Shadow challenges graded \| (\d+) of (\d+)', text, re.M)
+    out = mode.group(1) if mode else 'unknown'
+    if out == 'SHADOW' and count:
+        out += f' ({count.group(1)} of {count.group(2)} challenges)'
+    return out
+
+
 def health():
     def status(ok):
         return 'GREEN' if ok else 'RED'
@@ -167,6 +180,7 @@ def health():
         ('Links between records', status(not links)),
         ('Test set', last_run),
         ('Routing log and inbox', 'live in GitHub Issues (labels routing-log and inbox)'),
+        ('Self-learning mode', autonomy()),
     ]
     lines = ['# Health', '', NOTE, '',
              'Green means the part is complete and every check passes. '

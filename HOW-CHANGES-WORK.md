@@ -16,6 +16,12 @@ This GitHub repository holds the **master text** of ATLAS ARCHON. Until the swit
 - **Inbox:** new runtimes pasted through the "New runtime" form, label `inbox`. Filing one into the library is a change and needs a pull request.
 - Recipe, tool and card updates are gathered into one pull request (at `/sleep`, or when Kurt asks).
 
+## Self-learning (stage 5)
+
+- In **shadow mode** (the first 10 graded challenges), the system checks and retries answers and works out lessons, but adopts nothing.
+- In **auto mode**, it also adopts and retires lessons and updates records itself, through pull requests it merges after the checks pass. Each one is listed in the Sunday report, where Kurt can undo it.
+- Settings and the stop switch: [AUTONOMY.md](AUTONOMY.md). Rules: Conductor P2.8 and P9.12.
+
 ## Rules
 
 - A removed or changed rule line needs Kurt's yes and the PR label `kurt-approved-removal`; otherwise the checks fail.
