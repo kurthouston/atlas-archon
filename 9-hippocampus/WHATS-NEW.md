@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-24 | Every tree in the Notion map now has a short plain-words story above it. The stories are written from GitHub at the same time as the trees, so their numbers and names update together. |
 | 2026-12-24 | Notion is now a map, not a system: the ATLAS ARCHON page in Notion shows GitHub as hierarchy trees, one page per part and per runtime, and rebuilds itself on every change in GitHub (after a one-time key setup). The old Notion system pages are kept in one archive page, unused. |
 | 2026-12-24 | New Hard Rule 3, compatible by build (Kurt's rule): anything Atlas Archon creates or adopts, by itself or on request, must fit every other part and every other rule before it is filed or adopted. Automatic checks block anything that does not fit. |
 | 2026-12-24 | Tools now work together too: the 171 tools are grouped into 18 families by job. In each answer one tool per family leads and the others only add their field checks, so nothing is done twice. Safety tools are never merged. |
