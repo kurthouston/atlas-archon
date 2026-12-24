@@ -34,3 +34,8 @@ The words used in ATLAS ARCHON, in plain language.
 | Auto mode | The system adopts and retires lessons itself after blind tests. Rules, runtimes and safety still need Kurt's yes. |
 | Trial | A blind test of a lesson: the same tests run with and without it. |
 | Tag | A saved point in history, like v4.1-stage3, that can always be brought back. |
+| MLI | ATLAS MLI, the challenge runtime: it makes, solves and grades deep strategic challenges so ATLAS ARCHON can learn. |
+| MLI run | One full challenge cycle: draw, build, solve, grade, retry if needed, record results and lessons. |
+| Fingerprint | A short code for a challenge's make-up (fields, levels, time, region, problem type). Kept so no challenge repeats. It is not the challenge itself. |
+| Seed | The number that starts the random draw. Shown so the draw can be checked. |
+| Scheduled task | A run that starts by itself at the times Kurt sets, for example "MLI schedule daily 8pm". |

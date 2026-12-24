@@ -15,7 +15,9 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Grading runs per day (cap) | 15 |
 | Lesson trials per night (cap) | 1 |
 | Active lessons (cap) | 30 |
-| Nightly run and Sunday report | ON (Kurt's yes, 2026-12-24 12:58). Scheduled task every night; report every Sunday |
+| Nightly run and Sunday report | Done at the end of every MLI run (stage 6, 2026-12-24). No separate nightly task. Weekly report: first MLI run on a Sunday, or after 7 days without one |
+| MLI runs per day (cap) | 3 (each uses at most 3 grading runs) |
+| MLI schedule | Set by Kurt's chat commands; see [9-hippocampus/mli/schedule.md](9-hippocampus/mli/schedule.md) |
 
 **Modes:**
 

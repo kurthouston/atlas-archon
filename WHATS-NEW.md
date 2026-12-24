@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-24 | Stage 6: ATLAS MLI, the challenge runtime. It makes deep, random strategic challenges that never repeat, solves them, has them graded, retries if they fall short, and keeps only the results and lessons. Kurt starts or schedules it by chat (for example "MLI schedule daily 8pm"). Learning now happens at the end of each MLI run, so no separate nightly task is needed. |
 | 2026-12-24 | Stage 5: ATLAS ARCHON checks its important answers against a high pass mark, retries when they fall short, and learns lessons by itself. It starts in shadow mode for 10 challenges, then switches to automatic learning. |
 | 2026-12-24 | Lessons from the Omega Protocol challenge (graded 65): nine new habits approved by Kurt, and the all-fields recipe now has a step-by-step build order for big challenges. |
 | 2026-12-24 | Stage 4: everything is arranged by the nine brain parts. The tables are now files with readable pages, the routing log and the inbox are GitHub Issues, and there is a health page, a dictionary and a test set. The Conductor now points to these GitHub homes. Notion stays as a backup during a one-week trial. |

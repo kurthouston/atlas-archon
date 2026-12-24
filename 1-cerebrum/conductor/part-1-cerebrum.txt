@@ -415,6 +415,10 @@ RUNTIMES .............. 1-cerebrum/runtimes/field/ and clinical/: one
                         folder per runtime = its 9 part files + its
                         card (README). Readable table:
                         9-hippocampus/runtimes-table
+SYSTEM RUNTIMES ....... 1-cerebrum/runtimes/system/ (ATLAS MLI, same
+                        layout; stage 6). MLI records (results,
+                        no-repeat register, schedule):
+                        9-hippocampus/mli/
 TOOLS ................. 9-hippocampus/tools/ (one file per tool)
 RECIPES ............... 9-hippocampus/recipes/ (one file per recipe)
 ROUTING LOG ........... GitHub Issues, label routing-log (one ticket

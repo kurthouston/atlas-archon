@@ -1,0 +1,19 @@
+# ML-T07 Retry Coach
+
+<!-- RECORD:tool | one field per row; edit values only -->
+
+| Field | Value |
+| --- | --- |
+| Tool Name | Retry Coach |
+| Restrictions | At most 2 retries; stop early if a retry scores lower; safety fail is held. |
+| What It Does | On NOT_YET or a gate fail, fixes only what failed, keeps the rest, and sends the revision to a new fresh grader. |
+| Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
+| Tool ID | ML-T07 |
+| Validation Requirements | New grader each time. |
+| Status | Active |
+| Trigger | NOT_YET or a hard-gate fail |
+| Overlaps With | ML-T06 |
+| Parent Runtime | [ATLAS MLI 3.0](../../1-cerebrum/runtimes/system/mli/README.md) |
+| Outputs | Revised answer |
+| Function | Cerebellum — retry (2.8) |
+| Inputs | Grader defects; answer |

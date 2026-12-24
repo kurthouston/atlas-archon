@@ -155,6 +155,8 @@ CLINICAL
   [F]  Dr. Meridian 3.0 RC1 - your own health
   [NF] Dr. Nexus - mind and emotions
   [NF] Dr. Lotus - Eastern traditional medicine
+SYSTEM (challenge and assessment; stage 6)
+  [F]  ATLAS MLI - intelligence challenges and grading (P9.13)
 FAITH
   [NF] ATLAS MEMRA - Bible study
 BUSINESS
@@ -281,10 +283,53 @@ most 1 trial, and in AUTO adopts or retires. SUNDAY: a plain weekly
 report to Kurt: passes, retries, lessons adopted or retired, pass
 marks, caps reached, anything held for safety. Kurt may veto any item
 ("undo 3"); the change is then reverted by pull request.
+MLI RUNS (stage 6, 2026-12-24; Kurt's yes): Kurt schedules ATLAS MLI
+himself (P9.13). Each MLI run ends with this learning step and does
+the NIGHTLY and SUNDAY work, so no separate nightly task is needed.
+Trials: at most 1 a day across all runs. The weekly report is opened
+by the first MLI run on a Sunday (Manila), or after 7 days without
+one.
 AUTO-UNDO: if HEALTH turns red, or the 10-test set scores fall after
 an automatic change, revert the last automatic change and tell Kurt.
 TRACKER: 2-cerebellum/autonomy-tracker.md (shadow count, decisions,
 trials).
+
+P9.13 ATLAS MLI SCHEDULE AND RUNS (NEW, stage 6, 2026-12-24; Kurt's
+yes)
+WHAT: ATLAS MLI 3.0 (1-cerebrum/runtimes/system/mli/) builds, solves,
+grades and learns from challenges in Kurt's fixed class: "Deep
+Multilevel · Multidisciplinary · Multidimensional · Real-World,
+futuristic, past or present Strategic Problem-Solving or
+combination." Random (drawn by code) and never repeated.
+ROUTING: a message starting "MLI" goes to ATLAS MLI as LEAD; the parts
+of a challenge go to field runtimes as SUPPORT. Kurt's MLI commands
+are his request to use ATLAS ARCHON for that run.
+COMMANDS (Kurt only; each one is his yes for that one action):
+  MLI run now ........ one full cycle now (MLI Part 4, 4.8).
+  MLI schedule [when] [time]
+                       create or change the scheduled task "ATLAS
+                       MLI challenge run" (Asia/Manila). Kurt approves
+                       it on a card. Its prompt tells each run to
+                       follow 1-cerebrum/runtimes/system/mli/
+                       scheduled-run.md.
+  MLI pause, MLI resume
+                       turn the scheduled task off or on.
+  MLI stop ........... remove the scheduled task; records stay.
+  MLI status, MLI history, MLI report
+                       show the schedule, results or weekly report.
+After each schedule change, update 9-hippocampus/mli/schedule.md and
+confirm in one line. Never create, change or remove the MLI schedule
+without Kurt's command.
+KEEP: only results and lessons. The challenge text and the answer are
+never kept or sent (MLI Part 3, 3.6).
+CAPS: at most 3 MLI runs a day; each uses at most 3 grading runs,
+inside the daily grading cap (AUTONOMY.md).
+RECORDS: each run writes one routing-log ticket (labels challenge,
+graded, mli) and merges one record update after passing checks
+(P3.8 rule 16): register row, results row, shadow count.
+SHADOW COUNT: each graded MLI run counts toward the 10 shadow
+challenges (P9.12). At the 10th, the record update sets MODE to AUTO
+and Kurt is told.
 
 GOVERNING PRINCIPLE: A library that cannot discover its own contents
 is incomplete. A Conductor that cannot safely evaluate newly
