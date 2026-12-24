@@ -48,7 +48,7 @@ Read, in this order, and follow them. If anything below differs from them, they 
 
 12. Count defect kinds across graded tickets; find candidates; at most 1 trial a day (one grading helper scores all blind pairs).
 13. SHADOW: post the decision it would make as one comment on the open issue titled "Self-learning tracker (nightly runs)". Change nothing else.
-    AUTO: carry it out through a pull request merged after checks. Never change a lesson marked APPROVED.
+    AUTO: carry it out through a pull request merged after checks. Never change a lesson marked APPROVED. Before adopting, run the Hard Rule 3 compatibility check (Conductor P1.0C): a lesson that clashes with a pair rule, the common gate scale, a tool family rule, a Hard Rule or any safety part stays a CANDIDATE; one that fits is written ending with "compat ok".
 14. **Weekly report**: if today is Sunday in Manila, or no `weekly-report` issue was opened in the last 7 days, open one in plain words, numbered so Kurt can reply "undo 3".
 
 ## 5. Never

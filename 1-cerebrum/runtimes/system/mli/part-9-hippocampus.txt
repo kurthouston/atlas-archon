@@ -126,6 +126,10 @@ After the record update, run the Conductor's learning step:
     tracker issue ("Self-learning tracker"); change nothing else.
     AUTO: carry it out through a pull request merged after checks
     (P9.12). APPROVED lessons are never changed.
+    Before adopting, check the lesson against the pair rules, the
+    common gate scale, the tool families, the Hard Rules and every
+    runtime's safety part (Hard Rule 3, Conductor P1.0C). Clash: it
+    stays a CANDIDATE. Fits: the lesson line ends with "compat ok".
  5. Weekly report: if today is Sunday (Manila), or no weekly-report
     issue was opened in the last 7 days, open one, labelled
     weekly-report, in plain words, numbered so Kurt can reply

@@ -22,6 +22,10 @@ Checks:
 8. Tool families (stage 8): every tool record has a Tool Family listed
    on 1-cerebrum/4-frontal-lobe/tool-families.md, and every tool named
    on that page exists.
+9. Hard Rule 3, compatible by build (Conductor P1.0C): no filed runtime
+   card says UNVERIFIED; every recipe uses filed runtimes and has a
+   Compatibility Status that matches the pair labels of its runtimes;
+   every AUTO-ADOPTED lesson ends with "compat ok".
 """
 import glob
 import os
@@ -183,10 +187,55 @@ def tool_families():
         errors.append(f'tool-families.md: {x} is not a tool record')
 
 
+def compatible_by_build():
+    cards, labels = {}, {}
+    for p in glob.glob(os.path.join(ROOT, '1-cerebrum', 'runtimes', '*', '*', 'README.md')):
+        text = open(p, encoding='utf-8').read()
+        name = re.search(r'^\| Name \| (.+?) \|$', text, re.M)
+        comp = re.search(r'^\| Compatibility \| (.+?) \|$', text, re.M)
+        if name:
+            cards[name.group(1).split(' — ')[0]] = p
+        if comp and comp.group(1).startswith('UNVERIFIED'):
+            errors.append(f'{os.path.relpath(p, ROOT)}: filed runtime is UNVERIFIED (Hard Rule 3)')
+    mpath = os.path.join(ROOT, '1-cerebrum', '4-frontal-lobe', 'compatibility-matrix.md')
+    if os.path.exists(mpath):
+        for line in open(mpath, encoding='utf-8'):
+            cells = [c.strip() for c in line.strip().strip('|').split('|')]
+            if len(cells) >= 3 and cells[2] in LABELS:
+                labels[frozenset(cells[:2])] = cells[2]
+    for p in sorted(glob.glob(os.path.join(ROOT, '9-hippocampus', 'recipes', '*.md'))):
+        text = open(p, encoding='utf-8').read()
+        used = []
+        for field in ('Lead Runtime', 'Support Runtimes'):
+            m = re.search(rf'^\| {field} \| (.*) \|$', text, re.M)
+            if m:
+                used += re.findall(r'\[([^\]]+)\]', m.group(1))
+        name = os.path.basename(p)
+        for u in used:
+            if u not in cards:
+                errors.append(f'recipes/{name}: {u} is not a filed runtime (Hard Rule 3)')
+        status = re.search(r'^\| Compatibility Status \| (.+?) \|$', text, re.M)
+        status = status.group(1) if status else ''
+        if not status.startswith(LABELS) or status.startswith('UNVERIFIED'):
+            errors.append(f'recipes/{name}: Compatibility Status missing or UNVERIFIED (Hard Rule 3)')
+            continue
+        used = [u for u in dict.fromkeys(used) if u in cards]
+        pairs = [labels.get(frozenset((a, b))) for i, a in enumerate(used) for b in used[i + 1:]]
+        if any(x in ('OVERLAPPING', 'CONDITIONALLY COMPATIBLE') for x in pairs) and \
+                not status.startswith('CONDITIONALLY COMPATIBLE'):
+            errors.append(f'recipes/{name}: status does not match its pair labels (Hard Rule 3)')
+    lessons = os.path.join(ROOT, '9-hippocampus', 'lessons.md')
+    if os.path.exists(lessons):
+        for line in open(lessons, encoding='utf-8'):
+            if line.startswith('- ') and '| AUTO-ADOPTED' in line and 'compat ok' not in line:
+                errors.append(f'lessons.md: AUTO-ADOPTED lesson without "compat ok": {line[2:60]}')
+
+
 if __name__ == '__main__':
     structure()
     compatibility()
     tool_families()
+    compatible_by_build()
     if len(sys.argv) > 1:
         lost_rules(sys.argv[1])
     if errors:
