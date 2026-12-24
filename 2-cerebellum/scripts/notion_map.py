@@ -671,6 +671,10 @@ def sync(pages, api, root_id):
                     'parent': {'page_id': parent}, 'icon': {'type': 'emoji', 'emoji': p['icon']},
                     'properties': {'title': {'title': rich(p['title'])}}})
                 ids[p['key']] = new['id']
+    # pass 2: write the text only after every page exists, so the text
+    # goes below all sub-pages and sub-pages stay side by side (Kurt,
+    # 2026-12-24 22:35: "why is meridian and nexus not beside each other")
+    for p in pages:
         pid = ids[p['key']]
         for b in children(api, pid):
             if b['type'] not in ('child_page', 'child_database'):
