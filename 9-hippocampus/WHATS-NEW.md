@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-25 | The concept of Atlas Archon is now locked (Hard Rule 4): brains within a brain, nine brain parts everywhere, fields of study, safety first, GitHub as master, you decide, nothing deleted, plain words. No improvement can change it; only your clear yes can. |
 | 2026-12-25 | Merges and other big changes always wait for your yes, and you are always told: the question comes first in the run's message, it is listed on a "Waiting for Kurt" page, and it is asked again every run until you answer. |
 | 2026-12-25 | Building new runtimes got smarter. Before building, Atlas Archon now tests a promising field with targeted MLI challenges, and challenge results count as evidence. Every sub-field runtime, including yours, gets the same 10-question blind test; one that falls short gets improved, never removed. Runtimes that overlap too much get merged (with your yes), and no runtime is retired for being unused. |
 | 2026-12-25 | No more lesson waiting list. After every MLI challenge, every waiting lesson is tested; look-alikes are merged first. Your approved lessons that stopped working get a better wording proposed each run, as a simple yes/no for you. The checks block any run that leaves lessons untested. |
