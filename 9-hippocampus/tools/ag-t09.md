@@ -17,5 +17,3 @@
 | Outputs | Budget with assumptions (D4). |
 | Function | Work out costs, margins and break-even for farm, fish and forest enterprises. |
 | Inputs | Area or heads, expected yield, prices, costs, family labour. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8166bd18eb8eff915a3a |
-| Last edited in Notion | 2026-12-03 |

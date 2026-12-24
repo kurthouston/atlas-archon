@@ -17,5 +17,3 @@
 | Outputs | Meaning, typical range (use your lab's range), causes of high and low values, pitfalls, critical-value steps |
 | Function | Teach lab tests and diagnostics |
 | Inputs | Test or sample report (no identifiers) |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81a6ac01fd485801d00e |
-| Last edited in Notion | 2026-12-03 |

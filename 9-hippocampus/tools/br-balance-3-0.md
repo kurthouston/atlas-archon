@@ -17,5 +17,3 @@
 | Outputs | Released draft or correction note |
 | Function | Quality-check the draft and send it back if needed |
 | Inputs | Goal record, draft, evidence and check states |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81b286f7dee2e79649ca |
-| Last edited in Notion | 2026-12-03 |

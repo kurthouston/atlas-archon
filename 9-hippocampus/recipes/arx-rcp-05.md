@@ -16,5 +16,3 @@
 | Dependencies | Card mode; tie rule for equal Fit |
 | Lead Runtime | [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md) |
 | Best For | Operational failures spanning engineering, data, agriculture, finance and workforce |
-| Notion record (backup) | https://www.notion.so/42c6534054ea81e7a06be6f1da410e81 |
-| Last edited in Notion | 2026-12-23 |

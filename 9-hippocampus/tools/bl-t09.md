@@ -17,5 +17,3 @@
 | Outputs | DOCUMENT NOTE or DRAFT OUTLINE (marked DRAFT - FOR REVIEW BY A LAWYER) |
 | Function | Occipital lobe — contracts, statements, forms |
 | Inputs | The document or deal terms; country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81e1b2e3e287ca91b15e |
-| Last edited in Notion | 2026-12-03 |

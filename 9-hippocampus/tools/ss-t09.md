@@ -17,5 +17,3 @@
 | Outputs | VERDICT: Confirmed / Partly true / Unverified / False + what each source showed + date checked |
 | Function | Cerebellum — news and claim verdicts |
 | Inputs | Headline, post, quote or screenshot |
-| Notion record (backup) | https://www.notion.so/42b6534054ea816ebfbecff33b72dbdb |
-| Last edited in Notion | 2026-12-03 |

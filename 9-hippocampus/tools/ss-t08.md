@@ -17,5 +17,3 @@
 | Outputs | POLICY BRIEF: problem \| current policy \| options table \| evidence \| open questions |
 | Function | Frontal lobe — problem, options, evidence |
 | Inputs | Issue, country, level of government |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8140b544cc0dcc0273a3 |
-| Last edited in Notion | 2026-12-03 |

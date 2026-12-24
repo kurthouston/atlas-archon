@@ -17,5 +17,3 @@
 | Outputs | Independence state per source; effective independent count |
 | Function | Check whether sources are truly independent |
 | Inputs | Retrieved sources and their underlying studies |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81a5a8c2d19b91438cc8 |
-| Last edited in Notion | 2026-12-03 |

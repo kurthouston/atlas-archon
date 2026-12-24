@@ -17,5 +17,3 @@
 | Outputs | General periodized plan with safe progression (D5=1), drills, rule summaries, WADA prohibited-list check steps |
 | Function | Build safe coaching and clean-sport practice |
 | Inputs | Sport, level, age group, weeks available, goal |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81248f61fdb26184f351 |
-| Last edited in Notion | 2026-12-03 |

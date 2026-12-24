@@ -17,5 +17,3 @@
 | Outputs | Safety check and safe-use steps. |
 | Function | Check that chemicals, feed additives and animal drugs are registered and used by the label. |
 | Inputs | Product or active ingredient, intended use, crop or animal. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81ec8234cd65f548e7a0 |
-| Last edited in Notion | 2026-12-03 |

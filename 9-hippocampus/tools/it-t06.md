@@ -17,5 +17,3 @@
 | Outputs | Schema + SQL + indexes + test data |
 | Function | Parietal lobe — data structures and SQL |
 | Inputs | Data description, database engine and version, goals |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819b8bb0ff27ee1a246f |
-| Last edited in Notion | 2026-12-03 |

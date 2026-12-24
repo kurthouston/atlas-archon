@@ -17,5 +17,3 @@
 | Outputs | Design outline + described diagram + trade-offs + risks + next steps |
 | Function | Parietal + Frontal lobe — system design |
 | Inputs | Users, scale, budget, team, constraints |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8159a9d9f11f3b524a10 |
-| Last edited in Notion | 2026-12-03 |

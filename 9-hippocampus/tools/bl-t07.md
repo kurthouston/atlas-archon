@@ -17,5 +17,3 @@
 | Outputs | MANAGEMENT PLAN or OFFICE TOOLKIT |
 | Function | Frontal lobe — org, HR, operations |
 | Inputs | Business size, goal, current problems, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819d9bb1c274eedc6c8d |
-| Last edited in Notion | 2026-12-04 |

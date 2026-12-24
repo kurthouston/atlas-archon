@@ -17,5 +17,3 @@
 | Outputs | SUPPORT PLAN. |
 | Function | Help every learner take part and learn. |
 | Inputs | Description of needs (no names), the task, the setting. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81068edaf37fbc7ffcaf |
-| Last edited in Notion | 2026-12-03 |

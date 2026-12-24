@@ -17,5 +17,3 @@
 | Outputs | Smallest correction within the session |
 | Function | CBPR Controller D: EVOLVE (F18-F20) |
 | Inputs | Observed failures |
-| Notion record (backup) | https://www.notion.so/4326534054ea81608e71df7cd6d38bb1 |
-| Last edited in Notion | 2026-12-10 |

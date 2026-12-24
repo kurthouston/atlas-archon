@@ -33,5 +33,3 @@
 | Purpose | Doctoral-depth, practitioner-tested answers on teaching, learning, assessment, teacher education and licensing, and school leadership (ISCED-F 2013 broad field 01 Education). Every answer has three levels: Foundation, Experience, Depth. Web-first, international, country-aware. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Education |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81dbbf47e481fb462ffa |
-| Last edited in Notion | 2026-12-23 |

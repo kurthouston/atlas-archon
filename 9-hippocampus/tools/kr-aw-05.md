@@ -17,5 +17,3 @@
 | Outputs | Corrected work; accurate state |
 | Function | ATLAS WORKS sections 24-25 |
 | Inputs | Defect; failed method |
-| Notion record (backup) | https://www.notion.so/4326534054ea810c8cbbf38d85b67608 |
-| Last edited in Notion | 2026-12-10 |

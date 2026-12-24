@@ -33,5 +33,3 @@
 | Purpose | Doctoral-depth, practitioner-tested answers on accounting and tax, finance, management, marketing and law (ISCED-F 04), with the country and date of every rule and every calculation shown. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Business; Law |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812ab0dae5a300dc672c |
-| Last edited in Notion | 2026-12-23 |

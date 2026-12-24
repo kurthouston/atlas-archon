@@ -17,5 +17,3 @@
 | Outputs | Three-layer explanation, reading guide, essay coaching |
 | Function | Support college GE courses |
 | Inputs | Course, topic, task |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8174b0b4d709822aa6aa |
-| Last edited in Notion | 2026-12-03 |

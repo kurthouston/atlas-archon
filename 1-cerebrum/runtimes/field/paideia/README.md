@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Doctoral-depth, practitioner-tested answers on teaching, learning, assessment, teacher education and licensing, and school leadership (ISCED-F 2013 broad field 01 Education). Every answer has three levels: Foundation, Experience, Depth. Web-first, international, country-aware. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-10 |
 | Domain Tags | Education |
-| Notion record (backup) | https://www.notion.so/4326534054ea81fd8deec45955c7113a |
-| Last edited in Notion | 2026-12-23 |

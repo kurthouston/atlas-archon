@@ -17,5 +17,3 @@
 | Outputs | Claim vs evidence, source check, bias check, verdict with confidence |
 | Function | Teach how to check claims |
 | Inputs | The claim, post or argument |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8164877ec54cec8eeed9 |
-| Last edited in Notion | 2026-12-03 |

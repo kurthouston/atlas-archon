@@ -17,5 +17,3 @@
 | Outputs | LANGUAGE PLAN or TRANSLATION CHECK. |
 | Function | Help users learn languages and translate well. |
 | Inputs | Language, current and target level, time per week, purpose. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81079828f8634fdcbafe |
-| Last edited in Notion | 2026-12-03 |

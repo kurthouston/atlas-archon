@@ -17,5 +17,3 @@
 | Outputs | 30-60 minute session plan, grouping by level (Teaching at the Right Level), games, progress tracker |
 | Function | Help others teach basic skills |
 | Inputs | Learner level(s), time, materials, group size |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812c8ce3eee818969598 |
-| Last edited in Notion | 2026-12-03 |

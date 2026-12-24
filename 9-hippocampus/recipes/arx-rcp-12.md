@@ -18,5 +18,3 @@
 | Dependencies | Web search for permits, fees and prices (dated). Condition: EMPORION limited to business registration, tax and law; farm method, farm costs and fishery permits stay with GEORGOS (lead tools AG-T07/AG-T09/AG-T11). Full feasibility needs ATLAS VERITAS (not filed). |
 | Lead Runtime | [ATLAS GEORGOS 3.0](../../1-cerebrum/runtimes/field/georgos/README.md) |
 | Best For | Starting a small farm, fishpond or livestock business: production method, farm costs, farm/fishery permits plus business registration and tax steps |
-| Notion record (backup) | https://www.notion.so/4326534054ea81638339cdd66c6cc994 |
-| Last edited in Notion | 2026-12-23 |

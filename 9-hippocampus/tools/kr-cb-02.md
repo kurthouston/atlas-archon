@@ -17,5 +17,3 @@
 | Outputs | Compiled intent and minimum-sufficient context |
 | Function | CBPR Controller B: COMPILE (F06-F09) |
 | Inputs | The enquiry; context |
-| Notion record (backup) | https://www.notion.so/4326534054ea8126a594cfbd0d4a1b49 |
-| Last edited in Notion | 2026-12-10 |

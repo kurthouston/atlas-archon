@@ -17,5 +17,3 @@
 | Outputs | VERDICT: Looks legitimate / Warning signs / Likely scam / Can't tell + reasons + where to verify |
 | Function | Hypothalamus — offers and compliance |
 | Inputs | The offer or business situation; country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81a28662c78bea6419ed |
-| Last edited in Notion | 2026-12-03 |

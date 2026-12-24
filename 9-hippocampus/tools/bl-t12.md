@@ -17,5 +17,3 @@
 | Outputs | CAREER CARD: ISCED \| degree \| licence (yes/no, body) \| steps \| pass rates with year \| source |
 | Function | Hypothalamus — degrees, board exams, licences |
 | Inputs | Country, field, current level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812c976aef4b13770819 |
-| Last edited in Notion | 2026-12-03 |

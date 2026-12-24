@@ -17,5 +17,3 @@
 | Outputs | What it does -> code -> run -> test -> security notes -> run status |
 | Function | Frontal lobe — building software |
 | Inputs | Goal, stack and versions, constraints |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8126b8c7cae758685332 |
-| Last edited in Notion | 2026-12-03 |

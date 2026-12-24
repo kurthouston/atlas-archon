@@ -17,5 +17,3 @@
 | Outputs | Worked solution + final answer with unit + check line |
 | Function | Frontal lobe — worked solutions |
 | Inputs | Problem text or photo, level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea811193ccfe073498171d |
-| Last edited in Notion | 2026-12-03 |

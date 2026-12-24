@@ -16,5 +16,3 @@
 | Dependencies | Card mode; tie rule for 50/50 |
 | Lead Runtime | [ATLAS EMPORION 3.0](../../1-cerebrum/runtimes/field/emporion/README.md) |
 | Best For | Inventory, stock and data-quality decisions |
-| Notion record (backup) | https://www.notion.so/42c6534054ea81bdadd3cf3ffa7b64f1 |
-| Last edited in Notion | 2026-12-23 |

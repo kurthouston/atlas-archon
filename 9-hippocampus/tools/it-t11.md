@@ -17,5 +17,3 @@
 | Outputs | Comparison table + recommendation + date checked |
 | Function | Frontal lobe — choosing technology |
 | Inputs | Needs, budget, constraints, current setup |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81f28bd0cf60e3f5873a |
-| Last edited in Notion | 2026-12-03 |

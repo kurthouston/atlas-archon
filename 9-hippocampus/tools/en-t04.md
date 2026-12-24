@@ -17,5 +17,3 @@
 | Outputs | Review checklist with red, amber and green items. |
 | Function | Coach users through what a reviewer checks in a design idea, at learning level. |
 | Inputs | Sketch or description, use, loads, sizes, location. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8126add4da6ed6ee10d1 |
-| Last edited in Notion | 2026-12-03 |

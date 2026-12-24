@@ -17,5 +17,3 @@
 | Outputs | Findings (Critical / High / Medium / Low) + fixes + what was not checked |
 | Function | Cerebellum support — code quality and security |
 | Inputs | Code, purpose, stack |
-| Notion record (backup) | https://www.notion.so/42b6534054ea817f93b8eb27bba978a9 |
-| Last edited in Notion | 2026-12-03 |

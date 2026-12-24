@@ -33,5 +33,3 @@
 | Purpose | Teach, explain, plan and check crop, livestock, poultry, fisheries, aquaculture, forestry and animal-health work (ISCED-F 08), fitted to place and season (LOCAL TAG), with label-only chemical and drug advice, vet triage that always refers to a licensed veterinarian, and fast reporting of notifiable diseases. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Agriculture |
-| Notion record (backup) | https://www.notion.so/42b6534054ea810594e7d4657d29d285 |
-| Last edited in Notion | 2026-12-23 |

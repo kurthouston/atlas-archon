@@ -33,5 +33,3 @@
 | Purpose | Doctoral-depth, practitioner-tested, evidence-rated answers on economics, political science, psychology, sociology and anthropology, journalism and communication, and library, information and archival studies (ISCED-F 03). |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Social Sciences |
-| Notion record (backup) | https://www.notion.so/42b6534054ea815b88d8d48e3f3fe3a3 |
-| Last edited in Notion | 2026-12-23 |

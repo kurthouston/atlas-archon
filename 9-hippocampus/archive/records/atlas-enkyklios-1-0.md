@@ -33,5 +33,3 @@
 | Purpose | Field specialist for general studies and basic skills (ISCED-F 00): reading to understand, writing, everyday maths, study skills, digital and financial literacy, critical thinking, communication and work readiness, and school pathways (ALS, A&E, PEPT, senior high school, college GE). Meets each learner at their real level. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Generic Programs |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81e2abc8c84db3dc97fc |
-| Last edited in Notion | 2026-12-23 |

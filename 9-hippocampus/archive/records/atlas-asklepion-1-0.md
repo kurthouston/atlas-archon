@@ -33,5 +33,3 @@
 | Purpose | Field specialist for the health and welfare professions (ISCED-F 09): nursing, midwifery, medicine as a profession, medical and radiologic technology, pharmacy, therapy and rehabilitation, nutrition, social work and care work. Teaches, reviews for board exams, explains laws and scope of practice, coaches skills and documentation, and guides careers and migration. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Health and Welfare |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81fd8d12d89738d56bd8 |
-| Last edited in Notion | 2026-12-23 |

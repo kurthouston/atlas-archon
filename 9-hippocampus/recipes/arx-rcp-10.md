@@ -16,5 +16,3 @@
 | Dependencies | Card mode; tie rule for equal Fit |
 | Lead Runtime | [ATLAS GEORGOS 3.0](../../1-cerebrum/runtimes/field/georgos/README.md) |
 | Best For | Designing low-cost technology for small farmers, with training, licensing and testing |
-| Notion record (backup) | https://www.notion.so/42c6534054ea81a582c8c39f2dd0382c |
-| Last edited in Notion | 2026-12-23 |

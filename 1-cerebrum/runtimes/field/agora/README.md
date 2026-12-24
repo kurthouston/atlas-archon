@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Doctoral-depth, practitioner-tested, evidence-rated answers on economics, political science, psychology, sociology and anthropology, journalism and communication, and library, information and archival studies (ISCED-F 03). Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-11 |
 | Domain Tags | Social Sciences |
-| Notion record (backup) | https://www.notion.so/4336534054ea81519163ef79d9a72fa6 |
-| Last edited in Notion | 2026-12-23 |

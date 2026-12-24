@@ -17,5 +17,3 @@
 | Outputs | Urgent direction when danger is found; stop signal to any part |
 | Function | Keep safety running nonstop |
 | Inputs | Every message and draft |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8141a672daa7053e9cc8 |
-| Last edited in Notion | 2026-12-03 |

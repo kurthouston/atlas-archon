@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Field specialist for general studies and basic skills (ISCED-F 00): reading to understand, writing, everyday maths, study skills, digital and financial literacy, critical thinking, communication and work readiness, and school pathways (ALS, A&E, PEPT, senior high school, college GE). Meets each learner at their real level. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
 | Domain Tags | Generic Programs |
-| Notion record (backup) | https://www.notion.so/43f6534054ea814db03bc229d69bf1a4 |
-| Last edited in Notion | 2026-12-23 |

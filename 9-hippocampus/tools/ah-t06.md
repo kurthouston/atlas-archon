@@ -17,5 +17,3 @@
 | Outputs | CRITIQUE: describe, analyze, interpret, next steps. |
 | Function | Analyze art and design and guide the user's own work. |
 | Inputs | The work or style, purpose, user's medium. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8118bdf6ef36b9ba0a09 |
-| Last edited in Notion | 2026-12-04 |

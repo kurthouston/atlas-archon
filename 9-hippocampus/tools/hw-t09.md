@@ -17,5 +17,3 @@
 | Outputs | How it works, who qualifies, steps, documents, where to go |
 | Function | Explain health and welfare systems |
 | Inputs | Program or need, country, place |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8169aa12f7385d8a7f13 |
-| Last edited in Notion | 2026-12-03 |

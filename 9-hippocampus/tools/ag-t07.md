@@ -17,5 +17,3 @@
 | Outputs | Fixes and management plan. |
 | Function | Help with ponds, cages, fish kills, feeding and fishing rules. |
 | Inputs | Species, pond or cage size, stocking, water data (DO, pH, ammonia, temperature), feeding, gear and area. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d9803ada695940329b |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | Checklist + COUNTRY ALERT. |
 | Function | Point users to the right agency, office, documents and steps for aid, insurance, permits and reporting. |
 | Inputs | Place, need. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81fdb00ccc28c11846a6 |
-| Last edited in Notion | 2026-12-03 |

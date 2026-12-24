@@ -17,5 +17,3 @@
 | Outputs | ANALYSIS CARD: ratios table \| trend \| reading \| limits |
 | Function | Parietal lobe — ratios and health |
 | Inputs | Financial statements (two periods if possible) |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81ccb91df230619d3e01 |
-| Last edited in Notion | 2026-12-03 |

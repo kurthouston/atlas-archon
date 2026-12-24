@@ -33,5 +33,3 @@
 | Purpose | Doctoral-depth, practitioner-tested answers on languages, literature, linguistics, history, archaeology, philosophy, ethics, religion and theology, fine arts, design, crafts, music, performing and media arts, and cultural heritage (ISCED-F 2013 broad field 02). Three-level answers, several readings where questions are open, web-first, country check plus tradition check. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Arts and Humanities; Faith; Ethics |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81ce92d9ce2743ad6e27 |
-| Last edited in Notion | 2026-12-23 |

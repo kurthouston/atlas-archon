@@ -17,5 +17,3 @@
 | Outputs | LEADERSHIP PLAN. |
 | Function | Help school leaders improve teaching and the school. |
 | Inputs | Role, school context, goal, data available. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8137b9d6c88f0668b0eb |
-| Last edited in Notion | 2026-12-04 |

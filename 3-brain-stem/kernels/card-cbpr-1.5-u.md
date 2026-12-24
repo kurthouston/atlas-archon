@@ -31,5 +31,3 @@
 | Purpose | Always-on base answer rules underneath every enquiry: precise intent, minimum-sufficient context, real capabilities only, evidence quality, verify before and after actions, never blindly repeat uncertain changes, honest completion states (20 functions, 4 controllers, 18 guards, 1 task runtime). |
 | Discovery Date | 2026-12-10 |
 | Domain Tags | Governance |
-| Notion record (backup) | https://www.notion.so/4326534054ea8193868adecf9cd150a2 |
-| Last edited in Notion | 2026-12-23 |

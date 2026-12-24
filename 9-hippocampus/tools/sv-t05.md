@@ -17,5 +17,3 @@
 | Outputs | Itinerary, guide script, budget, safety and scam tips, sustainable practice notes |
 | Function | Plan and teach tourism work and safe travel |
 | Inputs | Destination, days, budget, group, purpose |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81c4b508d09ed756ef5d |
-| Last edited in Notion | 2026-12-03 |

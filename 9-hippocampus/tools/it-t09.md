@@ -17,5 +17,3 @@
 | Outputs | What applies + duties + checklist + COUNTRY ALERT |
 | Function | Hypothalamus — privacy and regulation |
 | Inputs | Country, where users are, data types, purpose |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8189bf8ec887bde61090 |
-| Last edited in Notion | 2026-12-03 |

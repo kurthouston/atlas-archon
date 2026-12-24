@@ -17,5 +17,3 @@
 | Outputs | Feedback (strengths first), checklist, model of a different example, rewrite tips |
 | Function | Teach clear writing |
 | Inputs | The learner's own draft or topic, purpose, audience |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d18188e02f8d7b1e6c |
-| Last edited in Notion | 2026-12-03 |

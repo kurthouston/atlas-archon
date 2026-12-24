@@ -1,6 +1,6 @@
-# Notion links (stage 1)
+# Notion links (frozen)
 
-In stage 1 the tables and the live working pages stay in Notion. Keep this repository and the Notion pages the same; this repository holds the history.
+The old ATLAS ARCHON pages in Notion. Frozen since 2026-12-24 13:31 (Kurt: GitHub only): never edited, compared or routed. Kept so the old pages can still be found.
 
 | Item | Link |
 | --- | --- |

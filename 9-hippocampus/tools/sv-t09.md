@@ -17,5 +17,3 @@
 | Outputs | Rules with LTO source, safety checklist, route and time plan |
 | Function | Teach safe, legal driving and logistics |
 | Inputs | Vehicle type, task, place |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812786a1d132a1887c29 |
-| Last edited in Notion | 2026-12-03 |

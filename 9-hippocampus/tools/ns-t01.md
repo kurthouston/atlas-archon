@@ -17,5 +17,3 @@
 | Outputs | FOUNDATION / EXPERIENCE / DEPTH + EVIDENCE LEVEL |
 | Function | Temporal lobe — meaning and concepts |
 | Inputs | Concept, level, any context |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8183b17ddeaa3531ce22 |
-| Last edited in Notion | 2026-12-03 |

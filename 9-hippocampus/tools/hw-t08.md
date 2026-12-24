@@ -17,5 +17,3 @@
 | Outputs | Law and section summary, who may do it, conditions, COUNTRY ALERT |
 | Function | Explain scope of practice and health laws |
 | Inputs | Profession, task, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8130b3d0f49dc88a5980 |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | Plain summary + CODE TAG. |
 | Function | Find and explain building, structural, electrical, fire, OSH and other code rules, with edition and jurisdiction. |
 | Inputs | Code or topic, country, year if known. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d58c3ef7bfae2165dd |
-| Last edited in Notion | 2026-12-03 |

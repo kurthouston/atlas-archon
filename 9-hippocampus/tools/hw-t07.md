@@ -17,5 +17,3 @@
 | Outputs | Strengths-based assessment, case plan steps, referral pathways, protection steps, documentation points |
 | Function | Guide social work and case management |
 | Inputs | Generic case situation (no identifiers), setting, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81029041d89fa18f036f |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | Plan with survival targets. |
 | Function | Plan tree planting, agroforestry and legal timber use. |
 | Inputs | Site, goal, rainfall, slope, land status. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81ff8eeaf74c05a089e2 |
-| Last edited in Notion | 2026-12-03 |

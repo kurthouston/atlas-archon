@@ -16,5 +16,3 @@
 | Dependencies | Card mode |
 | Lead Runtime | [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md) |
 | Best For | Built structures with sensors and environmental science (coastal works, monitoring networks) |
-| Notion record (backup) | https://www.notion.so/42c6534054ea81f4adf1f5a2cb79b8d9 |
-| Last edited in Notion | 2026-12-23 |

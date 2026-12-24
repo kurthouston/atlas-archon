@@ -17,5 +17,3 @@
 | Outputs | PICO, study design, level of evidence, bias checks, plain meaning, practice use |
 | Function | Appraise research and evidence |
 | Inputs | Question, study or abstract |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81068e3df1c15c326caa |
-| Last edited in Notion | 2026-12-03 |

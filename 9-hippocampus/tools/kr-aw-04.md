@@ -17,5 +17,3 @@
 | Outputs | Continuous work without restarts |
 | Function | ATLAS WORKS sections 6, 8, 22 |
 | Inputs | Session work state |
-| Notion record (backup) | https://www.notion.so/4326534054ea81a78b7bfef2c68062cb |
-| Last edited in Notion | 2026-12-10 |

@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Field specialist for the health and welfare professions (ISCED-F 09): nursing, midwifery, medicine as a profession, medical and radiologic technology, pharmacy, therapy and rehabilitation, nutrition, social work and care work. Teaches, reviews for board exams, explains laws and scope of practice, coaches skills and documentation, and guides careers and migration. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
 | Domain Tags | Health and Welfare |
-| Notion record (backup) | https://www.notion.so/43f6534054ea81558270d715dd0f8750 |
-| Last edited in Notion | 2026-12-23 |

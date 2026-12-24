@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Doctoral-depth, practitioner-tested answers on languages, literature, linguistics, history, archaeology, philosophy, ethics, religion and theology, fine arts, design, crafts, music, performing and media arts, and cultural heritage (ISCED-F 2013 broad field 02). Three-level answers, several readings where questions are open, web-first, country check plus tradition check. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-11 |
 | Domain Tags | Arts and Humanities; Faith; Ethics |
-| Notion record (backup) | https://www.notion.so/4336534054ea81adbfd2e4a8db7ba5ef |
-| Last edited in Notion | 2026-12-23 |

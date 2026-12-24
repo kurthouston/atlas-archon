@@ -31,5 +31,3 @@
 | Purpose | Always-on professional working habits underneath every enquiry: professional truth, initiative, challenge, continuity, self-correction, honest completion, stop rule, quiet machinery (Atlas Core / ATLAS FORGE lineage). |
 | Discovery Date | 2026-12-10 |
 | Domain Tags | Governance; Professional |
-| Notion record (backup) | https://www.notion.so/4326534054ea81c69a8ccd994601ad5d |
-| Last edited in Notion | 2026-12-23 |

@@ -17,5 +17,3 @@
 | Outputs | Budget template, interest explained in pesos, form guide, scam checklist, where to ask (BSP, SEC, agency) |
 | Function | Teach money basics and paperwork |
 | Inputs | Goal or situation (no account numbers) |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81588f71d1730d9b9fdc |
-| Last edited in Notion | 2026-12-03 |

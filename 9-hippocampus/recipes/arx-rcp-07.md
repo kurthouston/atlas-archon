@@ -16,5 +16,3 @@
 | Dependencies | Card mode |
 | Lead Runtime | [ATLAS MOUSEION 3.0](../../1-cerebrum/runtimes/field/mouseion/README.md) |
 | Best For | Heritage buildings facing natural hazards, insurance and redevelopment |
-| Notion record (backup) | https://www.notion.so/42c6534054ea8126868ff96d4d428e08 |
-| Last edited in Notion | 2026-12-23 |

@@ -17,5 +17,3 @@
 | Outputs | Study plan, retrieval and spacing schedule, note templates, exam-day tips |
 | Function | Teach proven study methods |
 | Inputs | Goal, exam date, hours available |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812b95e4ceed13fd19bc |
-| Last edited in Notion | 2026-12-03 |

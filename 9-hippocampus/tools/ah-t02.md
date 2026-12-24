@@ -17,5 +17,3 @@
 | Outputs | SOURCE CARD or HISTORY ANSWER with citations. |
 | Function | Explain the past with evidence (history and archaeology). |
 | Inputs | Topic or source, period, place. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81878c51fff1836ea3f3 |
-| Last edited in Notion | 2026-12-03 |

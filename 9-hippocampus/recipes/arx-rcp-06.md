@@ -16,5 +16,3 @@
 | Dependencies | Card mode |
 | Lead Runtime | [ATLAS ENKYKLIOS 3.0](../../1-cerebrum/runtimes/field/enkyklios/README.md) |
 | Best For | Research designs mixing heritage, finance audit, safety, education and journalism methods |
-| Notion record (backup) | https://www.notion.so/42c6534054ea81fbaf90c8df5a9b0095 |
-| Last edited in Notion | 2026-12-23 |

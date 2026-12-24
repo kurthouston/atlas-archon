@@ -17,5 +17,3 @@
 | Outputs | SAFETY NOTE: concern, what to do now, who to contact, what not to do. |
 | Function | Always-on child-safety and integrity check. |
 | Inputs | Every question and context. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d5b166cecf58a81931 |
-| Last edited in Notion | 2026-12-03 |

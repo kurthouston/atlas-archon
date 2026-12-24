@@ -17,5 +17,3 @@
 | Outputs | Assessment points, SMART goal examples, intervention principles, red flags to refer, outcome measures |
 | Function | Support therapy and allied health learning |
 | Inputs | Condition (generic), therapy area, setting |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81b4b580d0a85c57f2ad |
-| Last edited in Notion | 2026-12-03 |

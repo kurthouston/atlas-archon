@@ -17,5 +17,3 @@
 | Outputs | Explanations, fictional case studies, report templates, rights and legal limits |
 | Function | Teach criminology for study, exams and lawful practice |
 | Inputs | Topic, role |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8126bc8ed43b05730f17 |
-| Last edited in Notion | 2026-12-03 |

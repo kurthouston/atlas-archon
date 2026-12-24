@@ -17,5 +17,3 @@
 | Outputs | MARKETING PLAN: target \| position \| mix \| channels \| budget \| measures |
 | Function | Frontal lobe — honest marketing plans |
 | Inputs | Product, customers, budget, channels, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8120b7f3f4fbf820e223 |
-| Last edited in Notion | 2026-12-04 |

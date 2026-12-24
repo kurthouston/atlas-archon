@@ -17,5 +17,3 @@
 | Outputs | Method and worked example. |
 | Function | Help with circuits, wiring, protection, motors, generators, solar, HVAC, pumps, piping, plumbing and fire protection systems. |
 | Inputs | Problem data; code (e.g. Philippine Electrical Code, NEC, IEC 60364, Philippine Mechanical Code, plumbing code). |
-| Notion record (backup) | https://www.notion.so/42b6534054ea815d8605c71d0ba7d3a7 |
-| Last edited in Notion | 2026-12-03 |

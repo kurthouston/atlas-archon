@@ -17,5 +17,3 @@
 | Outputs | DEGREE CARD: ISCED code, local name, typical years, covers, practice teaching, licence path, next study. |
 | Function | Match a person or question to the right education degree. |
 | Inputs | Country, level (early childhood, elementary, secondary, special needs, specialist), interest. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81f6b28af891ec5fe3ac |
-| Last edited in Notion | 2026-12-03 |

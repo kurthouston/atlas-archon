@@ -17,5 +17,3 @@
 | Outputs | Food safety steps (time and temperature, cross-contamination, allergens), HACCP steps, cost and yield math |
 | Function | Teach safe food production |
 | Inputs | Dish or process, scale, setting |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8122bc96f1469e7a719a |
-| Last edited in Notion | 2026-12-03 |

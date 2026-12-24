@@ -17,5 +17,3 @@
 | Outputs | REFERENCE LIST, SEARCH PLAN or FOI REQUEST STEPS |
 | Function | Frontal lobe — APA, search, records, FOI |
 | Inputs | Sources, topic, request type |
-| Notion record (backup) | https://www.notion.so/42b6534054ea813cb3f3e1e9994c40e1 |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | Config steps + checks + rollback + maintenance list |
 | Function | Frontal lobe — infrastructure and operations |
 | Inputs | Current setup, goal, equipment and versions |
-| Notion record (backup) | https://www.notion.so/42b6534054ea815f95e3cc7e3d5a44d9 |
-| Last edited in Notion | 2026-12-03 |

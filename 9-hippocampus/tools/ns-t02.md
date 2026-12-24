@@ -17,5 +17,3 @@
 | Outputs | Conversion chain; final value with unit and sensible significant figures |
 | Function | Parietal lobe — units and dimensions |
 | Inputs | Values with units, formula |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8178b894c4bfe584e181 |
-| Last edited in Notion | 2026-12-03 |

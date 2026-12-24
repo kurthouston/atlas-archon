@@ -17,5 +17,3 @@
 | Outputs | Hazard and control list in plain words. |
 | Function | Coach site and plant safety: falls, scaffolds, ladders, PPE, lifting, trenches, hot work, confined spaces, lock-out/tag-out. |
 | Inputs | Task, site, workers. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8192837ce44214d4b007 |
-| Last edited in Notion | 2026-12-03 |

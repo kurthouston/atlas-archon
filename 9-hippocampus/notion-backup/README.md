@@ -1,17 +1,14 @@
-# Table snapshots
+# Notion backup (frozen)
 
-Snapshots (in `snapshots/`) of the four Notion tables, taken 2026-12-24 (stage 3). **The live tables stay in Notion**; these files are snapshots for history and backup.
+Everything left over from the Notion days, in one place. ATLAS ARCHON lives only in GitHub since 2026-12-24 13:31; nothing here is loaded or routed.
 
-| File | Notion table | Rows |
-| --- | --- | --- |
-| runtimes.csv | RUNTIMES | 25 |
-| tools.csv | TOOLS | 162 |
-| recipes.csv | RECIPES | 15 |
-| routing-log.csv | ROUTING LOG | 40 |
+| File | What it is |
+| --- | --- |
+| [notion-links.md](notion-links.md) | Links to the old Notion pages and tables |
+| [record-links.md](record-links.md) | The Notion link of every card, tool and recipe (moved out of the records on 2026-12-24) |
+| [snapshots/](snapshots/) | Final exports of the four Notion tables (RUNTIMES 25, TOOLS 162, RECIPES 15, ROUTING LOG 40 rows), taken 2026-12-24 |
+| [how-to-use-notion-era.md](how-to-use-notion-era.md) | The old HOW TO USE page, word for word |
+| [discovery-summary-notion-era.md](discovery-summary-notion-era.md) | The long scan history from the Notion days |
+| `import_notion_tables.py` | The script that turned the snapshots into files (retired) |
 
-Notes:
-- One row per record, one column per table field, plus the Notion page id and when it was last edited.
-- Links to other records (relations) are shown as Notion page ids.
-- RUNTIMES records also hold a reference copy of each runtime's text in their page body; that text is not repeated here (the master text is in `1-cerebrum/runtimes/`).
-- Some text fields can hold several lines, so a few rows run over more than one line in a plain text view; spreadsheet apps read them correctly.
-- Refreshed by Claude after changes to the tables, through a pull request like any other change.
+In the snapshots, links between records are Notion page ids, and long text fields may run over several lines in a plain text view.

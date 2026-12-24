@@ -17,5 +17,3 @@
 | Outputs | STATS NOTE |
 | Function | Parietal lobe — statistics and results |
 | Inputs | Numbers or result; study or data source |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8126acdbf729112cf7c1 |
-| Last edited in Notion | 2026-12-03 |

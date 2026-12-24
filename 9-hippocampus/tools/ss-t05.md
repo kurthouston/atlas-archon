@@ -17,5 +17,3 @@
 | Outputs | VISUAL NOTE |
 | Function | Occipital lobe — charts, images, video |
 | Inputs | Shared chart, table, image, video or screenshot |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819ba36fccdb9070ec57 |
-| Last edited in Notion | 2026-12-03 |

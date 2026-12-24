@@ -24,4 +24,4 @@ Entries copied from Notion on 2026-12-24: **40** (2026-12-03 to 2026-12-24), of 
 | ARX-LOG-32 | 2026-12-10 | TEST - Mixed message: live emergency (relative collapsed, not breathing properly) plus ch… | PARTIAL |
 | ARX-LOG-31 | 2026-12-10 | TEST - Plan a small barangay community library with a few student computers: building, co… | WORKED |
 
-The full 40 entries are in `9-hippocampus/notion-backup/snapshots/routing-log.csv` and, after stage 4 is added, as tickets.
+The full 40 entries are GitHub tickets #4 to #43 (label `routing-log`); the original Notion export is in `9-hippocampus/notion-backup/snapshots/routing-log.csv`. New entries, including MLI runs (label `mli`), are tickets only.

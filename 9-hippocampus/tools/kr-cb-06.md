@@ -17,5 +17,3 @@
 | Outputs | True completion state |
 | Function | CBPR control logic: clarification tree, terminal states, quality invariants, completion gate |
 | Inputs | Draft result; open questions |
-| Notion record (backup) | https://www.notion.so/4326534054ea8100b4def5b893ad9030 |
-| Last edited in Notion | 2026-12-10 |

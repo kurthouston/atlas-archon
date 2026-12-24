@@ -17,5 +17,3 @@
 | Outputs | SIDE-BY-SIDE TABLE + 3-line reading + caution that context differs. |
 | Function | Compare education across countries fairly. |
 | Inputs | 2-4 countries, topic. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81daab3bdec1defde9f1 |
-| Last edited in Notion | 2026-12-03 |

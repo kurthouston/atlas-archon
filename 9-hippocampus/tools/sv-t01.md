@@ -17,5 +17,3 @@
 | Outputs | Three-layer explanation, memory hook, sources |
 | Function | Explain service concepts |
 | Inputs | Topic, role, service area |
-| Notion record (backup) | https://www.notion.so/42b6534054ea815a800bd46f3f89190e |
-| Last edited in Notion | 2026-12-03 |

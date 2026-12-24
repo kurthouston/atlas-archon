@@ -17,5 +17,3 @@
 | Outputs | Live-check state and date; changes applied |
 | Function | Check what changed before every reply |
 | Inputs | Clinical question only, no identifiers |
-| Notion record (backup) | https://www.notion.so/42b6534054ea813f873afc9de033e36d |
-| Last edited in Notion | 2026-12-03 |

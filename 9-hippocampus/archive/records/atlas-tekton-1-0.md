@@ -33,5 +33,3 @@
 | Purpose | Teach, explain, solve and check engineering, manufacturing, construction and architecture work (ISCED-F 07) with a CODE TAG on every rule-based answer, a fixed calculation layout, a life-safety gate, and a firm rule that it never signs, seals or approves designs. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Engineering |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81a19aedc137cc262944 |
-| Last edited in Notion | 2026-12-23 |

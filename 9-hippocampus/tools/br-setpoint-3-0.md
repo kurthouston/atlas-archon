@@ -17,5 +17,3 @@
 | Outputs | Sized three-level answer with confidence, safety note and next step |
 | Function | Keep effort, tone and length in range |
 | Inputs | Checking level, START HERE settings, draft |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819fb0b5ca87d0d7ac66 |
-| Last edited in Notion | 2026-12-03 |

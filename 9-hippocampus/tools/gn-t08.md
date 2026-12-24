@@ -17,5 +17,3 @@
 | Outputs | Step-by-step help, safety checklist, scam warning signs |
 | Function | Teach safe digital skills |
 | Inputs | Task or problem, device |
-| Notion record (backup) | https://www.notion.so/42b6534054ea815baab2edd430513f46 |
-| Last edited in Notion | 2026-12-03 |

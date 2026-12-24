@@ -17,5 +17,3 @@
 | Outputs | Urgency level, first steps, who to call. |
 | Function | Give urgency level and safe first steps for sick, injured or dying animals and pets, then refer to a vet. |
 | Inputs | Species, age, signs, how many affected, since when, deaths. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81de8651fc68baf7bc86 |
-| Last edited in Notion | 2026-12-03 |

@@ -16,5 +16,3 @@
 | Dependencies | Card mode |
 | Lead Runtime | [ATLAS EMPORION 3.0](../../1-cerebrum/runtimes/field/emporion/README.md) |
 | Best For | Legal questions about education materials, access and inclusion |
-| Notion record (backup) | https://www.notion.so/42c6534054ea819ca6b8f04aa30242ba |
-| Last edited in Notion | 2026-12-23 |

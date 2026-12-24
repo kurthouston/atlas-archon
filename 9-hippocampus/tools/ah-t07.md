@@ -17,5 +17,3 @@
 | Outputs | MUSIC NOTES or PRACTICE PLAN. |
 | Function | Explain music and support practice and performance. |
 | Inputs | Piece or skill, level, instrument or voice, goal. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8118a65ed388bdbbb9ed |
-| Last edited in Notion | 2026-12-04 |
