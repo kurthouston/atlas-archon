@@ -34,6 +34,7 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Sub-field probe | A field with demand plus one more light is probed: the next MLI run draws it on purpose (mli_pick.py --probe), at most every other run (Conductor P9.14 item 1) |
 | Sub-field tests for existing runtimes | One untested sub-field runtime per MLI run (9-hippocampus/subfields/runtime-tests.md); a failed test starts an improvement cycle, never removal (Kurt 2026-12-25 04:07) |
 | Overlap merge | Two runtimes picked together on 50% or more of either one's routing-log tickets over 60 days: build a merged runtime, test it blind, ask Kurt yes/no; originals archived (P9.14 item 7) |
+| Monthly check-up | First MLI run of each month, or "check-up now" (Conductor P9.16). Facts fix themselves (counts, links); design changes wait for Kurt's yes; the locked concept never changes. HEALTH turns red after 45 days without one |
 | Runtime retirement for non-use | Never (Kurt 2026-12-25 04:07) |
 | Sub-field merge | Only after Kurt's yes (Conductor P9.14). Never automatic, in any mode |
 

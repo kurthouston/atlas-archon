@@ -148,6 +148,18 @@ def broken_links():
     return bad
 
 
+def checkup_health():
+    """P9.16: the monthly check-up's age."""
+    import datetime
+    text = open(os.path.join(ROOT, '3-brain-stem', 'CHECKUP.md'), encoding='utf-8').read() \
+        if os.path.exists(os.path.join(ROOT, '3-brain-stem', 'CHECKUP.md')) else ''
+    m = re.search(r'^Last check-up: (\d{4}-\d{2}-\d{2})', text, re.M)
+    if not m:
+        return ('Monthly check-up', 'RED (none yet)')
+    age = (datetime.date.today() - datetime.date.fromisoformat(m.group(1))).days
+    return ('Monthly check-up', f'{"GREEN" if age <= 45 else "RED"} (last {m.group(1)}; [report](CHECKUP.md))')
+
+
 def lesson_health():
     """P9.15: lessons review age, active and promoted counts."""
     p = os.path.join(ROOT, '9-hippocampus', 'lessons.md')
@@ -212,6 +224,7 @@ def health():
         ('Routing log and inbox', 'live in GitHub Issues (labels routing-log and inbox)'),
         ('Self-learning mode', autonomy()),
         lesson_health(),
+        checkup_health(),
     ]
     lines = ['# Health', '', NOTE, '',
              'Green means the part is complete and every check passes. '

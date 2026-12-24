@@ -62,6 +62,7 @@ Kurt, 2026-12-25: "the system has to learn every challenge". No run ends without
     - if "Last lesson review" in `lessons.md` is 30 days old or more, run the review (merge same tags and fix; retire AUTO-ADOPTED unused 90 days; caps 30 active and 40 checks) and write today's date.
 13a2. **APPROVED lessons whose defect came back:** draft one better wording for each and put it in the final message as one yes/no question each. Change an APPROVED line only on Kurt's yes.
 13b. **Delete** the answer key, the answer, the graders' notes and all drafts from the workspace.
+13c. **Monthly check-up** (Conductor P9.16): if `Last check-up` in `3-brain-stem/CHECKUP.md` is in an earlier month (or Kurt said "check-up now"), export the last 30 days of Actions runs (`event`, `conclusion`, `name`) to a workspace JSON and run `python 2-cerebellum/scripts/checkup.py --fix-facts` then `python 2-cerebellum/scripts/checkup.py --actions <file>`. Put the fixed cards, `CHECKUP.md` and `checkup-snapshot.json` in this run's record pull request. Every proposal it prints becomes a yes/no for Kurt (section 6: first lines, a `needs-kurt` issue, `waiting-for-kurt.md`). Never change the locked concept, a safety part, a Hard Rule, a pass mark, or text kept word for word from Kurt's sources.
 14. **Weekly report**: if today is Sunday in Manila, or no `weekly-report` issue was opened in the last 7 days, open one in plain words, numbered so Kurt can reply "undo 3".
 
 ## 4b. Sub-field watch (Conductor P9.14)
