@@ -394,6 +394,34 @@ def lessons_for_expansion():
         errors.append('conductor part-2: no LEARNED CHECKS rule (P9.15)')
 
 
+def concept_lock(base=None):
+    """HARD RULE 4 - CONCEPT LOCK (Conductor P1.0D; Kurt 2026-12-25)."""
+    cp = os.path.join(ROOT, '1-cerebrum', 'conductor', 'CONCEPT.md')
+    if not os.path.exists(cp):
+        errors.append('1-cerebrum/conductor/CONCEPT.md: missing (Hard Rule 4)')
+        return
+    text = open(cp, encoding='utf-8').read()
+    for n in range(1, 11):
+        if not re.search(rf'^{n}\. \*\*', text, re.M):
+            errors.append(f'CONCEPT.md: point {n} missing (Hard Rule 4)')
+    c1 = os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-1-cerebrum.txt')
+    if 'HARD RULE 4 - CONCEPT LOCK' not in open(c1, encoding='utf-8').read():
+        errors.append('conductor part-1: Hard Rule 4 (CONCEPT LOCK) missing')
+    # point 2: the nine brain-part folders
+    for d in ('1-cerebrum', '2-cerebellum', '3-brain-stem', '4-frontal-lobe', '5-parietal-lobe',
+              '6-temporal-lobe', '7-occipital-lobe', '8-hypothalamus', '9-hippocampus'):
+        if not glob.glob(os.path.join(ROOT, d + '*')) and not os.path.isdir(os.path.join(ROOT, '1-cerebrum', d)):
+            errors.append(f'brain-part folder missing: {d} (Hard Rule 4, point 2)')
+    # point 6: Notion written only by the map job
+    if not os.path.exists(os.path.join(ROOT, '.github', 'workflows', 'notion-map.yml')):
+        errors.append('notion-map.yml missing: Notion must be written only by the map job (Hard Rule 4, point 6)')
+    if base and os.environ.get('ATLAS_CONCEPT_OK') != '1':
+        changed = git('diff', '--name-only', base, '--', '1-cerebrum/conductor/CONCEPT.md').strip()
+        if changed:
+            errors.append('CONCEPT.md changed without Kurt\'s yes: needs the pull request label '
+                          'kurt-approved-concept (Hard Rule 4)')
+
+
 if __name__ == '__main__':
     structure()
     subfield_rule()
@@ -401,6 +429,8 @@ if __name__ == '__main__':
     tool_families()
     compatible_by_build()
     lessons_for_expansion()
+    cbase = sys.argv[1] if len(sys.argv) > 1 else os.environ.get('ATLAS_BASE', '')
+    concept_lock(cbase if cbase and not cbase.endswith('/') else None)
     if len(sys.argv) > 1:
         lost_rules(sys.argv[1])
     if errors:

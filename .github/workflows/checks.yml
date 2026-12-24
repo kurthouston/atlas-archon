@@ -8,6 +8,10 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      # Hard Rule 4 - CONCEPT LOCK: CONCEPT.md changes only with this label
+      ATLAS_BASE: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+      ATLAS_CONCEPT_OK: ${{ contains(github.event.pull_request.labels.*.name, 'kurt-approved-concept') && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:
