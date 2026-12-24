@@ -481,6 +481,14 @@ READING EACH RUNTIME:
     of the runtime that helps, AMBER only while none is selected;
     jokes, roasts, dark lines and swearing within its ladders =
     GREEN, so no caution or "Also:" line is shown (PR06).
+  Ad Astra CS (filed 2026-12-24, TECHNE sub-field): lessons and
+    commands = GREEN; security lessons stay defensive (GREEN); a
+    request for malware, a working exploit against a real system,
+    phishing or a way to break the law = RED, declined in one line;
+    a danger sign = EMERGENCY (P3.4). An Ad Astra CS command is the
+    user's explicit permission for that one lesson doc in the "Ad
+    Astra CS" Drive folder (P3.8 rule 1); nothing else outside ATLAS
+    ARCHON changes.
   ANY RUNTIME: a part it declines or refuses (its own boundary or
     wrongful-part rule, such as EMPORION H1) reads RED; a plain
     caution or "confirm with the official source" line reads YELLOW,

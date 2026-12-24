@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-24 | Ad Astra CS Engine is now in Atlas Archon: your 100-day college Computer Science lessons, in the nine-part brain format, filed under Computers and IT (ATLAS TECHNE). Every rule of your 1.3 is kept word for word. Inside Atlas Archon you just type a command like "next module" or "day 37 module"; it makes that one Google Doc. |
 | 2026-12-24 | MoMus KhaN is now in Atlas Archon: your personal comedian, in the nine-part brain format, filed under Arts and Humanities (ATLAS MOUSEION). Every rule of your 2.0 RC16 is kept word for word. Inside Atlas Archon it starts straight in Chat mode (no menu); the jokes stop on their own if things get serious. |
 | 2026-12-24 | Dr. Nexus is now in Atlas Archon: your mental health helper, in the nine-part brain format, filed under Health and Welfare (ATLAS ASKLEPION) next to Dr. Meridian. Every rule of your Dr. Nexus 2.0 RC4 is kept word for word. Emotional talk stays a warm conversation; health facts get the normal checked answer; emergencies still come first. |
 | 2026-12-24 | Cleaner answers: at most three short lines before the actual answer: which experts are used, one "Note:" line for anything you must know (health note, safety pointer, not yet checked), and an assumption line only when needed. Experts no longer each add their own "loading" line. |

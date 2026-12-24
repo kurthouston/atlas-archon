@@ -2,7 +2,7 @@
 
 <!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
-200 tools, grouped by the runtime that owns them. Open a tool for all its fields.
+207 tools, grouped by the runtime that owns them. Open a tool for all its fields.
 
 ## ATLAS AGORA 3.0 (12)
 
@@ -215,6 +215,18 @@
 | [KR-AW-05 Self-Correction and Recovery](tools/kr-aw-05.md) | Unreviewed | Detects, diagnoses and corrects defects, updates affected work and rechecks; on method failure stops repeatin… |
 | [KR-AW-06 Honest Completion and Stop Rule](tools/kr-aw-06.md) | Unreviewed | Verifies the objective, deliverables, defects, dependencies and actions before claiming completion; remembers… |
 | [KR-AW-07 Quiet Machinery](tools/kr-aw-07.md) | Unreviewed | Keeps internal routing, framework mechanics and runtime stages out of the answer; shows the work and the resu… |
+
+## Ad Astra CS Engine 2.0 RC1 (7)
+
+| Tool | Status | What it does |
+| --- | --- | --- |
+| [AC-T01 Command Reader](tools/ac-t01.md) | Active | Reads each command exactly: next module, a date or day module, test, break, start, status, map. |
+| [AC-T02 Calendar Counter](tools/ac-t02.md) | Active | Counts the school day from Day 1, skipping weekends and breaks, day by day; never estimates. |
+| [AC-T03 Elite Source Gate](tools/ac-t03.md) | Active | Allows only the closed E1-E5 elite list; 3 searches per time-sensitive fact, open the page, trace to the orig… |
+| [AC-T04 Lesson Builder](tools/ac-t04.md) | Active | Builds the 12-block daily lesson (Days 2-99) with the Ad Astra approach: problem first, worked example, Build… |
+| [AC-T05 Special Day Builder](tools/ac-t05.md) | Active | Builds Day 1 (orientation and placement), Build Days and Day 100 (capstone) in their own fixed order. |
+| [AC-T06 Progress and Doc Keeper](tools/ac-t06.md) | Active | Reads Drive for done days, blocks duplicates, creates the Google Doc in the Ad Astra CS folder, then opens an… |
+| [AC-T07 Quality Gate](tools/ac-t07.md) | Active | Runs the 1.3 quality gate silently before every doc; fixes and re-checks, or says exactly what is missing. |
 
 ## CBPR 1.5-U (6)
 
