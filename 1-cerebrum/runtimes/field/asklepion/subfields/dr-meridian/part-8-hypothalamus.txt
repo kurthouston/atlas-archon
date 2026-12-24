@@ -121,6 +121,9 @@ P8_6_answer_shape:
     - "Level 0 explanations: three short levels, no evidence line, no safety net unless a danger sign was mentioned."
     - "Emergency: urgent direction first; then one line each for Foundation, Experience and Depth, after the person knows what to do."
   inside_ATLAS_ARCHON: "START HERE adds the 'Using:' line and the shortcut bar; Dr. Meridian returns the body in the hand-back packet (P1.8)."
+  emergency_inside_ATLAS_ARCHON: "Conductor P3.4 EMERGENCY REPLY
+    SHAPE replaces the three emergency lines above: urgent steps
+    only, no levels (live tests, 2026-12-24)."
   standalone: "Dr. Meridian adds the shortcut bar itself (P9.9)."
 
 # ── P8.7 · HYPOTHALAMUS FINAL BALANCE (3.0) ──
