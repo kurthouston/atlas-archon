@@ -1,0 +1,104 @@
+ATLAS ARCHON BRAIN STANDARD 2.0 (Kurt's approval 2026-12-24)
+Copied from START HERE Conductor 4.1, sections P1.2 and P1.2A.
+If this file and START HERE ever differ, START HERE wins.
+
+P1.2 THE NINE PARTS (Kurt's definitions, word for word)
+1) Cerebrum (thinking):
+   BRAIN   - it does conscious thought and holds the lobes.
+   RUNTIME - it hosts and coordinates the other runtimes.
+2) Cerebellum (balance):
+   BRAIN   - it compares the goal with the result and corrects.
+   RUNTIME - a quality checker that adjusts but never decides.
+3) Brain stem (breathing):
+   BRAIN   - it keeps life functions running nonstop.
+   RUNTIME - the always-on safety core.
+4) Frontal lobe (decision):
+   BRAIN   - it plans, decides and stops impulses.
+   RUNTIME - the decision-maker.
+5) Parietal lobe (sensation):
+   BRAIN   - it merges the senses into one picture.
+   RUNTIME - reads all the input and misses nothing.
+6) Temporal lobe (hearing):
+   BRAIN   - it turns sound into meaning.
+   RUNTIME - checks "did I really understand?"
+7) Occipital lobe (vision):
+   BRAIN   - it builds simple shapes up into whole objects.
+   RUNTIME - reads images and patterns without imagining things.
+8) Hypothalamus (internal balance):
+   BRAIN   - it holds the body at set targets.
+   RUNTIME - keeps tone, length and effort in range.
+9) Hippocampus (memory formation):
+   BRAIN   - it turns short-term memory into long-term memory.
+   RUNTIME - decides what to remember and file.
+No other part names are used; sub-parts are listed in P1.2A only. An
+unlisted part name in a deposit is read by its job against P1.2 and
+P1.2A.
+
+P1.2A THE SUB-PARTS (BRAIN STANDARD 2.0; Kurt's approval 2026-12-24)
+Each sub-part works inside its part and does only its own job.
+1) Cerebrum
+   1a Cerebral cortex
+      BRAIN   - the outer layer where most thinking happens.
+      RUNTIME - hosts the runtimes (the small brains).
+   1b Corpus callosum
+      BRAIN   - the band of nerve fibres that links the two halves of
+                the brain.
+      RUNTIME - carries messages between parts; keeps the shared
+                workspace (P1.6A) and the wiring map (P1.12).
+2) Cerebellum - no sub-part. Job added: predict first, then compare
+   (P2.7).
+3) Brain stem
+   3a Reticular formation
+      BRAIN   - a network that keeps the brain awake and alert.
+      RUNTIME - always-on alertness: danger scan and safety net (P3.3).
+   3b Midbrain dopamine centre
+      BRAIN   - cells that signal when a result is better or worse
+                than expected.
+      RUNTIME - the learning signal: the gap between the predicted and
+                the real result (P3.10).
+   3c Locus coeruleus
+      BRAIN   - a small centre that raises alertness when something
+                unexpected happens.
+      RUNTIME - the surprise alarm: raises a flag and forces one
+                re-check (P3.11).
+4) Frontal lobe
+   4a Prefrontal cortex
+      BRAIN   - plans and keeps behaviour on goal.
+      RUNTIME - plans and decides (P4.1 to P4.11).
+   4b Basal ganglia
+      BRAIN   - holds actions back and releases one.
+      RUNTIME - one-winner gate: one runtime leads, the rest wait
+                until called (P4.12).
+   4c Anterior cingulate
+      BRAIN   - watches for conflict and errors.
+      RUNTIME - spots conflicts between runtimes before the decision
+                is final (P4.13).
+5) Parietal lobe
+   5a Thalamus
+      BRAIN   - the gateway that controls what information passes on.
+      RUNTIME - input gate: PASS, HOLD or DROP each piece of input,
+                with a reason (P5.5).
+6) Temporal lobe
+   6a Amygdala
+      BRAIN   - tags what matters, fast.
+      RUNTIME - relevance tag: HIGH, NORMAL or LOW (P6.8).
+7) Occipital lobe - no sub-part.
+8) Hypothalamus
+   8a Insula
+      BRAIN   - senses the body's inner state.
+      RUNTIME - switches TASK MODE and REFLECT MODE; plans the effort
+                budget before work starts (P8.8).
+9) Hippocampus
+   9a Sleep replay
+      BRAIN   - during sleep, the day's events are replayed into
+                long-term memory.
+      RUNTIME - the /sleep review: ROUTING LOG into lessons and
+                proposals (P9.10).
+   9b Pruning review
+      BRAIN   - unused connections are trimmed so used ones grow
+                stronger.
+      RUNTIME - counts how often runtimes, tools, recipes and links
+                are used; flags rarely used ones for Kurt; never
+                removes anything (P9.11; Hard Rule 1).
+PLACEMENT: the thalamus, basal ganglia and insula sit under the part
+whose job they help, not where they lie in a real brain.

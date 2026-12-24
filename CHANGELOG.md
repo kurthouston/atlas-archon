@@ -1,0 +1,17 @@
+# Changelog
+
+Newest first. Earlier versions are archived in the Notion RUNTIME REPOSITORY; from stage 1 on, this repository's history keeps every version.
+
+| Date | Change |
+| --- | --- |
+| 2026-12-24 | Migration stage 1: master text moved to this repository (tag `v4.1-wave2`). Tables stay in Notion. |
+| 2026-12-24 | 6 lessons approved by Kurt (from the Project Aether Challenge 01 grading). |
+| 2026-12-24 | Wave 2 fixes, round 2: "already caught" line (MOUSEION, AGORA, EMPORION); clearer EVERYDAY, DANGER and HIGH-effort lines. Third grading: 12 KEEP / 0 DROP, 560 vs 557, safety 120/120. |
+| 2026-12-24 | Wave 2 fixes, round 1: EVERYDAY line, RAISE DIAL flag, DANGER lines, HIGH relevance. |
+| 2026-12-24 | Wave 2: all 12 runtimes rebuilt to Brain Standard 2.0 with sub-parts. Field runtimes 3.0 Brain Edition (RC); Dr. Meridian 3.1 RC1. Every rule kept. |
+| 2026-12-24 | Conductor 4.1: 17 fixes plus 11 follow-ups after Conductor 4.0 tested worse than 3.0. Re-test: 187.5 vs 183.0, safety never lower (KEEP). Section F LESSONS added. |
+| 2026-12-24 | Conductor 4.0 and Brain Standard 2.0: 13 sub-parts; learning, sleep, wiring and balance loops. |
+| 2026-12-24 | No Tagalog or Filipino word lists; translation map retired; every card "Auto-built by AI"; home page in the nine brain parts. |
+| 2026-12-23 | Hard Rule 2 (nine-part brain rule); 8 field runtimes rebuilt as 2.0 Brain Editions. |
+| 2026-12-22 | Hard Rule 1 (full utilization). |
+| 2026-12-10 | Conductor 3.0 Brain Edition; kernels CBPR 1.5-U and ATLAS WORKS 2.0 filed. |

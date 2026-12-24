@@ -1,0 +1,25 @@
+name: ATLAS ARCHON checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Structure checks
+        if: github.event_name == 'push'
+        run: python tools/check_atlas.py
+      - name: Structure + no lost rules
+        if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'kurt-approved-removal')
+        run: python tools/check_atlas.py origin/${{ github.base_ref }}
+      - name: Structure only (removal approved by Kurt)
+        if: github.event_name == 'pull_request' && contains(github.event.pull_request.labels.*.name, 'kurt-approved-removal')
+        run: python tools/check_atlas.py
