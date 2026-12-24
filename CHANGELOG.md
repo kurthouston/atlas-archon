@@ -4,6 +4,7 @@ Newest first. Earlier versions are archived in the Notion RUNTIME REPOSITORY; fr
 
 | Date | Change |
 | --- | --- |
+| 2026-12-24 | Kernels CBPR 1.5-U and ATLAS WORKS 2.0 copied word for word into `kernels/`. |
 | 2026-12-24 | Migration stage 1: master text moved to this repository (tag `v4.1-wave2`). Tables stay in Notion. |
 | 2026-12-24 | 6 lessons approved by Kurt (from the Project Aether Challenge 01 grading). |
 | 2026-12-24 | Wave 2 fixes, round 2: "already caught" line (MOUSEION, AGORA, EMPORION); clearer EVERYDAY, DANGER and HIGH-effort lines. Third grading: 12 KEEP / 0 DROP, 560 vs 557, safety 120/120. |
