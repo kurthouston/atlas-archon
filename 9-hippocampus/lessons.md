@@ -27,6 +27,12 @@ How lessons are applied (live tests D24, 2026-12-24): a lesson applies to the ki
 - 2026-12-24 | Both challenges were answered outside the Conductor, so the field runtimes' own checks never ran | When Kurt says to use Atlas Archon for a challenge, route each part to its field runtime and use that runtime's checks (for example PHYSIS units, EMPORION costs, TEKTON balances) | APPROVED (Kurt, 2026-12-24)
 (Source: ROUTING LOG ticket #45, "TEST - MLI Challenge 002, The Omega Protocol", independent grade 65.)
 
+### Candidates (being tested; not brought forward)
+
+- 2026-12-25 | Sources published after a past decision point fed the decision's numbers (seen twice, MLI run 1, ticket #79) | In past-time-frame work, take every number the decision uses from sources dated before the decision point, or say which way a later figure biases the result | CANDIDATE (no trial yet)
+- 2026-12-25 | Dense, abbreviation-heavy layout for a non-specialist reader (seen twice, MLI run 1, ticket #79) | Open with a short plain summary, define each abbreviation once, and move model and check tables to an annex | CANDIDATE (no trial yet)
+- 2026-12-25 | An option ranking rested on the author's own criterion scores, so the chosen option led by construction (seen twice, MLI run 1, ticket #79) | Tie each criterion score to a cited fact or a model output, or have the scores set blind before the options are named | CANDIDATE (no trial yet)
+
 ## Retired lessons
 
 None yet.
