@@ -4,8 +4,8 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 
 | Setting | Value |
 | --- | --- |
-| MODE | SHADOW |
-| Shadow challenges graded | 0 of 10 (AUTO starts after the 10th) |
+| MODE | AUTO |
+| Shadow challenges graded | Skipped: Kurt switched to AUTO on 2026-12-24 13:48 ("have the 12:00am every day in full Auto"), before any shadow challenge |
 | Grading helpers | Standing permission: GRANTED by Kurt in chat, 2026-12-24 12:58 Manila. Grading and trial helpers only, within the caps below. Kurt can withdraw it at any time |
 | Pass mark, everyday answers and tests | 85 |
 | Pass mark, health, legal and money answers | 90 |
