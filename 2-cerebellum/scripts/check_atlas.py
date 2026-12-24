@@ -335,6 +335,9 @@ def lessons_for_expansion():
         return t in vocab or re.fullmatch(r'field \d{2,4}', t) or re.fullmatch(r'topic: .+', t)
     promoted = []
     text = open(lessons, encoding='utf-8').read()
+    res = os.path.join(ROOT, '9-hippocampus', 'mli', 'results.md')
+    runs = re.findall(r'^\| \d+ \| (\d{4}-\d{2}-\d{2}) \|', open(res, encoding='utf-8').read(), re.M) if os.path.exists(res) else []
+    last_run = max(runs) if runs else ''
     if not re.search(r'^Last lesson review: \d{4}-\d{2}-\d{2}', text, re.M):
         errors.append('lessons.md: no "Last lesson review: YYYY-MM-DD" line (P9.15)')
     section = ''
@@ -355,6 +358,15 @@ def lessons_for_expansion():
             errors.append(f'lessons.md: active lesson without "| proven N": {line[2:60]}')
         if 'PROMOTED' in line:
             promoted.append(line.split('|')[1].strip())
+        if '| CANDIDATE' in line:
+            # EVERY RUN, EVERY LESSON (P9.15 item 8): no candidate stays queued past the next run
+            held = re.search(r'HELD: .+, held (\d+) runs', line)
+            if held and int(held.group(1)) >= 5:
+                errors.append(f'lessons.md: candidate held 5 runs must be retired: {line[2:50]}')
+            if not held and 'queued for the next run' not in line:
+                errors.append(f'lessons.md: candidate neither queued nor HELD with a reason: {line[2:50]}')
+            if 'queued for the next run' in line and last_run and line[2:12] < last_run:
+                errors.append(f'lessons.md: candidate from {line[2:12]} not processed by the run of {last_run}: {line[15:60]}')
     ctext = open(checks, encoding='utf-8').read()
     rows = [r for r in re.findall(r'^\| (LC-\d{3}) \|(.+)$', ctext, re.M)]
     if len(rows) > 40:

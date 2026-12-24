@@ -369,8 +369,9 @@ marks, caps reached, anything held for safety. Kurt may veto any item
 MLI RUNS (stage 6, 2026-12-24; Kurt's yes): Kurt schedules ATLAS MLI
 himself (P9.13). Each MLI run ends with this learning step and does
 the NIGHTLY and SUNDAY work, so no separate nightly task is needed.
-Trials: up to 3 per MLI run (AUTONOMY.md), each with 4 blind pairs
-(MLI 9.8); this replaces "at most 1 trial" above for MLI runs.
+Trials: every waiting candidate, every MLI run (Kurt, 2026-12-25
+03:53), each with 4 blind pairs (MLI 9.8); this replaces "at most 1
+trial" above for MLI runs (P9.15 items 8 to 11).
 LEARN EVERY RUN (Kurt, 2026-12-25): every MLI run ends with a
 learning result: ADOPTED, NO GAIN, HELD (with the reason) or NOTHING
 TO LEARN (final grade 92 or more and no defect named). A run record
@@ -496,6 +497,22 @@ Lessons must serve every runtime, including ones built later.
   same tags and fix; retire AUTO-ADOPTED lessons unused for 90 days;
   keep at most 30 active lessons and 40 learned checks; write the
   date on "Last lesson review". HEALTH turns red after 45 days.
+8 EVERY RUN, EVERY LESSON (Kurt, 2026-12-25 03:53: "I want all
+  lesson to be processed every after MLI challenges"): after each MLI
+  challenge, every waiting candidate is trialled, every "Defect came
+  back" lesson is re-trialled, every proven count is updated and
+  every lesson at proven 3 is promoted. No candidate stays queued
+  past the next run; the checks refuse a run record that leaves one.
+9 PRIORITY (only when a cap or a missing permission stops a trial):
+  safety and hard-gate defects first; then defects seen in more than
+  one run; then the most points lost. What is stopped is HELD with
+  the reason and a count ("held N runs") and goes first next run.
+10 MERGE LOOK-ALIKES before trials: candidates with the same tag and
+  the same fix become one line that keeps every source.
+11 EXPIRY: a HELD candidate held 5 runs is retired with its reason.
+  An APPROVED lesson whose defect came back gets a drafted better
+  wording every run, sent to Kurt as one yes/no question each in
+  the run's final message; it changes only on his yes.
 7 FULL AUTO: all of this runs without Kurt's yes, through pull
   requests that pass every check, and is listed in the weekly report
   so Kurt can undo any item ("undo 3"). Nothing here may weaken a
