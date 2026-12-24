@@ -1,0 +1,28 @@
+name: New runtime
+description: Paste a new runtime for ATLAS ARCHON to file (the inbox).
+title: "Inbox: "
+labels: ["inbox"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste the runtime exactly as you have it. The original is never changed.
+        Claude reads it, builds the nine-part version and files it through a pull request for your yes.
+  - type: input
+    id: name
+    attributes:
+      label: Runtime name
+      placeholder: "e.g. ATLAS STRATEGOS 1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: The runtime (paste all of it)
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Note (optional)
+      placeholder: "Anything Claude should know"

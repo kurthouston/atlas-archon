@@ -15,12 +15,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Readable tables, health page and links up to date
+        run: python scripts/build_pages.py --check
       - name: Structure checks
         if: github.event_name == 'push'
-        run: python tools/check_atlas.py
+        run: python scripts/check_atlas.py
       - name: Structure + no lost rules
         if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'kurt-approved-removal')
-        run: python tools/check_atlas.py origin/${{ github.base_ref }}
+        run: python scripts/check_atlas.py origin/${{ github.base_ref }}
       - name: Structure only (removal approved by Kurt)
         if: github.event_name == 'pull_request' && contains(github.event.pull_request.labels.*.name, 'kurt-approved-removal')
-        run: python tools/check_atlas.py
+        run: python scripts/check_atlas.py

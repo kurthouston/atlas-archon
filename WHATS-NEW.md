@@ -1,0 +1,13 @@
+# What's new
+
+Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGELOG.md).
+
+| Date | What changed |
+| --- | --- |
+| 2026-12-24 | Stage 4: everything is arranged by the nine brain parts. The tables are now files with readable pages, the routing log and the inbox are GitHub Issues, and there is a health page, a dictionary and a test set. The Conductor now points to these GitHub homes. Notion stays as a backup during a one-week trial. |
+| 2026-12-24 | Stage 3: the 30 old versions, the table snapshots and the HOW TO USE page were copied into GitHub. |
+| 2026-12-24 | Stage 2: GitHub became the official text. Every change now waits for Kurt's yes. |
+| 2026-12-24 | Stage 1: the Conductor, the 12 runtimes, the kernels and the lessons were copied into GitHub. |
+| 2026-12-24 | Six lessons from the Project Aether challenge were approved. |
+| 2026-12-24 | All 12 runtimes were rebuilt with brain sub-parts and passed grading (12 kept, 0 dropped). |
+| 2026-12-24 | Conductor 4.1 was installed after it tested better than 3.0. |

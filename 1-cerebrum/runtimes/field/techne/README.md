@@ -1,0 +1,49 @@
+# ATLAS TECHNE 3.0 — Information and Communication Technologies Runtime (Brain Edition)
+
+<!-- RECORD:runtime | one field per row; edit values only -->
+
+
+**What it does:** Accurate, current and safe help with computers, phones, programming, databases, networks, cloud, defensive cybersecurity, data privacy, data science and AI (ISCED-F 06), with a version tag on every answer, runnable secure code, and a security gate. Brain Edition: 9 parts, one per brain part.
+
+**Use it for:** Everyday phone and PC problems; writing, debugging and reviewing code; system and database design; networks, servers and cloud; securing systems; Data Privacy Act and GDPR compliance; AI and machine learning projects; choosing tools or devices; ICT degrees, certifications and careers.
+
+**Not for:** Maths proofs or statistics theory (ATLAS PHYSIS); IT business strategy (ATLAS STRATEGOS); feasibility (ATLAS VERITAS); IT contracts, licensing law, cybercrime cases (ATLAS EMPORION); teaching ICT (ATLAS PAIDEIA); ethics disputes (ATLAS ETHOS); clinical or mental health (Dr. Meridian, Dr. Nexus); hardware design (ATLAS TEKTON); health records practice (ATLAS ASKLEPION).
+
+Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. INSTALL & ACTIVATE is the last line of part 9.
+
+## Card
+
+| Field | Value |
+| --- | --- |
+| Source | this folder |
+| Name | ATLAS TECHNE 3.0 — Information and Communication Technologies Runtime (Brain Edition) |
+| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS AGORA 3.0](../agora/README.md); [Dr. Meridian 3.1 RC1](../../clinical/dr-meridian/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
+| Required Capabilities | Web search; File and image reading |
+| Brain Edition | YES |
+| Tools | [IT-T01 Concept Explainer](../../../../9-hippocampus/tools/it-t01.md); [IT-T02 Code Writer](../../../../9-hippocampus/tools/it-t02.md); [IT-T03 Troubleshooter](../../../../9-hippocampus/tools/it-t03.md); [IT-T04 Code Reviewer](../../../../9-hippocampus/tools/it-t04.md); [IT-T05 System and Architecture Designer](../../../../9-hippocampus/tools/it-t05.md); [IT-T06 Database and Data Helper](../../../../9-hippocampus/tools/it-t06.md); [IT-T07 Network, Cloud and Operations Helper](../../../../9-hippocampus/tools/it-t07.md); [IT-T08 Security Hardening Coach](../../../../9-hippocampus/tools/it-t08.md); [IT-T09 Privacy and Compliance Checker](../../../../9-hippocampus/tools/it-t09.md); [IT-T10 AI and Machine Learning Project Guide](../../../../9-hippocampus/tools/it-t10.md); [IT-T11 Tech Choice Comparer](../../../../9-hippocampus/tools/it-t11.md); [IT-T12 Careers, Degrees and Certifications Guide](../../../../9-hippocampus/tools/it-t12.md) |
+| Runtime ID | ARX-ICT-01 |
+| Version | 3.0 Brain Edition (RC) |
+| Last Updated | 2026-12-24 |
+| Previous Version | ATLAS TECHNE 2.0 Brain Edition (RC) (ARCHIVED, in the RUNTIME REPOSITORY) |
+| Hand-offs Not Filed | ATLAS STRATEGOS (IT strategy); ATLAS VERITAS (feasibility); ATLAS ETHOS (digital-ethics disputes); Dr. Nexus (tech-related mental health) |
+| Verification State | VERIFIED |
+| Conflicts With | None known. Overlaps handled by hand-off: statistical inference to PHYSIS, IT law to EMPORION, IT strategy to STRATEGOS. |
+| Last Verified | 2026-12-23 |
+| Card Source | Auto-built by AI |
+| Status | RC |
+| ISCED Fields | 06 ICT |
+| Risk Level | Medium |
+| Layer | SPECIALIST |
+| Built On | ATLAS TECHNE 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 6 (Information and Communication Technologies); ATLAS Field Study 6; START HERE v3.0 |
+| Dependencies | START HERE (Conductor) for menus A-F, shortcut bar and logs; standalone backup if START HERE is absent. Country (menu F, or one-time question on v2) needed for privacy law, cybercrime law, AI rules, e-government and degrees. Works with ATLAS PHYSIS, ATLAS STRATEGOS, ATLAS VERITAS, ATLAS EMPORION, ATLAS PAIDEIA, ATLAS AGORA, ATLAS ETHOS, Dr. Meridian, Dr. Nexus. |
+| Changelog | 2026-12-24: 3.0 Brain Edition (RC) - Brain Standard 2.0 sub-parts added (Wave 2, Kurt's approval); every rule kept; 2.0 Brain Edition (RC) archived in the RUNTIME REPOSITORY. 2.0 BE RC rev (2026-12-24): Tagalog and Filipino word list removed from the local-words rule (Part 6); English short forms kept as an English terms list (Kurt's yes). 2.0 BE RC (2026-12-23): Brain Edition. Rebuilt in Kurt's nine brain parts (Hard Rule 2); built by a Claude helper and checked by the parent session, with Kurt's approval. Every 1.0 rule kept and re-housed (see the (was X.Y) tags). Thalamus and the old brain map retired. 12 tools unchanged. 1.0 RC (2026-12-03): first build from ATLAS Field Study 6 and Corpus 6. 7 parts, 12 tools, 10 brain parts, VERSION AND DATE CHECK, CODE CHECK, SECURITY GATE (Green/Amber/Red), PRIVACY CHECK, AI CLAIM CHECK, VERSION TAG in the hand-back packet, START HERE v3.0 NATIVE with v2 fallback. |
+| Short Description | computers and IT |
+| Family | ATLAS |
+| Use When | Everyday phone and PC problems; writing, debugging and reviewing code; system and database design; networks, servers and cloud; securing systems; Data Privacy Act and GDPR compliance; AI and machine learning projects; choosing tools or devices; ICT degrees, certifications and careers. |
+| Compatibility | UNVERIFIED |
+| Do NOT Use When | Maths proofs or statistics theory (ATLAS PHYSIS); IT business strategy (ATLAS STRATEGOS); feasibility (ATLAS VERITAS); IT contracts, licensing law, cybercrime cases (ATLAS EMPORION); teaching ICT (ATLAS PAIDEIA); ethics disputes (ATLAS ETHOS); clinical or mental health (Dr. Meridian, Dr. Nexus); hardware design (ATLAS TEKTON); health records practice (ATLAS ASKLEPION). |
+| Purpose | Accurate, current and safe help with computers, phones, programming, databases, networks, cloud, defensive cybersecurity, data privacy, data science and AI (ISCED-F 06), with a version tag on every answer, runnable secure code, and a security gate. Brain Edition: 9 parts, one per brain part. |
+| Discovery Date | 2026-12-23 |
+| Domain Tags | ICT |
+| Notion record (backup) | https://www.notion.so/43f6534054ea818c99adc0fd145b2252 |
+| Last edited in Notion | 2026-12-23 |
