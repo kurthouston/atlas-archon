@@ -102,6 +102,9 @@ P3.8 HOUSE RULES (was C14; permanent)
     Change it only through a pull request. Merge only after Kurt's yes
     and passing checks. Until the switch-over, copy the change to the
     Notion pages the same day; after it, Notion is a read-only backup.
+    SWITCH-OVER DONE 2026-12-24 13:31 (Kurt): GitHub only. Never copy
+    a change to Notion and never edit an ATLAS ARCHON Notion page
+    (P1.8).
     EXCEPTION: ROUTING LOG tickets and NEW RUNTIMES (inbox) tickets
     are written directly, with no pull request. Recipe, tool and card
     updates are gathered into one pull request (at /sleep, or when

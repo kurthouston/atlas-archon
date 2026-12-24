@@ -93,6 +93,8 @@ differ, GitHub wins: report the difference to Kurt and fix the Notion
 copies. Files and pages whose
 title starts with ARCHIVED are never routed and never flagged as
 DUPLICATE.
+SWITCH-OVER DONE 2026-12-24 13:31 (Kurt): the Notion copies are
+frozen; do not compare or fix them (P1.8).
 VERSIONS: keep superseded versions; mark which one is current. Prefer
 the newest unless the user says otherwise.
 

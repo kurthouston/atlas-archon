@@ -132,6 +132,8 @@ P9.7 and P3.9.
 Until the switch-over, also compare the GitHub master text (conductor,
 runtimes and kernels folders) with the Notion pages; report any
 difference (P5.4).
+SWITCH-OVER DONE 2026-12-24 13:31 (Kurt): skip the Notion comparison;
+GitHub is the only home (P1.8).
 
 P9.7 SEED INVENTORY (was C16; a starting list only, NOT the discovery
 boundary)

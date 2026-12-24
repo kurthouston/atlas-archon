@@ -1,5 +1,6 @@
 ## D. Discovery Summary
 
+- **Stage 6 (2026-12-24):** ATLAS MLI 3.0 Brain Edition (RC) filed in `1-cerebrum/runtimes/system/mli/` (13 runtimes + 2 kernels; 171 tools). MLI-RUNTIME 2.1 kept word for word in the archive. Switch-over done at 13:31 on Kurt's word: GitHub is the only home; Notion is frozen and never edited.
 - **Last scan:** 2026-12-24, full error scan after the home page rebuild (Hard Rules 1 and 2 in force). Coverage: PARTIAL (runtime pages checked through their masters and today's exact edits, not re-read one by one in Notion).
 - **Scan counts:** 39 sources identified \| 24 opened \| 10 inspected in full (home, START HERE and the reference copy, both matching the 9 Conductor masters word for word; NEW RUNTIMES, BRAIN STANDARD 1.0, HOW TO USE; RUNTIMES 25 rows, TOOLS 162 rows, RECIPES 15 rows, ROUTING LOG 39 rows, with every tool, recipe and hand-off link checked) \| 14 runtimes identified (12 + 2 kernels) \| 14 VERIFIED \| 0 not reachable. 15 ARCHIVED pages listed, not opened.
 - **Stale links (Hard Rule 1):** none. All 162 tools, all 15 recipes and every live hand-off link point to current versions. Every recipe now lists the 2 kernels, and the Recipe Index Kernel column is filled (2026-12-24, Kurt's "fix").

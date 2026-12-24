@@ -440,6 +440,10 @@ wording.
 NOTION: until the switch-over, the old Notion pages are a backup kept
 word for word the same (P3.8 rule 16). After it, they are read-only and
 never routed.
+SWITCH-OVER DONE (2026-12-24 13:31, Kurt: "no more notion archon
+improvements. Just github from now on"): ATLAS ARCHON lives only in
+GitHub. The Notion pages are frozen as they were at 13:31 that day:
+never edited, never compared, never routed. OUTREACH stays scan-only.
 If a file is missing, search the repository by name. Never guess its
 contents.
 
