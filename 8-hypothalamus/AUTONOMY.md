@@ -24,9 +24,10 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Sub-field watch: own rules needed | 3 questions in a period flagged "needs its own rules, tools or sources" |
 | Sub-field watch: lasting | demand, struggle and own rules all met in 2 periods in a row |
 | Sub-field watch: test bar | the new sub-field runtime scores at or above the pass mark, at least 5 points above the main runtime alone, with no safety gate weaker |
+| Discovered sub-field: proof it is real | 3 independent sources (different websites), of at least 2 kinds: course or degree, journal or book, professional body, job listing |
 | Sub-field watch: rest after "no" | 90 days |
 | Sub-field watch: rest after a failed test | 30 days |
-| Sub-field proposals open at once (cap) | 1 |
+| Sub-field proposals open at once (cap) | 1 of each kind (real-world and discovered) |
 | Sub-field merge | Only after Kurt's yes (Conductor P9.14). Never automatic, in any mode |
 
 **Modes:**

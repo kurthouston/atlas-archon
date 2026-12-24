@@ -1,35 +1,40 @@
-"""ATLAS ARCHON sub-field watch (Kurt's request, 2026-12-24 15:38).
+"""ATLAS ARCHON sub-field watch (Kurt's request, 2026-12-24 15:38 and 15:43).
 
-Decides WHEN a narrower field of study has outgrown its main field
-runtime and deserves its own sub-field runtime (Conductor P9.14). It
-counts four signs for every narrow field (ISCED-F 4-digit code) seen in
-the ROUTING LOG, per review period:
+Decides WHEN a narrower field has outgrown its main field runtime and
+deserves its own sub-field runtime (Conductor P9.14). Two kinds are
+watched and kept apart, in separate tables and separate folders:
 
-  1 DEMAND     enough real questions land in that field
+  REAL-WORLD  a sub-field of study that really exists on the official
+              list (ISCED-F 4-digit code, for example 0913 Nursing).
+              Folder: runtimes/field/<main>/subfields/<name>/
+  DISCOVERED  a topic ATLAS ARCHON notices itself that is NOT on the
+              official list (routing-log "Discovered topic").
+              Folder: runtimes/field/<main>/discovered/<name>/
+
+Four lights per field and review period, for both kinds:
+  1 DEMAND     enough real questions land there
   2 STRUGGLE   the main runtime does worse there (grades or lessons)
   3 OWN RULES  answers needed rules, tools or sources the main
                runtime does not have
-  4 LASTING    signs 1 to 3 held in two review periods in a row
+  4 LASTING    signs 1 to 3 held in every one of the last periods
+A discovered topic needs a fifth light:
+  5 REAL       independent sources show it exists in the world
+               (9-hippocampus/subfields/discovered-evidence.md)
 
-Only when all four are lit is a field READY TO BUILD. The build, the
-blind test, the map and the plain explanation, and Kurt's yes or no
-happen in the scheduled run (scheduled-run.md, step 15). This script
-only counts; it never builds, merges or deletes anything.
+All lights green = READY TO BUILD. The build, the blind test, the map,
+the plain explanation and Kurt's yes or no happen in the scheduled run
+(scheduled-run.md, steps 15 to 17). This script only counts.
 
     python 2-cerebellum/scripts/subfield_watch.py --issues issues.json
-        issues.json: routing-log issues as a JSON list of
-        {"number", "title", "created_at", "body"}
     python 2-cerebellum/scripts/subfield_watch.py            # live (needs GITHUB_TOKEN)
-    python 2-cerebellum/scripts/subfield_watch.py --selftest # built-in tests
-
-Writes 9-hippocampus/subfields/watch.md and prints one JSON line with
-the fields that are READY TO BUILD.
+    python 2-cerebellum/scripts/subfield_watch.py --selftest
 """
 import glob
 import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -49,12 +54,14 @@ MANILA = timezone(timedelta(hours=8))
 REPO = os.environ.get('GITHUB_REPOSITORY', 'kurthouston/atlas-archon')
 REPORT = '9-hippocampus/subfields/watch.md'
 DECISIONS = '9-hippocampus/subfields/decisions.md'
+EVIDENCE = '9-hippocampus/subfields/discovered-evidence.md'
 
-# Defaults; AUTONOMY.md rows override them (Kurt can change any number there).
 DEFAULTS = {'period': 30, 'demand_n': 10, 'demand_share': 20, 'demand_min': 5,
             'struggle_lessons': 3, 'own_rules_n': 3, 'periods': 2, 'rest_no': 90,
-            'rest_not_better': 30, 'open_cap': 1, 'pass': 85, 'pass_high': 90}
+            'rest_not_better': 30, 'open_cap': 1, 'pass': 85, 'pass_high': 90,
+            'evidence_sources': 3, 'evidence_kinds': 2}
 HIGH_STAKES = ('04', '09')  # law and money, health: pass mark for health, legal, money
+REAL, DISC = 'real-world', 'discovered'
 
 
 def read(rel):
@@ -82,7 +89,14 @@ def settings(autonomy=None):
     m = re.search(r'^\| Sub-field watch: demand \| (\d+) questions.*?(\d+)%.*?at least (\d+)', a, re.M)
     if m:
         s['demand_n'], s['demand_share'], s['demand_min'] = map(int, m.groups())
+    m = re.search(r'^\| Discovered sub-field: proof it is real \| (\d+) independent sources.*?(\d+) kinds', a, re.M)
+    if m:
+        s['evidence_sources'], s['evidence_kinds'] = map(int, m.groups())
     return s
+
+
+def slug(topic):
+    return re.sub(r'[^a-z0-9]+', ' ', topic.lower()).strip()
 
 
 # ---------------------------------------------------------------- inputs
@@ -90,18 +104,21 @@ def section(body, label):
     """Value under a GitHub issue-form heading that starts with label."""
     m = re.search(r'^###\s*' + re.escape(label) + r'[^\n]*\n+(.*?)(?=^###|\Z)', body or '', re.M | re.S)
     v = (m.group(1).strip() if m else '')
-    return '' if v in ('_No response_', 'None') else v
+    return '' if v in ('_No response_', 'None', '-', '—') else v
 
 
 def parse_ticket(t):
     body = t.get('body') or ''
-    field = section(body, 'Field of study')
-    m = re.search(r'\b(\d{4})\b\s*([^\n]*)', field)
+    m = re.search(r'\b(\d{4})\b\s*([^\n]*)', section(body, 'Field of study'))
     if not m:
         return None
+    topic = section(body, 'Discovered topic').split('\n')[0].strip(' .')
     grade = re.search(r'\b(\d{1,3})\b', section(body, 'Final grade'))
     gap = section(body, 'Needs its own rules').lower()
-    return {'code': m.group(1), 'name': m.group(2).strip(' -—:') or m.group(1),
+    kind = DISC if topic else REAL
+    return {'kind': kind, 'key': slug(topic) if topic else m.group(1),
+            'label': topic if topic else (m.group(2).strip(' -—:') or m.group(1)),
+            'code': m.group(1),
             'date': datetime.fromisoformat(t['created_at'].replace('Z', '+00:00')),
             'grade': int(grade.group(1)) if grade else None,
             'gap': gap.startswith('yes'),
@@ -128,8 +145,8 @@ def live_issues(since):
 
 
 def main_runtimes():
-    """broad code (2 digits) -> main field runtime name; plus codes that already have a sub-field runtime."""
-    mains, have = {}, set()
+    """broad code -> main runtime name; keys that already have a runtime, per kind."""
+    mains, have = {}, {REAL: set(), DISC: set()}
     for card in glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes/field/*/README.md')):
         t = open(card, encoding='utf-8').read()
         name = re.search(r'^\| Name \| (.+?) \|$', t, re.M)
@@ -139,63 +156,101 @@ def main_runtimes():
     for card in glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes/field/*/subfields/*/README.md')):
         level = re.search(r'^\| Field Level \| .*?(\d{4})', open(card, encoding='utf-8').read(), re.M)
         if level:
-            have.add(level.group(1))
+            have[REAL].add(level.group(1))
+    for card in glob.glob(os.path.join(ROOT, '1-cerebrum/runtimes/field/*/discovered/*/README.md')):
+        level = re.search(r'^\| Field Level \| Discovered sub-field: ([^(|]+)', open(card, encoding='utf-8').read(), re.M)
+        if level:
+            have[DISC].add(slug(level.group(1)))
     return mains, have
 
 
 def lesson_counts(text=None):
+    """Lessons tagged "(field NNNN)" or "(topic: name)"; Retired ones do not count."""
     text = read('9-hippocampus/lessons.md') if text is None else text
     text = re.split(r'^#+ .*Retired', text, flags=re.M)[0]
     out = {}
     for line in text.splitlines():
         if line.startswith('- '):
             for code in re.findall(r'\(field (\d{4})\)', line):
-                out[code] = out.get(code, 0) + 1
+                out[(REAL, code)] = out.get((REAL, code), 0) + 1
+            for topic in re.findall(r'\(topic: ([^)]+)\)', line):
+                out[(DISC, slug(topic))] = out.get((DISC, slug(topic)), 0) + 1
     return out
 
 
 def decisions(text=None):
-    """field code -> (date, decision) of the latest decision."""
+    """(kind, key) -> (date, decision) of the latest decision row."""
     text = read(DECISIONS) if text is None else text
     out = {}
     for line in text.splitlines():
         c = [x.strip() for x in line.strip().strip('|').split('|')]
-        if len(c) >= 4 and re.match(r'\d{4}\b', c[0]) and re.match(r'\d{4}-\d\d-\d\d', c[2]):
-            out[c[0][:4]] = (datetime.fromisoformat(c[2][:10]).replace(tzinfo=MANILA), c[3].upper())
+        if len(c) < 4 or not re.match(r'\d{4}-\d\d-\d\d', c[2]):
+            continue
+        if re.match(r'\d{4}\b', c[0]):
+            key = (REAL, c[0][:4])
+        elif c[0].lower().startswith('discovered:'):
+            key = (DISC, slug(c[0].split(':', 1)[1]))
+        else:
+            continue
+        out[key] = (datetime.fromisoformat(c[2][:10]).replace(tzinfo=MANILA), c[3].upper())
     return out
 
 
-# ---------------------------------------------------------------- the four signs
-def assess(tickets, now, s, mains, have, lessons, decided):
+def evidence(text=None):
+    """discovered topic -> (independent sources, kinds of source)."""
+    text = read(EVIDENCE) if text is None else text
+    srcs, kinds = {}, {}
+    for line in text.splitlines():
+        c = [x.strip() for x in line.strip().strip('|').split('|')]
+        if len(c) >= 3 and re.search(r'https?://', c[1]):
+            url = re.search(r'https?://[^\s)\]]+', c[1]).group(0)
+            host = urllib.parse.urlparse(url).netloc.lower().removeprefix('www.')
+            k = slug(c[0])
+            srcs.setdefault(k, set()).add(host)
+            kinds.setdefault(k, set()).add(c[2].lower())
+    return {k: (len(srcs[k]), len(kinds.get(k, ()))) for k in srcs}
+
+
+# ---------------------------------------------------------------- the lights
+def assess(tickets, now, s, mains, have, lessons, decided, proof):
     P = timedelta(days=s['period'])
     rows = [r for r in (parse_ticket(t) for t in tickets) if r and not r['test']]
     windows = [(now - P * (i + 1), now - P * i) for i in range(s['periods'])]
-    seen = sorted({r['code'] for r in rows if r['date'] >= windows[-1][0]})
+    seen = sorted({(r['kind'], r['key']) for r in rows if r['date'] >= windows[-1][0]})
     out = []
-    for code in seen:
+    for kind, key in seen:
+        mine_all = [r for r in rows if (r['kind'], r['key']) == (kind, key)]
+        codes = [r['code'] for r in mine_all]
+        code = max(set(codes), key=codes.count)           # closest official field
         broad = code[:2]
         main = mains.get(broad, 'no main field runtime')
-        names = [r['name'] for r in rows if r['code'] == code]
-        name = max(set(names), key=names.count)
+        labels = [r['label'] for r in mine_all]
+        label = max(set(labels), key=labels.count)
         pass_mark = s['pass_high'] if broad in HIGH_STAKES else s['pass']
+        n_lessons = lessons.get((kind, key), 0)
         periods = []
         for start, end in windows:
-            mine = [r for r in rows if r['code'] == code and start <= r['date'] < end]
+            mine = [r for r in mine_all if start <= r['date'] < end]
             parent = [r for r in rows if r['code'][:2] == broad and start <= r['date'] < end]
             grades = [r['grade'] for r in mine if r['grade'] is not None]
             avg = round(sum(grades) / len(grades), 1) if grades else None
             share = round(100 * len(mine) / len(parent)) if parent else 0
-            demand = len(mine) >= s['demand_n'] or (share >= s['demand_share'] and len(mine) >= s['demand_min'])
-            struggle = (avg is not None and avg < pass_mark) or lessons.get(code, 0) >= s['struggle_lessons']
-            own = sum(r['gap'] for r in mine) >= s['own_rules_n']
-            periods.append({'n': len(mine), 'share': share, 'avg': avg, 'gaps': sum(r['gap'] for r in mine),
-                            'demand': demand, 'struggle': struggle, 'own': own})
+            gaps = sum(r['gap'] for r in mine)
+            periods.append({'n': len(mine), 'share': share, 'avg': avg, 'gaps': gaps,
+                            'demand': len(mine) >= s['demand_n'] or
+                            (share >= s['demand_share'] and len(mine) >= s['demand_min']),
+                            'struggle': (avg is not None and avg < pass_mark) or n_lessons >= s['struggle_lessons'],
+                            'own': gaps >= s['own_rules_n']})
         cur = periods[0]
-        lasting = all(p['demand'] and p['struggle'] and p['own'] for p in periods)
-        signs = {'demand': cur['demand'], 'struggle': cur['struggle'], 'own': cur['own'], 'lasting': lasting}
+        signs = {'demand': cur['demand'], 'struggle': cur['struggle'], 'own': cur['own'],
+                 'lasting': all(p['demand'] and p['struggle'] and p['own'] for p in periods)}
+        n_src, n_kinds = proof.get(key, (0, 0)) if kind == DISC else (0, 0)
+        if kind == DISC:
+            signs['real'] = n_src >= s['evidence_sources'] and n_kinds >= s['evidence_kinds']
+        four = all(signs[k] for k in ('demand', 'struggle', 'own', 'lasting'))
+        d = decided.get((kind, key))
         status = 'WATCHING'
-        d = decided.get(code)
-        if code in have:
+        if key in have[kind]:
             status = 'HAS A RUNTIME'
         elif d and d[1] == 'PROPOSED':
             status = 'BUILT, WAITING FOR KURT'
@@ -205,64 +260,87 @@ def assess(tickets, now, s, mains, have, lessons, decided):
             status = 'RESTING (test not better)'
         elif main == 'no main field runtime':
             status = 'NO MAIN FIELD RUNTIME'
-        elif all(signs.values()):
+        elif four and kind == DISC and not signs['real']:
+            status = 'NEEDS PROOF IT IS REAL'
+        elif four:
             status = 'READY TO BUILD'
-        out.append({'code': code, 'name': name, 'main': main, 'pass_mark': pass_mark,
-                    'periods': periods, 'signs': signs, 'lessons': lessons.get(code, 0), 'status': status})
-    # cap: only so many proposals open at once
-    open_now = sum(r['status'] == 'BUILT, WAITING FOR KURT' for r in out) + \
-        sum(1 for c, d in decided.items() if d[1] == 'PROPOSED' and c not in seen)
-    for r in sorted((r for r in out if r['status'] == 'READY TO BUILD'),
-                    key=lambda r: (-r['periods'][0]['n'], r['code'])):
-        if open_now >= s['open_cap']:
-            r['status'] = 'READY (queued: proposal cap)'
-        else:
-            open_now += 1
-    order = ['READY TO BUILD', 'READY (queued: proposal cap)', 'BUILT, WAITING FOR KURT', 'WATCHING']
+        out.append({'kind': kind, 'key': key, 'label': label, 'code': code, 'main': main,
+                    'pass_mark': pass_mark, 'periods': periods, 'signs': signs, 'lessons': n_lessons,
+                    'sources': (n_src, n_kinds), 'status': status})
+    # cap: proposals open at once, per kind (the two kinds are kept apart)
+    for kind in (REAL, DISC):
+        open_now = sum(1 for k, d in decided.items() if k[0] == kind and d[1] == 'PROPOSED')
+        for r in sorted((r for r in out if r['kind'] == kind and r['status'] == 'READY TO BUILD'),
+                        key=lambda r: (-r['periods'][0]['n'], r['key'])):
+            if open_now >= s['open_cap']:
+                r['status'] = 'READY (queued: proposal cap)'
+            else:
+                open_now += 1
+    order = ['READY TO BUILD', 'NEEDS PROOF IT IS REAL', 'READY (queued: proposal cap)',
+             'BUILT, WAITING FOR KURT', 'WATCHING']
     return sorted(out, key=lambda r: (order.index(r['status']) if r['status'] in order else 9,
-                                      -sum(r['signs'].values()), r['code']))
+                                      -sum(r['signs'].values()), r['key']))
 
 
 def light(b):
     return '🟢' if b else '⚪'
 
 
+def detail(r):
+    p = r['periods'][0]
+    return (f"{p['n']} questions ({p['share']}% of its main field), average grade "
+            f"{p['avg'] if p['avg'] is not None else '—'} (pass {r['pass_mark']}), {r['lessons']} lessons, "
+            f"{p['gaps']} flagged needing own rules")
+
+
 def report(results, now, s):
+    real = [r for r in results if r['kind'] == REAL]
+    disc = [r for r in results if r['kind'] == DISC]
     lines = ['# Sub-field watch', '',
              '> Written by `2-cerebellum/scripts/subfield_watch.py`. Do not edit by hand. '
              'Rule: Conductor P9.14. Numbers: [AUTONOMY.md](../../8-hypothalamus/AUTONOMY.md).', '',
              f'Last checked: {now.astimezone(MANILA).strftime("%Y-%m-%d %H:%M")} Manila · '
              f'review period {s["period"]} days · lasting = {s["periods"]} periods in a row', '',
-             'A narrow field gets its own sub-field runtime only when all four lights are green: '
-             '**demand** (enough real questions), **struggle** (the main runtime does worse there), '
-             '**own rules** (answers needed rules, tools or sources the main runtime lacks) and '
-             '**lasting** (all three held in every period). Then ATLAS ARCHON builds it, tests it '
-             'blind against the main runtime, and asks Kurt yes or no.', '',
+             'Two kinds, kept apart. A field gets its own sub-field runtime only when all its lights are '
+             'green: **demand**, **struggle**, **own rules** and **lasting**; a discovered topic also needs '
+             '**real** (independent sources show it exists). Then ATLAS ARCHON builds it, tests it blind '
+             'against the main runtime, and asks Kurt yes or no.', '',
+             '## Real-world sub-fields (on the official list, ISCED-F)', '',
              '| Field | Main runtime | Demand | Struggle | Own rules | Lasting | Status | Detail |',
              '| --- | --- | --- | --- | --- | --- | --- | --- |']
-    for r in results:
-        p = r['periods'][0]
+    for r in real:
         sg = r['signs']
-        lines.append(
-            f"| {r['code']} {r['name']} | {r['main']} | {light(sg['demand'])} | {light(sg['struggle'])} | "
-            f"{light(sg['own'])} | {light(sg['lasting'])} | {r['status']} | "
-            f"{p['n']} questions ({p['share']}% of its main field), average grade "
-            f"{p['avg'] if p['avg'] is not None else '—'} (pass {r['pass_mark']}), {r['lessons']} lessons, "
-            f"{p['gaps']} flagged needing own rules |")
-    if not results:
-        lines.append('| — | — | ⚪ | ⚪ | ⚪ | ⚪ | Nothing to watch yet | No routing-log ticket names a narrow field '
-                     'in the last two periods |')
+        lines.append(f"| {r['code']} {r['label']} | {r['main']} | {light(sg['demand'])} | "
+                     f"{light(sg['struggle'])} | {light(sg['own'])} | {light(sg['lasting'])} | "
+                     f"{r['status']} | {detail(r)} |")
+    if not real:
+        lines.append('| — | — | ⚪ | ⚪ | ⚪ | ⚪ | Nothing to watch yet | No routing-log ticket names an '
+                     'official narrow field in the last periods |')
+    lines += ['', '## Discovered sub-fields (found by ATLAS ARCHON, not on the official list)', '',
+              '| Topic | Closest official field | Main runtime | Demand | Struggle | Own rules | Lasting '
+              '| Real | Status | Detail |',
+              '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |']
+    for r in disc:
+        sg = r['signs']
+        lines.append(f"| {r['label']} | {r['code']} | {r['main']} | {light(sg['demand'])} | "
+                     f"{light(sg['struggle'])} | {light(sg['own'])} | {light(sg['lasting'])} | "
+                     f"{light(sg['real'])} | {r['status']} | {detail(r)}; {r['sources'][0]} independent "
+                     f"sources of {r['sources'][1]} kinds |")
+    if not disc:
+        lines.append('| — | — | — | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | Nothing to watch yet | No routing-log ticket names '
+                     'a discovered topic in the last periods |')
     return '\n'.join(lines) + '\n'
 
 
-def run(tickets, now=None, write=True, s=None, mains=None, have=None, lessons=None, decided=None):
+def run(tickets, now=None, write=True, s=None, mains=None, have=None, lessons=None, decided=None, proof=None):
     now = now or datetime.now(timezone.utc)
     s = s or settings()
     if mains is None or have is None:
         mains, have = main_runtimes()
     lessons = lesson_counts() if lessons is None else lessons
     decided = decisions() if decided is None else decided
-    results = assess(tickets, now, s, mains, have, lessons, decided)
+    proof = evidence() if proof is None else proof
+    results = assess(tickets, now, s, mains, have, lessons, decided, proof)
     if write:
         path = os.path.join(ROOT, REPORT)
         os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -274,58 +352,76 @@ def run(tickets, now=None, write=True, s=None, mains=None, have=None, lessons=No
 def selftest():
     now = datetime(2026, 12, 24, tzinfo=timezone.utc)
     s = dict(DEFAULTS)
-    mains = {'04': 'ATLAS EMPORION 3.0', '07': 'ATLAS TEKTON 3.0', '09': 'ATLAS ASKLEPION 3.0'}
-    have = {'0912'}
+    mains = {'04': 'ATLAS EMPORION 3.0', '07': 'ATLAS TEKTON 3.0', '08': 'ATLAS GEORGOS 3.0',
+             '09': 'ATLAS ASKLEPION 3.0'}
+    have = {REAL: {'0912'}, DISC: set()}
     n = [0]
 
-    def make(code, name, days_ago, grade, gap, k):
+    def make(code, name, days_ago, grade, gap, k, topic=''):
         out = []
         for i in range(k):
             n[0] += 1
             body = (f'### Field of study (ISCED-F code and name)\n\n{code} {name}\n\n'
+                    f'### Discovered topic (only if no official field fits)\n\n{topic or "_No response_"}\n\n'
                     f'### Final grade (0 to 100)\n\n{grade}\n\n'
-                    f'### Needs its own rules, tools or sources?\n\n{"Yes - dosing tables" if gap else "No"}\n')
+                    f'### Needs its own rules, tools or sources?\n\n{"Yes" if gap else "No"}\n')
             when = now - timedelta(days=days_ago + i % 20, hours=1)
             out.append({'number': n[0], 'title': 'Log: x', 'created_at': when.isoformat(), 'body': body})
         return out
     t = []
-    t += make('0913', 'Nursing and midwifery', 1, 80, True, 12)    # period 1
-    t += make('0913', 'Nursing and midwifery', 31, 82, True, 11)   # period 2 -> READY
-    t += make('0411', 'Accounting and taxation', 1, 95, False, 15)  # demand only
-    t += make('0411', 'Accounting and taxation', 31, 96, False, 15)
-    t += make('0732', 'Building and civil engineering', 1, 70, True, 12)  # spike: period 1 only
-    t += make('0912', 'Medicine', 1, 70, True, 12)                   # already has Dr. Meridian
-    t += make('0912', 'Medicine', 31, 70, True, 12)
-    t += make('0915', 'Therapy and rehabilitation', 1, 80, True, 12)  # declined recently
-    t += make('0915', 'Therapy and rehabilitation', 31, 80, True, 12)
-    t += make('0914', 'Medical diagnostic and treatment technology', 1, 80, True, 12)  # ready, but cap
-    t += make('0914', 'Medical diagnostic and treatment technology', 31, 80, True, 12)
+    for d in (1, 31):
+        t += make('0913', 'Nursing and midwifery', d, 80, True, 12)            # real -> READY
+        t += make('0411', 'Accounting and taxation', d, 95, False, 15)         # demand only
+        t += make('0912', 'Medicine', d, 70, True, 12)                          # has Dr. Meridian
+        t += make('0915', 'Therapy and rehabilitation', d, 80, True, 12)       # Kurt said no
+        t += make('0914', 'Medical diagnostic technology', d, 80, True, 12)    # ready, cap -> queued
+        t += make('0811', 'Crop and livestock production', d, 80, True, 12,
+                  'Drone crop spraying')                                         # discovered, proven
+        t += make('0811', 'Crop and livestock production', d, 80, True, 12,
+                  'Moon-phase planting')                                         # discovered, no proof
+    t += make('0732', 'Building and civil engineering', 1, 70, True, 12)        # one-month spike
     t += [{'number': 999, 'title': 'Log: TEST - x', 'created_at': now.isoformat(),
-           'body': '### Field of study\n\n0421 Law\n'}]                # tests never count
-    decided = {'0915': (now - timedelta(days=10), 'NO')}
-    lessons = {'0411': 1}
-    res = {r['code']: r for r in run(t, now, False, s, mains, have, lessons, decided)}
-    expect = {'0913': 'READY TO BUILD', '0914': 'READY (queued: proposal cap)', '0411': 'WATCHING',
-              '0732': 'WATCHING', '0912': 'HAS A RUNTIME', '0915': 'RESTING (Kurt said no)'}
-    bad = [f'{c}: {res.get(c, {}).get("status")} (expected {e})' for c, e in expect.items()
-           if res.get(c, {}).get('status') != e]
-    if '0421' in res:
-        bad.append('0421: a TEST ticket was counted')
-    if res['0411']['signs']['struggle']:
-        bad.append('0411: struggle lit although grades pass')
-    if res['0732']['signs']['lasting']:
-        bad.append('0732: a one-period spike was called lasting')
-    # thresholds come from AUTONOMY.md text
+           'body': '### Field of study\n\n0421 Law\n'}]                          # tests never count
+    decided = {(REAL, '0915'): (now - timedelta(days=10), 'NO')}
+    proof = {slug('Drone crop spraying'): (3, 2), slug('Moon-phase planting'): (1, 1)}
+    res = {(r['kind'], r['key']): r for r in run(t, now, False, s, mains, have, {(REAL, '0411'): 1}, decided, proof)}
+
+    def st(kind, key):
+        return res.get((kind, key), {}).get('status')
+    expect = {(REAL, '0913'): 'READY TO BUILD', (REAL, '0914'): 'READY (queued: proposal cap)',
+              (REAL, '0411'): 'WATCHING', (REAL, '0732'): 'WATCHING', (REAL, '0912'): 'HAS A RUNTIME',
+              (REAL, '0915'): 'RESTING (Kurt said no)',
+              (DISC, slug('Drone crop spraying')): 'READY TO BUILD',
+              (DISC, slug('Moon-phase planting')): 'NEEDS PROOF IT IS REAL'}
+    bad = [f'{k}: {st(*k)} (expected {e})' for k, e in expect.items() if st(*k) != e]
+    if (REAL, '0421') in res:
+        bad.append('a TEST ticket was counted')
+    if (REAL, '0811') in res:
+        bad.append('discovered-topic tickets were also counted as the official field')
+    if res[(REAL, '0732')]['signs']['lasting']:
+        bad.append('a one-month spike was called lasting')
+    if res[(REAL, '0411')]['signs']['struggle']:
+        bad.append('struggle lit although grades pass')
+    text = report(list(res.values()), now, s)
+    if text.index('## Real-world') > text.index('Drone') or text.index('## Discovered') > text.index('Drone'):
+        bad.append('the two kinds are not in separate tables')
     s2 = settings('| Sub-field watch: demand | 7 questions in a period, or 30% of the main runtime\'s '
-                  'questions (at least 4) |\n| Sub-field watch: review period | 45 days |')
-    if (s2['demand_n'], s2['demand_share'], s2['demand_min'], s2['period']) != (7, 30, 4, 45):
+                  'questions (at least 4) |\n| Sub-field watch: review period | 45 days |\n'
+                  '| Discovered sub-field: proof it is real | 4 independent sources, of at least 3 kinds |')
+    if (s2['demand_n'], s2['demand_share'], s2['demand_min'], s2['period'],
+            s2['evidence_sources'], s2['evidence_kinds']) != (7, 30, 4, 45, 4, 3):
         bad.append('AUTONOMY.md numbers not read')
+    ev = evidence('| Drone crop spraying | https://www.a.edu/x | course |\n'
+                  '| Drone crop spraying | https://b.org/y | journal |\n'
+                  '| Drone crop spraying | https://a.edu/z | course |')
+    if ev.get(slug('Drone crop spraying')) != (2, 2):
+        bad.append('evidence: the same site was counted twice')
     if bad:
         print('Sub-field watch self-test FAILED:')
         for b in bad:
             print(' -', b)
         sys.exit(1)
-    print('Sub-field watch self-test passed (6 cases).')
+    print('Sub-field watch self-test passed (10 cases).')
 
 
 def main():
@@ -338,9 +434,10 @@ def main():
     else:
         tickets = live_issues(now - timedelta(days=s['period'] * s['periods']))
     results = run(tickets, now)
-    ready = [{'code': r['code'], 'name': r['name'], 'main': r['main']}
-             for r in results if r['status'] == 'READY TO BUILD']
-    print(json.dumps({'checked': len(results), 'ready_to_build': ready}))
+    pick = lambda st: [{'kind': r['kind'], 'field': r['label'], 'closest_official': r['code'],
+                        'main': r['main']} for r in results if r['status'] == st]
+    print(json.dumps({'checked': len(results), 'ready_to_build': pick('READY TO BUILD'),
+                      'needs_proof_it_is_real': pick('NEEDS PROOF IT IS REAL')}))
 
 
 if __name__ == '__main__':

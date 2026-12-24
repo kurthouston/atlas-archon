@@ -1,7 +1,16 @@
 # Sub-field decisions
 
-One row per proposal (Conductor P9.14). Decision: PROPOSED (built and tested, waiting for Kurt), YES (merged), NO (Kurt said no: the field rests 90 days), NOT BETTER (the blind test did not beat the main runtime: rests 30 days). Rows are never deleted.
+One row per proposal (Conductor P9.14), in two separate tables. Decision: PROPOSED (built and tested, waiting for Kurt), YES (merged), NO (Kurt said no: the field rests 90 days), NOT BETTER (the blind test did not beat the main runtime: rests 30 days). Rows are never deleted.
+
+## Real-world sub-fields (on the official list, ISCED-F)
 
 | Field | Main runtime | Date | Decision | Note |
 | --- | --- | --- | --- | --- |
 | 0912 Medicine | ATLAS ASKLEPION 3.0 | 2026-12-24 | YES | Dr. Meridian, moved under ASKLEPION by Kurt's request (before the watch existed) |
+
+## Discovered sub-fields (found by ATLAS ARCHON, not on the official list)
+
+The first column starts with "Discovered:" and the topic, for example "Discovered: drone crop spraying".
+
+| Topic | Main runtime | Date | Decision | Note |
+| --- | --- | --- | --- | --- |

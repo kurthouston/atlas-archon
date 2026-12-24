@@ -149,17 +149,18 @@ def runtime_sections(folder, n, slug):
 
 def runtimes():
     """Main field runtimes, each followed by its sub-field runtimes (SUB-FIELD RULE), then system."""
-    def rec(card, group, parent=None):
+    def rec(card, group, parent=None, kind=None):
         title, f = record(card)
-        return {'group': group, 'folder': os.path.dirname(card), 'parent': parent,
+        return {'group': group, 'folder': os.path.dirname(card), 'parent': parent, 'kind': kind,
                 'name': f.get('Name', title).split(' — ')[0], 'full': f.get('Name', title), 'f': f}
     out = []
     base = os.path.join(ROOT, '1-cerebrum/runtimes')
     for card in sorted(glob.glob(os.path.join(base, 'field', '*', 'README.md'))):
         main = rec(card, 'field')
         out.append(main)
-        for sub in sorted(glob.glob(os.path.join(os.path.dirname(card), 'subfields', '*', 'README.md'))):
-            out.append(rec(sub, 'subfield', main['name']))
+        for folder, kind in (('subfields', 'real-world'), ('discovered', 'discovered')):
+            for sub in sorted(glob.glob(os.path.join(os.path.dirname(card), folder, '*', 'README.md'))):
+                out.append(rec(sub, 'subfield', main['name'], kind))
     for card in sorted(glob.glob(os.path.join(base, 'system', '*', 'README.md'))):
         out.append(rec(card, 'system'))
     return out
@@ -271,7 +272,7 @@ def build():
     def desc(r):
         return r['name'] + ' — ' + plain(r['f'].get('Short Description', ''))
     rt_nodes = [('Main field runtimes (sub-fields inside)',
-                 [(desc(m), [desc(s) + ' (sub-field)' for s in subs_of[m['name']]]) for m in mains]),
+                 [(desc(m), [desc(s) + f" ({s['kind']} sub-field)" for s in subs_of[m['name']]]) for m in mains]),
                 ('System runtimes', [desc(r) for r in systems])]
 
     # Home
@@ -330,8 +331,10 @@ def build():
                                      'access-instructions.md — how an AI connects']),
         ('runtimes/', [('field/ — main fields', [
             (os.path.basename(m['folder']) + '/ — ' + m['name'],
-             [('subfields/', [os.path.basename(s['folder']) + '/ — ' + s['name']
-                              for s in subs_of[m['name']]])] if subs_of[m['name']] else [])
+             [(fo + '/', [os.path.basename(s['folder']) + '/ — ' + s['name']
+                          for s in subs_of[m['name']] if s['kind'] == kd])
+              for fo, kd in (('subfields', 'real-world'), ('discovered', 'discovered'))
+              if any(s['kind'] == kd for s in subs_of[m['name']])])
             for m in mains]),
             ('system/', [os.path.basename(r['folder']) + '/ — ' + r['name'] for r in systems])]),
         ('4-frontal-lobe/', ['HOW-CHANGES-WORK.md', 'compatibility-matrix.md',
@@ -361,9 +364,11 @@ def build():
                  (m['name'], [plain(m['f'].get('Short Description', '')),
                               f"ID {m['f'].get('Runtime ID', '')} · {m['f'].get('Status', '')}",
                               ('Popular fields', popular(m) or ['—'])] +
-                  ([('Sub-field runtimes', [(s['name'], [plain(s['f'].get('Field Level', '')),
-                                                         plain(s['f'].get('Short Description', ''))])
-                                            for s in subs_of[m['name']]])] if subs_of[m['name']] else []))
+                  [(f'{kd.capitalize()} sub-field runtimes',
+                    [(s['name'], [plain(s['f'].get('Field Level', '')),
+                                  plain(s['f'].get('Short Description', ''))])
+                     for s in subs_of[m['name']] if s['kind'] == kd])
+                   for kd in ('real-world', 'discovered') if any(s['kind'] == kd for s in subs_of[m['name']])])
                  for m in mains]),
              ('System', [(r['name'], [plain(r['f'].get('Short Description', '')),
                                       f"ID {r['f'].get('Runtime ID', '')} · {r['f'].get('Status', '')}"])
@@ -372,7 +377,8 @@ def build():
            'every area of study and work, '
            + (f"{len(subrts)} sub-field runtime{'s' if len(subrts) != 1 else ''} filed under "
               f"{'their' if len(subrts) != 1 else 'its'} main field "
-              f"({and_list([s['name'] + ' under ' + s['parent'] for s in subrts])}), " if subrts else '')
+              f"({and_list([s['name'] + ' under ' + s['parent'] + ', ' + s['kind'] for s in subrts])}), "
+              if subrts else '')
            + f"and {len(systems)} system runtime{'s' if len(systems) != 1 else ''} that trains and "
            'tests the brain itself. The popular fields under each name show what it covers. '
            'Each runtime has its own page; a sub-field page sits inside its main field page.')])
@@ -391,14 +397,15 @@ def build():
             ('Works with others', [plain(f.get('Compatibility', ''))]),
             (f'Tools ({len(rt_tools)})', rt_tools or ['—'])] +
             ([('Popular fields of study', popular(r))] if popular(r) else []) +
-            ([('Sub-field runtimes', [s['name'] for s in subs_of.get(r['name'], [])])]
-             if subs_of.get(r['name']) else []) +
+            [(f'{kd.capitalize()} sub-field runtimes',
+              [s['name'] for s in subs_of.get(r['name'], []) if s['kind'] == kd])
+             for kd in ('real-world', 'discovered') if any(s['kind'] == kd for s in subs_of.get(r['name'], []))] +
             ([('Main field', [f"{r['parent']} — {plain(f.get('Field Level', ''))}"])]
              if r['group'] == 'subfield' else []))
         hands = list(dict.fromkeys(re.findall(r'ATLAS [A-Z]+|Dr\. Meridian', plain(f.get('Hands Off To', '')))))
         nsec = sum(len(runtime_sections(r['folder'], n, slug)) for n, _, _, slug in PARTS)
-        about_story = ((f"{r['name']} is a sub-field runtime under {r['parent']}. Its field is "
-                        f"{plain(f.get('Field Level', '')).replace('Sub-field: ', '')}. ")
+        about_story = ((f"{r['name']} is a {r['kind']} sub-field runtime under {r['parent']}. Its field is "
+                        f"{plain(f.get('Field Level', '')).split(': ', 1)[-1]}. ")
                        if r['group'] == 'subfield' else '') + (f"Use {r['name']} for {lc(f.get('Short Description', ''))}. "
                        f"It has {len(rt_tools)} tools of its own" +
                        ((f", and it passes work outside its field to {and_list(hands)}" if len(hands) <= 4 else
@@ -407,7 +414,7 @@ def build():
                        + (f" Popular fields it covers include {and_list([lc(x) for x in popular(r)[:4]])}."
                           if popular(r) else '')
                        + (f" Its sub-field runtime{'s are' if len(subs_of[r['name']]) > 1 else ' is'} "
-                          f"{and_list([s['name'] for s in subs_of[r['name']]])}."
+                          f"{and_list([s['name'] + ' (' + s['kind'] + ')' for s in subs_of[r['name']]])}."
                           if subs_of.get(r['name']) else ''))
         parts_story = (f"Like every runtime, {r['name']} is built in the same nine brain parts, "
                        f"{nsec} sections in all. The tree shows what each part holds, from its "
@@ -514,17 +521,25 @@ def build():
            'Start any question with "Atlas Archon". The opening menu sets who decides, how deep '
            'to go, the approach, language, runtimes and place. Number shortcuts adjust an answer, '
            'and the MLI commands control the challenge runs.')])
-    watch_rows, decision_rows = [], []
+    watch_real, watch_disc, dec_real, dec_disc = [], [], [], []
     for line in read('9-hippocampus/subfields/watch.md').splitlines():
         c = [x.strip() for x in line.strip().strip('|').split('|')]
         if len(c) == 8 and re.match(r'\d{4} ', c[0]):
-            watch_rows.append((f'{c[0]} — {c[6]}', [f'Under {c[1]}',
+            watch_real.append((f'{c[0]} — {c[6]}', [f'Under {c[1]}',
                                                     f'Demand {c[2]} Struggle {c[3]} Own rules {c[4]} Lasting {c[5]}',
                                                     c[7]]))
+        elif len(c) == 10 and re.match(r'\d{4}$', c[1]):
+            watch_disc.append((f'{c[0]} — {c[8]}', [f'Under {c[2]} (closest official field {c[1]})',
+                                                    f'Demand {c[3]} Struggle {c[4]} Own rules {c[5]} '
+                                                    f'Lasting {c[6]} Real {c[7]}', c[9]]))
     for line in read('9-hippocampus/subfields/decisions.md').splitlines():
         c = [x.strip() for x in line.strip().strip('|').split('|')]
-        if len(c) >= 5 and re.match(r'\d{4} ', c[0]):
-            decision_rows.append(f'{c[2]} {c[0]} under {c[1]}: {c[3]}')
+        if len(c) >= 5 and re.match(r'\d{4}-', c[2]):
+            if re.match(r'\d{4} ', c[0]):
+                dec_real.append(f'{c[2]} {c[0]} under {c[1]}: {c[3]}')
+            elif c[0].lower().startswith('discovered:'):
+                dec_disc.append(f'{c[2]} {c[0].split(":", 1)[1].strip()} under {c[1]}: {c[3]}')
+    watch_rows = watch_real + watch_disc
     page('p9', '9 · Hippocampus — memory formation', 'home', defs.get('9', ('', ''))[1],
          [('What it is', tree('9 HIPPOCAMPUS', part_node('9', defs, subs, [
              ('Files', ['lessons.md', 'tools/ and recipes/ (one file each)',
@@ -542,19 +557,26 @@ def build():
            f'Recipes are proven teams of runtimes for common kinds of question. There are '
            f'{len(recipes)}; each names the runtime that leads and how far it has been tested.'),
           ('Sub-field watch', tree('WHEN A NEW SUB-FIELD GROWS (P9.14)', [
-              ('Four lights, all green', ['Demand: enough real questions in the field',
-                                          'Struggle: the main runtime does worse there',
-                                          'Own rules: answers need rules, tools or sources it lacks',
-                                          'Lasting: all three held two periods in a row']),
+              ('Two kinds, kept apart', ['Real-world: on the official list of fields of study',
+                                         'Discovered: found by ATLAS ARCHON, not on the list']),
+              ('Lights, all green', ['Demand: enough real questions in the field',
+                                     'Struggle: the main runtime does worse there',
+                                     'Own rules: answers need rules, tools or sources it lacks',
+                                     'Lasting: all three held two periods in a row',
+                                     'Real (discovered only): independent sources show it exists']),
               ('Then', ['Build it inside its main field (nine parts)',
                         'Test it blind against the main runtime',
                         'Show Kurt a map and a plain explanation',
                         'Ask Kurt yes or no; never merged without yes']),
-              ('Fields watched now', watch_rows or ['nothing to watch yet']),
-              ('Decisions', decision_rows or ['none yet'])]),
-           f'A narrow field of study gets its own sub-field runtime only when it has outgrown its '
-           f'main field: enough questions, weaker results there, a need for its own rules, and all '
-           f'of that lasting. Right now {len(watch_rows)} field{"s are" if len(watch_rows) != 1 else " is"} '
+              ('Real-world sub-fields', [('Watched now', watch_real or ['nothing to watch yet']),
+                                         ('Decisions', dec_real or ['none yet'])]),
+              ('Discovered sub-fields', [('Watched now', watch_disc or ['nothing to watch yet']),
+                                         ('Decisions', dec_disc or ['none yet'])])]),
+           f'There are two kinds of sub-field, kept apart: real-world ones that are on the official '
+           f'list of fields of study, and discovered ones that ATLAS ARCHON notices itself. Either '
+           f'kind gets its own runtime only when it has outgrown its main field: enough questions, '
+           f'weaker results there, a need for its own rules, and all of that lasting; a discovered '
+           f'one must also be proven real by independent sources. Right now {len(watch_rows)} field{"s are" if len(watch_rows) != 1 else " is"} '
            f'being watched and {sum("READY TO BUILD" in str(w) for w in watch_rows)} '
            f'{"is" if sum("READY TO BUILD" in str(w) for w in watch_rows) == 1 else "are"} ready to build.')])
     return pages

@@ -55,14 +55,14 @@ PARTS = ['cerebrum', 'cerebellum', 'brain-stem', 'frontal-lobe',
          'hippocampus']
 
 
-RT_GLOBS = ('field/*/', 'field/*/subfields/*/', 'system/*/')  # SUB-FIELD RULE (P1.8)
+RT_GLOBS = ('field/*/', 'field/*/subfields/*/', 'field/*/discovered/*/', 'system/*/')  # SUB-FIELD RULE (P1.8)
 
 
 def runtime_dirs():
     out = []
     for g in RT_GLOBS:
         out += [d.rstrip('/') for d in glob.glob(os.path.join(ROOT, '1-cerebrum', 'runtimes', g))
-                if not d.rstrip('/').endswith('/subfields')]
+                if not d.rstrip('/').endswith(('/subfields', '/discovered'))]
     return sorted(out)
 
 
@@ -243,7 +243,8 @@ def subfield_rule():
     for name in sorted(os.listdir(base)):
         if os.path.isdir(os.path.join(base, name)) and name not in ('field', 'system'):
             errors.append(f'runtimes/{name}/: not allowed; put a runtime in field/<main>/, '
-                          'field/<main>/subfields/<name>/ or system/ (SUB-FIELD RULE)')
+                          'field/<main>/subfields/<name>/, field/<main>/discovered/<name>/ '
+                          'or system/ (SUB-FIELD RULE)')
 
     def row(text, field):
         m = re.search(rf'^\| {field} \| (.+?) \|$', text, re.M)
@@ -254,16 +255,19 @@ def subfield_rule():
         rel = os.path.relpath(main, ROOT)
         if not row(mt, 'Popular Fields'):
             errors.append(f'{rel}: Popular Fields row missing (P1.8 POPULAR FIELDS)')
-        for sub in sorted(glob.glob(os.path.join(os.path.dirname(main), 'subfields', '*', 'README.md'))):
-            st = open(sub, encoding='utf-8').read()
-            sname = row(st, 'Name').split(' — ')[0]
-            srel = os.path.relpath(sub, ROOT)
-            if mname not in row(st, 'Parent Runtime'):
-                errors.append(f'{srel}: Parent Runtime must name {mname} (SUB-FIELD RULE)')
-            if not row(st, 'Field Level').startswith('Sub-field'):
-                errors.append(f'{srel}: Field Level row must start with "Sub-field" (SUB-FIELD RULE)')
-            if sname not in row(mt, 'Sub-field Runtimes'):
-                errors.append(f'{rel}: Sub-field Runtimes must list {sname} (SUB-FIELD RULE)')
+        kinds = (('subfields', 'Real-world sub-field', 'Real-world Sub-fields'),
+                 ('discovered', 'Discovered sub-field', 'Discovered Sub-fields'))
+        for folder, level, listing in kinds:  # two kinds, kept apart (Kurt, 2026-12-24 15:43)
+            for sub in sorted(glob.glob(os.path.join(os.path.dirname(main), folder, '*', 'README.md'))):
+                st = open(sub, encoding='utf-8').read()
+                sname = row(st, 'Name').split(' — ')[0]
+                srel = os.path.relpath(sub, ROOT)
+                if mname not in row(st, 'Parent Runtime'):
+                    errors.append(f'{srel}: Parent Runtime must name {mname} (SUB-FIELD RULE)')
+                if not row(st, 'Field Level').startswith(level):
+                    errors.append(f'{srel}: Field Level row must start with "{level}" (SUB-FIELD RULE)')
+                if sname not in row(mt, listing):
+                    errors.append(f'{rel}: {listing} must list {sname} (SUB-FIELD RULE)')
 
 
 if __name__ == '__main__':
