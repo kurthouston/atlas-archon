@@ -7,6 +7,54 @@ RUNTIME - the decision-maker.
 Engines E2, E3, E5 and E7 live here.
 
 ---------------------------------------------------------------------
+4.0A CONSTRUCTION REFERENCE (Kurt, 2026-12-25: "this is how the
+     challenge must be constructed"; his MLI 2.1 Complete Challenge
+     Creation Reference)
+---------------------------------------------------------------------
+Every challenge is built from these choices. Where an older line in
+this runtime differs, this section wins.
+MODES ......... the eight official modes (1.6), alone or combined;
+                combinations are not new modes.
+FIELD SELECTION  A random; B user-defined; C multi-field (2 to 10);
+                D full-spectrum (all 11); E hidden (BLIND);
+                F specialized subject inside a domain.
+DOMAINS ....... the 11 core domains; overlay lenses 12 to 17
+                (environment and climate; defence, security and
+                strategic studies; governance and development;
+                research and advanced methods; skilled trades;
+                emerging fields) add to a challenge and are never
+                core domains.
+DIFFICULTY .... levels 1 to 5, independent of the field count.
+SCOPE ......... FIELD COUNT 1 to 10, or 11 for FULL_SPECTRUM.
+                SUBJECT DEPTH general knowledge; specific
+                discipline; specialized subject; advanced technical
+                subject; cross-disciplinary specialization.
+                CHALLENGE SCALE individual problem; connected
+                problems; complex system; organizational or
+                institutional; community or national; global or
+                civilization-scale.
+                EXECUTION explain; analyze; research; design;
+                calculate; develop; implement; test and validate;
+                defend and justify; deliver a complete solution.
+RANDOMIZATION . USER_SEED, TOOL_RANDOM or MODEL_PICK (4.2), always
+                labelled honestly.
+KURT'S CLASS (scheduled runs and a bare "MLI challenge"): RANDOM +
+                MULTIDISCIPLINARY + ADVERSARIAL + RESEARCH_AND_
+                DISCOVERY + PRACTICAL_EXECUTION; random selection;
+                2 to 10 fields; subject depth drawn from specialized
+                subject, advanced technical subject or
+                cross-disciplinary specialization; challenge scale
+                from the drawn scale levels (the highest decides);
+                execution "deliver a complete solution"; level 4 or
+                5; TOOL_RANDOM.
+SCORING ....... 0 to 4 per dimension, weighted to 100 (2.4); pass
+                by level 60, 65, 70, 75, 80; DISTINCTION 90 or more
+                (2.6); critical failures override; self-assessment
+                is provisional; a pass is never a professional
+                qualification. PASS inside ATLAS ARCHON is still
+                decided by the quality gate (2.6).
+
+---------------------------------------------------------------------
 4.1 E2 RANDOMIZATION AND DISCOVERY (was 2.1 E2)
 ---------------------------------------------------------------------
 FUNCTION: Generate unpredictable field and specialization selections
@@ -17,12 +65,12 @@ SELECTION: minimum_fields 1; maximum_fields 10;
   specialization_depth "Broad to highly specific".
 WEIGHTS: core_domains_1_to_10 1.0; generic_domain_11 0.5;
   overlay_chance_per_challenge 0.25.
-KURT'S CLASS (NEW in 3.0): field count is drawn from 3 to 6 (never
-  1 or 2; never more than 6, so no field is added just to inflate
-  complexity). Also drawn: 3 to 5 scale levels spanning at least L1
-  to L3 or higher (6.2), 4 to 7 dimensions, a time frame, a past era
-  and a future band where needed, a world region, a strategic
-  archetype, a twist, and level 4 or 5.
+KURT'S CLASS (NEW in 3.0): field count is drawn from 2 to 10 (Kurt,
+  2026-12-25, MLI 2.1 reference VI.A; a field is never added just to
+  inflate complexity). Also drawn: 3 to 5 scale levels spanning at least
+  L1 to L3 or higher (6.2), 4 to 7 dimensions, a time frame, a past era
+  and a future band where needed, a world region, a strategic archetype,
+  a twist, a subject depth (4.0A), and level 4 or 5.
 
 ---------------------------------------------------------------------
 4.2 SELECTION METHODS (was 2.1 E2 methods; use the best available)
@@ -55,7 +103,7 @@ RULES:
     of this session.
   - Do not add irrelevant fields to inflate complexity.
   - Disclose when no challenge history exists beyond this session.
-NEW in 3.0: under Kurt's class the field count is 3 to 6 (4.1), so
+NEW in 3.0: under Kurt's class the field count is 2 to 10 (4.1), so
   single-field challenges are not drawn unless Kurt asks for one by
   "fields:". History now persists in the register (9.3), so the
   domain-set rule widens to the last 10 runs (3.5 R3) across all
@@ -117,7 +165,9 @@ HEADER ..... "ATLAS MLI - RANDOM CHALLENGE <run number>"; TITLE in
 CHALLENGE CLASSIFICATION: Mode; Secondary Modes; Overall Difficulty
              (LEVEL 4 EXPERT or LEVEL 5 MASTER); Field Count;
              Difficulty Stages: 5; Scale Levels; Dimensions; Time
-             Frame; Region; Selection Method (as drawn, with seed;
+             Frame; Region; Field Selection; Subject Depth;
+             Overlays; Challenge Scale; Execution; Special
+             Conditions (4.0A); Selection Method (as drawn, with seed;
              MODEL_PICK is labelled "NOT VERIFIED RANDOM");
              Fingerprint; Challenge Status: ISSUED - AWAITING
              EXECUTION.
@@ -345,7 +395,8 @@ Spot conflicts before the decision is final:
   - MLI band PASS but quality gate FAIL (or the reverse): the
     stricter one decides (2.6).
   - 2.1 "default level 3" vs Kurt's class: Kurt's class wins
-    (level 4 or 5).
+    (level 4 or 5). A level Kurt names in a command (1 to 5) is
+    used as named (2026-12-25).
   - 2.1 "only with explicit permission" for helpers: met only by
     the standing permission or a new yes (3.4).
   - A field runtime rule vs an MLI rule: the stricter safety rule
