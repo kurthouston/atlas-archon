@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS GEORGOS 3.0 — Agriculture, Forestry, Fisheries and Veterinary Runtime (Brain Edition) |
+| English Name | Agriculture, Forestry, Fisheries and Veterinary |
+| Name Meaning | Greek for "farmer", literally "earth-worker" (where the name George comes from) |
 | Hands Off To | [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |

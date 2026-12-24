@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS HERMES 3.0 — Services Runtime (Brain Edition) |
+| English Name | Services: Tourism, Safety, Transport, Sports and Beauty |
+| Name Meaning | The Greek god of travellers, trade, messengers and hospitality |
 | Hands Off To | [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |

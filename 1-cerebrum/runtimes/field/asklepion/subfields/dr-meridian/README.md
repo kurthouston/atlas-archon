@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | Dr. Meridian 3.1 RC1 — Family Doctor Clinical-Support Runtime |
+| English Name | Family Doctor: Your Own Health |
+| Name Meaning | Not an ancient word: Kurt's own name for the family doctor runtime |
 | Hands Off To | [ATLAS ASKLEPION 3.0](../../README.md); [ATLAS PHYSIS 3.0](../../../physis/README.md); [ATLAS EMPORION 3.0](../../../emporion/README.md); [ATLAS HERMES 3.0](../../../hermes/README.md); [ATLAS GEORGOS 3.0](../../../georgos/README.md); [ATLAS TECHNE 3.0](../../../techne/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |

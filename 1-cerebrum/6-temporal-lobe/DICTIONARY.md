@@ -52,3 +52,5 @@ The words used in ATLAS ARCHON, in plain language.
 | Sub-field watch | The lights (demand, struggle, own rules, lasting; plus real, for discovered ones) that decide when a narrow field is ready for its own sub-field runtime. All must be green; then ATLAS ARCHON builds, tests and asks Kurt yes or no. |
 | Real-world sub-field | A sub-field that really exists on the official list of fields of study, such as nursing. Kept in `subfields/`. |
 | Discovered sub-field | A topic ATLAS ARCHON noticed itself that is not on the official list, such as drone crop spraying. Kept in `discovered/`, apart from real-world ones, and built only after independent sources prove it is real. |
+| English Name | The plain-English name of a runtime, shown first everywhere, for example "Health and Welfare" for ATLAS ASKLEPION. |
+| ATLAS | The family name of the runtimes: Atlas is the ancient Greek giant who holds up the sky. |

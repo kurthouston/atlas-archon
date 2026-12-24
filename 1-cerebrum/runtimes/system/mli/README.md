@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS MLI 3.0 — Master Intelligence Level Challenge and Development Runtime (Brain Edition) |
+| English Name | Intelligence Challenges and Training |
+| Name Meaning | Not an ancient word: MLI stands for Master Intelligence Level |
 | Hands Off To | [ATLAS PAIDEIA 3.0](../../field/paideia/README.md); [ATLAS MOUSEION 3.0](../../field/mouseion/README.md); [ATLAS AGORA 3.0](../../field/agora/README.md); [ATLAS EMPORION 3.0](../../field/emporion/README.md); [ATLAS PHYSIS 3.0](../../field/physis/README.md); [ATLAS TECHNE 3.0](../../field/techne/README.md); [ATLAS TEKTON 3.0](../../field/tekton/README.md); [ATLAS GEORGOS 3.0](../../field/georgos/README.md); [ATLAS ASKLEPION 3.0](../../field/asklepion/README.md); [ATLAS HERMES 3.0](../../field/hermes/README.md); [ATLAS ENKYKLIOS 3.0](../../field/enkyklios/README.md); [Dr. Meridian 3.1 RC1](../../field/asklepion/subfields/dr-meridian/README.md) (as SUPPORT while solving) |
 | Required Capabilities | Code tool; Web search; GitHub connection; Grading helper (Kurt's standing permission) |
 | Brain Edition | YES |

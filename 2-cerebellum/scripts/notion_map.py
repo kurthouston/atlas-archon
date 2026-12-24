@@ -151,8 +151,11 @@ def runtimes():
     """Main field runtimes, each followed by its sub-field runtimes (SUB-FIELD RULE), then system."""
     def rec(card, group, parent=None, kind=None):
         title, f = record(card)
+        name = f.get('Name', title).split(' — ')[0]
+        english = plain(f.get('English Name', ''))
         return {'group': group, 'folder': os.path.dirname(card), 'parent': parent, 'kind': kind,
-                'name': f.get('Name', title).split(' — ')[0], 'full': f.get('Name', title), 'f': f}
+                'name': name, 'full': f.get('Name', title), 'f': f, 'english': english,
+                'label': f'{english} ({name})' if english else name}
     out = []
     base = os.path.join(ROOT, '1-cerebrum/runtimes')
     for card in sorted(glob.glob(os.path.join(base, 'field', '*', 'README.md'))):
@@ -260,8 +263,8 @@ def build():
     ntools = sum(len(v) for v in tools.values())
     pages = []
 
-    def page(key, title, parent, intro, trees, icon='🧠'):
-        pages.append({'key': key, 'title': title, 'parent': parent,
+    def page(key, title, parent, intro, trees, icon='🧠', aliases=()):
+        pages.append({'key': key, 'title': title, 'parent': parent, 'aliases': list(aliases),
                       'intro': intro, 'trees': trees, 'icon': icon})
 
     mains = [r for r in rts if r['group'] == 'field']
@@ -270,7 +273,7 @@ def build():
     subs_of = {m['name']: [r for r in subrts if r['parent'] == m['name']] for m in mains}
 
     def desc(r):
-        return r['name'] + ' — ' + plain(r['f'].get('Short Description', ''))
+        return r['label']
     rt_nodes = [('Main field runtimes (sub-fields inside)',
                  [(desc(m), [desc(s) + f" ({s['kind']} sub-field)" for s in subs_of[m['name']]]) for m in mains]),
                 ('System runtimes', [desc(r) for r in systems])]
@@ -361,17 +364,17 @@ def build():
          'Every runtime filed in ATLAS ARCHON. Each is built in the same nine brain parts.',
          [('All runtimes', tree(f'{len(rts)} RUNTIMES', [
              ('Main fields of study', [
-                 (m['name'], [plain(m['f'].get('Short Description', '')),
+                 (m['label'], [f"Name means: {plain(m['f'].get('Name Meaning', ''))}",
                               f"ID {m['f'].get('Runtime ID', '')} · {m['f'].get('Status', '')}",
                               ('Popular fields', popular(m) or ['—'])] +
                   [(f'{kd.capitalize()} sub-field runtimes',
-                    [(s['name'], [plain(s['f'].get('Field Level', '')),
-                                  plain(s['f'].get('Short Description', ''))])
+                    [(s['label'], [plain(s['f'].get('Field Level', '')),
+                                   f"Name means: {plain(s['f'].get('Name Meaning', ''))}"])
                      for s in subs_of[m['name']] if s['kind'] == kd])
                    for kd in ('real-world', 'discovered') if any(s['kind'] == kd for s in subs_of[m['name']])])
                  for m in mains]),
-             ('System', [(r['name'], [plain(r['f'].get('Short Description', '')),
-                                      f"ID {r['f'].get('Runtime ID', '')} · {r['f'].get('Status', '')}"])
+             ('System', [(r['label'], [f"Name means: {plain(r['f'].get('Name Meaning', ''))}",
+                                       f"ID {r['f'].get('Runtime ID', '')} · {r['f'].get('Status', '')}"])
                          for r in systems])]),
            f'ATLAS ARCHON has {len(rts)} runtimes: {len(mains)} main field runtimes that cover '
            'every area of study and work, '
@@ -380,7 +383,9 @@ def build():
               f"({and_list([s['name'] + ' under ' + s['parent'] + ', ' + s['kind'] for s in subrts])}), "
               if subrts else '')
            + f"and {len(systems)} system runtime{'s' if len(systems) != 1 else ''} that trains and "
-           'tests the brain itself. The popular fields under each name show what it covers. '
+           'tests the brain itself. Each runtime is listed by its plain English name first, with '
+           'its ATLAS name in brackets and what that old name means. The popular fields under each '
+           'one show what it covers. '
            'Each runtime has its own page; a sub-field page sits inside its main field page.')])
     for r in rts:
         f = r['f']
@@ -389,7 +394,8 @@ def build():
         parts_tree = tree(r['name'].upper(), [
             (f'PART {n} {name.upper()} ({word})', runtime_sections(r['folder'], n, slug) or ['(see file)'])
             for n, name, word, slug in PARTS])
-        about = tree(r['name'], [
+        about = tree(r['label'], [
+            ('Name means', [plain(f.get('Name Meaning', '')) or '—']),
             ('What it does', [plain(f.get('Purpose', ''))]),
             ('Use it for', [plain(f.get('Use When', ''))]),
             ('Not for', [plain(f.get('Do NOT Use When', ''))]),
@@ -406,7 +412,9 @@ def build():
         nsec = sum(len(runtime_sections(r['folder'], n, slug)) for n, _, _, slug in PARTS)
         about_story = ((f"{r['name']} is a {r['kind']} sub-field runtime under {r['parent']}. Its field is "
                         f"{plain(f.get('Field Level', '')).split(': ', 1)[-1]}. ")
-                       if r['group'] == 'subfield' else '') + (f"Use {r['name']} for {lc(f.get('Short Description', ''))}. "
+                       if r['group'] == 'subfield' else '') + (f"{r['name']} is the \"{r['english'] or 'runtime'}\" runtime"
+                       + (f"; its name means {lc(f.get('Name Meaning', ''))}" if f.get('Name Meaning') else '')
+                       + f". Use it for {lc(f.get('Short Description', ''))}. "
                        f"It has {len(rt_tools)} tools of its own" +
                        ((f", and it passes work outside its field to {and_list(hands)}" if len(hands) <= 4 else
                          f", and it passes work outside its field to {', '.join(hands[:4])} and others") if hands else '') +
@@ -419,9 +427,11 @@ def build():
         parts_story = (f"Like every runtime, {r['name']} is built in the same nine brain parts, "
                        f"{nsec} sections in all. The tree shows what each part holds, from its "
                        'thinking (part 1) to its memory (part 9).')
-        page('rt-' + r['name'], r['name'], 'rt-' + r['parent'] if r['group'] == 'subfield' else 'runtimes',
+        page('rt-' + r['name'], (f"{r['english']} — {r['name']}" if r['english'] else r['name']),
+             'rt-' + r['parent'] if r['group'] == 'subfield' else 'runtimes',
              short(f.get('Purpose', ''), 300), [('About', about, about_story),
-                                                ('Inside its nine parts', parts_tree, parts_story)], icon='🧩')
+                                                ('Inside its nine parts', parts_tree, parts_story)],
+             icon='🧩', aliases=[r['name']])
     for n in ('4', '5', '6', '7'):
         num, name, word, slug = PARTS[int(n) - 1]
         extra = {'4': [('Files', ['HOW-CHANGES-WORK.md — how changes are approved',
@@ -648,10 +658,14 @@ def sync(pages, api, root_id):
     for p in pages:
         if p['key'] != 'home':
             parent = ids[p['parent']]
-            found = [b['id'] for b in children(api, parent)
-                     if b['type'] == 'child_page' and b['child_page']['title'] == p['title']]
+            kids = [b for b in children(api, parent) if b['type'] == 'child_page']
+            found = [b['id'] for b in kids if b['child_page']['title'] == p['title']]
+            old = [b['id'] for b in kids if b['child_page']['title'] in p.get('aliases', [])]
             if found:
                 ids[p['key']] = found[0]
+            elif old:  # an earlier title: rename it, never make a second page
+                ids[p['key']] = old[0]
+                api.call('PATCH', f'/pages/{old[0]}', {'properties': {'title': {'title': rich(p['title'])}}})
             else:
                 new = api.call('POST', '/pages', {
                     'parent': {'page_id': parent}, 'icon': {'type': 'emoji', 'emoji': p['icon']},

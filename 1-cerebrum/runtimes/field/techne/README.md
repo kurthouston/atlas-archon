@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS TECHNE 3.0 — Information and Communication Technologies Runtime (Brain Edition) |
+| English Name | Computers and IT |
+| Name Meaning | Greek for "craft" or "skill" (where the word "technology" comes from) |
 | Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS AGORA 3.0](../agora/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |

@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS PAIDEIA 3.0 — Education Runtime (Brain Edition) |
+| English Name | Education and Teaching |
+| Name Meaning | Greek for the education and upbringing of a child |
 | Hands Off To | [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |

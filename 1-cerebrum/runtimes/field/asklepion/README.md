@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS ASKLEPION 3.0 — Health and Welfare Runtime (Brain Edition) |
+| English Name | Health and Welfare |
+| Name Meaning | An ancient Greek healing temple of Asclepius, the god of medicine |
 | Hands Off To | [Dr. Meridian 3.1 RC1](subfields/dr-meridian/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
