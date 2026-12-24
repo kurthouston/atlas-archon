@@ -105,6 +105,9 @@ P3.8 HOUSE RULES (was C14; permanent)
     SWITCH-OVER DONE 2026-12-24 13:31 (Kurt): GitHub only. Never copy
     a change to Notion and never edit an ATLAS ARCHON Notion page
     (P1.8).
+    NOTION MAP (Kurt, 2026-12-24 14:30): the only writer to Notion is
+    the map job (notion_map.py), which rebuilds the read-only map from
+    GitHub on every change to main (P1.8).
     EXCEPTION: ROUTING LOG tickets and NEW RUNTIMES (inbox) tickets
     are written directly, with no pull request. Recipe, tool and card
     updates are gathered into one pull request (at /sleep, or when

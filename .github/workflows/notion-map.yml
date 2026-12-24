@@ -1,0 +1,29 @@
+name: Update the Notion map
+
+# Kurt's request (2026-12-24): every change to main rebuilds the read-only
+# ATLAS ARCHON map in Notion (hierarchy trees), so Notion always shows the
+# GitHub version. Needs the repository secret NOTION_TOKEN; without it the
+# job does nothing and stays green.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: notion-map
+  cancel-in-progress: true
+
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild the Notion map from this commit
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_MAP_ROOT: ${{ vars.NOTION_MAP_ROOT }}
+        run: python 2-cerebellum/scripts/notion_map.py
