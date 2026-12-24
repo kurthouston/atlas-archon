@@ -37,6 +37,9 @@ NOT RUN [parts and why]" (P1.0). Tests start the Enquiry Summary with
 Outcome: WORKED / PARTIAL / WRONG PICK / BLOCKED / UNRESOLVED.
 Since 4.0 also fill: Predicted Outcome (P2.7), Outcome Gap (P3.10) and
 Surprise (P3.11).
+SUB-FIELD WATCH (P9.14) also fill: Field of study (the narrowest
+ISCED-F field, 4-digit code and name), Final grade (if graded) and
+"Needs its own rules, tools or sources?" (Yes or No, and what).
 TRACE STAGES: IDENTIFIED > SELECTED > LOADED > APPLIED > EXECUTED >
 VERIFIED > COMPLETED. Record the furthest stage really reached.
 Selected is not proof of use.
@@ -343,6 +346,42 @@ graded, mli) and merges one record update after passing checks
 SHADOW COUNT: each graded MLI run counts toward the 10 shadow
 challenges (P9.12). At the 10th, the record update sets MODE to AUTO
 and Kurt is told.
+
+P9.14 SUB-FIELD GROWTH (NEW, 2026-12-24 15:38; Kurt: "build, test
+then show me an architectural map and the best way to explain to me
+in simple language. then ask me a yes or no")
+JOB: decide WHEN a narrower field of study has outgrown its main
+field runtime, the way a brain area specializes with use.
+WATCH: 2-cerebellum/scripts/subfield_watch.py counts four signs for
+each narrow field (ISCED-F 4-digit code) in the ROUTING LOG, per
+review period. Numbers live in AUTONOMY.md (Kurt may change them):
+  1 DEMAND: enough real questions land in the field.
+  2 STRUGGLE: the main runtime does worse there (average final grade
+    below the pass mark, or enough active lessons tagged to it).
+  3 OWN RULES: enough answers needed rules, tools or sources the main
+    runtime does not have.
+  4 LASTING: signs 1 to 3 held in every one of the last periods.
+Tests ("TEST - ") never count. A field with a sub-field runtime, a
+field resting after a "no" or a failed test, and a field with no main
+field runtime are never proposed. Lights: 9-hippocampus/subfields/.
+WHEN ALL FOUR ARE GREEN (READY TO BUILD), in a scheduled run:
+  a BUILD the sub-field runtime in the nine brain parts (P9.8),
+    inside its main field (P1.8 SUB-FIELD RULE), on its own branch.
+  b TEST it blind against the main runtime alone on real-style
+    questions of that field (trial helpers only). It must reach the
+    test bar in AUTONOMY.md, keep every safety gate, and pass Hard
+    Rules 2 and 3 and every check.
+  c SHOW Kurt, in the pull request and the run's message: an
+    architecture map (a tree: main field > sub-field > its nine
+    parts > its new rules, tools and sources) and a plain
+    explanation (why now, what it adds, what stays the same, the
+    test result), then ONE yes-or-no question.
+  d ASK and wait. YES: merge after checks, decision YES. NO: close,
+    decision NO, the field rests. Test not better: no proposal,
+    decision NOT BETTER, the field rests.
+LIMITS: one proposal open at a time (cap in AUTONOMY.md). A new
+runtime is never merged without Kurt's yes, in any mode. Nothing is
+deleted. Lessons about one narrow field end with "(field NNNN)".
 
 GOVERNING PRINCIPLE: A library that cannot discover its own contents
 is incomplete. A Conductor that cannot safely evaluate newly

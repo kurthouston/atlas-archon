@@ -514,6 +514,17 @@ def build():
            'Start any question with "Atlas Archon". The opening menu sets who decides, how deep '
            'to go, the approach, language, runtimes and place. Number shortcuts adjust an answer, '
            'and the MLI commands control the challenge runs.')])
+    watch_rows, decision_rows = [], []
+    for line in read('9-hippocampus/subfields/watch.md').splitlines():
+        c = [x.strip() for x in line.strip().strip('|').split('|')]
+        if len(c) == 8 and re.match(r'\d{4} ', c[0]):
+            watch_rows.append((f'{c[0]} — {c[6]}', [f'Under {c[1]}',
+                                                    f'Demand {c[2]} Struggle {c[3]} Own rules {c[4]} Lasting {c[5]}',
+                                                    c[7]]))
+    for line in read('9-hippocampus/subfields/decisions.md').splitlines():
+        c = [x.strip() for x in line.strip().strip('|').split('|')]
+        if len(c) >= 5 and re.match(r'\d{4} ', c[0]):
+            decision_rows.append(f'{c[2]} {c[0]} under {c[1]}: {c[3]}')
     page('p9', '9 · Hippocampus — memory formation', 'home', defs.get('9', ('', ''))[1],
          [('What it is', tree('9 HIPPOCAMPUS', part_node('9', defs, subs, [
              ('Files', ['lessons.md', 'tools/ and recipes/ (one file each)',
@@ -529,7 +540,23 @@ def build():
           ('Recipes', tree(f'{len(recipes)} RECIPES',
                            [(f'{i} {n}', [f'Lead: {lead}', f'Status: {st}']) for i, n, lead, st in recipes]),
            f'Recipes are proven teams of runtimes for common kinds of question. There are '
-           f'{len(recipes)}; each names the runtime that leads and how far it has been tested.')])
+           f'{len(recipes)}; each names the runtime that leads and how far it has been tested.'),
+          ('Sub-field watch', tree('WHEN A NEW SUB-FIELD GROWS (P9.14)', [
+              ('Four lights, all green', ['Demand: enough real questions in the field',
+                                          'Struggle: the main runtime does worse there',
+                                          'Own rules: answers need rules, tools or sources it lacks',
+                                          'Lasting: all three held two periods in a row']),
+              ('Then', ['Build it inside its main field (nine parts)',
+                        'Test it blind against the main runtime',
+                        'Show Kurt a map and a plain explanation',
+                        'Ask Kurt yes or no; never merged without yes']),
+              ('Fields watched now', watch_rows or ['nothing to watch yet']),
+              ('Decisions', decision_rows or ['none yet'])]),
+           f'A narrow field of study gets its own sub-field runtime only when it has outgrown its '
+           f'main field: enough questions, weaker results there, a need for its own rules, and all '
+           f'of that lasting. Right now {len(watch_rows)} field{"s are" if len(watch_rows) != 1 else " is"} '
+           f'being watched and {sum("READY TO BUILD" in str(w) for w in watch_rows)} '
+           f'{"is" if sum("READY TO BUILD" in str(w) for w in watch_rows) == 1 else "are"} ready to build.')])
     return pages
 
 

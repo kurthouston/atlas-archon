@@ -508,6 +508,8 @@ medicine) sits under ATLAS ASKLEPION (09 Health and welfare). A
 runtime that fits no field of study stays in runtimes/system/.
 POPULAR FIELDS: every main field runtime card lists well-known
 fields of study it covers, in plain words (row Popular Fields).
+SUB-FIELD GROWTH: when a new sub-field runtime is due is decided by
+the four-sign watch in P9.14; Kurt says yes or no to each one.
 BRAIN LAYOUT (stage 7, 2026-12-24; Kurt's request): the folders follow
 P1.2. The four lobes sit inside the cerebrum (it "holds the lobes"):
 1-cerebrum/4-frontal-lobe/ to 7-occipital-lobe/. Each file lives in

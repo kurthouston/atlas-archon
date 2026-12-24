@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-24 | Sub-field growth: ATLAS ARCHON now watches four lights for every narrow field (enough questions, weaker results, a need for its own rules, and lasting). When all four are green it builds the new sub-field runtime, tests it blind, shows Kurt a map and a plain explanation, and asks yes or no. Lights are on the Notion map (Hippocampus page). |
 | 2026-12-24 | Sub-fields now live under their main field. Dr. Meridian (family medicine) moved under ATLAS ASKLEPION (health and welfare); every future sub-field runtime goes under its main field the same way, and a check blocks anything else. Every main field runtime now lists popular fields of study in plain words, also shown on the Notion map. |
 | 2026-12-24 | Every tree in the Notion map now has a short plain-words story above it. The stories are written from GitHub at the same time as the trees, so their numbers and names update together. |
 | 2026-12-24 | Notion is now a map, not a system: the ATLAS ARCHON page in Notion shows GitHub as hierarchy trees, one page per part and per runtime, and rebuilds itself on every change in GitHub (after a one-time key setup). The old Notion system pages are kept in one archive page, unused. |
