@@ -169,11 +169,13 @@ class Picker:
         return out
 
 
-def draw(p, level=None):
+def draw(p, level=None, probe=None):
     count = p.choice(list(range(2, 11)))  # 2-10 (Kurt, 2026-12-25)
     ids = list(DOMAINS)
     weights = [0.5 if d == 11 else 1.0 for d in ids]
     domains = sorted(p.sample(ids, count, weights))
+    if probe and probe not in domains:   # PROBE (Conductor P9.14 item 1): the watched field is always in
+        domains = sorted(domains[:-1] + [probe]) if len(domains) > 1 else sorted(domains + [probe])
     disciplines = [p.choice(DOMAINS[d][1]) for d in domains]
     lens = ''
     if p.index(4) == 0:  # 25% chance (MLI 2.1 rule kept)
@@ -263,6 +265,8 @@ def main():
     ap.add_argument('--user-seed', type=int)
     ap.add_argument('--level', type=int, choices=[1, 2, 3, 4, 5])
     ap.add_argument('--register', default=REGISTER)
+    ap.add_argument('--probe', type=int, choices=range(1, 12),
+                    help='MLI domain the sub-field watch wants probed (P9.14 item 1)')
     a = ap.parse_args()
     past = load(a.register)
     if a.user_seed is not None:
@@ -276,7 +280,7 @@ def main():
             p = Picker(method, seed, k0=attempt * 100)
         else:
             p = Picker(method, seed + attempt)
-        f = draw(p, a.level)
+        f = draw(p, a.level, a.probe)
         why = repeat_reasons(f, past)
         if not why:
             break
@@ -311,6 +315,7 @@ def main():
         'seed_shown': row['seed'],
         'draws_rejected_as_repeats': len(rejected),
         'rules_checked': ['R1', 'R2', 'R3', 'R4', 'R5'],
+        'probe': a.probe or '',
         'frame': frame,
         'register_columns': FIELDS,
         'register_row': row,

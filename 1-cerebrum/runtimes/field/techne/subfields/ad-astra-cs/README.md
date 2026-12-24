@@ -24,6 +24,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Brain Edition | YES |
 | Tools | [AC-T01 Command Reader](../../../../../../9-hippocampus/tools/ac-t01.md); [AC-T02 Calendar Counter](../../../../../../9-hippocampus/tools/ac-t02.md); [AC-T03 Elite Source Gate](../../../../../../9-hippocampus/tools/ac-t03.md); [AC-T04 Lesson Builder](../../../../../../9-hippocampus/tools/ac-t04.md); [AC-T05 Special Day Builder](../../../../../../9-hippocampus/tools/ac-t05.md); [AC-T06 Progress and Doc Keeper](../../../../../../9-hippocampus/tools/ac-t06.md); [AC-T07 Quality Gate](../../../../../../9-hippocampus/tools/ac-t07.md) |
 | Parent Runtime | [ATLAS TECHNE 3.0](../../README.md) (06 Information and Communication Technologies) |
+| Blind Test | PENDING: queued in [runtime-tests.md](../../../../../../9-hippocampus/subfields/runtime-tests.md) (Conductor P9.14 item 5, 2026-12-25) |
 | Field Level | Real-world sub-field: ISCED-F 0613 Software and applications development and analysis (computer science), taught at college level |
 | Runtime ID | ARX-ACS-01 |
 | Version | 2.0 RC1 Brain Edition |

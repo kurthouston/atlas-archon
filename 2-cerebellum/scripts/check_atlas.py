@@ -382,6 +382,13 @@ def lessons_for_expansion():
         p2 = os.path.join(d, 'part-2-cerebellum.txt')
         if os.path.exists(p2) and 'INHERITED LESSONS' not in open(p2, encoding='utf-8').read():
             errors.append(f'{os.path.relpath(p2, ROOT)}: no INHERITED LESSONS block (P9.15)')
+    # SAME TEST FOR EVERY SUB-FIELD RUNTIME (P9.14 item 5)
+    for card in glob.glob(os.path.join(ROOT, '1-cerebrum', 'runtimes', 'field', '*', '*', '*', 'README.md')):
+        if '/subfields/' not in card and '/discovered/' not in card:
+            continue
+        m = re.search(r'^\| Blind Test \| (.+?) \|$', open(card, encoding='utf-8').read(), re.M)
+        if not m or not m.group(1).startswith(('PASSED', 'PENDING', 'IMPROVING')):
+            errors.append(f'{os.path.relpath(card, ROOT)}: no Blind Test row (PASSED, PENDING or IMPROVING; P9.14)')
     c2 = os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-2-cerebellum.txt')
     if 'LEARNED CHECKS' not in open(c2, encoding='utf-8').read():
         errors.append('conductor part-2: no LEARNED CHECKS rule (P9.15)')
