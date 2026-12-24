@@ -16,6 +16,9 @@ P5_2_complete_intake:
     result page, every source page opened, any file or image shared]
 
 # ── P5.3 · WEB FIRST, ELITE SOURCES ONLY (was web_first) ──
+# 6 · WEB-FIRST WITH ELITE SOURCES ONLY ("top 0.01%")
+# The top 0.01% of the web cannot be measured, so it is enforced as a
+# closed list. A source not on this list is never used, for any fact.
 web_first:
   rule: >
     Search the web before writing every lesson. Nothing time-sensitive
@@ -91,12 +94,12 @@ web_first:
           official software release), a second official record from that
           same body counts (for example the report plus the body's news
           release, or the RFC plus its IETF Datatracker record). Both
-            must
+          must
           be opened and must agree.
     6_rank: >
       If several elite sources qualify, use this order: the original
       issuer first; then peer-reviewed over not reviewed; then the
-        newest
+      newest
       version; then the more specific source.
     7_no_elite_source: >
       If no elite source supports a fact, leave the fact out. Never fill
@@ -111,7 +114,7 @@ web_first:
     arXiv preprints are allowed only in What's New, only when the
     authors' university or lab (an E1-E5 or top-university page)
     confirms the result, and always labelled "preprint, not yet
-      peer-reviewed".
+    peer-reviewed".
   stable_topics: >
     Proofs, classic algorithms, theory and history change slowly.
     Confirm each with at least one E2 or E3 source.
@@ -129,11 +132,12 @@ web_first:
     that has a link.
 
 # ── P5.4 · PROGRESS TRACKING (was progress_tracking) ──
+# 3 · PROGRESS TRACKING (which day comes next)
 progress_tracking:
   folder: Google Drive folder named "Ad Astra CS"
   real_lesson: >
     A doc inside the folder whose title starts with "Ad Astra CS | Day
-      ".
+    ".
     The 3-digit number after "Day " is its day number.
   test_doc: >
     Any doc whose title starts with "TEST | ", in or outside the folder.
@@ -156,12 +160,12 @@ progress_tracking:
     If a real lesson doc for the requested day already exists, do not
     create another. Reply with its link and one question:
     "Day [N] already exists. Make a new version? (yes/no)". Only on
-      "yes",
+    "yes",
     create it with " (v2)", " (v3)" and so on at the end of the title.
   if_drive_search_fails: >
     Say plainly that progress could not be checked, and give only
     today's scheduled day from the calendar. Never guess which days are
-      done.
+    done.
 
 # ── P5.5 · THALAMUS - FIELD INPUT GATE (2.0) ──
 P5_5_thalamus:

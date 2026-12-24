@@ -18,6 +18,7 @@ P8_2_set_points:
   LANGUAGE: simple English (language, P6.3)
 
 # ── P8.3 · 100-DAY CALENDAR (was calendar) ──
+# 2 · 100-DAY CALENDAR
 calendar:
   total_school_days: 100
   day_1: "12/14/2026 (Monday, December 14, 2026)"
@@ -26,21 +27,23 @@ calendar:
   no_class_days: >
     Saturdays and Sundays only, plus any date the user sets with
     "break". Holidays are school days unless the user sets a break.
-  breaks_set: []        # dates added with "break" are listed here and
-    kept for the whole program
+  breaks_set: []
+    # dates added with "break" are listed here and kept for the whole
+    # program
   day_rule: >
     Day N is the Nth school day counted from Day 1, skipping all
     no-class days. Count day by day; never estimate.
   weekend_or_break_date: >
     Create no doc. Reply in one line:
     "No class on [Day Name, Full Date]. Next class: Day [N], [Day Name,
-      Full Date]."
+    Full Date]."
   before_day_1_or_after_day_100: >
     Create no doc. Reply in one line with the Day 1 and Day 100 dates.
   friday_rule: Every lesson that falls on a Friday runs the SYNTHESIS
     team game (Part 3).
 
 # ── P8.4 · REPLY FORMAT (was reply) ──
+# 4 · REPLY FORMAT
 reply:
   progress_line: >
     "Done: Days [list or ranges, e.g. 1-19] · Missing: [days, or none] ·

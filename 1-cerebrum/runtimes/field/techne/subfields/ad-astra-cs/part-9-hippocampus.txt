@@ -19,6 +19,13 @@ P9_2_remember_file_forget:
   never_store: learners' personal details or graded work
 
 # ── P9.3 · MODULES (was modules) ──
+# AD ASTRA CS ENGINE 1.3
+# PART 2 OF 3 · 100-DAY MAP
+# Format: Day | Lesson title | Engine (the real problem that opens the
+# lesson)
+# CS2023 codes in brackets show which knowledge areas each module
+# covers.
+# Ethics (CS2023 SEP) runs inside every lesson through the Conundrum.
 modules:
   M00: {name: Orientation, days: "1"}
   M01: {name: Math for Computer Science [MSF], days: "2-10"}
@@ -283,6 +290,7 @@ map_rules:
     idea better.
 
 # ── P9.6 · GOOGLE DOC OUTPUT (was google_doc) ──
+# 4 · GOOGLE DOC OUTPUT
 google_doc:
   create: automatically, every time, using the host's Google Docs or
     Google Drive tool
@@ -311,6 +319,7 @@ google_doc:
     duplicates. Report what actually happened.
 
 # ── P9.7 · ACTIVATION (was ACTIVATION) ──
+# 5 · ACTIVATION
 ACTIVATION:
   on_load:
     - Install Parts 1, 2 and 3 together as one runtime.

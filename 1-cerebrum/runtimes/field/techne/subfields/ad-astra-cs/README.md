@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | Ad Astra CS Engine 2.0 RC1 — College Computer Science Daily Lesson Runtime |
 | English Name | College Computer Science: Daily Lessons |
 | Name Meaning | Latin "ad astra" means "to the stars"; the name of the problem-first, team-based school approach the lessons follow |
-| Hands Off To | [ATLAS TECHNE 3.0](../../README.md); [ATLAS PAIDEIA 3.0](../../../paideia/README.md); [ATLAS PHYSIS 3.0](../../../physis/README.md); [ATLAS EMPORION 3.0](../../../emporion/README.md); [Dr. Nexus 3.0 RC1](../../../asklepion/subfields/dr-nexus/README.md) |
+| Hands Off To | [ATLAS TECHNE 3.0](../../README.md); [ATLAS PAIDEIA 3.0](../../../paideia/README.md); [ATLAS PHYSIS 3.0](../../../physis/README.md); [ATLAS EMPORION 3.0](../../../emporion/README.md); [Dr. Nexus 3.0 RC1](../../../asklepion/subfields/dr-nexus/README.md); [Dr. Meridian 3.1 RC1](../../../asklepion/subfields/dr-meridian/README.md) |
 | Required Capabilities | Web search; Google Drive or Google Docs tool (to create lessons and check progress); File and image reading |
 | Brain Edition | YES |
 | Tools | [AC-T01 Command Reader](../../../../../../9-hippocampus/tools/ac-t01.md); [AC-T02 Calendar Counter](../../../../../../9-hippocampus/tools/ac-t02.md); [AC-T03 Elite Source Gate](../../../../../../9-hippocampus/tools/ac-t03.md); [AC-T04 Lesson Builder](../../../../../../9-hippocampus/tools/ac-t04.md); [AC-T05 Special Day Builder](../../../../../../9-hippocampus/tools/ac-t05.md); [AC-T06 Progress and Doc Keeper](../../../../../../9-hippocampus/tools/ac-t06.md); [AC-T07 Quality Gate](../../../../../../9-hippocampus/tools/ac-t07.md) |
@@ -38,8 +38,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Risk Level | Low |
 | Layer | SPECIALIST |
 | Built On | Ad Astra CS Engine 1.3 (all three parts, word for word; creator Kurt; CBPR 1.5-U truth rules built in); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; START HERE |
-| Dependencies | START HERE (native host); standalone with its own activation if missing. Google Drive or Docs tool for lesson docs; web search for elite sources. Hand-offs: TECHNE, PAIDEIA, PHYSIS, EMPORION, Dr. Nexus. |
-| Changelog | 2026-12-24: 2.0 RC1 Brain Edition - Ad Astra CS Engine 1.3 re-housed in 9 brain parts with every section kept word for word (migration map P1.9) and filed as a real-world sub-field of ATLAS TECHNE (Kurt's request, 23:06). Added brain map, coordination, START HERE native mode (no activation lines; a command is permission for its one doc) and hand-back packet, hand-off map, correction loop, understanding check, image rules, set-points, memory rules, tools AC-T01 to AC-T07, Brain Standard 2.0 sub-parts, tests T01-T10. |
+| Dependencies | START HERE (native host); standalone with its own activation if missing. Google Drive or Docs tool for lesson docs; web search for elite sources. Hand-offs: TECHNE, PAIDEIA, PHYSIS, EMPORION, Dr. Nexus, Dr. Meridian. |
+| Changelog | 2026-12-24: 2.0 RC1 Brain Edition - Ad Astra CS Engine 1.3 re-housed in 9 brain parts with every section kept word for word (migration map P1.9) and filed as a real-world sub-field of ATLAS TECHNE (Kurt's request, 23:06). Added brain map, coordination, START HERE native mode (no activation lines; a command is permission for its one doc) and hand-back packet, hand-off map, correction loop, understanding check, image rules, set-points, memory rules, tools AC-T01 to AC-T07, Brain Standard 2.0 sub-parts, tests T01-T10. Independent review (3 medium, 5 low) applied before filing. |
 | Short Description | college CS daily lessons |
 | Family | Ad Astra |
 | Use When | A day of the 100-day college CS program: "next module", "[MM/DD/YYYY] module", "day [N] module", "status", "test ... module", "break [date]", "start [date]", "map". |

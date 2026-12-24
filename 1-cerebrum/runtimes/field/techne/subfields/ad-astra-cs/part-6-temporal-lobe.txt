@@ -20,6 +20,7 @@ P6_2_understanding_check:
     the duplicate yes/no (progress_tracking duplicate_rule).
 
 # ── P6.3 · LANGUAGE (was language) ──
+# 5 · LANGUAGE
 language:
   english: >
     Simple English. Short sentences (aim under 20 words). Common words.

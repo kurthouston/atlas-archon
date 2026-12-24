@@ -223,7 +223,7 @@
 | [AC-T01 Command Reader](tools/ac-t01.md) | Active | Reads each command exactly: next module, a date or day module, test, break, start, status, map. |
 | [AC-T02 Calendar Counter](tools/ac-t02.md) | Active | Counts the school day from Day 1, skipping weekends and breaks, day by day; never estimates. |
 | [AC-T03 Elite Source Gate](tools/ac-t03.md) | Active | Allows only the closed E1-E5 elite list; 3 searches per time-sensitive fact, open the page, trace to the orig… |
-| [AC-T04 Lesson Builder](tools/ac-t04.md) | Active | Builds the 12-block daily lesson (Days 2-99) with the Ad Astra approach: problem first, worked example, Build… |
+| [AC-T04 Lesson Builder](tools/ac-t04.md) | Active | Builds the 12-block daily lesson (Days 2-99, except Build Days) with the Ad Astra approach: problem first, wo… |
 | [AC-T05 Special Day Builder](tools/ac-t05.md) | Active | Builds Day 1 (orientation and placement), Build Days and Day 100 (capstone) in their own fixed order. |
 | [AC-T06 Progress and Doc Keeper](tools/ac-t06.md) | Active | Reads Drive for done days, blocks duplicates, creates the Google Doc in the Ad Astra CS folder, then opens an… |
 | [AC-T07 Quality Gate](tools/ac-t07.md) | Active | Runs the 1.3 quality gate silently before every doc; fixes and re-checks, or says exactly what is missing. |

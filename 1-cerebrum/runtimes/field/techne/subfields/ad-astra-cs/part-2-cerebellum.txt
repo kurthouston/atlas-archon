@@ -23,6 +23,7 @@ P2_2_correction_loop:
     reported exactly.
 
 # ── P2.3 · QUALITY GATE (was quality_gate) ──
+# 3 · QUALITY GATE (run silently before creating every doc)
 quality_gate:
   - Day number and date are counted correctly (Part 1 calendar rules).
   - Progress was checked; this day is not already done (or the user said
@@ -92,7 +93,7 @@ P2_7_final_check:
   adds_to_the_quality_gate:
     - the doc link in the reply is the real, checked doc
     - inside ATLAS ARCHON, nothing outside the "Ad Astra CS" folder
-      was changed (P1.6)
+      was changed, except creating that folder once (P1.6)
 
 # ── P2.8 · PREDICT, THEN COMPARE (2.0; job added; no sub-part) ──
 P2_8_predict_then_compare:

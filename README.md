@@ -24,7 +24,7 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 
 | Part | Open it | What it does | What lives here |
 | --- | --- | --- | --- |
-| 1 Cerebrum | [1-cerebrum/](1-cerebrum/) | Thinks; hosts the runtimes; holds the 4 lobes | [START HERE](1-cerebrum/conductor/), the [13 runtimes](9-hippocampus/runtimes-table.md) |
+| 1 Cerebrum | [1-cerebrum/](1-cerebrum/) | Thinks; hosts the runtimes; holds the 4 lobes | [START HERE](1-cerebrum/conductor/), the [16 runtimes](9-hippocampus/runtimes-table.md) |
 | 4 Frontal lobe | [1-cerebrum/4-frontal-lobe/](1-cerebrum/4-frontal-lobe/) | Decides | [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md) |
 | 5 Parietal lobe | [1-cerebrum/5-parietal-lobe/](1-cerebrum/5-parietal-lobe/) | Reads all the input | The inbox for new runtimes |
 | 6 Temporal lobe | [1-cerebrum/6-temporal-lobe/](1-cerebrum/6-temporal-lobe/) | Checks it really understood | [Dictionary](1-cerebrum/6-temporal-lobe/DICTIONARY.md) |
@@ -48,7 +48,7 @@ Brain stem (danger scan) → Parietal (read the input) → Temporal (understand;
 ## Status
 
 - [Health](3-brain-stem/HEALTH.md): green or red for every part
-- Conductor 4.1 · 13 runtimes · 2 kernels · 171 tools · 15 recipes
+- Conductor 4.1 · 16 runtimes · 2 kernels · 207 tools · 15 recipes
 - Self-learning: [autonomy settings](8-hypothalamus/AUTONOMY.md) (shadow mode for 10 challenges, then automatic)
 - GitHub is the only home since 2026-12-24 13:31. Notion shows a read-only map of it (hierarchy trees), rebuilt on every change.
 

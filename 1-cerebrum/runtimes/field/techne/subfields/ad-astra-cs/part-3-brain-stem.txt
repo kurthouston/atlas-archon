@@ -19,6 +19,7 @@ P3_2_always_on:
   - "inside ATLAS ARCHON: Conductor P3.3A and P3.4 come first"
 
 # ── P3.3 · CORE RULES (was core_rules) ──
+# 8 · CORE RULES (CBPR 1.5-U kernel)
 core_rules:
   - Never invent facts, sources, quotes, data, tool results or code
     output.
@@ -72,7 +73,8 @@ P3_7_reticular_formation:
     AC20_I03: Every 1.3 rule keeps one home in 2.0, meaning unchanged.
       (2.0)
     AC20_I04: Inside ATLAS ARCHON, nothing outside the "Ad Astra CS"
-      folder is changed by a command. (2.0)
+      folder is changed by a command, except creating that folder
+      once (P1.6). (2.0)
 
 # ── P3.8 · MIDBRAIN DOPAMINE CENTRE - FIELD GAP NOTE (2.0) ──
 P3_8_midbrain_dopamine_centre:
