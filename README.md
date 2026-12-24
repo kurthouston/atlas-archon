@@ -12,6 +12,7 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 
 - [Health](HEALTH.md): green or red for every part
 - Conductor 4.1 · 12 runtimes · 2 kernels · 162 tools · 15 recipes
+- Self-learning: see [AUTONOMY.md](AUTONOMY.md) (shadow mode for 10 challenges, then automatic)
 - [What's new](WHATS-NEW.md)
 
 ## The nine brain parts
@@ -19,7 +20,7 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 | Part | What it does | What lives here |
 | --- | --- | --- |
 | [1 Cerebrum](1-cerebrum/) | Thinks and hosts the runtimes | The Conductor (START HERE) and the 12 runtimes |
-| [2 Cerebellum](2-cerebellum/) | Checks the result and corrects | Brain Standard, tests, routing log summary |
+| [2 Cerebellum](2-cerebellum/) | Checks the result and corrects | Quality gate, Brain Standard, tests, routing log summary |
 | [3 Brain stem](3-brain-stem/) | Always-on safety | The two kernels |
 | [4 Frontal lobe](4-frontal-lobe/) | Decides which runtimes to use | How picking works |
 | [5 Parietal lobe](5-parietal-lobe/) | Reads all the input | The inbox for new runtimes |

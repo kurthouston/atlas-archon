@@ -5,6 +5,8 @@
 | Item | What it is |
 | --- | --- |
 | [brain-standard/](brain-standard/) | The nine parts and sub-parts every runtime must follow, checked before any runtime is filed |
+| [quality-gate.md](quality-gate.md) | The pass mark, hard gates and retry rules every important answer must meet |
+| [autonomy-tracker.md](autonomy-tracker.md) | Shadow-mode count (10 challenges), lesson decisions and automatic changes |
 | [tests/](tests/) | The test set: 10 sample enquiries and what a good answer must do |
 | [routing-log.md](routing-log.md) | Summary of the routing log (the log itself is GitHub Issues, label `routing-log`) |
 

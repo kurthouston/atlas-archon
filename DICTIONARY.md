@@ -27,4 +27,10 @@ The words used in ATLAS ARCHON, in plain language.
 | Issue (ticket) | A GitHub note with labels. Used for the routing log and the inbox. |
 | Checks | Automatic tests GitHub runs on every change. |
 | Health page | One page showing green or red for every part. |
+| Quality gate | The checks an important answer must pass: five hard gates and a score of at least 85 (90 for health, legal and money). |
+| Retry | Fixing only what failed and checking again, at most twice. |
+| Grader | A fresh helper that checks an answer without having seen how it was written. |
+| Shadow mode | The system checks, retries and works out lessons, but adopts nothing on its own. Runs for 10 graded challenges. |
+| Auto mode | The system adopts and retires lessons itself after blind tests. Rules, runtimes and safety still need Kurt's yes. |
+| Trial | A blind test of a lesson: the same tests run with and without it. |
 | Tag | A saved point in history, like v4.1-stage3, that can always be brought back. |

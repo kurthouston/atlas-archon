@@ -2,6 +2,8 @@
 
 Where lessons live (Conductor P9.6). This is a page section, not opening menu F. One line each: date | pattern | lesson | PROPOSED or APPROVED. Only APPROVED lessons (Kurt's yes) are brought forward to new enquiries (P1.5 step 4, BOOT step 4). /sleep writes new lines as PROPOSED.
 
+Statuses since stage 5 (Conductor P9.12): APPROVED = Kurt's yes, never changed automatically. CANDIDATE and TRIAL = being tested. AUTO-ADOPTED = adopted by the system after a blind trial (AUTO mode only). Retired lessons move to the Retired list at the end, never deleted.
+
 - 2026-12-24 | A headline claim contradicted the body of the answer | Before release, the Cerebellum checks every headline claim against the body | APPROVED (Kurt, 2026-12-24)
 - 2026-12-24 | Evidence showed how big a problem is, not that the fix works | For "which first" questions, cite evidence of what the fix achieved, plus at least one piece of counter-evidence | APPROVED (Kurt, 2026-12-24)
 - 2026-12-24 | Rival options were scored in weak versions | Score the strongest version of every rival with the same rubric | APPROVED (Kurt, 2026-12-24)
@@ -20,3 +22,7 @@ Where lessons live (Conductor P9.6). This is a page section, not opening menu F.
 - 2026-12-24 | A model result was rounded twice and a random setting was described loosely | Copy model results straight from the code run and describe random settings exactly (for example "normal noise, SD 0.1") | APPROVED (Kurt, 2026-12-24)
 - 2026-12-24 | Both challenges were answered outside the Conductor, so the field runtimes' own checks never ran | When Kurt says to use Atlas Archon for a challenge, route each part to its field runtime and use that runtime's checks (for example PHYSIS units, EMPORION costs, TEKTON balances) | APPROVED (Kurt, 2026-12-24)
 (Source: ROUTING LOG ticket #45, "TEST - MLI Challenge 002, The Omega Protocol", independent grade 65.)
+
+## Retired lessons
+
+None yet.

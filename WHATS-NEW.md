@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-24 | Stage 5: ATLAS ARCHON checks its important answers against a high pass mark, retries when they fall short, and learns lessons by itself. It starts in shadow mode for 10 challenges, then switches to automatic learning. |
 | 2026-12-24 | Lessons from the Omega Protocol challenge (graded 65): nine new habits approved by Kurt, and the all-fields recipe now has a step-by-step build order for big challenges. |
 | 2026-12-24 | Stage 4: everything is arranged by the nine brain parts. The tables are now files with readable pages, the routing log and the inbox are GitHub Issues, and there is a health page, a dictionary and a test set. The Conductor now points to these GitHub homes. Notion stays as a backup during a one-week trial. |
 | 2026-12-24 | Stage 3: the 30 old versions, the table snapshots and the HOW TO USE page were copied into GitHub. |

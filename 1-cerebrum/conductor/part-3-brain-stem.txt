@@ -107,6 +107,10 @@ P3.8 HOUSE RULES (was C14; permanent)
     updates are gathered into one pull request (at /sleep, or when
     Kurt asks). Filing a runtime from the inbox is a change: it needs
     a pull request.
+    AUTONOMY (P2.8, P9.12): in AUTO mode the system also merges its
+    own Level 1 and 2 changes (logs, grades, ratings, lessons, recipe
+    and tool notes) after passing checks, and lists them in the
+    weekly report. Everything else still needs Kurt's yes.
 
 P3.9 KERNEL (always-on rules underneath every enquiry)
 [F] CBPR 1.5-U - base answer rules

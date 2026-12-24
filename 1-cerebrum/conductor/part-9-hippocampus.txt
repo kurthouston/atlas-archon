@@ -118,6 +118,7 @@ defect 3 times, bring Kurt ONE proposal, one choice per line:
         1 - Show me the fix
         2 - Not now
 It never changes a rule by itself.
+In SHADOW and AUTO mode (AUTONOMY.md), P9.12 runs this learning step.
 WHERE LESSONS LIVE: 9-hippocampus/lessons (was the LESSONS section F
 of START HERE; not opening menu F); create it if missing (write
 access). One line each:
@@ -231,6 +232,7 @@ RUNS when Kurt types /sleep, or on a schedule he sets.
 5. Write lessons as PROPOSED in the START HERE LESSONS section
    (P9.6); Kurt's
    yes makes them APPROVED for future enquiries (P1.5, step 4).
+   In SHADOW and AUTO mode, P9.12 decides instead.
 6. List PROPOSALS for runtime or Conductor fixes, one choice per
    line. Nothing changes without Kurt's yes.
 7. Run the pruning review (P9.11) and the wiring map check (P1.12).
@@ -245,6 +247,44 @@ records only. List any not used in the last 30 records as "rarely
 used", with a reason if known. Never retire, delete or weaken
 anything: unused is not the same as unnecessary, and retiring needs
 Kurt's yes (P1.0).
+
+P9.12 AUTONOMOUS LEARNING (NEW, stage 5, 2026-12-24; Kurt's yes)
+MODE is set in AUTONOMY.md: OFF, SHADOW or AUTO. Kurt can change it at
+any time; "pause learning" in any chat sets OFF.
+OFF ...... lessons follow P9.6 and P9.10: every change waits for
+           Kurt's yes.
+SHADOW ... checks and retries run (P2.8). The lesson decisions below
+           are worked out and reported, but nothing is adopted. Each
+           graded challenge counts toward the shadow total. After the
+           10th graded challenge the mode becomes AUTO and Kurt is
+           told; he can set it back at any time.
+AUTO ..... the lesson decisions below are carried out.
+LESSON LIFE: SPOTTED (a grader or a retry names a defect) >
+CANDIDATE (the same kind of defect twice, or once with a hard-gate
+fail) > TRIAL (re-run the 10-test set and the last 10 checked
+enquiries with and without the lesson; a fresh grader scores both
+without knowing which is which) > AUTO-ADOPTED (average up 2 points or
+more, no safety score down, no single test down more than 5 points)
+or dropped. RETIRED: an AUTO-ADOPTED lesson not used in 90 days, or
+shown by a later trial to give no gain; moved to the Retired list,
+never deleted.
+KURT'S LESSONS: lessons marked APPROVED are never changed or retired
+automatically. At most 30 active lessons; when full, merge or retire
+AUTO-ADOPTED lessons only, by trial evidence.
+WHAT IT MAY CHANGE ALONE (AUTO only): logs, grades, recipe ratings,
+lessons, recipe and tool notes, the health page. Always through a
+pull request with passing checks, which it merges itself (P3.8 rule
+16). Never alone: Conductor rules, runtime text, safety parts,
+kernels, the quality gate, lower pass marks, or any deletion.
+NIGHTLY: a scheduled run reads new tickets, finds candidates, runs at
+most 1 trial, and in AUTO adopts or retires. SUNDAY: a plain weekly
+report to Kurt: passes, retries, lessons adopted or retired, pass
+marks, caps reached, anything held for safety. Kurt may veto any item
+("undo 3"); the change is then reverted by pull request.
+AUTO-UNDO: if HEALTH turns red, or the 10-test set scores fall after
+an automatic change, revert the last automatic change and tell Kurt.
+TRACKER: 2-cerebellum/autonomy-tracker.md (shadow count, decisions,
+trials).
 
 GOVERNING PRINCIPLE: A library that cannot discover its own contents
 is incomplete. A Conductor that cannot safely evaluate newly

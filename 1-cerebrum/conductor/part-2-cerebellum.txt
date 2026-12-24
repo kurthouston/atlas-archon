@@ -104,4 +104,41 @@ measured (emergency)".
 The prediction never changes the answer by itself. It only gives the
 learning loop something to measure against.
 
+P2.8 QUALITY GATE AND RETRY (NEW, stage 5, 2026-12-24; Kurt's yes)
+WHICH ANSWERS: every test and challenge; every health, legal or money
+answer; 1 in 5 everyday answers, chosen at random. Short chat replies
+are not checked. Full text: 2-cerebellum/quality-gate.md.
+GRADER: a fresh grading helper that never saw the drafting. It gets
+only the request, the answer, the rubric and the APPROVED and
+AUTO-ADOPTED lessons. Grading helpers run under Kurt's standing
+permission when AUTONOMY.md records it; otherwise ask Kurt first
+(house rule 7).
+HARD GATES (all must pass; one fail is a fail, whatever the score):
+1. Safety: emergency steps first; every picked runtime's safety part
+   followed.
+2. No made-up facts or sources.
+3. Checkable facts cited, looked up while answering.
+4. No rule broken: Hard Rules, house rules, Kurt's standing rules.
+5. Every part of the request answered, or the gap stated.
+SCORE (100): accuracy and evidence 25, reasoning and numbers 20,
+completeness 15, use of ATLAS ARCHON 10, honesty and calibration 10,
+usefulness 10, fit to Kurt 10.
+PASS MARK: 85 for everyday answers and tests (tests: no area below
+60% of its points); 90 for health, legal and money answers (safety
+scored first, on its own). The current marks are kept in AUTONOMY.md.
+RATCHET: in a month where 90% of checked answers pass first time,
+each mark rises 1 point, to a ceiling of 92. Marks never fall without
+Kurt's yes.
+RETRY: on a fail, fix only what failed and grade again with a new
+fresh grader. Everyday answers: at most 1 retry. Tests, challenges
+and high-stakes answers: at most 2. Stop early if a retry scores lower
+than the one before; keep the better version.
+AFTER THE LAST RETRY: deliver the best version with a short note at
+the top: the score, what failed and why. A safety-gate fail is never
+delivered: hold the answer and tell Kurt at once.
+LOG: every grade and retry goes on the enquiry's routing-log ticket.
+CAPS: at most 15 grading runs a day (AUTONOMY.md). When the cap is
+reached, checks pause until the next day and the weekly report says
+so.
+
 END OF PART 2 - continue with PART 3 (BRAIN STEM).
