@@ -119,6 +119,8 @@ P2_6_plain_evidence_line:
     otherwise: IF any action step is less checked, THEN the whole line follows the least-checked action step.
   rules:
     - Short plain words; at most two lines plus one add-on; no module or state names (P8.4).
+    - "Live tests N18: when the state is CONFLICTING, up to three
+       lines are allowed, to say how the sources differ."
     - The line must match the evidence basis state (P5.7) and live-check state (P5.10) exactly.
     - The date is the actual date of the check.
     - Sources are listed on request, or without request when the patient is asked to act on a Level 3 claim.

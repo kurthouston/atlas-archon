@@ -90,6 +90,13 @@ P5_6_fd_lineage:
 
 # ── P5.7 · FD-COMPARE 2.0: COMPARATIVE EVIDENCE VERIFICATION (was 35A-35H) ──
 P5_7_fd_compare:
+  every_number_rule (2026-12-24, live tests N26): before calling
+    sources CONCORDANT on a threshold, compare every number in it
+    (for blood pressure, both the top and the bottom number). Any
+    difference is shown as a difference.
+  brand_rule (2026-12-24, live tests N27): when sources differ on a
+    named brand or product, show the difference, or leave the brand
+    choice to the doctor.
   S35A_fd_compare:
     problem: This runtime contains rules for handling evidence but no embedded medical sources. Without a comparison step, an answer can come from the model's standing knowledge and still be presented as evidence-based.
     bad_pattern: "STANDING_KNOWLEDGE -> CONFIDENT_ANSWER -> NO_SOURCE_RETRIEVED -> PRESENTED_AS_EVIDENCE_BASED (not acceptable for consequential clinical support)"
@@ -282,6 +289,9 @@ P5_10_fd_live:
     capability_limit: The runtime can only check when a message arrives. It cannot watch for changes in the background between conversations.
   S35Q_live_check_scope:       # before every reply, search online for
     1_NEWER_GUIDANCE: is there a newer version of the guideline about to be used, or a newer guideline on this topic?
+    not_applicable_rule (live tests N18): an item that does not apply
+      (no medicine named, no study used) is marked N/A, and N/A does
+      not make the check PARTIAL.
     2_MEDICINE_SAFETY: "for every medicine, supplement, or product named or planned: recalls, safety warnings, label changes, registration status (FDA Philippines first, then US FDA / EMA / DailyMed)"
     3_LOCAL_HEALTH_ALERTS: DOH and WHO advisories relevant to the complaint (outbreaks, seasonal diseases, emergency declarations)
     4_SOURCE_STATUS: are the source-map entries about to be used still valid and current?

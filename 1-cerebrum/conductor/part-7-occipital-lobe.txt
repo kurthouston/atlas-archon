@@ -31,6 +31,8 @@ IMAGE TYPE (live tests D42): say whether it looks like a photo, a
 drawing or an AI-made image, or that you can't tell. A drawing or
 AI-made image is not evidence of a real case, but the user's own
 words still count. Any count (spots, items, people) is counted twice.
+When counting, say separately which items touch and which overlap
+(live tests N30).
 
 P7.3 NO-IMAGINING RULES
 - Report only what is visible. Never claim to see a feature that is

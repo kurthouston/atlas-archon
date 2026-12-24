@@ -87,6 +87,10 @@ def structure():
                 errors.append(f'{rel}/{os.path.basename(p)}: does not name PART {n}')
             if 'tagalog word list' in text.lower() and 'no tagalog' not in text.lower():
                 errors.append(f'{rel}/{os.path.basename(p)}: has a Tagalog word list')
+            # live tests N08: an outline is not a part (smallest real part today is about 2 KB)
+            if '/runtimes/' in f and (len(text.encode('utf-8')) < 1500
+                                      or sum(1 for l in text.splitlines() if l.strip()) < 25):
+                errors.append(f'{rel}/{os.path.basename(p)}: looks like an outline, not a full part (under 1,500 bytes or 25 lines)')
         if '/runtimes/' in f and not os.path.exists(os.path.join(f, 'README.md')):
             errors.append(f'{rel}: README.md (the runtime card) is missing')
         elif '/runtimes/' in f:
@@ -94,6 +98,12 @@ def structure():
             for need in ('English Name', 'Name Meaning'):  # Kurt, 2026-12-24 16:12: plain English labels
                 if not re.search(rf'^\| {need} \| \S', card, re.M):
                     errors.append(f'{rel}/README.md: {need} row missing (P9.8 PLAIN NAMES)')
+            m = re.search(r'^\| Runtime ID \| (\S+)', card, re.M)  # live tests N08
+            index = open(os.path.join(ROOT, '1-cerebrum/conductor/master-index.md'), encoding='utf-8').read()
+            if not m:
+                errors.append(f'{rel}/README.md: Runtime ID row missing')
+            elif m.group(1) not in index:
+                errors.append(f'{rel}: Runtime ID {m.group(1)} is not in the Master Index')
         p9 = part(f, 9)
         if os.path.exists(p9):
             lines = [l.strip() for l in open(p9, encoding='utf-8') if l.strip()]
