@@ -26,6 +26,8 @@ Checks:
    card says UNVERIFIED; every recipe uses filed runtimes and has a
    Compatibility Status that matches the pair labels of its runtimes;
    every AUTO-ADOPTED lesson ends with "compat ok".
+10. Shared rules: every copy of a repeated rule line matches its master
+   in 1-cerebrum/runtimes/SHARED-RULES.md (shared_rules.py).
 """
 import glob
 import os
@@ -425,8 +427,17 @@ def concept_lock(base=None):
                           'kurt-approved-concept (Hard Rule 4)')
 
 
+def shared_rules():
+    """One master copy for repeated rule lines (Kurt's yes 2026-12-25, #95):
+    every copy listed in 1-cerebrum/runtimes/SHARED-RULES.md must match it."""
+    sys.path.insert(0, os.path.join(ROOT, '2-cerebellum', 'scripts'))
+    import shared_rules as sr
+    errors.extend(sr.check(ROOT))
+
+
 if __name__ == '__main__':
     structure()
+    shared_rules()
     subfield_rule()
     compatibility()
     tool_families()

@@ -105,12 +105,24 @@ def sign_size(prev):
     return big, grew, patched, now, keep
 
 
+def managed():
+    """Rule lines kept in one master copy (1-cerebrum/runtimes/SHARED-RULES.md): synced, so not drifting."""
+    rows = re.findall(r'^\| SR-\d{3} \| (.+?) \| .+? \|$', read(os.path.join(ROOT, '1-cerebrum', 'runtimes',
+                                                                       'SHARED-RULES.md')), re.M)
+    return {r.replace('\\|', '|') for r in rows}
+
+
 def sign_drift():
     seen = defaultdict(set)
+    keep = managed()
     files = parts() + glob.glob(os.path.join(ROOT, '1-cerebrum', 'runtimes', '**', 'README.md'), recursive=True)
     for p in files:
         for l in read(p).split('\n'):
+            if p.endswith('README.md') and l.startswith('|'):
+                continue   # card table rows are field values, not rule lines
             t = ' '.join(l.strip().strip('#-|*').split())
+            if t in keep:
+                continue
             if len(t) >= DUP_MIN_CHARS and not re.match(r'^[=\-_ ]+$', t) and not STANDARD.match(t):
                 seen[t].add(rel(p))
     copies = sorted(((t, sorted(f)) for t, f in seen.items() if len(f) >= DUP_FILES), key=lambda x: -len(x[1]))
