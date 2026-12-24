@@ -239,10 +239,10 @@ def build():
             part_node('5', defs, subs),
             part_node('6', defs, subs),
             part_node('7', defs, subs)]),
-        part_node('8', defs, subs),
-        part_node('9', defs, subs),
         part_node('2', defs, subs),
-        part_node('3', defs, subs)])
+        part_node('3', defs, subs),
+        part_node('8', defs, subs),
+        part_node('9', defs, subs)])
     flow = tree('How a question flows through the brain (Conductor P1.5)', [
         '1 Brain stem: danger scan', '2 Parietal: read every input (thalamus gate)',
         '3 Temporal: did I understand? (+ Occipital for images)',
@@ -253,7 +253,7 @@ def build():
         '11 Hypothalamus: tone and length', '12 Cerebrum: one answer',
         '13 Brain stem: final safety net', '14 Hippocampus: log and learn'])
     numbers = tree('ATLAS ARCHON in numbers', [
-        f'{len(rts)} runtimes + 2 kernels', f'{ntools} tools in 18 families + field tools',
+        f'{len(rts)} runtimes + 2 kernels', f'{ntools} tools (18 shared families + field-only tools)',
         f'{len(recipes)} recipes', f'{len(approved)} approved lessons, {len(auto)} self-adopted',
         f'Self-learning mode: {mode.group(1) if mode else "?"}',
         f'MLI challenges: {plain(when.group(1)) if when else "not scheduled"}'])
