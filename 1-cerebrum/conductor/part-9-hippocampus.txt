@@ -226,6 +226,10 @@ with its compatibility matrix pairs, its common gate scale reading
 SUB-FIELD: a new runtime for a narrower field of study is filed under
 its main field runtime (P1.8 SUB-FIELD RULE). A new main field
 runtime lists its Popular Fields.
+PLAIN NAMES (Kurt, 2026-12-24 16:12: "I'm confused with those ancient
+words"): every runtime card has an English Name (what it really is,
+in plain English) and a Name Meaning (what its name means). Maps and
+tables show the English Name first.
 Each part in its own doc and code block. Every old rule gets a named
 new home. Nothing is lost.
 

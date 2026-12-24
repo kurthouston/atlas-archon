@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS AGORA 3.0 — Social Sciences, Journalism and Information Runtime (Brain Edition) |
+| English Name | Social Sciences, News and Information |
+| Name Meaning | The public square of an ancient Greek city, where people met, traded and debated |
 | Hands Off To | [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |

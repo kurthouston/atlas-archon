@@ -17,6 +17,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | --- | --- |
 | Source | this folder |
 | Name | ATLAS MOUSEION 3.0 — Arts and Humanities Runtime (Brain Edition) |
+| English Name | Arts and Humanities |
+| Name Meaning | Greek "home of the Muses", a place of arts and learning (where the word "museum" comes from) |
 | Hands Off To | [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS TECHNE 3.0](../techne/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |

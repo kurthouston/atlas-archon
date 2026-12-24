@@ -89,6 +89,11 @@ def structure():
                 errors.append(f'{rel}/{os.path.basename(p)}: has a Tagalog word list')
         if '/runtimes/' in f and not os.path.exists(os.path.join(f, 'README.md')):
             errors.append(f'{rel}: README.md (the runtime card) is missing')
+        elif '/runtimes/' in f:
+            card = open(os.path.join(f, 'README.md'), encoding='utf-8').read()
+            for need in ('English Name', 'Name Meaning'):  # Kurt, 2026-12-24 16:12: plain English labels
+                if not re.search(rf'^\| {need} \| \S', card, re.M):
+                    errors.append(f'{rel}/README.md: {need} row missing (P9.8 PLAIN NAMES)')
         p9 = part(f, 9)
         if os.path.exists(p9):
             lines = [l.strip() for l in open(p9, encoding='utf-8') if l.strip()]
