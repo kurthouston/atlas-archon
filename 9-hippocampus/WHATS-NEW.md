@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-25 | MLI challenges now follow your Project Helios layout: classification, a table of the drawn fields, a scenario, five levels from Foundational to Master (Master hits it with several crises at once), constraints, scoring, a validation plan, the full list of what to hand in, a completion gate and a final mission. |
 | 2026-12-25 | Atlas Archon now learns from every MLI challenge. Every weak spot a grader finds becomes a lesson to test, and the same run tests up to 3 of them. Winners are used from the next answer; losers are noted so they are not tried again. A run that ends with nothing learned and no reason is blocked by the checks. |
 | 2026-12-24 | Ad Astra CS Engine is now in Atlas Archon: your 100-day college Computer Science lessons, in the nine-part brain format, filed under Computers and IT (ATLAS TECHNE). Every rule of your 1.3 is kept word for word. Inside Atlas Archon you just type a command like "next module" or "day 37 module"; it makes that one Google Doc. |
 | 2026-12-24 | MoMus KhaN is now in Atlas Archon: your personal comedian, in the nine-part brain format, filed under Arts and Humanities (ATLAS MOUSEION). Every rule of your 2.0 RC16 is kept word for word. Inside Atlas Archon it starts straight in Chat mode (no menu); the jokes stop on their own if things get serious. |
