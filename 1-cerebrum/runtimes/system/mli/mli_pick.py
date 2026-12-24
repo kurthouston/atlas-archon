@@ -9,11 +9,11 @@ dimensions, time frame, region, archetype, twist, difficulty) and
 checks the no-repeat rules against the fingerprint register.
 
 Usage:
-    python scripts/mli_pick.py                 # TOOL_RANDOM, fresh seed
-    python scripts/mli_pick.py --seed 12345    # TOOL_RANDOM, given seed
-    python scripts/mli_pick.py --user-seed 7   # USER_SEED formula (MLI 2.1)
-    python scripts/mli_pick.py --level 5       # Kurt names the level
-    python scripts/mli_pick.py --register FILE # other register file
+    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py                 # TOOL_RANDOM, fresh seed
+    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py --seed 12345    # TOOL_RANDOM, given seed
+    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py --user-seed 7   # USER_SEED formula (MLI 2.1)
+    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py --level 5       # Kurt names the level
+    python 2-cerebellum/1-cerebrum/runtimes/system/mli/mli_pick.py --register FILE # other register file
 
 Prints one JSON object: the frame, the seed, the method, the
 fingerprint line to add to the register, and the rules checked.
@@ -28,7 +28,17 @@ import secrets
 import sys
 from datetime import datetime, timedelta, timezone
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def _find_root():
+    d = os.path.dirname(os.path.abspath(__file__))
+    while not os.path.isdir(os.path.join(d, '.github')):
+        parent = os.path.dirname(d)
+        if parent == d:
+            raise SystemExit('ATLAS ARCHON root not found')
+        d = parent
+    return d
+
+
+ROOT = _find_root()
 REGISTER = os.path.join(ROOT, '9-hippocampus', 'mli', 'fingerprints.csv')
 MANILA = timezone(timedelta(hours=8))
 

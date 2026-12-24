@@ -127,8 +127,8 @@ date | pattern | lesson | PROPOSED or APPROVED. Only APPROVED lessons
 give the lines to Kurt.
 SYNC CHECK after every full scan (if you can write; otherwise report):
 Discovery Summary, Master Index, Recipe Index, the readable tables
-and HEALTH (scripts/build_pages.py). Update the [F] / [NF] marks in
-P9.7 and P3.9.
+and HEALTH (2-cerebellum/scripts/build_pages.py). Update the [F] /
+[NF] marks in P9.7 and P3.9.
 Until the switch-over, also compare the GitHub master text (conductor,
 runtimes and kernels folders) with the Notion pages; report any
 difference (P5.4).

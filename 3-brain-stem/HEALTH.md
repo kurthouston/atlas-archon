@@ -1,6 +1,6 @@
 # Health
 
-<!-- Built automatically by scripts/build_pages.py from the record files. Do not edit by hand. -->
+<!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
 Green means the part is complete and every check passes. Red means something needs fixing.
 

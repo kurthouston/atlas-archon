@@ -4,6 +4,7 @@
 
 | Item | What it is |
 | --- | --- |
+| [AUTONOMY.md](AUTONOMY.md) | The set points: learning mode, pass marks, retries, caps, helper permission. Kurt can change any line |
 | [how-to-use.md](how-to-use.md) | HOW TO USE ATLAS ARCHON: opening menu, Autopilot, shortcuts and answer shape, for Kurt (copied from Notion; parts about Notion no longer apply) |
 
 ## MLI commands (challenges)
@@ -17,5 +18,7 @@
 | MLI status / MLI history / MLI report | Schedule state, past results, weekly report |
 
 Details: [ATLAS MLI card](../1-cerebrum/runtimes/system/mli/README.md) and Conductor P9.13.
+
+**Sub-part:** 8a Insula (TASK or REFLECT mode; effort budget).
 
 Rules: Conductor part 8 (`../1-cerebrum/conductor/part-8-hypothalamus.txt`).

@@ -13,7 +13,8 @@ FUNCTION: Maintain the domains, disciplines, specializations,
 subjects, applied competencies, and overlay lenses available to MLI.
 PURPOSE: Provide comprehensive and expandable intellectual coverage.
 BASIS: Adapted from UNESCO ISCED-F 2013 broad fields of education.
-The same lists are coded in scripts/mli_pick.py (NEW in 3.0). If the
+The same lists are coded in mli_pick.py in this runtime's folder (NEW
+in 3.0). If the
 two differ, this part wins and the script is fixed by pull request.
 
 ---------------------------------------------------------------------

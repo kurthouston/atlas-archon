@@ -1,40 +1,56 @@
-# ATLAS ARCHON
+# 🧠 ATLAS ARCHON
 
-One big brain (the Conductor) holding small brains (the runtimes). For each question it picks the right runtimes and tools, keeps safety first, and learns from every answer.
+One big brain (the Conductor) holding small brains (the runtimes). For each question it picks the right runtimes and tools, keeps safety first, and learns from every answer. Everything is arranged like a brain: each folder is a brain part, and each file lives in the part whose job it does.
+
+## The brain
+
+```
+🧠 ATLAS ARCHON
+│
+├── 1 CEREBRUM ............ thinking · holds the lobes
+│   ├── conductor/ .......... START HERE: the big brain's 9 parts   (1a cerebral cortex)
+│   ├── runtimes/ ........... the 13 small brains                   (1a cerebral cortex)
+│   │                         hand-offs and wiring between them     (1b corpus callosum)
+│   ├── 4 FRONTAL LOBE ...... decision · how changes are approved   (4a 4b 4c)
+│   ├── 5 PARIETAL LOBE ..... sensation · the inbox for new runtimes (5a thalamus)
+│   ├── 6 TEMPORAL LOBE ..... hearing · the dictionary              (6a amygdala)
+│   └── 7 OCCIPITAL LOBE .... vision · images and patterns
+│
+├── 8 HYPOTHALAMUS ........ internal balance · settings and set points (8a insula)
+├── 9 HIPPOCAMPUS ......... memory · lessons, tools, recipes, history  (9a 9b)
+├── 2 CEREBELLUM .......... balance · quality gate, tests, automatic checks
+└── 3 BRAIN STEM .......... breathing · always-on safety, kernels, health (3a 3b 3c)
+```
+
+| Part | Open it | What it does | What lives here |
+| --- | --- | --- | --- |
+| 1 Cerebrum | [1-cerebrum/](1-cerebrum/) | Thinks; hosts the runtimes; holds the 4 lobes | [START HERE](1-cerebrum/conductor/), the [13 runtimes](9-hippocampus/runtimes-table.md) |
+| 4 Frontal lobe | [1-cerebrum/4-frontal-lobe/](1-cerebrum/4-frontal-lobe/) | Decides | [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md) |
+| 5 Parietal lobe | [1-cerebrum/5-parietal-lobe/](1-cerebrum/5-parietal-lobe/) | Reads all the input | The inbox for new runtimes |
+| 6 Temporal lobe | [1-cerebrum/6-temporal-lobe/](1-cerebrum/6-temporal-lobe/) | Checks it really understood | [Dictionary](1-cerebrum/6-temporal-lobe/DICTIONARY.md) |
+| 7 Occipital lobe | [1-cerebrum/7-occipital-lobe/](1-cerebrum/7-occipital-lobe/) | Reads images and patterns | Image rules |
+| 8 Hypothalamus | [8-hypothalamus/](8-hypothalamus/) | Keeps tone, effort and settings in range | [Autonomy settings](8-hypothalamus/AUTONOMY.md), how to use, MLI commands |
+| 9 Hippocampus | [9-hippocampus/](9-hippocampus/) | Remembers and files | Lessons, tools, recipes, MLI results, [what's new](9-hippocampus/WHATS-NEW.md), old versions |
+| 2 Cerebellum | [2-cerebellum/](2-cerebellum/) | Checks the result and corrects | Quality gate, tests, Brain Standard, automatic checks |
+| 3 Brain stem | [3-brain-stem/](3-brain-stem/) | Always-on safety | Kernels, [health page](3-brain-stem/HEALTH.md) |
+
+## How a question flows through the brain
+
+Brain stem (danger scan) → Parietal (read the input) → Temporal (understand; Occipital for images) → Hippocampus (bring back lessons) → Hypothalamus (set the effort) → Frontal (pick the runtimes) → Cerebellum (predict) → small brains (do the work) → Cerebellum (check) → Hypothalamus (tone and length) → Cerebrum (one answer) → Brain stem (final safety net) → Hippocampus (log and learn). Full steps: Conductor P1.5.
 
 ## How to use it
 
 - **Ask:** in a chat with Claude, say *"Atlas Archon, [your question]"*.
-- **Add a new runtime:** open **Issues → New issue → New runtime** and paste it. Claude files it in nine parts and asks for your yes.
-- **Change a rule or runtime:** Claude drafts it as a pull request; nothing changes until you say yes. See [How changes work](HOW-CHANGES-WORK.md).
+- **Challenges:** say *"MLI run now"* for one, or *"MLI schedule daily 8pm"* to schedule them. Only results and lessons are kept ([results](9-hippocampus/mli/results.md)).
+- **Add a new runtime:** open **Issues → New issue → New runtime** and paste it. Claude files it in nine parts.
+- **Change a rule or runtime:** Claude drafts it as a pull request. See [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md).
 
 ## Status
 
-- [Health](HEALTH.md): green or red for every part
+- [Health](3-brain-stem/HEALTH.md): green or red for every part
 - Conductor 4.1 · 13 runtimes · 2 kernels · 171 tools · 15 recipes
-- Self-learning: see [AUTONOMY.md](AUTONOMY.md) (shadow mode for 10 challenges, then automatic)
-- Challenges: [ATLAS MLI](1-cerebrum/runtimes/system/mli/README.md). Say *"MLI run now"* for one, or *"MLI schedule daily 8pm"* to schedule them. Only results and lessons are kept: [results](9-hippocampus/mli/results.md)
-- [What's new](WHATS-NEW.md)
-
-## The nine brain parts
-
-| Part | What it does | What lives here |
-| --- | --- | --- |
-| [1 Cerebrum](1-cerebrum/) | Thinks and hosts the runtimes | The Conductor (START HERE) and the 13 runtimes |
-| [2 Cerebellum](2-cerebellum/) | Checks the result and corrects | Quality gate, Brain Standard, tests, routing log summary |
-| [3 Brain stem](3-brain-stem/) | Always-on safety | The two kernels |
-| [4 Frontal lobe](4-frontal-lobe/) | Decides which runtimes to use | How picking works |
-| [5 Parietal lobe](5-parietal-lobe/) | Reads all the input | The inbox for new runtimes |
-| [6 Temporal lobe](6-temporal-lobe/) | Checks it really understood | Understanding checks |
-| [7 Occipital lobe](7-occipital-lobe/) | Reads images and patterns | Image rules |
-| [8 Hypothalamus](8-hypothalamus/) | Keeps tone, length and effort in range | How to use, settings |
-| [9 Hippocampus](9-hippocampus/) | Remembers and files | The tables, lessons and old versions |
-
-## Help
-
-- [Dictionary](DICTIONARY.md): the words used here, explained simply
-- [How changes work](HOW-CHANGES-WORK.md)
-- [Change history](CHANGELOG.md) (technical)
+- Self-learning: [autonomy settings](8-hypothalamus/AUTONOMY.md) (shadow mode for 10 challenges, then automatic)
+- GitHub is the only home since 2026-12-24 13:31. The old Notion pages are frozen.
 
 ## For an AI reading this
 
@@ -44,3 +60,4 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 4. Bring forward only APPROVED lessons (`9-hippocampus/lessons.md`).
 5. Log every enquiry as a GitHub Issue with the label `routing-log` (Conductor P9.3).
 6. Never load anything in `9-hippocampus/archive/` or `9-hippocampus/notion-backup/`.
+7. Where each file lives: Conductor P1.8 (BRAIN LAYOUT).

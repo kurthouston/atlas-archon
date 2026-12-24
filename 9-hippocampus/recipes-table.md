@@ -1,6 +1,6 @@
 # Recipes table
 
-<!-- Built automatically by scripts/build_pages.py from the record files. Do not edit by hand. -->
+<!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
 Proven combinations of runtimes and tools for repeat kinds of question. Open a recipe for all its fields.
 

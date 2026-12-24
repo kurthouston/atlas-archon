@@ -431,7 +431,20 @@ LESSONS ............... 9-hippocampus/lessons (was START HERE section F)
 TESTS ................. 2-cerebellum/tests/
 RUNTIME REPOSITORY .... 9-hippocampus/archive/ (old versions,
                         ARCHIVED, never routed)
-HEALTH ................ HEALTH (green or red for every part)
+HEALTH ................ 3-brain-stem/HEALTH (green or red for every
+                        part)
+BRAIN LAYOUT (stage 7, 2026-12-24; Kurt's request): the folders follow
+P1.2. The four lobes sit inside the cerebrum (it "holds the lobes"):
+1-cerebrum/4-frontal-lobe/ to 7-occipital-lobe/. Each file lives in
+the part whose job it does:
+  AUTONOMY (set points) ......... 8-hypothalamus/AUTONOMY
+  HEALTH (vital signs) .......... 3-brain-stem/HEALTH
+  DICTIONARY (meaning) .......... 1-cerebrum/6-temporal-lobe/
+  HOW CHANGES WORK (decisions) .. 1-cerebrum/4-frontal-lobe/
+  WHAT'S NEW, CHANGELOG ......... 9-hippocampus/
+  Automatic checks .............. 2-cerebellum/scripts/
+  MLI challenge draw ............ 1-cerebrum/runtimes/system/mli/
+Part numbers and the order of work (P1.5) are unchanged.
 NAMES: a "RUNTIMES record" is a runtime's card (its README). A
 "ROUTING LOG record" is a routing-log ticket. A library "page" is a
 file or a ticket; a "child page" is a file in a folder. CONDUCTOR

@@ -18,18 +18,18 @@ Read, in this order, and follow them. If anything below differs from them, they 
 
 - `1-cerebrum/runtimes/system/mli/part-1-cerebrum.txt` to `part-9-hippocampus.txt` (ATLAS MLI 3.0, one runtime)
 - `1-cerebrum/conductor/part-2-cerebellum.txt` section P2.8, and `part-9-hippocampus.txt` sections P9.12 and P9.13
-- `2-cerebellum/quality-gate.md`, `AUTONOMY.md`, `9-hippocampus/lessons.md` (APPROVED and AUTO-ADOPTED lines only)
+- `2-cerebellum/quality-gate.md`, `8-hypothalamus/AUTONOMY.md`, `9-hippocampus/lessons.md` (APPROVED and AUTO-ADOPTED lines only)
 - `9-hippocampus/mli/schedule.md`, `9-hippocampus/mli/results.md`, `9-hippocampus/mli/fingerprints.csv`
 
 ## 2. Run one full cycle (ATLAS MLI Part 4, 4.8)
 
-1. **Caps.** Count today's MLI runs and grading runs (Manila date; issues labelled `mli` and `graded`). Over the caps in `AUTONOMY.md`: stop and say so.
-2. **Draw.** Run `python -I scripts/mli_pick.py` (fresh seed). If it prints BLOCKED, stop and report it.
+1. **Caps.** Count today's MLI runs and grading runs (Manila date; issues labelled `mli` and `graded`). Over the caps in `8-hypothalamus/AUTONOMY.md`: stop and say so.
+2. **Draw.** Run `python -I 1-cerebrum/runtimes/system/mli/mli_pick.py` (fresh seed). If it prints BLOCKED, stop and report it.
 3. **Build** the card from the frame (ML-T03). Check every minimum in Part 6, 6.2. Run the safety gate (Part 3, 3.9). Hash the title and core question (`sha256`, first 12 characters) and check the hash is not already in the register.
 4. **Answer key** to a workspace file (ML-T04), and a predicted grade (Part 2, 2.11).
 5. **Solve** with the strategic solve frame (Part 4, 4.9). Use each drawn domain's field runtime as SUPPORT (Part 1, 1.10). Cite facts while answering. Run every number in code.
 6. **Self-check** (Part 2, 2.1). Self-score is SELF-ASSESSED and an upper bound only.
-7. **Grade** with ONE fresh grading helper (ML-T06), only if `AUTONOMY.md` shows the grading permission GRANTED. If not granted: record the run as PARTIAL ("not graded: no permission") and skip to step 9.
+7. **Grade** with ONE fresh grading helper (ML-T06), only if `8-hypothalamus/AUTONOMY.md` shows the grading permission GRANTED. If not granted: record the run as PARTIAL ("not graded: no permission") and skip to step 9.
 8. **Retry** if NOT_YET or a hard gate fails (ML-T07): at most 2, a new grader each time, stop early if the score drops. A safety-gate fail: hold, record it, tell Kurt in the final message.
 
 ## 3. Record (only results and lessons; never the challenge or the answer)
@@ -38,8 +38,8 @@ Read, in this order, and follow them. If anything below differs from them, they 
 10. **Record update** (Part 9, 9.5): on a new branch `mli-run-<n>`, add only:
     - the register row to `9-hippocampus/mli/fingerprints.csv` (the picker's `register_row`, with `title_hash` filled in);
     - a results row to `9-hippocampus/mli/results.md`;
-    - in SHADOW mode: the next row of the shadow table in `2-cerebellum/autonomy-tracker.md` and the count in `AUTONOMY.md` ("Shadow challenges graded | n of 10"). At 10, also set `MODE` to `AUTO`.
-    - then run `python scripts/build_pages.py` (it refreshes `HEALTH.md`) and `python scripts/check_atlas.py`.
+    - in SHADOW mode: the next row of the shadow table in `2-cerebellum/autonomy-tracker.md` and the count in `8-hypothalamus/AUTONOMY.md` ("Shadow challenges graded | n of 10"). At 10, also set `MODE` to `AUTO`.
+    - then run `python 2-cerebellum/scripts/build_pages.py` (it refreshes `3-brain-stem/HEALTH.md`) and `python 2-cerebellum/scripts/check_atlas.py`.
 
     Open a pull request "MLI run <n> records", wait for the checks to pass, then merge it. If the checks fail, do not merge; the run is PARTIAL.
 11. **Delete** the answer key and drafts from the workspace.

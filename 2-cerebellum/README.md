@@ -9,5 +9,8 @@
 | [autonomy-tracker.md](autonomy-tracker.md) | Shadow-mode count (10 challenges), lesson decisions and automatic changes |
 | [tests/](tests/) | The test set: 10 sample enquiries and what a good answer must do |
 | [routing-log.md](routing-log.md) | Summary of the routing log (the log itself is GitHub Issues, label `routing-log`) |
+| [scripts/](scripts/) | The automatic checks run on every change: `check_atlas.py` (structure, no lost rules) and `build_pages.py` (tables, health page, links) |
+
+**Sub-part:** none. Job added: predict first, then compare.
 
 Rules: Conductor part 2 (`../1-cerebrum/conductor/part-2-cerebellum.txt`).

@@ -1,6 +1,6 @@
 # Autonomy tracker
 
-Shadow mode runs for 10 graded challenges, then AUTO starts (Conductor P9.12; Kurt's decision, 2026-12-24). Mode and settings: [AUTONOMY.md](../AUTONOMY.md).
+Shadow mode runs for 10 graded challenges, then AUTO starts (Conductor P9.12; Kurt's decision, 2026-12-24). Mode and settings: [AUTONOMY.md](../8-hypothalamus/AUTONOMY.md).
 
 ## Shadow challenges
 
