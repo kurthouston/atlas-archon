@@ -17,5 +17,3 @@
 | Outputs | Method and worked example. |
 | Function | Help with beams, columns, slabs, footings, trusses, retaining walls, soils, roads, drainage and water supply. |
 | Inputs | Problem data; code (e.g. NSCP 2015, ACI 318, ASCE 7). |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8113ad7ae7ab64655df8 |
-| Last edited in Notion | 2026-12-03 |

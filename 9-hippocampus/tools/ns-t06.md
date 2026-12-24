@@ -17,5 +17,3 @@
 | Outputs | Strengths / Limits / What it means / EVIDENCE LEVEL |
 | Function | Cerebellum support — study appraisal |
 | Inputs | Paper, abstract, link or news story |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81b89c1de2d74b3be0e9 |
-| Last edited in Notion | 2026-12-03 |

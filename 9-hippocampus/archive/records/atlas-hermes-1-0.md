@@ -33,5 +33,3 @@
 | Purpose | Field specialist for the service professions (ISCED-F 10): tourism and travel, hotels and restaurants, culinary and food safety, criminology and policing, corrections, fire, private security, DRRM and OSH, maritime and aviation services, land transport and logistics, sports and fitness, beauty and wellness, and domestic services. Teaches, reviews for licence exams, explains rules and standards, coaches safe operations, and guides careers including work abroad. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Services |
-| Notion record (backup) | https://www.notion.so/42b6534054ea818594f2e61b8ee18d8f |
-| Last edited in Notion | 2026-12-23 |

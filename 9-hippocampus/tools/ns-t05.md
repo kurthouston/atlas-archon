@@ -17,5 +17,3 @@
 | Outputs | Plain reading + cautions + next analysis |
 | Function | Parietal lobe — statistics |
 | Inputs | Research question, data description or output |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8107a04bc1ae08a56618 |
-| Last edited in Notion | 2026-12-03 |

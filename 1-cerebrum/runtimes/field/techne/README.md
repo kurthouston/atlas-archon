@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Accurate, current and safe help with computers, phones, programming, databases, networks, cloud, defensive cybersecurity, data privacy, data science and AI (ISCED-F 06), with a version tag on every answer, runnable secure code, and a security gate. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
 | Domain Tags | ICT |
-| Notion record (backup) | https://www.notion.so/43f6534054ea818c99adc0fd145b2252 |
-| Last edited in Notion | 2026-12-23 |

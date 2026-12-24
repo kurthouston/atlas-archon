@@ -17,5 +17,3 @@
 | Outputs | Purpose, preparation, steps, safety points, common errors, documentation, when to call for help |
 | Function | Teach clinical and care procedures |
 | Inputs | Procedure, setting, role |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8169b143e47e3cf45cb5 |
-| Last edited in Notion | 2026-12-03 |

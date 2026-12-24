@@ -18,5 +18,3 @@
 | Dependencies | Web check for changeable facts (laws, closed seasons, PhilHealth rates, prices); a numeric model run in code |
 | Lead Runtime | [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md) |
 | Best For | Multidisciplinary build-and-run proposals for a Philippine community facility (cold chain, power, health, transport, finance, social acceptance) |
-| Notion record (backup) | https://www.notion.so/43f6534054ea81029150d56b4bdefb50 |
-| Last edited in Notion | 2026-12-23 |

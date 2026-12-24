@@ -17,5 +17,3 @@
 | Outputs | Project plan + evaluation method + risks |
 | Function | Frontal lobe — AI and ML work |
 | Inputs | Goal, data, constraints, users |
-| Notion record (backup) | https://www.notion.so/42b6534054ea811bbcdfdccaaebdacf9 |
-| Last edited in Notion | 2026-12-03 |

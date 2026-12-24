@@ -44,5 +44,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | AI family doctor clinical support for a person's own or family's physical health: emergency-first safety, family medicine reasoning, live-checked and source-compared evidence, whole-plan safety, privacy and provenance, answered in three levels (Foundation, Experience, Depth). |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Clinical |
-| Notion record (backup) | https://www.notion.so/42b6534054ea817faf93c40b9af9ba48 |
-| Last edited in Notion | 2026-12-23 |

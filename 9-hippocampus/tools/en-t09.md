@@ -17,5 +17,3 @@
 | Outputs | Estimate range with stated assumptions (D4). |
 | Function | Estimate quantities, cost and time for engineering and construction work. |
 | Inputs | Scope, sizes, location, year. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea810cb271c820b1272b59 |
-| Last edited in Notion | 2026-12-03 |

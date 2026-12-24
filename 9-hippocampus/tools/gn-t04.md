@@ -17,5 +17,3 @@
 | Outputs | Worked steps, quick check, practice items with answers |
 | Function | Teach everyday maths |
 | Inputs | Problem or topic, working level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81ce8b1dc93962366404 |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | Nutrient plan with calculation. |
 | Function | Turn soil tests and crop needs into fertilizer amounts, timing and a water plan. |
 | Inputs | Soil test results (if any), crop, area, target yield, water source. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81dfb22bdf4a4938445f |
-| Last edited in Notion | 2026-12-03 |

@@ -33,5 +33,3 @@
 | Purpose | Doctoral-depth, checkable answers in biology, biochemistry, environmental science, chemistry, earth science, physics, mathematics and statistics (ISCED-F 05), with units on every number, an EVIDENCE LEVEL on every claim, and a safety gate for lab and hazard questions. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | Sciences |
-| Notion record (backup) | https://www.notion.so/42b6534054ea817fa223fb061ed6f813 |
-| Last edited in Notion | 2026-12-23 |

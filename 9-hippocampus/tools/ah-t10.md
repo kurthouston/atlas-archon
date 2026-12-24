@@ -17,5 +17,3 @@
 | Outputs | EVIDENCE CARD. |
 | Function | Rate claims about the value and effects of the arts and humanities. |
 | Inputs | The claim, the group, the outcome. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d68404f50c6c7eaf75 |
-| Last edited in Notion | 2026-12-03 |

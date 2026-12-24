@@ -17,5 +17,3 @@
 | Outputs | ITEMS + KEY + RUBRIC + FEEDBACK PROMPTS. |
 | Function | Build fair, aligned assessments. |
 | Inputs | Competency or goal, level, format, number of items. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea817d90d5f88f1f894294 |
-| Last edited in Notion | 2026-12-03 |

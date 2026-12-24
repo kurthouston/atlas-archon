@@ -17,5 +17,3 @@
 | Outputs | Agreement state; evidence basis state; differences |
 | Function | Compare at least two independent sources |
 | Inputs | Claim, retrieved sources |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d7ad38c9e1beb665f3 |
-| Last edited in Notion | 2026-12-03 |

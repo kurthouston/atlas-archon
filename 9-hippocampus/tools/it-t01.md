@@ -17,5 +17,3 @@
 | Outputs | FOUNDATION / EXPERIENCE / DEPTH + VERSION TAG |
 | Function | Temporal lobe — meaning and concepts |
 | Inputs | Concept, level, user's stack if relevant |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81e28697f20696901cbf |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | Plans, checklists, drills, HIRAC tables, incident report templates |
 | Function | Build safe, compliant protection and safety practice |
 | Inputs | Site type, risk, people, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8189bbe1d8e76d78938c |
-| Last edited in Notion | 2026-12-03 |

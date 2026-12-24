@@ -17,5 +17,3 @@
 | Outputs | DEGREE CARD: ISCED, local name, covers, skills, careers, licence status and official body. |
 | Function | Match a person or question to the right arts or humanities degree and career path. |
 | Inputs | Country, interest, field, level. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81a38760c22d8f48fc2e |
-| Last edited in Notion | 2026-12-03 |

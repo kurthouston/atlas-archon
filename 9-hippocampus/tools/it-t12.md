@@ -17,5 +17,3 @@
 | Outputs | Path summary + next steps + COUNTRY ALERT |
 | Function | Hypothalamus — country rules for ICT careers |
 | Inputs | Goal, current skills, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d69725fdbf3ffb0b65 |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | Hygiene steps, client consultation script, TESDA NC path, kasambahay rights (RA 10361) |
 | Function | Teach hygienic, safe personal services |
 | Inputs | Service, client needs, setting |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81a78c43da8fcd743dbe |
-| Last edited in Notion | 2026-12-03 |

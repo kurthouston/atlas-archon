@@ -17,5 +17,3 @@
 | Outputs | Appraisal result: USE / USE WITH CAUTION / DO NOT USE |
 | Function | Judge study quality |
 | Inputs | Study citation and content |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8102b58de452c5be5418 |
-| Last edited in Notion | 2026-12-03 |

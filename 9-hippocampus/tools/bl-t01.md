@@ -17,5 +17,3 @@
 | Outputs | RULE CARD: rule \| RULE TAG \| plain meaning \| applies to \| exceptions \| source |
 | Function | Temporal lobe — laws, standards, terms |
 | Inputs | Rule or concept, country, level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8113907fc3c85401e1f1 |
-| Last edited in Notion | 2026-12-03 |

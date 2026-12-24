@@ -17,5 +17,3 @@
 | Outputs | Three-layer explanation, one memory hook, sources |
 | Function | Explain health and welfare concepts |
 | Inputs | Topic, role, level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81b0b5a4dfb065b6342b |
-| Last edited in Notion | 2026-12-03 |

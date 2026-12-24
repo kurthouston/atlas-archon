@@ -17,5 +17,3 @@
 | Outputs | Method, template and example. |
 | Function | Help with production, quality, ISO 9001, FMEA, SPC, lean, 5S, process and chemical engineering, and materials. |
 | Inputs | Process description, data, goal. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812ca94bc2cda17eaecb |
-| Last edited in Notion | 2026-12-03 |

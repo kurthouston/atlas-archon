@@ -17,5 +17,3 @@
 | Outputs | Practical management plan. |
 | Function | Plan feeding, housing, breeding, records and biosecurity for livestock and poultry. |
 | Inputs | Species, number, age, purpose, current feed and housing. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81659e37cdcd188ff757 |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | READING NOTES: context, devices, themes, readings. |
 | Function | Read texts closely and explain language (literature and linguistics). |
 | Inputs | Title and author, or the user's own excerpt; focus. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8156ba9ec0c2879494d1 |
-| Last edited in Notion | 2026-12-03 |

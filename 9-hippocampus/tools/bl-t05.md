@@ -17,5 +17,3 @@
 | Outputs | CALC CARD: inputs \| formula \| steps \| result \| sensitivity \| assumptions |
 | Function | Parietal lobe — NPV, loans, break-even |
 | Inputs | Cash flows, rates, periods, costs, prices |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81dc9dbdeabe9ec388cf |
-| Last edited in Notion | 2026-12-03 |

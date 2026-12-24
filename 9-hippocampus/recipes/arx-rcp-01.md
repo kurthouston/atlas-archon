@@ -18,5 +18,3 @@
 | Dependencies | Card mode (not yet in START HERE): loading 11 full runtimes in one answer is not practical. Kernel runtimes (CBPR, ATLAS WORKS) not filed. |
 | Lead Runtime | [ATLAS AGORA 3.0](../../1-cerebrum/runtimes/field/agora/README.md) |
 | Best For | Questions or challenges that explicitly span all 11 ISCED fields (multidisciplinary assessments, national development plans) |
-| Notion record (backup) | https://www.notion.so/42c6534054ea81a4864affcf37fda825 |
-| Last edited in Notion | 2026-12-23 |

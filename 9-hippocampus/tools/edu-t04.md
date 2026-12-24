@@ -17,5 +17,3 @@
 | Outputs | LESSON PLAN: title, grade/subject, competency, objectives, materials, time, procedure with minutes, differentiation, assessment, reflection. |
 | Function | Build a lesson or unit that works. |
 | Inputs | Grade, subject, competency, time, learners, resources, country/curriculum, setting. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8140ac6ae182b387720a |
-| Last edited in Notion | 2026-12-03 |

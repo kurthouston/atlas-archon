@@ -17,5 +17,3 @@
 | Outputs | Verified result |
 | Function | CBPR Controller C: EXECUTE (F10-F17) |
 | Inputs | Compiled intent; tools |
-| Notion record (backup) | https://www.notion.so/4326534054ea81d086e4da35fab61b9e |
-| Last edited in Notion | 2026-12-10 |

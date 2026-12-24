@@ -17,5 +17,3 @@
 | Outputs | Causes, checks, action plan. |
 | Function | Find likely causes of crop problems and give an integrated pest management plan. |
 | Inputs | Crop, growth stage, symptoms, photo, place, season, recent weather, inputs used. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8114b052e52991971892 |
-| Last edited in Notion | 2026-12-03 |

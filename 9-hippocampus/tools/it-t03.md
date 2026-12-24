@@ -17,5 +17,3 @@
 | Outputs | Cause -> steps with checks -> escalation |
 | Function | Occipital + Frontal lobe — fixing problems |
 | Inputs | Error text, screenshot or log, device and OS, what changed |
-| Notion record (backup) | https://www.notion.so/42b6534054ea810ebca0ca67f94ad6f8 |
-| Last edited in Notion | 2026-12-03 |

@@ -17,5 +17,3 @@
 | Outputs | Minimized data; re-identification risk state |
 | Function | Keep patients from being identified |
 | Inputs | Clinical content and identifiers |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819795dee722c719066f |
-| Last edited in Notion | 2026-12-03 |

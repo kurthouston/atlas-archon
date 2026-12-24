@@ -17,5 +17,3 @@
 | Outputs | STANDARD MAP table. |
 | Function | Explain a professional standard and how to show it. |
 | Inputs | Country, career stage, the practice in question. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81c18f82fa8ba343dd85 |
-| Last edited in Notion | 2026-12-03 |

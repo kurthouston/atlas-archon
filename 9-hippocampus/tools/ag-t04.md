@@ -17,5 +17,3 @@
 | Outputs | Options with calendar and risk notes. |
 | Function | Plan what and when to plant for the place and season. |
 | Inputs | Place, season, land and water, market, budget. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81f18e4af759978c90f1 |
-| Last edited in Notion | 2026-12-03 |

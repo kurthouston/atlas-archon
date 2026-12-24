@@ -17,5 +17,3 @@
 | Outputs | Certificate steps, rights under RA 12021 and MLC 2006, drill checklists, career ladder |
 | Function | Guide maritime and aviation careers, rights and safety |
 | Inputs | Rank or role, goal, flag or airline, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea815c969fd5c62a5df549 |
-| Last edited in Notion | 2026-12-03 |

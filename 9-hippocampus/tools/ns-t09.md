@@ -17,5 +17,3 @@
 | Outputs | What the data shows / does not show / next check |
 | Function | Occipital lobe — data, tables and graphs |
 | Inputs | Image, table, dataset or file |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81cfa724cda8361e56bc |
-| Last edited in Notion | 2026-12-03 |

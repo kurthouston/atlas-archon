@@ -17,5 +17,3 @@
 | Outputs | Worked solution or marked correction. |
 | Function | Solve engineering problems or check the user's own working with a fixed calculation layout. |
 | Inputs | Givens with units, what to find, the user's answer if any. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819ca2e5fc87c94d2777 |
-| Last edited in Notion | 2026-12-03 |

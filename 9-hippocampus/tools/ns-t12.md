@@ -17,5 +17,3 @@
 | Outputs | Path summary + COUNTRY ALERT |
 | Function | Hypothalamus — country rules for science careers |
 | Inputs | Field, country, career goal |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81ee8e45f49a8527c1d6 |
-| Last edited in Notion | 2026-12-03 |

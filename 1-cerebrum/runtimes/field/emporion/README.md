@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Doctoral-depth, practitioner-tested answers on accounting and tax, finance, management, marketing and law (ISCED-F 04), with the country and date of every rule and every calculation shown. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
 | Domain Tags | Business; Law |
-| Notion record (backup) | https://www.notion.so/43f6534054ea81eb8aeacb42fd2834d4 |
-| Last edited in Notion | 2026-12-23 |

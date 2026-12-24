@@ -17,5 +17,3 @@
 | Outputs | Main idea, key words, guiding questions, one reading strategy, levelled practice |
 | Function | Build reading and comprehension |
 | Inputs | Text or photo, working level, language |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8183a635fdfccb7a0368 |
-| Last edited in Notion | 2026-12-03 |

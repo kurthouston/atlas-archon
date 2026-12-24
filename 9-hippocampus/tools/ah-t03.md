@@ -17,5 +17,3 @@
 | Outputs | ARGUMENT MAP + POSITIONS TABLE. |
 | Function | Make philosophical and ethical arguments clear and test them fairly. |
 | Inputs | The claim, question or dilemma. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81fb92c7dcc635b1affe |
-| Last edited in Notion | 2026-12-03 |

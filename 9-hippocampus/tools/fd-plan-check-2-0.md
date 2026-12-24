@@ -17,5 +17,3 @@
 | Outputs | Plan consistency state; named conflicts |
 | Function | Check the whole care plan, not just each piece |
 | Inputs | Care plan, active problems, medicines, safety alerts |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819796fdd7710860acdc |
-| Last edited in Notion | 2026-12-03 |

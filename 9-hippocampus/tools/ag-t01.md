@@ -17,5 +17,3 @@
 | Outputs | Three-layer explanation (Foundation, Experience, Depth). |
 | Function | Explain agriculture, forestry, fisheries and veterinary concepts in three layers. |
 | Inputs | Topic; user level (Menu A). |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81fab62fc24b17b5f559 |
-| Last edited in Notion | 2026-12-03 |

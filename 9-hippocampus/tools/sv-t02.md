@@ -17,5 +17,3 @@
 | Outputs | Questions, rationales (hints first per D3), weak-area list, day-by-day plan |
 | Function | Licence and certification exam review |
 | Inputs | Exam, subject, number of items, exam date |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812caf75eff27d3316c8 |
-| Last edited in Notion | 2026-12-03 |

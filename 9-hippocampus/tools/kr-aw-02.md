@@ -17,5 +17,3 @@
 | Outputs | Next useful step taken |
 | Function | ATLAS WORKS section 13 (with 9) |
 | Inputs | Objective; authority |
-| Notion record (backup) | https://www.notion.so/4326534054ea8151beadffd5ec62b501 |
-| Last edited in Notion | 2026-12-10 |

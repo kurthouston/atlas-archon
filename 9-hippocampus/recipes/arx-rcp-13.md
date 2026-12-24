@@ -18,5 +18,3 @@
 | Dependencies | Web search for NLP affiliation rules, permits and prices. Condition: AGORA keeps the overall structure and library operation; TECHNE only the computer part; TEKTON only the building, permits and wiring (seal boundary note required). |
 | Lead Runtime | [ATLAS AGORA 3.0](../../1-cerebrum/runtimes/field/agora/README.md) |
 | Best For | Planning a community library, reading center or learning hub: running it as a library, the computer setup, and the building |
-| Notion record (backup) | https://www.notion.so/4326534054ea81f7b5ebeab62a1d55fb |
-| Last edited in Notion | 2026-12-23 |

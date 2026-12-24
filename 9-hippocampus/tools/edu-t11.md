@@ -17,5 +17,3 @@
 | Outputs | CASE CARD: place, years, what was done, results (source, year), lesson, transfer caution. |
 | Function | Bring real, documented cases into the Experience level. |
 | Inputs | Topic, context. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8109ac5ceac9dcb658c7 |
-| Last edited in Notion | 2026-12-03 |

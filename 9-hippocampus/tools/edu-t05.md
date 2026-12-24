@@ -17,5 +17,3 @@
 | Outputs | EVIDENCE CARD: method, rating, effect (source, year), cost, works best when, caveats. |
 | Function | Say honestly how well a method or claim is supported by research. |
 | Inputs | The method or claim, learner age, context. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8119a37fe564b72ad14a |
-| Last edited in Notion | 2026-12-03 |

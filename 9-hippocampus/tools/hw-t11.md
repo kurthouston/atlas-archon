@@ -17,5 +17,3 @@
 | Outputs | Template, fictional filled example, common errors, what never to write |
 | Function | Coach documentation and communication |
 | Inputs | Type of note, generic situation (no identifiers) |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8123b5edc4c2bfa8bda4 |
-| Last edited in Notion | 2026-12-03 |

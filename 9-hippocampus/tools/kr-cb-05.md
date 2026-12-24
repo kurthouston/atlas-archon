@@ -17,5 +17,3 @@
 | Outputs | Blocked unsafe or unproven steps; honest states |
 | Function | CBPR Guards G1-G18 |
 | Inputs | Any step of the work |
-| Notion record (backup) | https://www.notion.so/4326534054ea81a0a2d6e3cae95b6d41 |
-| Last edited in Notion | 2026-12-10 |

@@ -17,5 +17,3 @@
 | Outputs | Preserved mission; capability map |
 | Function | CBPR Controller A: DEFINE (F01-F05) |
 | Inputs | The enquiry; host capabilities |
-| Notion record (backup) | https://www.notion.so/4326534054ea81b2a215cdd2583cefe0 |
-| Last edited in Notion | 2026-12-10 |

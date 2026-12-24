@@ -17,5 +17,3 @@
 | Outputs | Paths, requirements, regulators, balanced pros and cons (D4=1), DMW agency verification steps, warning signs |
 | Function | Map honest careers, licences and overseas work |
 | Inputs | Field, goal, current and target country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812897add4ce306124b5 |
-| Last edited in Notion | 2026-12-03 |

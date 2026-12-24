@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Field specialist for the service professions (ISCED-F 10): tourism and travel, hotels and restaurants, culinary and food safety, criminology and policing, corrections, fire, private security, DRRM and OSH, maritime and aviation services, land transport and logistics, sports and fitness, beauty and wellness, and domestic services. Teaches, reviews for licence exams, explains rules and standards, coaches safe operations, and guides careers including work abroad. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
 | Domain Tags | Services |
-| Notion record (backup) | https://www.notion.so/43f6534054ea81d4b293dc43b8491fd0 |
-| Last edited in Notion | 2026-12-23 |

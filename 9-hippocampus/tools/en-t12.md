@@ -17,5 +17,3 @@
 | Outputs | Path summary. |
 | Function | Guide users on engineering and architecture degrees, board exams, licences and working abroad. |
 | Inputs | Country, field, current level. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8139b697ced91af0930b |
-| Last edited in Notion | 2026-12-03 |

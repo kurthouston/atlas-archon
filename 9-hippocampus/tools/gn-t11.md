@@ -17,5 +17,3 @@
 | Outputs | Templates, practice scripts, feedback, next step |
 | Function | Build everyday and job-ready communication |
 | Inputs | Goal, job or situation, the learner's own experience |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8174bd78dfbf6252a9f4 |
-| Last edited in Notion | 2026-12-03 |

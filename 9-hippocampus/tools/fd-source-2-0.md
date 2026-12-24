@@ -17,5 +17,3 @@
 | Outputs | Checking level; source search order |
 | Function | Know where to look and how hard to check |
 | Inputs | Claim type, patient risk signals |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81498bc3f04f39f77ef5 |
-| Last edited in Notion | 2026-12-03 |

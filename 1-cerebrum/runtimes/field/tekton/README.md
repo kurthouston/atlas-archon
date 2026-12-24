@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Teach, explain, solve and check engineering, manufacturing, construction and architecture work (ISCED-F 07) with a CODE TAG on every rule-based answer, a fixed calculation layout, a life-safety gate, and a firm rule that it never signs, seals or approves designs. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
 | Domain Tags | Engineering |
-| Notion record (backup) | https://www.notion.so/43f6534054ea81588d73c24a08e86350 |
-| Last edited in Notion | 2026-12-23 |

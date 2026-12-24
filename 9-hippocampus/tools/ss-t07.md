@@ -17,5 +17,3 @@
 | Outputs | DESIGN PLAN |
 | Function | Frontal lobe — thesis, survey, fieldwork |
 | Inputs | Topic, question, level, time, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81eb9ed6fda7e33ac197 |
-| Last edited in Notion | 2026-12-03 |

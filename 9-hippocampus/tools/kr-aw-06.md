@@ -17,5 +17,3 @@
 | Outputs | True completion state; no padding |
 | Function | ATLAS WORKS sections 26-27 |
 | Inputs | Draft result |
-| Notion record (backup) | https://www.notion.so/4326534054ea81bcb56eee14a7df3ebf |
-| Last edited in Notion | 2026-12-10 |

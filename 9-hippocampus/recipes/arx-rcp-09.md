@@ -16,5 +16,3 @@
 | Dependencies | Card mode; ASKLEPION recommended for public health |
 | Lead Runtime | [ATLAS TEKTON 3.0](../../1-cerebrum/runtimes/field/tekton/README.md) |
 | Best For | Water or sewage emergencies affecting schools and coastal ecosystems |
-| Notion record (backup) | https://www.notion.so/42c6534054ea81d2b7c8c6afd6a59f5d |
-| Last edited in Notion | 2026-12-23 |

@@ -17,5 +17,3 @@
 | Outputs | CAREER CARD: ISCED \| local degree \| licence (yes/no, body) \| steps \| roles \| source and year |
 | Function | Hypothalamus — degrees and licences |
 | Inputs | Country, field, current level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea816286d5fba82e40768d |
-| Last edited in Notion | 2026-12-03 |

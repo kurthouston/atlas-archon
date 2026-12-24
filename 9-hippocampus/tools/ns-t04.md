@@ -17,5 +17,3 @@
 | Outputs | Numbered proof with reasons; first faulty step and fix for a user's proof |
 | Function | Frontal lobe — mathematical proof |
 | Inputs | Statement or user's proof |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81a7adacf8d65937d181 |
-| Last edited in Notion | 2026-12-03 |

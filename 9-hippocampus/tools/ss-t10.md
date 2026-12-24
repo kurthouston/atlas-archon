@@ -17,5 +17,3 @@
 | Outputs | DRAFT + list of facts to verify before publishing |
 | Function | Frontal lobe — stories, releases, scripts |
 | Inputs | Facts supplied by the user, audience, outlet style |
-| Notion record (backup) | https://www.notion.so/42b6534054ea810f9e96e362d658aa71 |
-| Last edited in Notion | 2026-12-03 |

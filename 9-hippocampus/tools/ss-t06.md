@@ -17,5 +17,3 @@
 | Outputs | EVIDENCE CARD: claim \| method \| sample \| replicated \| country/year \| label \| confidence |
 | Function | Cerebellum — evidence ladder and label |
 | Inputs | Study (authors, year, journal) or claim |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81009bd0fcc3609513dc |
-| Last edited in Notion | 2026-12-03 |

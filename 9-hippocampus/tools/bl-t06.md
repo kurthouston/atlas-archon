@@ -17,5 +17,3 @@
 | Outputs | REGISTRATION PLAN: form chosen and why \| steps \| offices \| documents |
 | Function | Frontal lobe — business forms and steps |
 | Inputs | Country, owners, activity, size, capital, risk |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d483f8cb4c7efde40b |
-| Last edited in Notion | 2026-12-03 |

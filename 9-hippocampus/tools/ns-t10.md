@@ -17,5 +17,3 @@
 | Outputs | Agency + what to check + basic safety |
 | Function | Hypothalamus — live hazards and official data |
 | Inputs | Hazard or data question, country, location if given |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81efa384fc2a89d2f0cd |
-| Last edited in Notion | 2026-12-03 |

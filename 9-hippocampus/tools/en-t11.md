@@ -17,5 +17,3 @@
 | Outputs | Permit checklist + COUNTRY ALERT. |
 | Function | Explain which permits are needed, which office issues them and who must sign. |
 | Inputs | Type of work, place, building use. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea810196d8e9331b512cdd |
-| Last edited in Notion | 2026-12-03 |

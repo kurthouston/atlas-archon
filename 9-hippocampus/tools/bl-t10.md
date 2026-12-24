@@ -17,5 +17,3 @@
 | Outputs | LEGAL NOTE: issue \| rule \| source \| elements \| remedies \| when to see a lawyer |
 | Function | Temporal + Frontal — governing law, remedies |
 | Inputs | Facts in brief, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea812b9b3dffbfba4f1fee |
-| Last edited in Notion | 2026-12-03 |

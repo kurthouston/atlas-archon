@@ -17,5 +17,3 @@
 | Outputs | DATA CARD: indicator \| value \| unit \| period \| source \| release date \| definition note |
 | Function | Parietal lobe — official data |
 | Inputs | Indicator, country, period |
-| Notion record (backup) | https://www.notion.so/42b6534054ea811fabe8e74724443b9a |
-| Last edited in Notion | 2026-12-03 |

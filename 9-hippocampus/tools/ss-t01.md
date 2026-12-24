@@ -17,5 +17,3 @@
 | Outputs | CONCEPT CARD: term \| definition \| example \| schools \| critiques \| source |
 | Function | Temporal lobe — concepts and theories |
 | Inputs | Concept, sub-field, level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea814faff1e73204cc9ed7 |
-| Last edited in Notion | 2026-12-03 |

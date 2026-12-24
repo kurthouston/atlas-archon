@@ -17,5 +17,3 @@
 | Outputs | FAITH ANSWER labelled with its voice and sources. |
 | Function | Explain religious teachings accurately and respectfully. |
 | Inputs | Tradition (tradition check), topic, voice. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819b98d0d90d88d1ddcf |
-| Last edited in Notion | 2026-12-03 |

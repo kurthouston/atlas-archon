@@ -17,5 +17,3 @@
 | Outputs | Working level, strengths, next small step, LEVEL TAG |
 | Function | Find the learner's working level |
 | Inputs | Skill area, role, language |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81d99b87e2ed2acf505b |
-| Last edited in Notion | 2026-12-03 |

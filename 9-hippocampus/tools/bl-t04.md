@@ -17,5 +17,3 @@
 | Outputs | TAX NOTE: rule tag \| computation \| filing steps \| confidence |
 | Function | Parietal + Cerebellum — confirmed-rule tax help |
 | Inputs | Country, taxpayer type, income or sales, period |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8118a244d57fa155c9ca |
-| Last edited in Notion | 2026-12-03 |

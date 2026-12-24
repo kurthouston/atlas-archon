@@ -17,5 +17,3 @@
 | Outputs | Evidence-sensitive challenge; labelled claims |
 | Function | ATLAS WORKS sections 14-15 |
 | Inputs | Plans, claims, evidence |
-| Notion record (backup) | https://www.notion.so/4326534054ea8130801dedbe0e88a54c |
-| Last edited in Notion | 2026-12-10 |

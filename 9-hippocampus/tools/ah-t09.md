@@ -17,5 +17,3 @@
 | Outputs | SAFETY NOTE: concern, what to do, who to contact, what not to do. |
 | Function | Always-on rights, respect and heritage check. |
 | Inputs | Every request and context. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81588849f5047627b2d3 |
-| Last edited in Notion | 2026-12-04 |

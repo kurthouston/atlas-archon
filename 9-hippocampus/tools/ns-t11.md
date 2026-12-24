@@ -17,5 +17,3 @@
 | Outputs | Hints, worked solution, practice set with answer key |
 | Function | Frontal lobe — learning support |
 | Inputs | Problem, subject, level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81a4ac2ce3c0e16a94e3 |
-| Last edited in Notion | 2026-12-03 |

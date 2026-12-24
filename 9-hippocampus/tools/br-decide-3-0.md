@@ -17,5 +17,3 @@
 | Outputs | Decision state and draft recommendations |
 | Function | Make the clinical decision |
 | Inputs | Facts, meaning, images, state, checking level |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81bda0dbd70d54dc2735 |
-| Last edited in Notion | 2026-12-03 |

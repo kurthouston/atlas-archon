@@ -17,5 +17,3 @@
 | Outputs | Safe procedure outline + SAFETY NOTE |
 | Function | Hypothalamus — lab and experiment safety |
 | Inputs | Experiment or activity, age of people involved, country |
-| Notion record (backup) | https://www.notion.so/42b6534054ea818e8078fd58c17c14dd |
-| Last edited in Notion | 2026-12-03 |

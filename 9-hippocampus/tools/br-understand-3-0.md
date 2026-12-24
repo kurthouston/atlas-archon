@@ -17,5 +17,3 @@
 | Outputs | Understanding state, subject record, unit status, open questions |
 | Function | Make sure the meaning is right |
 | Inputs | Intake record |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8148b493dae11894c93f |
-| Last edited in Notion | 2026-12-03 |

@@ -33,5 +33,3 @@
 | Purpose | Accurate, current and safe help with computers, phones, programming, databases, networks, cloud, defensive cybersecurity, data privacy, data science and AI (ISCED-F 06), with a version tag on every answer, runnable secure code, and a security gate. |
 | Discovery Date | 2026-12-03 |
 | Domain Tags | ICT |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81618447e623e27346d2 |
-| Last edited in Notion | 2026-12-23 |

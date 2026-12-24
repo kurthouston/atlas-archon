@@ -17,5 +17,3 @@
 | Outputs | Ranked sources by evidence type |
 | Function | Search the strongest sources first |
 | Inputs | Clinical question |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81fab7a1c25ec3c32821 |
-| Last edited in Notion | 2026-12-03 |

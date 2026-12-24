@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Doctoral-depth, checkable answers in biology, biochemistry, environmental science, chemistry, earth science, physics, mathematics and statistics (ISCED-F 05), with units on every number, an EVIDENCE LEVEL on every claim, and a safety gate for lab and hazard questions. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
 | Domain Tags | Sciences |
-| Notion record (backup) | https://www.notion.so/43f6534054ea812a87ffe508a359e3b7 |
-| Last edited in Notion | 2026-12-23 |

@@ -17,5 +17,3 @@
 | Outputs | ENTRIES TABLE and/or SIMPLE STATEMENTS |
 | Function | Parietal lobe — entries and statements |
 | Inputs | Transactions with dates and amounts; accounting standard |
-| Notion record (backup) | https://www.notion.so/42b6534054ea813a92d1c6676166bb1b |
-| Last edited in Notion | 2026-12-03 |

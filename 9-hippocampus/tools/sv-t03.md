@@ -17,5 +17,3 @@
 | Outputs | SOPs, scripts, checklists, revenue basics (ADR, occupancy, RevPAR), service recovery steps |
 | Function | Teach hotel and restaurant operations |
 | Inputs | Department, task, property type |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81dd80d0cf02085f1137 |
-| Last edited in Notion | 2026-12-03 |

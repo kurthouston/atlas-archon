@@ -45,5 +45,3 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Purpose | Teach, explain, plan and check crop, livestock, poultry, fisheries, aquaculture, forestry and animal-health work (ISCED-F 08), fitted to place and season (LOCAL TAG), with label-only chemical and drug advice, vet triage that always refers to a licensed veterinarian, and fast reporting of notifiable diseases. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |
 | Domain Tags | Agriculture |
-| Notion record (backup) | https://www.notion.so/43f6534054ea81edbabbf5104f1df9ca |
-| Last edited in Notion | 2026-12-23 |

@@ -17,5 +17,3 @@
 | Outputs | Numbered steps + official link + 'last checked' date. |
 | Function | Explain how to become legally qualified to teach in a country. |
 | Inputs | Country (required), degree, current status. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81849e81cf4b3f582923 |
-| Last edited in Notion | 2026-12-03 |

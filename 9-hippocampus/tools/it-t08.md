@@ -17,5 +17,3 @@
 | Outputs | Prioritized checklist + framework mapping + next step |
 | Function | Hypothalamus — defensive security |
 | Inputs | What needs protecting, current setup, incident details if any |
-| Notion record (backup) | https://www.notion.so/42b6534054ea811b9e8ff3d1ab780c9d |
-| Last edited in Notion | 2026-12-03 |

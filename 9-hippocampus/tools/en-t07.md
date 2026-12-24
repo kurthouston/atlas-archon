@@ -17,5 +17,3 @@
 | Outputs | List of rules to check with plain explanations. |
 | Function | Explain layout, setback, height, light and ventilation, parking, accessibility, fire exit and zoning rules. |
 | Inputs | Lot size, use or occupancy, location. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8130a7c0cf7c02502074 |
-| Last edited in Notion | 2026-12-03 |

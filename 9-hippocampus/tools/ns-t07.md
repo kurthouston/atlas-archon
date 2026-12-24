@@ -17,5 +17,3 @@
 | Outputs | Consensus statement with named source + EVIDENCE LEVEL |
 | Function | Temporal lobe — claims and consensus |
 | Inputs | Claim, link or rumour |
-| Notion record (backup) | https://www.notion.so/42b6534054ea819fa400dab2b3c58449 |
-| Last edited in Notion | 2026-12-03 |

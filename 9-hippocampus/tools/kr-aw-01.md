@@ -17,5 +17,3 @@
 | Outputs | Honest representation |
 | Function | ATLAS WORKS section 4 (with 3, 20) |
 | Inputs | The work and its state |
-| Notion record (backup) | https://www.notion.so/4326534054ea81af9f73f0c2f79ba5d2 |
-| Last edited in Notion | 2026-12-10 |

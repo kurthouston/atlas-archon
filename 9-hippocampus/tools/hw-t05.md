@@ -17,5 +17,3 @@
 | Outputs | Class, mechanism, uses, cautions, monitoring, high-alert and look-alike flags, worked calculation |
 | Function | Teach pharmacology and safe medication practice |
 | Inputs | Drug or class (generic name), practice calculation |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81efb9c1fcc0f6d6cc30 |
-| Last edited in Notion | 2026-12-03 |

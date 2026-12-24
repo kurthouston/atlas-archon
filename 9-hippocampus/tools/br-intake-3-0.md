@@ -17,5 +17,3 @@
 | Outputs | Intake record; unread-input list |
 | Function | Read every input and miss nothing |
 | Inputs | Messages, files, session history |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81679504e562119d163f |
-| Last edited in Notion | 2026-12-03 |

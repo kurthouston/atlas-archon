@@ -17,5 +17,3 @@
 | Outputs | Visual reading: quality, visible features, exact text, possible patterns, danger seen |
 | Function | Read photos and trends without imagining |
 | Inputs | Photos, scans, logs |
-| Notion record (backup) | https://www.notion.so/42b6534054ea81c29737d2d87f820d12 |
-| Last edited in Notion | 2026-12-03 |

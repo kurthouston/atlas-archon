@@ -16,5 +16,3 @@
 | Dependencies | Card mode; tie rule for equal Fit |
 | Lead Runtime | [ATLAS HERMES 3.0](../../1-cerebrum/runtimes/field/hermes/README.md) |
 | Best For | Landslide or road-hazard planning with warnings, food logistics and governance |
-| Notion record (backup) | https://www.notion.so/42c6534054ea81c7baeec87fb46e006a |
-| Last edited in Notion | 2026-12-23 |

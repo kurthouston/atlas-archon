@@ -17,5 +17,3 @@
 | Outputs | Path summary. |
 | Function | Guide users on agriculture, fisheries, forestry, veterinary and ABE degrees, board exams, licences and jobs. |
 | Inputs | Country, field, current level. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea816d9ab1d22eebe3860f |
-| Last edited in Notion | 2026-12-03 |

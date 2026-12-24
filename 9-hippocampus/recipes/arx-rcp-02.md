@@ -16,5 +16,3 @@
 | Dependencies | Card mode |
 | Lead Runtime | [ATLAS HERMES 3.0](../../1-cerebrum/runtimes/field/hermes/README.md) |
 | Best For | Fire, safety and health incidents in schools or shelters |
-| Notion record (backup) | https://www.notion.so/42c6534054ea810d8660f9e0ac6504f6 |
-| Last edited in Notion | 2026-12-23 |

@@ -18,5 +18,3 @@
 | Dependencies | Emergency short path (P3.4) always first; live check after the urgent steps. Condition: TEKTON and MOUSEION parts never delay or crowd the emergency line; they stay short until the person is safe. |
 | Lead Runtime | [Dr. Meridian 3.1 RC1](../../1-cerebrum/runtimes/clinical/dr-meridian/README.md) |
 | Best For | A message mixing a live medical emergency with event planning (equipment/permits and music): emergency line first, other asks short and deferred |
-| Notion record (backup) | https://www.notion.so/4326534054ea81ac956ec91f54e18da3 |
-| Last edited in Notion | 2026-12-23 |

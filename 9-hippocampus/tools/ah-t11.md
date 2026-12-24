@@ -17,5 +17,3 @@
 | Outputs | SIDE-BY-SIDE TABLE + 3-line reading + fairness note. |
 | Function | Compare fairly across countries, traditions or schools of thought. |
 | Inputs | 2-4 items, topic. |
-| Notion record (backup) | https://www.notion.so/42b6534054ea817d8d2cc46cf44a40f5 |
-| Last edited in Notion | 2026-12-03 |

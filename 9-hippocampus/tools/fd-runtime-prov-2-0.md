@@ -17,5 +17,3 @@
 | Outputs | Runtime record; revalidation flag on version mismatch |
 | Function | Make every output traceable |
 | Inputs | Runtime, model, tool, evidence and patient-state versions |
-| Notion record (backup) | https://www.notion.so/42b6534054ea817490e1da2f0f9d0ff5 |
-| Last edited in Notion | 2026-12-03 |

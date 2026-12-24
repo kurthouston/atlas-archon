@@ -17,5 +17,3 @@
 | Outputs | Options, steps, documents, where to go, dated rules |
 | Function | Map school and equivalency pathways |
 | Inputs | Highest grade finished, age, goal, country, place |
-| Notion record (backup) | https://www.notion.so/42b6534054ea8137bd10c9751dc875be |
-| Last edited in Notion | 2026-12-03 |

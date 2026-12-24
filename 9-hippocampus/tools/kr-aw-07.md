@@ -17,5 +17,3 @@
 | Outputs | Clean answer |
 | Function | ATLAS WORKS section 19 (with 30-32) |
 | Inputs | Draft answer |
-| Notion record (backup) | https://www.notion.so/4326534054ea81dfab66eb6152e5b848 |
-| Last edited in Notion | 2026-12-10 |
