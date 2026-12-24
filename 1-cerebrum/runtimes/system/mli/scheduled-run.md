@@ -25,7 +25,7 @@ Read, in this order, and follow them. If anything below differs from them, they 
 
 1. **Caps.** Count today's MLI runs and grading runs (Manila date; issues labelled `mli` and `graded`). Over the caps in `8-hypothalamus/AUTONOMY.md`: stop and say so.
 2. **Draw.** Run `python -I 1-cerebrum/runtimes/system/mli/mli_pick.py` (fresh seed). If it prints BLOCKED, stop and report it.
-3. **Build** the card from the frame (ML-T03). Check every minimum in Part 6, 6.2. Run the safety gate (Part 3, 3.9). Hash the title and core question (`sha256`, first 12 characters) and check the hash is not already in the register.
+3. **Build** the card from the frame (ML-T03), in the layout of ATLAS MLI Part 4, 4.4A (Kurt's sample, Project Helios: classification, knowledge table, scenario, five levels, constraints, assessment, validation plan, execution requirements, completion gate, final mission). Check every minimum in Part 6, 6.2. Run the safety gate (Part 3, 3.9). Hash the title and core question (`sha256`, first 12 characters) and check the hash is not already in the register.
 4. **Answer key** to a workspace file (ML-T04), and a predicted grade (Part 2, 2.11).
 5. **Solve** with the strategic solve frame (Part 4, 4.9). Use each drawn domain's field runtime as SUPPORT (Part 1, 1.10). Cite facts while answering. Run every number in code.
 6. **Self-check** (Part 2, 2.1). Self-score is SELF-ASSESSED and an upper bound only.

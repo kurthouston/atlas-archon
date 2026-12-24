@@ -106,6 +106,81 @@ NEW in 3.0 card lines: Scale_Levels; Dimensions; Time_Frame (with era
   key, not on the card); Fingerprint_ID; Seed.
 
 ---------------------------------------------------------------------
+4.4A CHALLENGE CARD LAYOUT (Kurt, 2026-12-25: "challenges must look
+     like this", his sample MLI-RUNTIME 2.1 Random Challenge 02,
+     Project Helios)
+---------------------------------------------------------------------
+Every card is written in this layout, in this order. It holds every
+card line of 4.4; the class rules (6.2) still decide the content.
+HEADER ..... "ATLAS MLI - RANDOM CHALLENGE <run number>"; TITLE in
+             capitals; a one-line subtitle naming the mission.
+CHALLENGE CLASSIFICATION: Mode; Secondary Modes; Overall Difficulty
+             (LEVEL 4 EXPERT or LEVEL 5 MASTER); Field Count;
+             Difficulty Stages: 5; Scale Levels; Dimensions; Time
+             Frame; Region; Selection Method (as drawn, with seed;
+             MODEL_PICK is labelled "NOT VERIFIED RANDOM");
+             Fingerprint; Challenge Status: ISSUED - AWAITING
+             EXECUTION.
+1 RANDOMIZED KNOWLEDGE SELECTION: a table ID | Core Domain |
+             Selected Discipline, one row per drawn domain; then
+             "Cross-disciplinary integration is mandatory."
+2 SCENARIO: the year or period, the real place, the scale (people,
+             area or money, with numbers), what happens, the
+             solver's role ("You are appointed ..."), a numbered list
+             of what must be sustained or achieved, and one line
+             saying what the real objective is.
+3 FIVE-LEVEL CHALLENGE STRUCTURE: five levels, each with FOCUS and
+             "Required deliverables" (4 to 7 each):
+             LEVEL 1 FOUNDATIONAL - identify the system: needs,
+               resources, dependencies, first architecture.
+             LEVEL 2 INTERMEDIATE - design the operating model.
+             LEVEL 3 ADVANCED - quantitative models; every
+               calculation states assumptions, units and limits.
+             LEVEL 4 EXPERT - integrate every drawn domain; every
+               major system has inputs, outputs, dependencies and a
+               failure contingency.
+             LEVEL 5 MASTER - adversarial resilience: 3 to 5
+               simultaneous shocks, each with a number (a drop in
+               %, days of outage, a cost); deliverables end with a
+               final resilience or feasibility assessment, and the
+               answer must not assume unlimited resources or
+               perfect technology.
+4 CRITICAL CONSTRAINTS: 8 to 10 numbered constraints, at least one
+             marked CRITICAL; always include: no unlimited
+             resources; every major resource has a supply and demand
+             model; every automated system has a manual fallback;
+             every drawn domain contributes meaningfully; label
+             established fact, assumption, projection and
+             speculation.
+5 ASSESSMENT FRAMEWORK: the 12 MLI dimensions and weights (2.4) as a
+             table totalling 100%; the level's MLI pass score (2.6); the
+             line "Critical failure conditions override the
+             numerical score."; and "PASS is decided by the ATLAS
+             ARCHON quality gate (pass mark in AUTONOMY.md)."
+6 VALIDATION PLAN: A Mathematical; B Engineering or technical; C
+             Scientific or evidence; D Operational (test each shock);
+             E Social and ethical; F Adversarial (contradictions,
+             assumptions, hidden dependencies, simultaneous
+             failures). Each with 3 or 4 checks.
+7 EXECUTION REQUIREMENTS: a numbered final submission list (10 to 15
+             items, from executive summary to final assessment),
+             then: "Do not replace quantitative analysis with
+             generic descriptions." and "Do not fabricate scientific
+             findings, sources, calculations, or technological
+             capabilities."
+8 COMPLETION GATE: the challenge is COMPLETED only when every level,
+             domain and deliverable is there, the models are
+             consistent, the constraints hold, the shocks are
+             handled, claims are verified, defects are repaired and
+             re-checked, and the real completion status is reported.
+FINAL MISSION: 3 or 4 short lines on what the answer must truly
+             prove.
+FOOTER ..... "ATLAS MLI", the title, "STATUS: AWAITING EXECUTION".
+The hidden twist (4.4) is never on the card; it arrives inside the
+scenario or a Level 5 shock, as the answer key says. The card is
+still never kept (3.6).
+
+---------------------------------------------------------------------
 4.5 E5 EXECUTION AND PROBLEM-SOLVING (was 2.1 E5)
 ---------------------------------------------------------------------
 FUNCTION: Apply appropriate intellectual, analytical, technical,
@@ -159,7 +234,7 @@ ML-T03 CHALLENGE CARD BUILDER - trigger: a NEW frame. Steps: choose
   a real place in the drawn region, real institutions and data, a
   strategic objective, stakeholders, CRITICAL constraints, the twist,
   deliverables; fill every card line (4.4). Output: card. Limit:
-  must pass the class check (2.2).
+  must pass the class check (2.2). Layout: 4.4A (Kurt, 2026-12-25).
 ML-T04 ANSWER KEY WRITER - trigger: card ready, before solving.
   Steps: write to a workspace file the validation plan, the twist,
   the must-find facts and checks, the expected deliverables. Output:

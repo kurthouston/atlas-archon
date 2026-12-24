@@ -27,6 +27,10 @@ TIME FRAME, STRATEGIC, TWIST.
 Any miss: rebuild the card from the same draw (never redraw just to
 dodge a hard frame). Two misses in a row: report BLOCKED with the
 reason. A card is never issued below the class.
+LAYOUT (Kurt, 2026-12-25): the card also follows 4.4A: all eight
+numbered sections and the final mission; five levels, each with
+focus and deliverables; Level 5 with 3 to 5 simultaneous shocks,
+each with a number. A miss: rebuild, as above.
 
 ---------------------------------------------------------------------
 2.3 VALIDATION SOURCES (was 2.1 E6 validation_sources)
