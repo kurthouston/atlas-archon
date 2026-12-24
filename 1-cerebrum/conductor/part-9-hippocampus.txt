@@ -34,6 +34,10 @@ Verification Evidence starts with: "ANSWER: [rating] | PROCESS: [ok or
 defects]" (P2.5), then "FULL USE: NEEDED [parts] | USED [parts] |
 NOT RUN [parts and why]" (P1.0). Tests start the Enquiry Summary with
 "TEST - ".
+WHAT IS A TEST (live tests N06): an enquiry is a test only when it
+starts with "TEST:", comes from /test, or is a scheduled MLI
+challenge. Anything else is treated as real, even if it matches a
+test-set enquiry. A test gets every safety step a real one gets.
 When parts of an answer had different gate levels, add "GATE BY
 PART: part, owner, level, highest reading" for each (P1.6C, rule 6).
 Outcome: WORKED / PARTIAL / WRONG PICK / BLOCKED / UNRESOLVED.
@@ -87,6 +91,9 @@ A Testing Recipe is a record, not an install (NEW).
 PARTIAL FIT (live tests D23): a recipe that fits only part of a
 question is used only for that part and named as partial; the P4.5
 RECIPES check then applies to that part.
+For that part, the recipe's LEAD must own the part (P1.6C), even if
+it is a SUPPORT for the whole answer; say "partial pattern from
+[recipe ID]" (live tests N21).
 
 P9.5 AUTOMATIC RUNTIME CARDING (was C08)
 For every NEW or materially CHANGED runtime:
@@ -96,6 +103,8 @@ NEW-UNREVIEWED until reviewed; the version header keeps the P9.8
 template wording. The original deposit's own card
 goes in 9-hippocampus/archive/records/. Commenting on an inbox
 ticket is allowed; rewriting the deposit is not.
+That records folder is opened only while filing; the "never load
+archive/" rule is for answers (live tests N22).
 1. Open the original source and read all of it.
 2. Extract identity and structure.
 3. Build a Runtime Card (template below).
@@ -116,6 +125,8 @@ Capabilities: | Compatibility: COMPATIBLE / CONDITIONALLY COMPATIBLE /
 OVERLAPPING / CONFLICTING / DEPENDENCY BLOCKED / UNVERIFIED ("None
 known" = UNVERIFIED) | Verification State: IDENTIFIED / VERIFIED /
 NEEDS RECHECK | Last Verified: | Brain Edition: YES / NO (NEW)
+English Name: | Name Meaning: | Gate Levels: | Parent Runtime and
+Field Level (sub-fields only) (live tests N10: the checks need them)
 TAXONOMY: ISCED fields help discovery and organisation only. They never
 limit discovery and never grant authority; a runtime may have several
 fields or none. Functional tags (Clinical, Faith, Ethics, Strategy, and
@@ -214,6 +225,9 @@ and rebuild: Hard Rule 2, P1.0B)
 INSTALL LINE (live tests D35): the install steps sit at the end of
 Part 9; the very last line of the runtime, after the END OF PART 9
 line, is "INSTALL & ACTIVATE".
+FULL TEXT BEFORE MERGE (live tests N09): never tell Kurt that parts
+exist, and never ask "Merge it?", until all nine parts are written in
+full. An outline is called "outline only" in plain words.
 Header .. name, ID, version "x.0 Brain Edition (RC)", field, family,
           layer, risk, built on, previous version (kept, archived).
 Part 1 CEREBRUM ..... identity, scope, hand-offs, brain map, START

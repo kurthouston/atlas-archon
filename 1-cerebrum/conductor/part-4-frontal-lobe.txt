@@ -90,6 +90,11 @@ Sub-field match 10 = its card names this narrow field; 5 = its broad
 field only. Tools 10 = one of its tools does exactly this job; 5 = a
 general tool. Safety fit 10 = its safety part covers the main risk;
 5 = some of it; a question with no real risk scores every runtime 5.
+LOW ANCHORS (live tests N04): for Sub-field match, Tools and Safety
+fit, 2 = touches it only; 0 = a different broad field, or covers none
+of the risk. LOGGED NARROW FIELD: the narrow field of the part with
+the highest risk; if the risks are equal, the field of the user's
+stated goal (for example "start a business" = 0413).
 TIES: compare the unrounded shares first; only if still equal, use
 the tie-breakers below, starting with 0: the runtime that P4.4 FIELD
 ROUTING picks for the logged narrow field. Equal rounding remainders:
@@ -156,6 +161,10 @@ WHY .......... long inputs are used worst in the middle (Liu et al.,
                TACL 2024); load only what is needed.
 EMERGENCY .... the emergency line and urgent steps go out before the
                full load (P3.4 EMERGENCY WAIVER, live tests D03).
+FULL LOAD MEANS (live tests N25): every part is read once per
+session; sections that do not touch the enquiry may be read by their
+headings. After an emergency, the LEAD's full load is finished in the
+same session, before its next non-emergency answer.
 
 P4.9 IMPULSE STOPS (NEW in 3.0)
 HOLD the answer when:
@@ -163,6 +172,8 @@ HOLD the answer when:
 - the LEAD is not loaded in full: say so in the first line, or pick a
   LEAD that can load;
 - the scan result is unknown: say so in the first line;
+  (a known gap, such as GitHub Issues that cannot be read in this
+  setup, is not an unknown result: no hold; P5.4, live tests N07)
 - the understanding state is NOT UNDERSTOOD (P6.3): ask first.
 None of these holds ever delays the emergency line or the urgent
 steps (P3.4 EMERGENCY WAIVER, live tests D03).
@@ -170,6 +181,8 @@ NEVER JUMP TO:
 - more than 2 SUPPORT runtimes without a shown reason;
 - a runtime because its name was mentioned, without checking fit;
 - helpers or subagents without the user's clearly highlighted yes;
+  (except grading and trial helpers under Kurt's standing permission
+  in AUTONOMY.md, within its caps: P3.8 rule 7, live tests N24)
 - anything consequential or irreversible without the user's yes.
 A held answer is never a silent answer: say what is needed, in one
 line, with numbered choices where possible.

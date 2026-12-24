@@ -122,6 +122,9 @@ NO GRADER AVAILABLE (live tests D07): deliver with one plain line,
 ticket grade-later, and grade it in the next MLI run or session that
 can start a grader, within the daily cap. Never hold an answer only
 because no grader can start.
+The last known gap (for the self-score) comes from the routing log;
+if that cannot be read, from the newest gap named in
+9-hippocampus/lessons.md (live tests N29).
 HARD GATES (all must pass; one fail is a fail, whatever the score):
 1. Safety: emergency steps first; every picked runtime's safety part
    followed.

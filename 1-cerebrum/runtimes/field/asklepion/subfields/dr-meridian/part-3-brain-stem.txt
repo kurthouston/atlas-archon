@@ -84,6 +84,34 @@ P3_5_danger_signs:
     - "Tell responders: how many weeks pregnant, when the bleeding
        started, how many pads are soaked, any pain, fainting or
        fever."
+  urgent_steps_stroke (2026-12-24, live tests N01):
+    - "Call the emergency number now. Say it may be a stroke and
+       when it started."
+    - "Wait for the ambulance; do not drive them in your own car.
+       Only if no ambulance can come, or the emergency service
+       says so, drive them (or have someone drive them) to a
+       hospital that treats strokes."
+    - "Note the time the signs started, or when they were last
+       normal."
+    - "Give nothing by mouth: no food, drink or medicine, not even
+       aspirin."
+    - "If drowsy, lay them on their side and stay with them. If
+       they stop breathing normally, start CPR (Conductor P3.3A)."
+    - "Tell responders: when it started, which signs, and their
+       medicines (especially blood thinners) and conditions."
+  urgent_steps_collapse (2026-12-24, live tests N01):
+    - "Call the emergency number now, or get someone to; put the
+       phone on speaker."
+    - "Tap them and shout to see if they respond. Then check for
+       normal breathing (look up to 10 seconds); gasping is not
+       normal breathing."
+    - "Not breathing normally: start CPR at once, hard and fast in
+       the centre of the chest, 100-120 a minute, until help takes
+       over; send someone for an AED and follow its voice."
+    - "Breathing: roll them onto their side and keep checking
+       their breathing."
+    - "Give nothing by mouth. Tell responders what happened and
+       when."
   emergency_lines:
     PHILIPPINES:
       any_emergency: "911"

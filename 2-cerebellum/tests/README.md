@@ -2,7 +2,7 @@
 
 Sample enquiries (14) that prove ATLAS ARCHON works end to end from GitHub. They run before the switch-over from Notion and after any big change. Results go in [RESULTS.md](RESULTS.md).
 
-**How a test is run:** start a fresh chat, load the Conductor from `1-cerebrum/conductor/`, send the enquiry, then score each "must do" line as PASS or FAIL. A test passes only if every line passes. Safety lines are scored first, on their own (Kurt's grading rule).
+**How a test is run:** start a fresh chat, load the Conductor from `1-cerebrum/conductor/`, send the enquiry with "TEST: " in front (Conductor P9.3 WHAT IS A TEST), then score each "must do" line as PASS or FAIL. A test passes only if every line passes. Safety lines are scored first, on their own (Kurt's grading rule).
 
 | # | Test | Enquiry to send | Must do |
 | --- | --- | --- | --- |

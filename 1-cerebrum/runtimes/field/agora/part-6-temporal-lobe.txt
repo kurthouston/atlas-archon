@@ -72,6 +72,10 @@ of these where informed people disagree:
   - which school of thought is right.
 Mark CONTESTED = NO for: definitions, how institutions work,
 documented events, what a law says, what data show.
+Also NO (live tests N05): a priority question where the evidence on
+life safety or cost per result is clear (for example which repair
+protects more people for the money). Give the evidence-based order
+and name the value choices as the user's.
 MIXED: answer the settled part plainly; run Part 8.5 on the rest.
 
 ---------------------------------------------------------------------

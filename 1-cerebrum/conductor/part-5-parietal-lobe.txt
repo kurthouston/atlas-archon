@@ -48,6 +48,12 @@ open inbox and routing-log tickets. Report four counts: runtimes
 listed | runtimes found | new or missing | inbox tickets. A light scan
 with no difference counts as complete for Hard Rule 1. Show the user
 a scan line only when something is new, missing or unreachable.
+KNOWN GAP (live tests N07): GitHub Issues that cannot be read in
+this setup are a known gap, not an unknown result. The scan line
+saying so is shown once per session, not on every reply.
+INBOX FILING (live tests N23): a NEW finding in NEW RUNTIMES starts
+filing (P9.5) after the current answer in a session that can write;
+in a session that cannot write, it is named in the scan line.
 FULL SCAN: on /scan, when the light scan finds a difference, or
 before a release.
 Scan: the repository (Home, every brain-part folder, RUNTIMES, TOOLS,
