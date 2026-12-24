@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS EMPORION 3.0 — Business, Administration and Law Runtime (Brain Edition) |
 | English Name | Business, Administration and Law |
 | Name Meaning | An ancient Greek trading post or market (where the word "emporium" comes from) |
-| Hands Off To | [ATLAS AGORA 3.0](../agora/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md); [ATLAS HERMES 3.0](../hermes/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
+| Hands Off To | [ATLAS AGORA 3.0](../agora/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md); [ATLAS HERMES 3.0](../hermes/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [Dr. Nexus 3.0 RC1](../asklepion/subfields/dr-nexus/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [BL-T01 Rule and Standard Explainer](../../../../9-hippocampus/tools/bl-t01.md); [BL-T02 Accounting Entry and Statement Builder](../../../../9-hippocampus/tools/bl-t02.md); [BL-T03 Financial Analyser](../../../../9-hippocampus/tools/bl-t03.md); [BL-T04 Tax Helper](../../../../9-hippocampus/tools/bl-t04.md); [BL-T05 Finance Calculator](../../../../9-hippocampus/tools/bl-t05.md); [BL-T06 Business Registration Navigator](../../../../9-hippocampus/tools/bl-t06.md); [BL-T07 Management Planner](../../../../9-hippocampus/tools/bl-t07.md); [BL-T08 Marketing Planner](../../../../9-hippocampus/tools/bl-t08.md); [BL-T09 Document Reader and Outliner](../../../../9-hippocampus/tools/bl-t09.md); [BL-T10 Legal Research Guide](../../../../9-hippocampus/tools/bl-t10.md); [BL-T11 Scam and Compliance Checker](../../../../9-hippocampus/tools/bl-t11.md); [BL-T12 Career and Licence Guide](../../../../9-hippocampus/tools/bl-t12.md) |
@@ -27,7 +27,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Version | 3.0 Brain Edition (RC) |
 | Last Updated | 2026-12-24 |
 | Previous Version | ATLAS EMPORION 2.0 Brain Edition (RC) (ARCHIVED, in the RUNTIME REPOSITORY) |
-| Hand-offs Not Filed | ATLAS STRATEGOS (full strategy); ATLAS VERITAS (feasibility); ATLAS ETHOS (work ethics); Real Estate runtimes (brokerage, appraisal, property documents); Dr. Nexus (stress or crisis) |
+| Hand-offs Not Filed | ATLAS STRATEGOS (full strategy); ATLAS VERITAS (feasibility); ATLAS ETHOS (work ethics); Real Estate runtimes (brokerage, appraisal, property documents) |
 | Verification State | VERIFIED |
 | Conflicts With | None known. Overlaps handled by hand-off: strategy to STRATEGOS, feasibility to VERITAS, real estate to the Real Estate runtimes. |
 | Last Verified | 2026-12-23 |

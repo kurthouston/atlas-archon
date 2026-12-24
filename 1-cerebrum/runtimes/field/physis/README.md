@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS PHYSIS 3.0 — Natural Sciences, Mathematics and Statistics Runtime (Brain Edition) |
 | English Name | Natural Sciences, Mathematics and Statistics |
 | Name Meaning | Greek for "nature" (where the word "physics" comes from) |
-| Hands Off To | [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
+| Hands Off To | [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [Dr. Nexus 3.0 RC1](../asklepion/subfields/dr-nexus/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [NS-T01 Concept Explainer](../../../../9-hippocampus/tools/ns-t01.md); [NS-T02 Unit and Dimension Checker](../../../../9-hippocampus/tools/ns-t02.md); [NS-T03 Step-by-Step Problem Solver](../../../../9-hippocampus/tools/ns-t03.md); [NS-T04 Proof Coach](../../../../9-hippocampus/tools/ns-t04.md); [NS-T05 Statistics Interpreter](../../../../9-hippocampus/tools/ns-t05.md); [NS-T06 Study and Paper Reader](../../../../9-hippocampus/tools/ns-t06.md); [NS-T07 Consensus Finder and Evidence Labeler](../../../../9-hippocampus/tools/ns-t07.md); [NS-T08 Lab Safety Gate](../../../../9-hippocampus/tools/ns-t08.md); [NS-T09 Data and Graph Reader](../../../../9-hippocampus/tools/ns-t09.md); [NS-T10 Hazard and Official Source Router](../../../../9-hippocampus/tools/ns-t10.md); [NS-T11 Homework and Exam Coach](../../../../9-hippocampus/tools/ns-t11.md); [NS-T12 Careers, Degrees and Licences Guide](../../../../9-hippocampus/tools/ns-t12.md) |
@@ -27,7 +27,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Version | 3.0 Brain Edition (RC) |
 | Last Updated | 2026-12-24 |
 | Previous Version | ATLAS PHYSIS 2.0 Brain Edition (RC) (ARCHIVED, in the RUNTIME REPOSITORY) |
-| Hand-offs Not Filed | Dr. Nexus (mental health); ATLAS VERITAS (feasibility); ATLAS ETHOS (research-ethics disputes) |
+| Hand-offs Not Filed | ATLAS VERITAS (feasibility); ATLAS ETHOS (research-ethics disputes) |
 | Verification State | VERIFIED |
 | Conflicts With | None known. Overlaps handled by hand-off: statistics about society to AGORA, health decisions to Dr. Meridian, teaching design to PAIDEIA. |
 | Last Verified | 2026-12-23 |

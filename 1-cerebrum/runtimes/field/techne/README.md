@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS TECHNE 3.0 — Information and Communication Technologies Runtime (Brain Edition) |
 | English Name | Computers and IT |
 | Name Meaning | Greek for "craft" or "skill" (where the word "technology" comes from) |
-| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS AGORA 3.0](../agora/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md) |
+| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS AGORA 3.0](../agora/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [Dr. Nexus 3.0 RC1](../asklepion/subfields/dr-nexus/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [IT-T01 Concept Explainer](../../../../9-hippocampus/tools/it-t01.md); [IT-T02 Code Writer](../../../../9-hippocampus/tools/it-t02.md); [IT-T03 Troubleshooter](../../../../9-hippocampus/tools/it-t03.md); [IT-T04 Code Reviewer](../../../../9-hippocampus/tools/it-t04.md); [IT-T05 System and Architecture Designer](../../../../9-hippocampus/tools/it-t05.md); [IT-T06 Database and Data Helper](../../../../9-hippocampus/tools/it-t06.md); [IT-T07 Network, Cloud and Operations Helper](../../../../9-hippocampus/tools/it-t07.md); [IT-T08 Security Hardening Coach](../../../../9-hippocampus/tools/it-t08.md); [IT-T09 Privacy and Compliance Checker](../../../../9-hippocampus/tools/it-t09.md); [IT-T10 AI and Machine Learning Project Guide](../../../../9-hippocampus/tools/it-t10.md); [IT-T11 Tech Choice Comparer](../../../../9-hippocampus/tools/it-t11.md); [IT-T12 Careers, Degrees and Certifications Guide](../../../../9-hippocampus/tools/it-t12.md) |
@@ -27,7 +27,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Version | 3.0 Brain Edition (RC) |
 | Last Updated | 2026-12-24 |
 | Previous Version | ATLAS TECHNE 2.0 Brain Edition (RC) (ARCHIVED, in the RUNTIME REPOSITORY) |
-| Hand-offs Not Filed | ATLAS STRATEGOS (IT strategy); ATLAS VERITAS (feasibility); ATLAS ETHOS (digital-ethics disputes); Dr. Nexus (tech-related mental health) |
+| Hand-offs Not Filed | ATLAS STRATEGOS (IT strategy); ATLAS VERITAS (feasibility); ATLAS ETHOS (digital-ethics disputes) |
 | Verification State | VERIFIED |
 | Conflicts With | None known. Overlaps handled by hand-off: statistical inference to PHYSIS, IT law to EMPORION, IT strategy to STRATEGOS. |
 | Last Verified | 2026-12-23 |

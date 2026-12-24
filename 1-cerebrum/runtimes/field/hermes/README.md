@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS HERMES 3.0 — Services Runtime (Brain Edition) |
 | English Name | Services: Tourism, Safety, Transport, Sports and Beauty |
 | Name Meaning | The Greek god of travellers, trade, messengers and hospitality |
-| Hands Off To | [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md) |
+| Hands Off To | [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TEKTON 3.0](../tekton/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS ENKYKLIOS 3.0](../enkyklios/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [Dr. Nexus 3.0 RC1](../asklepion/subfields/dr-nexus/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [SV-T01 Concept Explainer](../../../../9-hippocampus/tools/sv-t01.md); [SV-T02 Board and Certification Exam Coach](../../../../9-hippocampus/tools/sv-t02.md); [SV-T03 Hospitality Operations Coach](../../../../9-hippocampus/tools/sv-t03.md); [SV-T04 Culinary and Food Safety Guide](../../../../9-hippocampus/tools/sv-t04.md); [SV-T05 Tourism and Travel Guide](../../../../9-hippocampus/tools/sv-t05.md); [SV-T06 Criminology and Criminal Justice Study Guide](../../../../9-hippocampus/tools/sv-t06.md); [SV-T07 Security, Fire, Disaster and OSH Helper](../../../../9-hippocampus/tools/sv-t07.md); [SV-T08 Maritime and Aviation Guide](../../../../9-hippocampus/tools/sv-t08.md); [SV-T09 Land Transport and Logistics Helper](../../../../9-hippocampus/tools/sv-t09.md); [SV-T10 Sports Coaching, Officiating and Fitness Helper](../../../../9-hippocampus/tools/sv-t10.md); [SV-T11 Beauty, Wellness and Personal Services Helper](../../../../9-hippocampus/tools/sv-t11.md); [SV-T12 Careers, Licences and Overseas Work Guide](../../../../9-hippocampus/tools/sv-t12.md) |
@@ -27,7 +27,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Version | 3.0 Brain Edition (RC) |
 | Last Updated | 2026-12-24 |
 | Previous Version | ATLAS HERMES 2.0 Brain Edition (RC) (ARCHIVED, in the RUNTIME REPOSITORY) |
-| Hand-offs Not Filed | ATLAS STRATEGOS (business plans); ATLAS VERITAS (feasibility); ATLAS ETHOS (work ethics); Dr. Nexus (trauma); Real Estate runtimes |
+| Hand-offs Not Filed | ATLAS STRATEGOS (business plans); ATLAS VERITAS (feasibility); ATLAS ETHOS (work ethics); Real Estate runtimes |
 | Verification State | VERIFIED |
 | Conflicts With | None known. On legal cases EMPORION leads; on injuries Dr. Meridian leads. |
 | Last Verified | 2026-12-23 |

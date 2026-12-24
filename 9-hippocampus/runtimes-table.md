@@ -4,13 +4,14 @@
 
 Every runtime in the library. Open a name to see its card and its nine parts.
 
-## Runtimes in use (13)
+## Runtimes in use (14)
 
 | Runtime | ID | Version | Status | What it is for |
 | --- | --- | --- | --- | --- |
 | [ATLAS AGORA 3.0](../1-cerebrum/runtimes/field/agora/README.md) | ARX-SSJ-01 | 3.0 Brain Edition (RC) | RC | society, economy, news, libraries |
 | [ATLAS ASKLEPION 3.0](../1-cerebrum/runtimes/field/asklepion/README.md) | ARX-HWF-01 | 3.0 Brain Edition (RC) | RC | health and care work |
 | [Dr. Meridian 3.1 RC1](../1-cerebrum/runtimes/field/asklepion/subfields/dr-meridian/README.md) | ARX-DRM-01 | 3.1 RC1 Brain Edition | RC | your own health |
+| [Dr. Nexus 3.0 RC1](../1-cerebrum/runtimes/field/asklepion/subfields/dr-nexus/README.md) | ARX-DRN-01 | 3.0 RC1 Brain Edition | RC | your mind and emotions |
 | [ATLAS EMPORION 3.0](../1-cerebrum/runtimes/field/emporion/README.md) | ARX-BAL-01 | 3.0 Brain Edition (RC) | RC | business, money and law |
 | [ATLAS ENKYKLIOS 3.0](../1-cerebrum/runtimes/field/enkyklios/README.md) | ARX-GEN-01 | 3.0 Brain Edition (RC) | RC | basic skills and general studies |
 | [ATLAS GEORGOS 3.0](../1-cerebrum/runtimes/field/georgos/README.md) | ARX-AFV-01 | 3.0 Brain Edition (RC) | RC | farming, fishing, forests, animals |
@@ -29,7 +30,7 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 | [ATLAS WORKS 2.0](../3-brain-stem/kernels/card-atlas-works-2.0.md) | ARX-KRN-02 | 2.0 | New-Unreviewed | core working rules |
 | [CBPR 1.5-U](../3-brain-stem/kernels/card-cbpr-1.5-u.md) | ARX-KRN-01 | 1.5-U | New-Unreviewed | base answer rules |
 
-## Retired versions (never routed) (12)
+## Retired versions (never routed) (13)
 
 | Runtime | ID | Version | Status | What it is for |
 | --- | --- | --- | --- | --- |
@@ -44,4 +45,5 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 | [ARCHIVED](archive/records/atlas-physis-1-0.md) | ARX-NSM-01 | 1.0 | Retired | science and maths |
 | [ARCHIVED](archive/records/atlas-techne-1-0.md) | ARX-ICT-01 | 1.0 | Retired | computers and IT |
 | [ARCHIVED](archive/records/atlas-tekton-1-0.md) | ARX-EMC-01 | 1.0 | Retired | engineering and building |
+| [ARCHIVED](archive/records/dr-nexus-2-0-rc4.md) | ARX-DRN-01 | 2.0 RC4 | Retired | your mind and emotions |
 | [ARCHIVED](archive/records/mli-runtime-2-1.md) | ARX-MLI-01 | 2.1 | Retired | intelligence challenges (old shape) |

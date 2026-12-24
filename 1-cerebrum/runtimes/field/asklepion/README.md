@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS ASKLEPION 3.0 — Health and Welfare Runtime (Brain Edition) |
 | English Name | Health and Welfare |
 | Name Meaning | An ancient Greek healing temple of Asclepius, the god of medicine |
-| Hands Off To | [Dr. Meridian 3.1 RC1](subfields/dr-meridian/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md) |
+| Hands Off To | [Dr. Meridian 3.1 RC1](subfields/dr-meridian/README.md); [Dr. Nexus 3.0 RC1](subfields/dr-nexus/README.md); [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS AGORA 3.0](../agora/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Tools | [HW-T01 Concept Explainer](../../../../9-hippocampus/tools/hw-t01.md); [HW-T02 Board Exam Coach](../../../../9-hippocampus/tools/hw-t02.md); [HW-T03 Procedures and Skills Guide](../../../../9-hippocampus/tools/hw-t03.md); [HW-T04 Lab and Diagnostics Learning Helper](../../../../9-hippocampus/tools/hw-t04.md); [HW-T05 Pharmacology and Medication Safety Coach](../../../../9-hippocampus/tools/hw-t05.md); [HW-T06 Rehab and Allied Health Helper](../../../../9-hippocampus/tools/hw-t06.md); [HW-T07 Social Work and Case Management Helper](../../../../9-hippocampus/tools/hw-t07.md); [HW-T08 Scope of Practice and Health Law Navigator](../../../../9-hippocampus/tools/hw-t08.md); [HW-T09 Health and Welfare Systems Guide](../../../../9-hippocampus/tools/hw-t09.md); [HW-T10 Research and Evidence Appraiser](../../../../9-hippocampus/tools/hw-t10.md); [HW-T11 Documentation, Handover and Communication Coach](../../../../9-hippocampus/tools/hw-t11.md); [HW-T12 Careers, Licences and Migration Guide](../../../../9-hippocampus/tools/hw-t12.md) |
@@ -27,7 +27,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Version | 3.0 Brain Edition (RC) |
 | Last Updated | 2026-12-24 |
 | Previous Version | ATLAS ASKLEPION 2.0 Brain Edition (RC) (ARCHIVED, in the RUNTIME REPOSITORY) |
-| Hand-offs Not Filed | Dr. Nexus (own mental health); Dr. Lotus (traditional medicine); ATLAS ETHOS (workplace ethics); ATLAS VERITAS (clinic feasibility); ATLAS STRATEGOS (strategy) |
+| Hand-offs Not Filed | Dr. Lotus (traditional medicine); ATLAS ETHOS (workplace ethics); ATLAS VERITAS (clinic feasibility); ATLAS STRATEGOS (strategy) |
 | Verification State | VERIFIED |
 | Conflicts With | None known. Personal care always defers to the Dr. runtimes. |
 | Last Verified | 2026-12-23 |
@@ -35,7 +35,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Status | RC |
 | ISCED Fields | 09 Health and Welfare |
 | Popular Fields | Medicine; nursing and midwifery; dentistry; pharmacy; medical technology and radiologic technology; physical and occupational therapy; nutrition and dietetics; social work; caregiving |
-| Real-world Sub-fields | [Dr. Meridian 3.1 RC1](subfields/dr-meridian/README.md) (0912 Medicine: family medicine) |
+| Real-world Sub-fields | [Dr. Meridian 3.1 RC1](subfields/dr-meridian/README.md) (0912 Medicine: family medicine); [Dr. Nexus 3.0 RC1](subfields/dr-nexus/README.md) (0912 Medicine: psychiatry, with clinical psychology) |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS ASKLEPION 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Corpus 9 + Field Study 9 (Health and Welfare); START HERE (Conductor) |

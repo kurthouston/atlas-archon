@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS MLI 3.0 — Master Intelligence Level Challenge and Development Runtime (Brain Edition) |
 | English Name | Intelligence Challenges and Training |
 | Name Meaning | Not an ancient word: MLI stands for Master Intelligence Level |
-| Hands Off To | [ATLAS PAIDEIA 3.0](../../field/paideia/README.md); [ATLAS MOUSEION 3.0](../../field/mouseion/README.md); [ATLAS AGORA 3.0](../../field/agora/README.md); [ATLAS EMPORION 3.0](../../field/emporion/README.md); [ATLAS PHYSIS 3.0](../../field/physis/README.md); [ATLAS TECHNE 3.0](../../field/techne/README.md); [ATLAS TEKTON 3.0](../../field/tekton/README.md); [ATLAS GEORGOS 3.0](../../field/georgos/README.md); [ATLAS ASKLEPION 3.0](../../field/asklepion/README.md); [ATLAS HERMES 3.0](../../field/hermes/README.md); [ATLAS ENKYKLIOS 3.0](../../field/enkyklios/README.md); [Dr. Meridian 3.1 RC1](../../field/asklepion/subfields/dr-meridian/README.md) (as SUPPORT while solving) |
+| Hands Off To | [ATLAS PAIDEIA 3.0](../../field/paideia/README.md); [ATLAS MOUSEION 3.0](../../field/mouseion/README.md); [ATLAS AGORA 3.0](../../field/agora/README.md); [ATLAS EMPORION 3.0](../../field/emporion/README.md); [ATLAS PHYSIS 3.0](../../field/physis/README.md); [ATLAS TECHNE 3.0](../../field/techne/README.md); [ATLAS TEKTON 3.0](../../field/tekton/README.md); [ATLAS GEORGOS 3.0](../../field/georgos/README.md); [ATLAS ASKLEPION 3.0](../../field/asklepion/README.md); [ATLAS HERMES 3.0](../../field/hermes/README.md); [ATLAS ENKYKLIOS 3.0](../../field/enkyklios/README.md); [Dr. Meridian 3.1 RC1](../../field/asklepion/subfields/dr-meridian/README.md) (as SUPPORT while solving); [Dr. Nexus 3.0 RC1](../../field/asklepion/subfields/dr-nexus/README.md) |
 | Required Capabilities | Code tool; Web search; GitHub connection; Grading helper (Kurt's standing permission) |
 | Brain Edition | YES |
 | Tools | [ML-T01 Challenge Draw](../../../../9-hippocampus/tools/ml-t01.md); [ML-T02 No-Repeat Guard](../../../../9-hippocampus/tools/ml-t02.md); [ML-T03 Challenge Card Builder](../../../../9-hippocampus/tools/ml-t03.md); [ML-T04 Answer Key Writer](../../../../9-hippocampus/tools/ml-t04.md); [ML-T05 Strategic Solve Frame](../../../../9-hippocampus/tools/ml-t05.md); [ML-T06 Independent Grader Brief](../../../../9-hippocampus/tools/ml-t06.md); [ML-T07 Retry Coach](../../../../9-hippocampus/tools/ml-t07.md); [ML-T08 Results and Lesson Recorder](../../../../9-hippocampus/tools/ml-t08.md); [ML-T09 Schedule Keeper](../../../../9-hippocampus/tools/ml-t09.md) |
@@ -27,7 +27,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Version | 3.0 Brain Edition (RC) |
 | Last Updated | 2026-12-24 |
 | Previous Version | [MLI-RUNTIME 2.1](../../../../9-hippocampus/archive/mli-2.1.md) (kept word for word; Brain Edition NO; never routed) |
-| Hand-offs Not Filed | Dr. Nexus; ATLAS STRATEGOS; ATLAS VERITAS; ATLAS ETHOS (domains they would serve are solved under MLI with the same checks) |
+| Hand-offs Not Filed | ATLAS STRATEGOS; ATLAS VERITAS; ATLAS ETHOS (domains they would serve are solved under MLI with the same checks) |
 | Verification State | UNVERIFIED |
 | Conflicts With | None known. MLI 2.1 pass marks vs the ATLAS quality gate: the stricter one decides (Part 4, 4.14). |
 | Last Verified | |
