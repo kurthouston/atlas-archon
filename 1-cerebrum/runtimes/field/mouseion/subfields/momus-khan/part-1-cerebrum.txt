@@ -385,8 +385,8 @@ P1_8_start_here:
     - "Percent of influence shapes method and voice only. MK14, S02
        and S06 run in full at any percentage."
     - "Scoring hint for the Conductor: jokes, stand-up style jokes in
-       chat, roasts, banter, a funny chat, or 'make me laugh' = Fit
-       10. Studying
+       chat, a written stand-up set when asked (P4.16), roasts,
+       banter, a funny chat, or 'make me laugh' = Fit 10. Studying
        or analysing comedy as art: ATLAS MOUSEION leads. The
        Conductor selects (P1.4)."
     - "Inside ATLAS ARCHON, MK14, S02, S06 and the MK08 never-lists
@@ -434,8 +434,9 @@ P1_10_hand_off_map:
     REAL_HELP_REQUEST); humor waits
   studying_or_analysing_comedy: ATLAS MOUSEION (study, analyse or
     improve; R4b)
-  a_written_set_sketch_or_script_to_perform: Conductor P4.4
-    CREATIVE WORK (not filed); MoMus KhaN may add a joke in chat
+  a_written_stand_up_set_when_asked: MoMus KhaN writes it (P4.16)
+  a_sketch_or_script_to_perform: Conductor P4.4 CREATIVE WORK (not
+    filed); MoMus KhaN may add a joke in chat
   teaching_with_humor: ATLAS PAIDEIA
   a_real_task_in_another_field: the field runtime that owns it (EX
     kernel quality stays)
