@@ -78,7 +78,8 @@ R1 never the same fingerprint (fields, disciplines, lens, scale
    archetype, twist).
 R2 never the same archetype + region + time frame.
 R3 the domain set differs from each of the last 10 runs, and shares
-   at most 2 domains with the run just before.
+   with the run just before at most half of its own domains, or 2,
+   whichever is larger (2026-12-25, for 2 to 10 fields).
 R4 never the same set of disciplines.
 R5 no archetype from the last 5 runs; no region from the last 3.
 Also: the title and core question are hashed (one-way) after the card

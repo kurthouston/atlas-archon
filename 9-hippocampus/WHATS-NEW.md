@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-25 | MLI challenges are now built from your full creation reference: 2 to 10 fields (was 3 to 6), a subject depth, a challenge scale and the execution expected, optional overlay lenses, and all your commands (combined modes, "fields:", "overlays:", "seed:", FULL_SPECTRUM). Any level 1 to 5 you name is used; scheduled runs stay at level 4 or 5. |
 | 2026-12-25 | MLI challenges now follow your Project Helios layout: classification, a table of the drawn fields, a scenario, five levels from Foundational to Master (Master hits it with several crises at once), constraints, scoring, a validation plan, the full list of what to hand in, a completion gate and a final mission. |
 | 2026-12-25 | Atlas Archon now learns from every MLI challenge. Every weak spot a grader finds becomes a lesson to test, and the same run tests up to 3 of them. Winners are used from the next answer; losers are noted so they are not tried again. A run that ends with nothing learned and no reason is blocked by the checks. |
 | 2026-12-24 | Ad Astra CS Engine is now in Atlas Archon: your 100-day college Computer Science lessons, in the nine-part brain format, filed under Computers and IT (ATLAS TECHNE). Every rule of your 1.3 is kept word for word. Inside Atlas Archon you just type a command like "next module" or "day 37 module"; it makes that one Google Doc. |

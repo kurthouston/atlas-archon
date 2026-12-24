@@ -126,6 +126,9 @@ TWISTS = ['false premise in the brief', 'conflicting evidence',
           'mid-course shock', 'adversary or rival move',
           'critical data gap', 'ethical dilemma with no clean option',
           'hidden second-order effect']
+# Subject depth for Kurt's class (MLI 2.1 reference VI.B, top three)
+DEPTHS = ['specialized subject', 'advanced technical subject',
+          'cross-disciplinary specialization']
 FIELDS = ['run', 'date_manila', 'fingerprint_id', 'method', 'seed', 'level',
           'domains', 'disciplines', 'lens', 'scales', 'dimensions',
           'timeframe', 'era', 'future_band', 'region', 'archetype', 'twist',
@@ -167,12 +170,10 @@ class Picker:
 
 
 def draw(p, level=None):
-    count = p.choice([3, 4, 5, 6])
+    count = p.choice(list(range(2, 11)))  # 2-10 (Kurt, 2026-12-25)
     ids = list(DOMAINS)
     weights = [0.5 if d == 11 else 1.0 for d in ids]
     domains = sorted(p.sample(ids, count, weights))
-    if domains == [11]:
-        domains = sorted(p.sample(ids[:10], count))
     disciplines = [p.choice(DOMAINS[d][1]) for d in domains]
     lens = ''
     if p.index(4) == 0:  # 25% chance (MLI 2.1 rule kept)
@@ -188,8 +189,10 @@ def draw(p, level=None):
     tf = p.choice(TIMEFRAMES)
     era = p.choice(PAST_ERAS) if 'PAST' in tf else ''
     band = p.choice(FUTURE_BANDS) if 'FUTURE' in tf else ''
+    depth = p.choice(DEPTHS)
     return {
         'level': level or p.choice([4, 5]),
+        'subject_depth': depth,
         'domains': domains,
         'disciplines': disciplines,
         'lens': lens,
@@ -243,8 +246,10 @@ def repeat_reasons(f, past):
             why.append('R3 same domain set as run ' + r['run'])
     if past:
         last = set(past[-1]['domains'].split('-'))
-        if len(last & set(map(str, f['domains']))) > 2:
-            why.append('R3 shares more than 2 domains with the last run')
+        allowed = max(2, len(f['domains']) // 2)
+        if len(last & set(map(str, f['domains']))) > allowed:
+            why.append('R3 shares more than half of its domains '
+                       '(or more than 2) with the last run')
     if f['archetype'] in [r['archetype'] for r in past[-5:]]:
         why.append('R5 archetype used in the last 5 runs')
     if f['region'] in [r['region'] for r in past[-3:]]:
@@ -256,7 +261,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--seed', type=int)
     ap.add_argument('--user-seed', type=int)
-    ap.add_argument('--level', type=int, choices=[4, 5])
+    ap.add_argument('--level', type=int, choices=[1, 2, 3, 4, 5])
     ap.add_argument('--register', default=REGISTER)
     a = ap.parse_args()
     past = load(a.register)

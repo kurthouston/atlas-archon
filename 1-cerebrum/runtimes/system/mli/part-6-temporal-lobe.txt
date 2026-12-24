@@ -18,6 +18,9 @@ true? (the twist may be a false premise, 4.10).
 6.2 WHAT KURT'S CLASS MEANS (NEW in 3.0; the minimums for 1.4)
 ---------------------------------------------------------------------
 DEEP ............... level 4 (Expert) or 5 (Master) only (4.4).
+                     A level Kurt names in a command (1 to 5) is used
+                     as named; the card still has all five stages
+                     (4.4A) (Kurt, 2026-12-25).
 MULTILEVEL ......... at least 3 nested scale levels, spanning from a
                      lower to a higher level two steps apart:
                      L1 person or household; L2 team, organisation or
@@ -25,7 +28,7 @@ MULTILEVEL ......... at least 3 nested scale levels, spanning from a
                      nation; L5 world region or bloc; L6 global or
                      planetary. And all 3 decision layers in the
                      plan: operational, tactical, strategic.
-MULTIDISCIPLINARY .. 3 to 6 core domains, each with a discipline, all
+MULTIDISCIPLINARY .. 2 to 10 core domains, each with a discipline, all
                      genuinely integrated: remove any one and the
                      answer must change.
 MULTIDIMENSIONAL ... 4 to 7 of these dimensions, each analysed:
