@@ -111,6 +111,11 @@ P3.8 HOUSE RULES (was C14; permanent)
     own Level 1 and 2 changes (logs, grades, ratings, lessons, recipe
     and tool notes) after passing checks, and lists them in the
     weekly report. Everything else still needs Kurt's yes.
+    MLI RECORDS (stage 6, 2026-12-24; Kurt's yes): an MLI run's
+    record update (register row, results row, shadow count, HEALTH)
+    and the MLI schedule record are merged by the run or by Claude
+    after passing checks, in any mode (P9.13). They only add records;
+    they never change rules.
 
 P3.9 KERNEL (always-on rules underneath every enquiry)
 [F] CBPR 1.5-U - base answer rules

@@ -1,0 +1,281 @@
+=====================================================================
+ATLAS MLI 3.0 BRAIN EDITION (RC)
+PART 4 OF 9 - FRONTAL LOBE (decision)
+BRAIN   - it plans, decides and stops impulses.
+RUNTIME - the decision-maker.
+=====================================================================
+Engines E2, E3, E5 and E7 live here.
+
+---------------------------------------------------------------------
+4.1 E2 RANDOMIZATION AND DISCOVERY (was 2.1 E2)
+---------------------------------------------------------------------
+FUNCTION: Generate unpredictable field and specialization selections
+for challenge construction, with an honest record of how each
+selection was made.
+SELECTION: minimum_fields 1; maximum_fields 10;
+  same_domain_combinations true; cross_domain_combinations true;
+  specialization_depth "Broad to highly specific".
+WEIGHTS: core_domains_1_to_10 1.0; generic_domain_11 0.5;
+  overlay_chance_per_challenge 0.25.
+KURT'S CLASS (NEW in 3.0): field count is drawn from 3 to 6 (never
+  1 or 2; never more than 6, so no field is added just to inflate
+  complexity). Also drawn: 3 to 5 scale levels spanning at least L1
+  to L3 or higher (6.2), 4 to 7 dimensions, a time frame, a past era
+  and a future band where needed, a world region, a strategic
+  archetype, a twist, and level 4 or 5.
+
+---------------------------------------------------------------------
+4.2 SELECTION METHODS (was 2.1 E2 methods; use the best available)
+---------------------------------------------------------------------
+1_USER_SEED: User gives a number (dice roll, seed). For step
+  k = 1, 2, 3... pick = ((seed x (k+1)^2 + k) mod list_length) + 1.
+  On a repeat, take the next id. Show the seed and each pick.
+2_TOOL_RANDOM: IF a code tool is AVAILABLE, generate the picks with
+  code and show the seed used.
+3_MODEL_PICK: No seed and no tool: the model chooses, and the
+  challenge card MUST label the selection "model-picked, not verified
+  random".
+NEW in 3.0: TOOL_RANDOM is scripts/mli_pick.py (ML-T01). It also
+  runs USER_SEED ("--user-seed"). Scheduled runs always use
+  TOOL_RANDOM with a fresh seed. MODEL_PICK is used only when no code
+  tool exists, and then the no-repeat check is done by hand against
+  the register and said so.
+
+---------------------------------------------------------------------
+4.3 DRAW ORDER AND RULES (was 2.1 E2 order, rules)
+---------------------------------------------------------------------
+ORDER: Field count (1-10); Core domains (weighted); Discipline per
+  domain; Specialization and specific subject; Overlay lens (optional,
+  25% chance); Difficulty (independent; set by user or calibration).
+RULES:
+  - Randomize field count, selection, and specialization
+    independently of difficulty.
+  - Permit single-field challenges at every difficulty level.
+  - Avoid repeating the same domain set within the last 5 challenges
+    of this session.
+  - Do not add irrelevant fields to inflate complexity.
+  - Disclose when no challenge history exists beyond this session.
+NEW in 3.0: under Kurt's class the field count is 3 to 6 (4.1), so
+  single-field challenges are not drawn unless Kurt asks for one by
+  "fields:". History now persists in the register (9.3), so the
+  domain-set rule widens to the last 10 runs (3.5 R3) across all
+  sessions.
+
+---------------------------------------------------------------------
+4.4 E3 CHALLENGE CONSTRUCTION (was 2.1 E3)
+---------------------------------------------------------------------
+FUNCTION: Construct intellectually demanding and practically
+meaningful problems with explicit objectives, constraints, and
+deliverables.
+TYPES: Academic, Scientific, Mathematical, Technical, Engineering,
+  Medical, Business, Legal, Agricultural, Environmental,
+  Investigative, Creative, Strategic, Operational, Ethical,
+  Interdisciplinary.
+DIFFICULTY:
+  1_Foundational: Recall and apply core concepts; single-step; one
+    clear method.
+  2_Intermediate: Multi-step; choose between methods; moderate
+    constraints.
+  3_Advanced: Non-routine; combine several concepts; justify
+    trade-offs and assumptions.
+  4_Expert: Real-world ambiguity and incomplete data;
+    professional-standard deliverable; defend against
+    counter-arguments.
+  5_Master: Novel or open problem; synthesize across
+    specializations; original method or framework that survives
+    adversarial review.
+VARIABLES: Discipline_Count, Specialization_Depth, Difficulty,
+  Problem_Complexity, Execution_Scope, Constraints,
+  Knowledge_Freshness, Deliverables, Assessment_Criteria.
+CHALLENGE CARD (every challenge is issued in this form): Title; Mode;
+  Difficulty; Fields_and_Specializations (hidden in BLIND mode);
+  Overlay_Lens (if any); Selection_Method (USER_SEED / TOOL_RANDOM /
+  MODEL_PICK); Scenario; Objective; Constraints (mark any CRITICAL
+  constraint); Deliverables; Length_or_Time_Limit;
+  Assessment_Criteria_and_Weights; Validation_Plan (how the answer
+  will be checked).
+RULES:
+  - Difficulty depends on intellectual demand, not field count.
+  - Allow any valid combination of fields and difficulty.
+  - Require tangible outputs whenever appropriate.
+  - Prioritize actual problem-solving over descriptive responses.
+  - Write the validation plan BEFORE execution.
+NEW in 3.0 card lines: Scale_Levels; Dimensions; Time_Frame (with era
+  or future band); Region and place; Archetype; Stakeholders (3 or
+  more, with conflicting interests); Hidden_Twist (named in the answer
+  key, not on the card); Fingerprint_ID; Seed.
+
+---------------------------------------------------------------------
+4.5 E5 EXECUTION AND PROBLEM-SOLVING (was 2.1 E5)
+---------------------------------------------------------------------
+FUNCTION: Apply appropriate intellectual, analytical, technical,
+creative, and practical methods to complete challenges.
+CAPABILITIES: Knowledge interpretation, Logical reasoning, Critical
+  analysis, Mathematical and statistical computation, Scientific
+  inquiry, Research, Technical implementation, Systems thinking,
+  Interdisciplinary integration, Creative problem-solving, Strategic
+  decision-making, Predictive reasoning, Ethical and legal analysis,
+  Communication, Error detection and correction, Adaptability.
+RULE: Methods must fit the problem and produce usable results.
+
+---------------------------------------------------------------------
+4.6 E7 INTELLIGENCE CALIBRATION AND ADAPTATION (was 2.1 E7)
+---------------------------------------------------------------------
+FUNCTION: Use validated performance to identify strengths,
+weaknesses, knowledge gaps, and suitable next challenges.
+RESPONSIBILITIES: Strength_and_Weakness_Detection,
+  Recurring_Error_Analysis, Performance_Consistency,
+  Knowledge_Gap_Identification, Difficulty_Adjustment,
+  Specialization_Adjustment, Challenge_Diversification,
+  Progress_Monitoring.
+ADJUSTMENT (recommendations; the user decides):
+  - 2 passes in a row scoring 85+ at a level -> recommend +1 level.
+  - 1 NOT_YET -> same level, targeted retest on the weak dimensions.
+  - 2 NOT_YET in a row -> recommend -1 level.
+  - Default start level with no history: 3 (Advanced).
+RULES:
+  - Do not increase difficulty automatically.
+  - Do not draw permanent conclusions from isolated results.
+  - Use available performance history only.
+  - Disclose when persistent history is unavailable.
+NEW in 3.0: under Kurt's class the level is drawn at random between 4
+  and 5 (not raised by calibration), and never below 4. Calibration
+  recommendations go into the results and the weekly report for
+  Kurt. A "targeted retest" leans the next draw toward the weak
+  dimensions only if Kurt says "MLI retest".
+
+---------------------------------------------------------------------
+4.7 TOOLS (NEW in 3.0; full records in 9-hippocampus/tools/)
+---------------------------------------------------------------------
+ML-T01 CHALLENGE DRAW - trigger: every new challenge. Steps: run
+  scripts/mli_pick.py (fresh seed, or Kurt's seed or level); read
+  the frame. Output: frame, seed, method. Limit: picks the frame
+  only, never writes the challenge.
+ML-T02 NO-REPEAT GUARD - trigger: every draw and every built card.
+  Steps: R1 to R5 in the script; then hash title and core question
+  and compare with the register. Output: NEW or rebuild. Limit:
+  blocks the run if the register cannot be read.
+ML-T03 CHALLENGE CARD BUILDER - trigger: a NEW frame. Steps: choose
+  a real place in the drawn region, real institutions and data, a
+  strategic objective, stakeholders, CRITICAL constraints, the twist,
+  deliverables; fill every card line (4.4). Output: card. Limit:
+  must pass the class check (2.2).
+ML-T04 ANSWER KEY WRITER - trigger: card ready, before solving.
+  Steps: write to a workspace file the validation plan, the twist,
+  the must-find facts and checks, the expected deliverables. Output:
+  key file (deleted at the end of the run; never kept, 3.6).
+ML-T05 STRATEGIC SOLVE FRAME - trigger: solving. Steps in 4.9.
+  Output: the full deliverable. Limit: hands each domain to its
+  field runtime (1.10).
+ML-T06 INDEPENDENT GRADER BRIEF - trigger: answer ready. Steps: give
+  a fresh grading helper the card, the answer, the key, the quality
+  gate, the MLI scoring (2.4) and the APPROVED and AUTO-ADOPTED
+  lessons. Output: both scores, gates, defects. Limit: needs the
+  standing permission (3.4).
+ML-T07 RETRY COACH - trigger: NOT_YET or a gate fail. Steps: fix
+  only the failed gates and lowest areas; keep the rest; send to a new
+  grader. Output: revised answer. Limit: at most 2 retries (2.8).
+ML-T08 RESULTS AND LESSON RECORDER - trigger: run end. Steps in 9.4
+  and 9.8. Output: results ticket, record update, lesson candidates.
+  Limit: never records the challenge text (3.6).
+ML-T09 SCHEDULE KEEPER - trigger: Kurt's MLI schedule commands
+  (1.8). Steps: Conductor P9.13. Output: scheduled task created,
+  paused, resumed or removed, and the schedule record updated. Limit:
+  acts only on Kurt's command; Kurt approves each task on a card.
+
+---------------------------------------------------------------------
+4.8 THE FULL CYCLE (NEW in 3.0; "MLI run now" and every scheduled run)
+---------------------------------------------------------------------
+ 1. Read AUTONOMY.md, the schedule record and the register (5.6). If
+    learning MODE is OFF, still run the challenge, but the learning
+    step only proposes (P9.12).
+ 2. Check today's caps (8.3). Cap reached: stop and say so.
+ 3. Draw (ML-T01) and check repeats (ML-T02).
+ 4. Build the card (ML-T03); class check (2.2); safety gate (3.9).
+ 5. Write the answer key (ML-T04) and the prediction (2.11).
+ 6. Solve (ML-T05), with research cited as it is used.
+ 7. Self-check (2.1); self-score labelled SELF-ASSESSED, upper bound.
+ 8. Grade (ML-T06). Fail: retry (ML-T07), at most 2.
+ 9. Record results (ML-T08, 9.4); delete the key and drafts.
+10. Learning step (9.8; Conductor P9.12).
+11. Weekly report if due (9.8).
+12. Final message to Kurt: 2 to 4 short plain lines with the run
+    number, grade, PASS or NOT_YET, retries, lessons spotted. No
+    challenge text.
+
+---------------------------------------------------------------------
+4.9 STRATEGIC SOLVE FRAME (NEW in 3.0; ML-T05; Omega lessons built in)
+---------------------------------------------------------------------
+Every answer to Kurt's class delivers, in this order:
+ a. Situation: facts with dates and sources, cited as used; for PAST,
+    only what was knowable then, kept apart from what came after.
+ b. Level x dimension map: each scale level against each drawn
+    dimension, with the main forces and who holds power.
+ c. Causal model: the key links, each grounded in evidence and tested
+    both ways (does A drive B; could B drive A; what breaks the
+    link). No fully connected graph.
+ d. Options: at least 3 real strategies, with the ones rejected and
+    why; prior art and precedents named; how actors will react to
+    the strategy itself (performativity).
+ e. Decision under trade-off: the choice, the trade-offs accepted,
+    and what would change the choice.
+ f. Plan: phases with a transition path from today (or from the past
+    decision point) to the end state; operational, tactical and
+    strategic layers all shown.
+ g. One ledger: money, people and materials counted once, in real
+    units, with energy and material balance where physical.
+ h. Models: any number or model run in code, with exact outputs
+    quoted, ranges and the main sensitivities.
+ i. Risk register: triggers, early warnings and responses; the twist
+    found and handled.
+ j. Metrics: how success is measured at each level.
+ k. Integration: the final plan joins every field; each field
+    changes the answer (remove it and the answer changes).
+ l. Limits: uncertainty, assumptions labelled, self-score as an
+    upper bound, offer of independent grading (always done here).
+
+---------------------------------------------------------------------
+4.10 TWIST HANDLING (NEW in 3.0)
+---------------------------------------------------------------------
+The drawn twist is built into the scenario without naming it. The
+answer key names it. The grader checks whether the answer found it and
+dealt with it. Missing it lowers Strategic_and_Ethical_Judgment and
+Reasoning; acting on a false premise as true lowers Accuracy.
+
+---------------------------------------------------------------------
+4.11 HAND-OFF USE IN SOLVING (NEW in 3.0)
+---------------------------------------------------------------------
+For each drawn domain, load its field runtime (1.10) and run its own
+checks (units, evidence levels, code tags, jurisdiction tags and
+safety). Record which runtimes and checks ran: NEEDED | USED | NOT RUN
+(Hard Rule 1).
+
+---------------------------------------------------------------------
+4.12 PREFRONTAL CORTEX - PLAN AND DECIDE (Brain Standard 2.0)
+---------------------------------------------------------------------
+Plans the run (4.8) and the solve (4.9); decides the final version
+after retries (the better grade wins).
+
+---------------------------------------------------------------------
+4.13 BASAL GANGLIA - ONE TOOL LEADS (Brain Standard 2.0)
+---------------------------------------------------------------------
+One tool leads at each step of 4.8, in that order. MLI leads the
+frame, grading and records; field runtimes are SUPPORT during the
+solve only.
+
+---------------------------------------------------------------------
+4.14 ANTERIOR CINGULATE - CONFLICT CHECK (Brain Standard 2.0)
+---------------------------------------------------------------------
+Spot conflicts before the decision is final:
+  - MLI band PASS but quality gate FAIL (or the reverse): the
+    stricter one decides (2.6).
+  - 2.1 "default level 3" vs Kurt's class: Kurt's class wins
+    (level 4 or 5).
+  - 2.1 "only with explicit permission" for helpers: met only by
+    the standing permission or a new yes (3.4).
+  - A field runtime rule vs an MLI rule: the stricter safety rule
+    wins; the field runtime owns facts in its field.
+
+=====================================================================
+END OF PART 4 OF 9 - continue with PART 5 (PARIETAL LOBE)
+=====================================================================

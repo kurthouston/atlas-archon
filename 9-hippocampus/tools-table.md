@@ -2,7 +2,7 @@
 
 <!-- Built automatically by scripts/build_pages.py from the record files. Do not edit by hand. -->
 
-162 tools, grouped by the runtime that owns them. Open a tool for all its fields.
+171 tools, grouped by the runtime that owns them. Open a tool for all its fields.
 
 ## ATLAS AGORA 3.0 (12)
 
@@ -105,6 +105,20 @@
 | [SV-T10 Sports Coaching, Officiating and Fitness Helper](tools/sv-t10.md) | Active | Builds safe, effective coaching and clean-sport practice. |
 | [SV-T11 Beauty, Wellness and Personal Services Helper](tools/sv-t11.md) | Active | Teaches hygienic, safe and professional personal services. |
 | [SV-T12 Careers, Licences and Overseas Work Guide](tools/sv-t12.md) | Active | Maps honest career paths with dated facts. |
+
+## ATLAS MLI 3.0 (9)
+
+| Tool | Status | What it does |
+| --- | --- | --- |
+| [ML-T01 Challenge Draw](tools/ml-t01.md) | Active | Draws a random frame for Kurt's challenge class with code (scripts/mli_pick.py): 3-6 fields, scale levels, di… |
+| [ML-T02 No-Repeat Guard](tools/ml-t02.md) | Active | Checks every draw and every built card against the fingerprint register: rules R1-R5 and a one-way hash of th… |
+| [ML-T03 Challenge Card Builder](tools/ml-t03.md) | Active | Turns a NEW frame into a full challenge card: real place in the drawn region, real institutions and data, obj… |
+| [ML-T04 Answer Key Writer](tools/ml-t04.md) | Active | Writes the validation plan, the twist, must-find facts and checks, and expected deliverables to a workspace f… |
+| [ML-T05 Strategic Solve Frame](tools/ml-t05.md) | Active | Solves the challenge in the 12-step frame: situation, level x dimension map, causal model tested both ways, o… |
+| [ML-T06 Independent Grader Brief](tools/ml-t06.md) | Active | Gives a fresh grading helper the card, answer, key, quality gate, MLI scoring and active lessons; returns bot… |
+| [ML-T07 Retry Coach](tools/ml-t07.md) | Active | On NOT_YET or a gate fail, fixes only what failed, keeps the rest, and sends the revision to a new fresh grad… |
+| [ML-T08 Results and Lesson Recorder](tools/ml-t08.md) | Active | Writes the results ticket, opens and merges the record update (register row, results row, shadow count), runs… |
+| [ML-T09 Schedule Keeper](tools/ml-t09.md) | Active | Acts on Kurt's MLI schedule commands: creates, pauses, resumes or removes the scheduled task, and updates the… |
 
 ## ATLAS MOUSEION 3.0 (12)
 

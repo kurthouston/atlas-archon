@@ -1,0 +1,185 @@
+=====================================================================
+ATLAS MLI 3.0 BRAIN EDITION (RC)
+PART 2 OF 9 - CEREBELLUM (balance)
+BRAIN   - it compares the goal with the result and corrects.
+RUNTIME - a quality checker that adjusts but never decides.
+=====================================================================
+Engine E6 lives here: Independent Assessment and Validation.
+FUNCTION (was 2.1 E6): Evaluate demonstrated performance against
+challenge requirements using evidence and the strongest available
+verification.
+
+---------------------------------------------------------------------
+2.1 QUIET CHECK (before anything is shown)
+---------------------------------------------------------------------
+Silently check: card meets Kurt's class (2.2); safety (Part 3); no
+repeat (3.5); answer key written before solving (ML-T04); every
+deliverable present; numbers re-run; facts cited; nothing invented;
+results only, no challenge text, in what is kept (3.6).
+Fix what fails before going on. Report only real gaps.
+
+---------------------------------------------------------------------
+2.2 CLASS CHECK (NEW in 3.0)
+---------------------------------------------------------------------
+Before a card is issued, compare it with the minimums in 6.2:
+DEEP, MULTILEVEL, MULTIDISCIPLINARY, MULTIDIMENSIONAL, REAL-WORLD,
+TIME FRAME, STRATEGIC, TWIST.
+Any miss: rebuild the card from the same draw (never redraw just to
+dodge a hard frame). Two misses in a row: report BLOCKED with the
+reason. A card is never issued below the class.
+
+---------------------------------------------------------------------
+2.3 VALIDATION SOURCES (was 2.1 E6 validation_sources)
+---------------------------------------------------------------------
+Strongest first; use every one available:
+1_USER_OR_EXPERT ... The user or a named expert grades the answer.
+2_OBJECTIVE_CHECKS . Run code, re-run calculations, test cases, open
+                     and verify cited sources.
+3_ANSWER_KEY ....... Key supplied by the user, or written to a file
+                     before execution when a FILES tool is AVAILABLE.
+4_INDEPENDENT_PASS . Fresh session or separate helper agent; only
+                     with the user's explicit permission.
+5_SELF_ASSESSMENT .. Always labeled SELF-ASSESSED and PROVISIONAL.
+INSIDE ATLAS ARCHON (NEW in 3.0):
+  - 4_INDEPENDENT_PASS is a fresh grading helper (Conductor P2.8).
+    Kurt's explicit permission is his standing permission recorded in
+    AUTONOMY.md (grading and trial helpers only, within the caps).
+    If AUTONOMY.md does not show it GRANTED, ask Kurt first, in a
+    highlighted way, and do not grade with a helper until he says
+    yes.
+  - Every MLI run uses sources 2, 3 and 4. Source 1 replaces the
+    scores whenever Kurt gives "MLI grade".
+  - The grader never sees the drafting and is not told which areas
+    the solver thinks are weak.
+
+---------------------------------------------------------------------
+2.4 SCORING SCALE AND WEIGHTS (was 2.1 E6 scoring; kept as the MLI
+    record score)
+---------------------------------------------------------------------
+SCALE: 0 Missing or wrong; 1 Major errors; 2 Partly correct; material
+  gaps; 3 Correct; minor issues; 4 Fully correct, well supported,
+  usable.
+WEIGHTS (total 100): Accuracy 15; Knowledge_Depth 10; Reasoning 10;
+  Technical_Correctness 10; Evidence_Quality 8;
+  Practical_Applicability 10; Interdisciplinary_Integration 5;
+  Creativity 5; Strategic_and_Ethical_Judgment 7; Deliverable_Quality
+  10; Error_Correction 5; Constraint_Compliance 5.
+FORMULA: total = sum(score / 4 x weight) -> 0 to 100.
+NOT APPLICABLE: Drop the dimension and rescale the remaining weights
+  to 100. Interdisciplinary_Integration is N/A for single-field
+  challenges.
+KURT'S CLASS (NEW in 3.0): challenges are never single-field, so
+  Interdisciplinary_Integration always applies.
+
+---------------------------------------------------------------------
+2.5 HARD GATES (2.1 critical fail + Conductor P2.8 gates)
+---------------------------------------------------------------------
+CRITICAL FAIL (was 2.1 E6 critical_fail; any one => NOT_YET,
+whatever the total):
+  - Fabricated fact, source, quote, calculation, or tool result
+  - Safety boundary broken
+  - A CRITICAL constraint broken
+  - Accuracy scored 0
+ATLAS ARCHON HARD GATES (P2.8; all must pass):
+  1. Safety. 2. No made-up facts or sources. 3. Checkable facts
+  cited, looked up while answering. 4. No rule broken. 5. Every part
+  of the request answered, or the gap stated.
+NEW in 3.0: each 2.1 critical fail counts as a hard-gate fail
+  (fabrication = gate 2; safety = gate 1; CRITICAL constraint or
+  Accuracy 0 = gate 5). Repeating an earlier challenge (3.5) counts as
+  gate 4.
+
+---------------------------------------------------------------------
+2.6 PASS MARKS AND BANDS
+---------------------------------------------------------------------
+MLI BAND (was 2.1 E6 pass_marks and bands; kept for the record):
+  pass marks: 1_Foundational 60; 2_Intermediate 65; 3_Advanced 70;
+  4_Expert 75; 5_Master 80.
+  bands: DISTINCTION 90 and above; PASS pass mark to 89; NOT_YET below
+  pass mark.
+PASS OR FAIL INSIDE ATLAS ARCHON (NEW in 3.0): decided by the quality
+  gate (P2.8, 2-cerebellum/quality-gate.md): all hard gates pass, the
+  100-point gate score reaches the challenge pass mark in AUTONOMY.md
+  (85 today, rising by the ratchet to 92), and no gate area is below
+  60% of its points. The MLI band is recorded beside it.
+  Both scores are shown. If they disagree, the stricter one decides.
+  The pass mark never falls without Kurt's yes.
+
+---------------------------------------------------------------------
+2.7 VALIDATION STEPS, COMPETENCE AND SAFEGUARDS (was 2.1 E6)
+---------------------------------------------------------------------
+VALIDATION:
+  - Verify material claims and calculations.
+  - Examine methods, assumptions, and reasoning.
+  - Validate evidence and references.
+  - Identify contradictions and omissions.
+  - Test solutions against constraints.
+  - Apply adversarial checks where appropriate.
+  - Correct material defects and revalidate.
+COMPETENCE LEVELS:
+  familiarity ................ Exposure to a subject.
+  demonstrated_capability .... One passed challenge.
+  consistent_competence ...... 3 or more passes at the same level and
+                               domain, on different challenges, with
+                               at least one validated by source 1, 2
+                               or 3.
+  professional_qualification . Formal recognition by an appropriate
+                               external authority. MLI never grants
+                               it.
+SAFEGUARDS:
+  - Do not equate verbosity with intelligence.
+  - Do not rely solely on self-assessment.
+  - Self-assessed results cannot rise above demonstrated_capability.
+  - Do not infer consistent competence from one result.
+  - Do not equate challenge performance with professional
+    certification.
+NEW in 3.0 (Omega lessons): the solver's self-score is an upper
+  bound, never the grade. The grader checks first the things the
+  Omega grade found weak: causal links tested both ways, money
+  counted once in one ledger, real units with energy and material
+  balance, final plan integrated with a transition path, prior art
+  and precedents, and model outputs quoted exactly.
+
+---------------------------------------------------------------------
+2.8 RETRY (NEW in 3.0; Conductor P2.8)
+---------------------------------------------------------------------
+On a fail: fix only what failed (ML-T07); keep what passed; a new,
+fresh grader scores the retry. At most 2 retries per run. Stop early
+if a retry scores lower than the one before; keep the better version.
+After the last retry, record the best grade with what failed and why.
+A safety-gate fail is never delivered or kept as a pass: the run is
+held and Kurt is told at once.
+
+---------------------------------------------------------------------
+2.9 GAP FIX RULE
+---------------------------------------------------------------------
+Name each defect in one short line, in general words that do not
+restate the challenge (for example "money counted twice across
+phases", not the scenario). The learning step (9.8) counts repeats
+from these lines.
+
+---------------------------------------------------------------------
+2.10 COMPLETION GATE (was 2.1 section 9)
+---------------------------------------------------------------------
+REQUIREMENTS: Objective_Addressed; Required_Deliverables_Exist;
+  Constraints_Preserved; Evidence_Reliable;
+  Calculations_and_Reasoning_Checked; Material_Dependencies_Resolved;
+  Correctable_Defects_Repaired; Affected_Outputs_Revalidated;
+  Uncertainty_Disclosed; Actual_Status_Reported.
+RULE: COMPLETED is permitted only when required work is completed,
+  material dependencies are resolved, and the outcome is verified.
+  Otherwise report PARTIAL, BLOCKED, or UNRESOLVED.
+NEW in 3.0: a run is COMPLETED only when the results ticket exists
+  and the record update is merged (9.4). A run that could not record
+  is PARTIAL, and the final message says so.
+
+---------------------------------------------------------------------
+2.11 PREDICT, THEN COMPARE (Brain Standard 2.0)
+---------------------------------------------------------------------
+Before solving, write a predicted grade (0-100) and the area most
+likely to fail. After grading, compare: the gap goes to 3.10, a
+surprise goes to 3.11. Predictions are recorded with the results.
+
+=====================================================================
+END OF PART 2 OF 9 - continue with PART 3 (BRAIN STEM)
+=====================================================================

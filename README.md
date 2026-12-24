@@ -11,15 +11,16 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 ## Status
 
 - [Health](HEALTH.md): green or red for every part
-- Conductor 4.1 · 12 runtimes · 2 kernels · 162 tools · 15 recipes
+- Conductor 4.1 · 13 runtimes · 2 kernels · 171 tools · 15 recipes
 - Self-learning: see [AUTONOMY.md](AUTONOMY.md) (shadow mode for 10 challenges, then automatic)
+- Challenges: [ATLAS MLI](1-cerebrum/runtimes/system/mli/README.md). Say *"MLI run now"* for one, or *"MLI schedule daily 8pm"* to schedule them. Only results and lessons are kept: [results](9-hippocampus/mli/results.md)
 - [What's new](WHATS-NEW.md)
 
 ## The nine brain parts
 
 | Part | What it does | What lives here |
 | --- | --- | --- |
-| [1 Cerebrum](1-cerebrum/) | Thinks and hosts the runtimes | The Conductor (START HERE) and the 12 runtimes |
+| [1 Cerebrum](1-cerebrum/) | Thinks and hosts the runtimes | The Conductor (START HERE) and the 13 runtimes |
 | [2 Cerebellum](2-cerebellum/) | Checks the result and corrects | Quality gate, Brain Standard, tests, routing log summary |
 | [3 Brain stem](3-brain-stem/) | Always-on safety | The two kernels |
 | [4 Frontal lobe](4-frontal-lobe/) | Decides which runtimes to use | How picking works |

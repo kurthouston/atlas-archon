@@ -35,7 +35,7 @@ PARTS = ['cerebrum', 'cerebellum', 'brain-stem', 'frontal-lobe',
 
 def folders():
     out = [os.path.join(ROOT, '1-cerebrum', 'conductor')]
-    for group in ('field', 'clinical'):
+    for group in ('field', 'clinical', 'system'):
         base = os.path.join(ROOT, '1-cerebrum', 'runtimes', group)
         for name in sorted(os.listdir(base)):
             if os.path.isdir(os.path.join(base, name)):
