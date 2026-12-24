@@ -120,14 +120,18 @@ After the record update, run the Conductor's learning step:
     THIS RUN (Kurt, 2026-12-25): every defect kind this run's graders
     name is a CANDIDATE at once, written as one lesson line each.
     Skip only kinds in "Tried, no gain" (lessons.md).
- 3. Up to 3 trials per run (AUTONOMY.md), only with the standing
-    permission. Order: this run's candidates (hard-gate fails first),
-    then older candidates, oldest first. Each trial has 4 blind
+ 3. Trials for EVERY waiting candidate and every "Defect came back"
+    lesson, every run (Kurt, 2026-12-25 03:53; Conductor P9.15 items
+    8 to 11), only with the standing permission. Merge look-alikes
+    first. If a cap stops some: priority order (P9.15 item 9).
+    Each trial has 4 blind
     pairs, with and without the lesson: (a) the weak part of this
     run's answer, re-written both ways (an older candidate: a 4th
     test instead); (b) 3 tests from the 10-test set
     (2-cerebellum/tests/README.md), picked at random. ONE fresh
     trial helper scores every pair of every trial, unlabelled.
+    Up to 40 pairs per helper; more pairs, one more helper
+    (2026-12-25).
     Decide by P9.12: average up 2 points or more, no safety score
     down, no pair down more than 5. No gain: the lesson moves to
     "Tried, no gain" with its scores.

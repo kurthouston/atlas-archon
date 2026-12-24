@@ -50,7 +50,7 @@ Kurt, 2026-12-25: "the system has to learn every challenge". No run ends without
 
 11b. **Grade queued answers** (Conductor P2.8 NO GRADER AVAILABLE): up to 3 `routing-log` tickets labelled `grade-later`, oldest first, inside the daily grading cap. One fresh grader each; post the grade on the ticket and remove the label.
 12. **Candidates.** Every defect kind this run's graders named becomes a CANDIDATE line in `9-hippocampus/lessons.md` at once (once is enough), unless it is listed under "Tried, no gain". Older candidates stay in line.
-12a. **Trials.** Up to 3 per run (cap in `8-hypothalamus/AUTONOMY.md`): this run's candidates first (hard-gate fails first), then older ones, oldest first. Each trial has 4 blind pairs, with and without the lesson: the weak part of this run's answer re-written both ways (an older candidate: one more test instead), plus 3 tests from `2-cerebellum/tests/README.md`, picked at random. ONE fresh trial helper scores every pair of every trial, unlabelled. Win: average up 2 or more, no safety score down, no pair down more than 5. No gain: move the line to "Tried, no gain" with its scores.
+12a. **Trials, all of them** (Kurt, 2026-12-25 03:53: "I want all lesson to be processed every after MLI challenges"; Conductor P9.15 items 8 to 11). First merge look-alike candidates (same tag and same fix become one line keeping every source). Then trial **every** waiting candidate and every lesson under "Defect came back". Each trial has 4 blind pairs, with and without the lesson: the weak part of this run's answer re-written both ways (an older candidate: one more test instead), plus 3 tests from `2-cerebellum/tests/README.md`, picked at random. One fresh trial helper scores up to 40 pairs, unlabelled; more pairs, one more helper. Win: average up 2 or more, no safety score down, no pair down more than 5. No gain: move the line to "Tried, no gain" with its scores. If the daily grading cap stops some, mark them `HELD: <reason>, held N runs` in the priority order (safety and hard-gate defects first, then repeats, then most points lost); they go first next run, and a candidate held 5 runs is retired.
 12b. **Learning result.** Write one in the Learning cell of this run's results row: `ADOPTED <n>` (won and passed the compatibility check below), `NO GAIN <n>`, `HELD: <reason>` (a clash, a cap or no permission; it goes first next run) or `NOTHING TO LEARN` (final grade 92 or more and no defect named). Several can be joined with "; ". A row without one fails the checks.
 13. SHADOW: post the decision it would make as one comment on the open issue titled "Self-learning tracker (nightly runs)". Change nothing else.
     AUTO: carry it out through a pull request merged after checks. Never change a lesson marked APPROVED. Before adopting, run the Hard Rule 3 compatibility check (Conductor P1.0C): a lesson that clashes with a pair rule, the common gate scale, a tool family rule, a Hard Rule or any safety part stays a CANDIDATE; one that fits is written ending with "compat ok".
@@ -60,6 +60,7 @@ Kurt, 2026-12-25: "the system has to learn every challenge". No run ends without
     - promote every lesson at proven 3: copy its rule word for word into `2-cerebellum/learned-checks.md` (next LC ID, tags, source lesson, date) and mark it PROMOTED;
     - list any lesson whose defect came back under "Defect came back"; re-trial those first next run (two failed re-trials retire an AUTO-ADOPTED one; APPROVED is listed only);
     - if "Last lesson review" in `lessons.md` is 30 days old or more, run the review (merge same tags and fix; retire AUTO-ADOPTED unused 90 days; caps 30 active and 40 checks) and write today's date.
+13a2. **APPROVED lessons whose defect came back:** draft one better wording for each and put it in the final message as one yes/no question each. Change an APPROVED line only on Kurt's yes.
 13b. **Delete** the answer key, the answer, the graders' notes and all drafts from the workspace.
 14. **Weekly report**: if today is Sunday in Manila, or no `weekly-report` issue was opened in the last 7 days, open one in plain words, numbered so Kurt can reply "undo 3".
 
@@ -80,6 +81,6 @@ Change Conductor rules, runtime text, safety parts, kernels, the quality gate or
 
 ## 6. Final message
 
-2 to 4 short plain lines for Kurt: run number, final grade, PASS or NOT_YET, retries, the learning result (what was adopted, tried with no gain, or held and why), and anything he must know (for example "Shadow mode finished: AUTO is now on"). No challenge text.
+2 to 4 short plain lines for Kurt: run number, final grade, PASS or NOT_YET, retries, the learning result (what was adopted, tried with no gain, or held and why), any yes/no questions for APPROVED lessons, and anything he must know (for example "Shadow mode finished: AUTO is now on"). No challenge text.
 
 If a sub-field proposal was opened: add its short map and one-line explanation, and end with the same "Yes or no" question.

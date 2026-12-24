@@ -13,12 +13,12 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Retries, everyday answers | 1 |
 | Retries, tests, challenges and high-stakes answers | 2 |
 | Grading runs per day (cap) | 15 |
-| Lesson trials per MLI run (cap) | 3 (one trial helper scores every blind pair of every trial; counts as 1 grading run). Raised from 1 a night by Kurt, 2026-12-25 02:25 |
+| Lesson trials per MLI run | ALL waiting candidates, every MLI run (Kurt, 2026-12-25 03:53: "I want all lesson to be processed every after MLI challenges"), after look-alikes are merged. One trial helper scores up to 40 blind pairs; more pairs, one more helper; each helper counts as 1 grading run. If the daily grading cap stops some, they are HELD in the priority order (Conductor P9.15 item 9) and go first next run |
 | Active lessons (cap) | 30 |
 | Lessons for expansion | FULL AUTO (Kurt, 2026-12-25 03:35: "make sure this can be perpetuated. I want it in full auto."): tags, proven counts, promotion to learned checks at proven 3, inheritance by every runtime, re-trial when a defect comes back, review every 30 days (Conductor P9.15). Listed in the weekly report; Kurt can undo any item |
 | Learned checks (cap) | 40 |
 | Nightly run and Sunday report | Done at the end of every MLI run (stage 6, 2026-12-24). No separate nightly task. Weekly report: first MLI run on a Sunday, or after 7 days without one |
-| MLI runs per day (cap) | 3 (each uses at most 4 grading runs: 1 grade, up to 2 retries, 1 trial) |
+| MLI runs per day (cap) | 3 (each uses 1 grade, up to 2 retries, and the trial helpers its candidates need) |
 | Learn from every MLI run | Required (Kurt, 2026-12-25 02:25: "the system has to learn every challenge"). Every run ends with a learning result: ADOPTED, NO GAIN, HELD or NOTHING TO LEARN (scheduled-run.md step 12) |
 | MLI schedule | Set by Kurt's chat commands; see [9-hippocampus/mli/schedule.md](../9-hippocampus/mli/schedule.md) |
 | Sub-field watch: review period | 30 days |
