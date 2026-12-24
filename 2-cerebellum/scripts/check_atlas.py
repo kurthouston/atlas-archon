@@ -389,6 +389,9 @@ def lessons_for_expansion():
         m = re.search(r'^\| Blind Test \| (.+?) \|$', open(card, encoding='utf-8').read(), re.M)
         if not m or not m.group(1).startswith(('PASSED', 'PENDING', 'IMPROVING')):
             errors.append(f'{os.path.relpath(card, ROOT)}: no Blind Test row (PASSED, PENDING or IMPROVING; P9.14)')
+    ck = os.path.join(ROOT, '3-brain-stem', 'CHECKUP.md')
+    if not os.path.exists(ck) or not re.search(r'^Last check-up: \d{4}-\d{2}-\d{2}', open(ck, encoding='utf-8').read(), re.M):
+        errors.append('3-brain-stem/CHECKUP.md: missing or no "Last check-up" date (P9.16)')
     c2 = os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-2-cerebellum.txt')
     if 'LEARNED CHECKS' not in open(c2, encoding='utf-8').read():
         errors.append('conductor part-2: no LEARNED CHECKS rule (P9.15)')

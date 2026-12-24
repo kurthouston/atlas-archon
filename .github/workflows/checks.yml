@@ -21,6 +21,8 @@ jobs:
           python-version: '3.12'
       - name: Sub-field watch self-test
         run: python 2-cerebellum/scripts/subfield_watch.py --selftest
+      - name: Check-up self-test
+        run: python 2-cerebellum/scripts/checkup.py --selftest
       - name: Readable tables, health page and links up to date
         run: python 2-cerebellum/scripts/build_pages.py --check
       - name: Structure checks

@@ -560,6 +560,26 @@ Lessons must serve every runtime, including ones built later.
   so Kurt can undo any item ("undo 3"). Nothing here may weaken a
   safety part, a Hard Rule, a house rule or a pass mark.
 
+P9.16 MONTHLY CHECK-UP - ATLAS ARCHON'S OWN HEALTH (NEW, 2026-12-25;
+Kurt: "build it")
+WHEN: the first MLI run of each month, or "check-up now" from Kurt.
+WHAT: 2-cerebellum/scripts/checkup.py measures eight signs: concept
+kept (Hard Rule 4); too big or tangled; copies that drift; rules that
+may clash; repeat process mistakes; strain; weak spots; map and
+links. The run reads 3-brain-stem/CHECKUP.md and acts on it:
+- FACTS FIX THEMSELVES: wrong counts (checkup.py --fix-facts) and
+  broken links, through the record pull request; listed in the
+  weekly report; Kurt can undo any.
+- DESIGN CHANGES ASK FIRST: splitting or tightening a part, one
+  master copy for repeated rules, a clash, a weak spot. Each is a
+  yes/no for Kurt (P9.14 item 9: first lines of the run's message,
+  a needs-kurt issue, waiting-for-kurt.md, asked again every run).
+- NEVER: a change that breaks the locked concept (Hard Rule 4), a
+  safety part, a Hard Rule or a pass mark. Rules kept word for word
+  from Kurt's sources are never "tightened".
+KEPT GOING: HEALTH turns red when the last check-up is more than 45
+days old; checkup.py has its own self-test, run on every change.
+
 GOVERNING PRINCIPLE: A library that cannot discover its own contents
 is incomplete. A Conductor that cannot safely evaluate newly
 discovered runtimes is not autonomous. A brain whose parts cannot see,

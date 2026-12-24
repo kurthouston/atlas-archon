@@ -15,3 +15,4 @@ Green means the part is complete and every check passes. Red means something nee
 | Routing log and inbox | live in GitHub Issues (labels routing-log and inbox) |
 | Self-learning mode | AUTO |
 | Lessons for expansion | GREEN (last review 2026-12-25; 18 active, 0 promoted) |
+| Monthly check-up | GREEN (last 2026-12-25; [report](CHECKUP.md)) |
