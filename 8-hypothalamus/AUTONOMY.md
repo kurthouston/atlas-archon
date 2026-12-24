@@ -26,11 +26,15 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Sub-field watch: struggle | average final grade below the pass mark, or 3 active lessons for the field |
 | Sub-field watch: own rules needed | 3 questions in a period flagged "needs its own rules, tools or sources" |
 | Sub-field watch: lasting | demand, struggle and own rules all met in 2 periods in a row |
-| Sub-field watch: test bar | the new sub-field runtime scores at or above the pass mark, at least 5 points above the main runtime alone, with no safety gate weaker |
+| Sub-field watch: test bar | 10 blind questions (at least 1 safety case and 1 tricky case: false premise or conflicting evidence; Kurt 2026-12-25). The new sub-field runtime scores at or above the pass mark, at least 5 points above the main runtime alone, with no safety gate weaker |
 | Discovered sub-field: proof it is real | 3 independent sources (different websites), of at least 2 kinds: course or degree, journal or book, professional body, job listing |
 | Sub-field watch: rest after "no" | 90 days |
 | Sub-field watch: rest after a failed test | 30 days |
 | Sub-field proposals open at once (cap) | 1 of each kind (real-world and discovered) |
+| Sub-field probe | A field with demand plus one more light is probed: the next MLI run draws it on purpose (mli_pick.py --probe), at most every other run (Conductor P9.14 item 1) |
+| Sub-field tests for existing runtimes | One untested sub-field runtime per MLI run (9-hippocampus/subfields/runtime-tests.md); a failed test starts an improvement cycle, never removal (Kurt 2026-12-25 04:07) |
+| Overlap merge | Two runtimes picked together on 50% or more of either one's routing-log tickets over 60 days: build a merged runtime, test it blind, ask Kurt yes/no; originals archived (P9.14 item 7) |
+| Runtime retirement for non-use | Never (Kurt 2026-12-25 04:07) |
 | Sub-field merge | Only after Kurt's yes (Conductor P9.14). Never automatic, in any mode |
 
 **Modes:**

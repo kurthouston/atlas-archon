@@ -178,6 +178,22 @@ def lesson_counts(text=None):
     return out
 
 
+def mli_grades(text=None):
+    """MLI final grades by ISCED broad field and date (Conductor P9.14 item 2, 2026-12-25).
+    MLI domain IDs 1-10 map to ISCED broad fields 01-10; domain 11 maps to 00."""
+    text = read('9-hippocampus/mli/results.md') if text is None else text
+    out = []
+    for line in text.splitlines():
+        m = re.match(r'^\| \d+ \| (\d{4}-\d{2}-\d{2}) \|[^|]*\|[^|]*\| \d+ \(([\d, ]+)\) \|(?:[^|]*\|){3}\s*(\d+)', line)
+        if not m:
+            continue
+        date = datetime.fromisoformat(m.group(1) + 'T12:00:00+08:00')
+        for d in m.group(2).split(','):
+            d = int(d.strip())
+            out.append((date, '00' if d == 11 else f'{d:02d}', int(m.group(3))))
+    return out
+
+
 def decisions(text=None):
     """(kind, key) -> (date, decision) of the latest decision row."""
     text = read(DECISIONS) if text is None else text
@@ -212,7 +228,7 @@ def evidence(text=None):
 
 
 # ---------------------------------------------------------------- the lights
-def assess(tickets, now, s, mains, have, lessons, decided, proof):
+def assess(tickets, now, s, mains, have, lessons, decided, proof, mli=()):
     P = timedelta(days=s['period'])
     rows = [r for r in (parse_ticket(t) for t in tickets) if r and not r['test']]
     windows = [(now - P * (i + 1), now - P * i) for i in range(s['periods'])]
@@ -236,10 +252,14 @@ def assess(tickets, now, s, mains, have, lessons, decided, proof):
             avg = round(sum(grades) / len(grades), 1) if grades else None
             share = round(100 * len(mine) / len(parent)) if parent else 0
             gaps = sum(r['gap'] for r in mine)
+            mg = [g for (dt, b, g) in mli if b == broad and start <= dt < end]
+            mli_hard = len(mg) >= 2 and sum(mg) / len(mg) < pass_mark   # MLI runs in this field fail on average
             periods.append({'n': len(mine), 'share': share, 'avg': avg, 'gaps': gaps,
                             'demand': len(mine) >= s['demand_n'] or
                             (share >= s['demand_share'] and len(mine) >= s['demand_min']),
-                            'struggle': (avg is not None and avg < pass_mark) or n_lessons >= s['struggle_lessons'],
+                            'struggle': (avg is not None and avg < pass_mark) or n_lessons >= s['struggle_lessons']
+                            or (mli_hard and len(mine) > 0),
+                            'mli_hard': mli_hard,
                             'own': gaps >= s['own_rules_n']})
         cur = periods[0]
         signs = {'demand': cur['demand'], 'struggle': cur['struggle'], 'own': cur['own'],
@@ -264,6 +284,8 @@ def assess(tickets, now, s, mains, have, lessons, decided, proof):
             status = 'NEEDS PROOF IT IS REAL'
         elif four:
             status = 'READY TO BUILD'
+        elif cur['demand'] and (cur['struggle'] or cur['own']):
+            status = 'PROBE'   # steer the next MLI draw toward this field (P9.14 item 1)
         out.append({'kind': kind, 'key': key, 'label': label, 'code': code, 'main': main,
                     'pass_mark': pass_mark, 'periods': periods, 'signs': signs, 'lessons': n_lessons,
                     'sources': (n_src, n_kinds), 'status': status})
@@ -277,7 +299,7 @@ def assess(tickets, now, s, mains, have, lessons, decided, proof):
             else:
                 open_now += 1
     order = ['READY TO BUILD', 'NEEDS PROOF IT IS REAL', 'READY (queued: proposal cap)',
-             'BUILT, WAITING FOR KURT', 'WATCHING']
+             'BUILT, WAITING FOR KURT', 'PROBE', 'WATCHING']
     return sorted(out, key=lambda r: (order.index(r['status']) if r['status'] in order else 9,
                                       -sum(r['signs'].values()), r['key']))
 
@@ -332,7 +354,7 @@ def report(results, now, s):
     return '\n'.join(lines) + '\n'
 
 
-def run(tickets, now=None, write=True, s=None, mains=None, have=None, lessons=None, decided=None, proof=None):
+def run(tickets, now=None, write=True, s=None, mains=None, have=None, lessons=None, decided=None, proof=None, mli=None):
     now = now or datetime.now(timezone.utc)
     s = s or settings()
     if mains is None or have is None:
@@ -340,7 +362,8 @@ def run(tickets, now=None, write=True, s=None, mains=None, have=None, lessons=No
     lessons = lesson_counts() if lessons is None else lessons
     decided = decisions() if decided is None else decided
     proof = evidence() if proof is None else proof
-    results = assess(tickets, now, s, mains, have, lessons, decided, proof)
+    mli = mli_grades() if mli is None else mli
+    results = assess(tickets, now, s, mains, have, lessons, decided, proof, mli)
     if write:
         path = os.path.join(ROOT, REPORT)
         os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -389,7 +412,7 @@ def selftest():
     def st(kind, key):
         return res.get((kind, key), {}).get('status')
     expect = {(REAL, '0913'): 'READY TO BUILD', (REAL, '0914'): 'READY (queued: proposal cap)',
-              (REAL, '0411'): 'WATCHING', (REAL, '0732'): 'WATCHING', (REAL, '0912'): 'HAS A RUNTIME',
+              (REAL, '0411'): 'WATCHING', (REAL, '0732'): 'PROBE', (REAL, '0912'): 'HAS A RUNTIME',
               (REAL, '0915'): 'RESTING (Kurt said no)',
               (DISC, slug('Drone crop spraying')): 'READY TO BUILD',
               (DISC, slug('Moon-phase planting')): 'NEEDS PROOF IT IS REAL'}
@@ -398,6 +421,10 @@ def selftest():
         bad.append('a TEST ticket was counted')
     if (REAL, '0811') in res:
         bad.append('discovered-topic tickets were also counted as the official field')
+    mres = {(r['kind'], r['key']): r for r in run(t, now, False, s, mains, have, {}, decided, proof,
+             [(now - timedelta(days=3), '04', 60), (now - timedelta(days=5), '04', 62)])}
+    if not mres[(REAL, '0411')]['periods'][0]['mli_hard']:
+        bad.append('MLI failures in field 04 did not count as hard')
     if res[(REAL, '0732')]['signs']['lasting']:
         bad.append('a one-month spike was called lasting')
     if res[(REAL, '0411')]['signs']['struggle']:
@@ -436,8 +463,10 @@ def main():
     results = run(tickets, now)
     pick = lambda st: [{'kind': r['kind'], 'field': r['label'], 'closest_official': r['code'],
                         'main': r['main']} for r in results if r['status'] == st]
+    probe = sorted({int(r['code'][:2]) or 11 for r in results if r['status'] == 'PROBE'})
     print(json.dumps({'checked': len(results), 'ready_to_build': pick('READY TO BUILD'),
-                      'needs_proof_it_is_real': pick('NEEDS PROOF IT IS REAL')}))
+                      'needs_proof_it_is_real': pick('NEEDS PROOF IT IS REAL'),
+                      'probe': pick('PROBE'), 'probe_mli_domains': probe}))
 
 
 if __name__ == '__main__':

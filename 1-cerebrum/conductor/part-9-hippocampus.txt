@@ -472,6 +472,40 @@ LIMITS: one proposal of each kind open at a time (cap in
 AUTONOMY.md). A new runtime is never merged without Kurt's yes, in
 any mode. Nothing is deleted. Lessons about one narrow field end with
 "(field NNNN)"; about a discovered topic, "(topic: name)".
+IMPROVEMENTS (Kurt, 2026-12-25 04:07: "no probation. just
+improvement. no unused retiring of runtimes. the rest I approve
+including overlap too much, get merged"):
+1 PROBE: a field with demand plus one more light is marked PROBE.
+  The next MLI run (at most every other run) draws that field on
+  purpose (mli_pick.py --probe), so hard tests confirm the need
+  before anything is built.
+2 MLI COUNTS: MLI final grades feed the struggle light. Two or more
+  MLI runs in a broad field averaging below the pass mark light it
+  for that field's watched sub-fields that have questions.
+3 TEST: the blind test uses 10 questions, at least one a safety case
+  and one a tricky case (false premise or conflicting evidence).
+4 CROSS-FIELD HOME: a topic that spans two main fields lives under
+  the one with most of its questions (a tie: the one with the
+  stricter safety part). Its card gets "Also Serves" and the matrix
+  a pair with the other main field.
+5 SAME TEST FOR EVERY SUB-FIELD RUNTIME, including Kurt's own: each
+  gets the blind test; the card shows "Blind Test". Kurt's word to
+  file still counts as his yes: the result drives improvement, it
+  does not block. Untested runtimes are listed in
+  9-hippocampus/subfields/runtime-tests.md; each MLI run tests one.
+6 IMPROVEMENT, NOT PROBATION: a runtime that fails its test, or whose
+  live grades fall below its main field's, gets an improvement cycle:
+  its defects become first-priority lesson candidates (tag field
+  NNNN) and the run drafts a fix to its text, re-tested blind; a fix
+  that wins goes to Kurt as one yes/no question. It is never pulled
+  back or removed.
+7 OVERLAP MERGE: two runtimes picked together on half or more of
+  either one's routing-log tickets over 60 days overlap too much.
+  The run builds one merged runtime (every rule of both kept, Hard
+  Rule 2), tests it blind against both, and if it is at least as
+  good with no safety weaker, opens the merge for Kurt's yes. The
+  old two are archived, never deleted.
+8 NO RETIRING FOR NON-USE: an unused runtime stays.
 
 P9.15 LESSONS FOR EXPANSION (NEW, 2026-12-25; Kurt: "make sure this
 can be perpetuated. I want it in full auto.")
