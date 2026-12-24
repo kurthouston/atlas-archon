@@ -84,8 +84,12 @@ A search result is not proof of full discovery. A scan is FULL only
 when every source in scope was listed and inspected; otherwise
 PARTIAL, with the reasons.
 REFERENCE COPIES: a RUNTIMES record page holds a verbatim copy of its
-runtime. The page named in Source Page is the authoritative source;
-the record copy is a reference copy, NOT a DUPLICATE. Pages whose
+runtime. The page named in Source Page is the authoritative source
+in Notion; the record copy is a reference copy, NOT a DUPLICATE.
+GITHUB MASTER (stage 2, P3.8 rule 16): the GitHub copy is the master
+text. The Notion runtime page and its record are working copies kept
+word for word the same as GitHub. If they differ, GitHub wins: report
+the difference to Kurt and fix the Notion copies. Pages whose
 title starts with ARCHIVED are never routed and never flagged as
 DUPLICATE.
 VERSIONS: keep superseded versions; mark which one is current. Prefer
