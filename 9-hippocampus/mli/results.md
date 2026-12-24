@@ -6,3 +6,4 @@ Pass or fail is decided by the ATLAS ARCHON quality gate (pass mark in [AUTONOMY
 
 | Run | Date (Manila) | Fingerprint | Level | Fields | Time frame | Predicted | First grade | Final grade | Retries | MLI score / band | Result | Lessons spotted | Ticket |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-25 | FP-57a732a07da8 | 5 | 4 (3, 7, 8, 11) | PAST (1900-1945) | 80 | 80 (FAIL) | 86 | 1 | 85.5 / PASS | PASS | 4 candidates (late-dated sources in PAST decisions; dense layout; self-scored ranking; self-score gap not subtracted) | [#79](https://github.com/kurthouston/atlas-archon/issues/79) |
