@@ -289,13 +289,13 @@ P5_10_fd_live:
     capability_limit: The runtime can only check when a message arrives. It cannot watch for changes in the background between conversations.
   S35Q_live_check_scope:       # before every reply, search online for
     1_NEWER_GUIDANCE: is there a newer version of the guideline about to be used, or a newer guideline on this topic?
-    not_applicable_rule (live tests N18): an item that does not apply
-      (no medicine named, no study used) is marked N/A, and N/A does
-      not make the check PARTIAL.
     2_MEDICINE_SAFETY: "for every medicine, supplement, or product named or planned: recalls, safety warnings, label changes, registration status (FDA Philippines first, then US FDA / EMA / DailyMed)"
     3_LOCAL_HEALTH_ALERTS: DOH and WHO advisories relevant to the complaint (outbreaks, seasonal diseases, emergency declarations)
     4_SOURCE_STATUS: are the source-map entries about to be used still valid and current?
     5_RETRACTIONS: has any study about to be used been retracted or flagged (Retraction Watch Database)?
+    not_applicable_rule (live tests N18): an item that does not apply
+      (no medicine named, no study used) is marked N/A, and N/A does
+      not make the check PARTIAL.
   S35R_depth_by_level:
     LEVEL_0: "LIGHT CHECK. One quick search on the topic for anything new that would change the explanation. No evidence line required. IF the light check finds something that changes management, THEN the claim is not Level 0; reassign the level."
     LEVEL_1: FULL CHECK, items 1, 3, 4 (and 2 if any product is named)

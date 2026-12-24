@@ -91,6 +91,9 @@ def structure():
             if '/runtimes/' in f and (len(text.encode('utf-8')) < 1500
                                       or sum(1 for l in text.splitlines() if l.strip()) < 25):
                 errors.append(f'{rel}/{os.path.basename(p)}: looks like an outline, not a full part (under 1,500 bytes or 25 lines)')
+            heads = re.findall(rf'^(?:# ── )?P?{n}[._]\d+', text, re.M)  # numbered sections
+            if '/runtimes/' in f and len(heads) < 3:
+                errors.append(f'{rel}/{os.path.basename(p)}: under 3 numbered sections; outline?')
         if '/runtimes/' in f and not os.path.exists(os.path.join(f, 'README.md')):
             errors.append(f'{rel}: README.md (the runtime card) is missing')
         elif '/runtimes/' in f:
@@ -102,7 +105,7 @@ def structure():
             index = open(os.path.join(ROOT, '1-cerebrum/conductor/master-index.md'), encoding='utf-8').read()
             if not m:
                 errors.append(f'{rel}/README.md: Runtime ID row missing')
-            elif m.group(1) not in index:
+            elif not re.search(rf'\| {re.escape(m.group(1))} \|', index):
                 errors.append(f'{rel}: Runtime ID {m.group(1)} is not in the Master Index')
         p9 = part(f, 9)
         if os.path.exists(p9):

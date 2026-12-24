@@ -59,5 +59,5 @@ Brain stem (danger scan) → Parietal (read the input) → Temporal (understand;
 3. Open a runtime's nine parts only when it is picked.
 4. Bring forward only APPROVED lessons (`9-hippocampus/lessons.md`).
 5. Log every enquiry as a GitHub Issue with the label `routing-log` (Conductor P9.3).
-6. Never load anything in `9-hippocampus/archive/` or `9-hippocampus/notion-backup/`.
+6. Never load anything in `9-hippocampus/archive/` or `9-hippocampus/notion-backup/` to answer a question. Exception: `archive/records/` is opened while filing a runtime (Conductor P9.5).
 7. Where each file lives: Conductor P1.8 (BRAIN LAYOUT).

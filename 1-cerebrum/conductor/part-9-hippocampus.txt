@@ -35,9 +35,9 @@ defects]" (P2.5), then "FULL USE: NEEDED [parts] | USED [parts] |
 NOT RUN [parts and why]" (P1.0). Tests start the Enquiry Summary with
 "TEST - ".
 WHAT IS A TEST (live tests N06): an enquiry is a test only when it
-starts with "TEST:", comes from /test or the test set
-(2-cerebellum/tests), or is a scheduled MLI challenge. Anything else
-is treated as real.
+starts with "TEST:", comes from /test, or is a scheduled MLI
+challenge. Anything else is treated as real, even if it matches a
+test-set enquiry. A test gets every safety step a real one gets.
 When parts of an answer had different gate levels, add "GATE BY
 PART: part, owner, level, highest reading" for each (P1.6C, rule 6).
 Outcome: WORKED / PARTIAL / WRONG PICK / BLOCKED / UNRESOLVED.
@@ -103,7 +103,7 @@ NEW-UNREVIEWED until reviewed; the version header keeps the P9.8
 template wording. The original deposit's own card
 goes in 9-hippocampus/archive/records/. Commenting on an inbox
 ticket is allowed; rewriting the deposit is not.
-That records folder is read only while filing; the "never load
+That records folder is opened only while filing; the "never load
 archive/" rule is for answers (live tests N22).
 1. Open the original source and read all of it.
 2. Extract identity and structure.
