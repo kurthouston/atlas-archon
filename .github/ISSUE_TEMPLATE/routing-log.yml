@@ -1,5 +1,5 @@
 name: Routing log entry
-description: One enquiry handled by ATLAS ARCHON (usually written by Claude).
+description: One enquiry handled by ATLAS ARCHON (usually written by Claude). One box per field the Conductor's LOG rule asks for (P9.3).
 title: "Log: "
 labels: ["routing-log"]
 body:
@@ -7,13 +7,14 @@ body:
     id: summary
     attributes:
       label: Enquiry summary (generic, no names or personal details)
+      description: Tests start with "TEST - "
     validations:
       required: true
   - type: input
     id: field
     attributes:
       label: Field of study (ISCED-F code and name)
-      description: The narrowest field the enquiry belongs to, 4 digits, for example "0913 Nursing and midwifery". Feeds the sub-field watch (Conductor P9.14)
+      description: The narrowest field the enquiry belongs to, 4 digits, for example "0913 Nursing and midwifery". Write "none (governance)" for rule changes and system questions. Feeds the sub-field watch (Conductor P9.14)
   - type: input
     id: topic
     attributes:
@@ -23,27 +24,92 @@ body:
     id: grade
     attributes:
       label: Final grade (0 to 100)
-      description: The quality-gate score of the final answer, if it was graded
+      description: The independent quality-gate score, if graded; otherwise "not graded yet" and add the label grade-later after filing (P2.8). Then the pass mark used (85 or 90)
+  - type: input
+    id: selfscore
+    attributes:
+      label: Self-score and adjusted upper bound
+      description: The answer's own self-score, then the self-score minus the last known gap (lessons)
   - type: dropdown
     id: ownrules
     attributes:
       label: Needs its own rules, tools or sources?
-      description: Did a good answer need rules, tools or sources the lead runtime does not have? If yes, say what in the outcome box
+      description: Did a good answer need rules, tools or sources the lead runtime does not have? If yes, say what in "Defects and fixes"
       options:
         - "No"
         - "Yes"
   - type: textarea
-    id: routing
+    id: settings
     attributes:
-      label: Routing
-      description: Mode, settings, scan coverage, lead / support / kernel runtimes and versions, percentages, tools and why
+      label: Mode and settings
+      description: Opening-menu choices (or defaults), depth, approach, language, country used and why (COUNTRY ORDER)
+  - type: input
+    id: scan
+    attributes:
+      label: Scan coverage
+      description: LIGHT or FULL scan and its counts (P5.4)
   - type: textarea
+    id: runtimes
+    attributes:
+      label: Runtimes, versions and percentages
+      description: Lead, support and kernel runtimes with versions, scores and percentages; recipe used, if any
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility check
+      description: Pair labels from the compatibility matrix and any clash with how it was resolved
+  - type: textarea
+    id: tools
+    attributes:
+      label: Tools and why
+  - type: input
+    id: predicted
+    attributes:
+      label: Predicted outcome
+      description: Written before the answer (P2.7)
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage reached
+      options:
+        - IDENTIFIED
+        - SELECTED
+        - LOADED
+        - APPLIED
+        - EXECUTED
+        - VERIFIED
+        - COMPLETED
+  - type: dropdown
     id: outcome
     attributes:
-      label: Prediction, outcome and gap
-      description: Predicted outcome, stage reached, outcome, gap, surprise, verification evidence
+      label: Outcome
+      options:
+        - WORKED
+        - PARTIAL
+        - WRONG PICK
+        - BLOCKED
+        - UNRESOLVED
+  - type: input
+    id: gap
+    attributes:
+      label: Outcome gap and surprise
+      description: Gap between prediction and outcome (P3.10); surprise YES or NO, and why (P3.11)
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Verification evidence
+      description: 'Starts "ANSWER: [rating] | PROCESS: [ok or defects]", then "FULL USE: NEEDED ... | USED ... | NOT RUN ...", then "GATE BY PART: ..." lines when parts had different gate levels'
+  - type: input
+    id: notfiled
+    attributes:
+      label: Hand-offs not filed
+      description: Runtimes the enquiry needed that are not filed yet (P4.4 rule 6), for example ATLAS VERITAS
+  - type: textarea
+    id: defects
+    attributes:
+      label: Defects and fixes
   - type: textarea
     id: followup
     attributes:
       label: Feedback and follow-up
-      description: User feedback, defects and fixes, follow-up action
+      description: User feedback and follow-up action

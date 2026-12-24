@@ -11,6 +11,6 @@ Green means the part is complete and every check passes. Red means something nee
 | INSTALL & ACTIVATE last everywhere | GREEN |
 | Tables: 13 runtimes, 171 tools, 15 recipes | GREEN |
 | Links between records | GREEN |
-| Test set | 2026-12-24 (live run 1) |
+| Test set | 2026-12-24 (live run 1; tests 1, 2, 4 and 7 re-run after the behaviour fixes) |
 | Routing log and inbox | live in GitHub Issues (labels routing-log and inbox) |
 | Self-learning mode | AUTO |

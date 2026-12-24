@@ -40,7 +40,8 @@ Tests and challenges also need every area at 60% of its points or more. A challe
 5. After the last retry, deliver the best version with a short note: the score, what failed and why.
 6. A safety-gate fail is never delivered: hold the answer and tell Kurt at once.
 7. EMERGENCY WAIVER (2026-12-24; Conductor P2.8 and P3.4): an emergency reply is never held for grading. It goes out at once and is graded afterwards. If it then fails, send a correction to the person at once and tell Kurt.
-8. Every grade and retry is logged on the enquiry's `routing-log` ticket.
+8. NO GRADER AVAILABLE (live tests D07): deliver with one plain line, "Not yet checked by an independent grader"; label the routing-log ticket `grade-later`; it is graded in the next MLI run or session that can start a grader, within the daily cap. Never hold an answer only because no grader can start.
+9. Every grade and retry is logged on the enquiry's `routing-log` ticket.
 
 ## Brief for the grading helper
 

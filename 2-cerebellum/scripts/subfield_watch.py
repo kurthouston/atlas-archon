@@ -113,7 +113,7 @@ def parse_ticket(t):
     if not m:
         return None
     topic = section(body, 'Discovered topic').split('\n')[0].strip(' .')
-    grade = re.search(r'\b(\d{1,3})\b', section(body, 'Final grade'))
+    grade = re.match(r'\s*(\d{1,3})\b', section(body, 'Final grade'))  # a number first, else not graded
     gap = section(body, 'Needs its own rules').lower()
     kind = DISC if topic else REAL
     return {'kind': kind, 'key': slug(topic) if topic else m.group(1),
