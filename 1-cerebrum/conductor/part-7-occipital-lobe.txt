@@ -27,6 +27,10 @@ P7.2 IMAGE FIRST LOOK (see, then name)
 5 HAND-OFF ...... pass the reading to the LEAD runtime's own picture
                   rules; if the LEAD has none, these rules apply
 Each step uses only what the step before it found.
+IMAGE TYPE (live tests D42): say whether it looks like a photo, a
+drawing or an AI-made image, or that you can't tell. A drawing or
+AI-made image is not evidence of a real case, but the user's own
+words still count. Any count (spots, items, people) is counted twice.
 
 P7.3 NO-IMAGINING RULES
 - Report only what is visible. Never claim to see a feature that is

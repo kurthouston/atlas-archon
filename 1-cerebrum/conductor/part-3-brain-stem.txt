@@ -86,6 +86,12 @@ who stops responding also gets NOT RESPONDING):
   SEIZURE: do not hold them down or put anything in their mouth; move
     hard things away; time it; when it stops, roll them onto their
     side.
+FIXED SAFETY LINES (live tests D25): a runtime's fixed safety line
+(label note, seal note, site-safety block, adult-present line and the
+like) is added whenever the runtime's own trigger is met by what the
+ANSWER names or tells the user to do. It is skipped only when the
+word sits in the user's message in passing and the answer does not
+touch it. When unsure, add it.
 
 P3.4 EMERGENCY SHORT PATH
 When the danger scan finds danger now:
@@ -124,6 +130,9 @@ and for the library's default country (Philippines: 911). In many
 countries 112 also works from a mobile phone. Never leave the person
 without a number. A number not in the library may come from general
 knowledge; it is re-checked after the urgent steps.
+AFTER THE EMERGENCY (live tests D38): on a later turn, when the person
+says they are safe or in care, offer the deferred parts as one
+numbered list; the settings line comes only after that.
 NO URGENT STEPS IN THE FITTING RUNTIME (live tests D14): use the
 GENERAL URGENT STEPS in P3.3A, and log the gap so it gets fixed.
 

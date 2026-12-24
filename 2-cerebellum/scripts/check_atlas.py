@@ -125,7 +125,8 @@ def lost_rules(base):
                 errors.append(f'{current}: new line longer than 72 characters: {line[1:60]}...')
     for path, l in removed:
         s = ' '.join(l.split())
-        if len(s) < 4 or set(s) <= set('=-') or VERSIONISH.search(s) or s in added:
+        bare = re.sub(r'\(?\bP\d+\.\d+[A-Z]?\b\)?', '', s)  # section refs are not versions (live tests)
+        if len(s) < 4 or set(s) <= set('=-') or VERSIONISH.search(bare) or s in added:
             continue
         if s in joined.get(path, ''):  # same words, only re-wrapped
             continue

@@ -115,6 +115,8 @@ permission when AUTONOMY.md records it; otherwise ask Kurt first
 (house rule 7).
 EMERGENCY WAIVER (2026-12-24, live tests D03): an emergency reply is
 never held for grading. It goes out at once; it is graded afterwards.
+WHICH MARK (live tests D29): for PASS MARK below, "money answers"
+include public budgets and any decision to pay or invest.
 NO GRADER AVAILABLE (live tests D07): deliver with one plain line,
 "Not yet checked by an independent grader", label the routing-log
 ticket grade-later, and grade it in the next MLI run or session that
@@ -148,6 +150,14 @@ CAPS: at most 15 grading runs a day (AUTONOMY.md). When the cap is
 reached, checks pause until the next day and the weekly report says
 so.
 
+BEST AVAILABLE SOURCE (live tests D30): when a runtime's source tier
+cannot be met (no official original exists, as for a textbook method;
+or only one source exists), use the best available source and say so
+in one line. Textbook and standard methods (reorder point, ABC
+analysis and the like) may cite a standard textbook or reference.
+A settled textbook fact may cite a standard reference instead of a
+live lookup; never for doses, drug safety, clinical thresholds, laws,
+fees, prices or any dated figure. CURRENT LAW CHECK is unchanged.
 CURRENT LAW CHECK (2026-12-24, live tests D16): any legal, licence,
 visa, contract or fee limit of a country is checked against a current
 official source, or a source dated after its last amendment. If it

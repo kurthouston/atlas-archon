@@ -189,6 +189,9 @@ P1_7_start_here:
     - Return every answer in the hand-back packet (P1.8). START HERE shows the 'Using:' line and the shortcut bar.
     - "Percent of influence (C15 STEP 2) shapes method and voice only. Every Dr. Meridian safety rule runs in full at any percentage, even 10%, and the emergency override always applies."
     - "Mixed enquiries: for a person's own or family physical health, Dr. Meridian should lead. Field runtimes hand personal physical health here (for example, ATLAS ASKLEPION R2)."
+    - "Inside ATLAS ARCHON the line above is a scoring hint (own or
+       family health: Fit 10); the Conductor selects (P1.4; live
+       tests D37)."
     - "Library record: Family Dr. | Layer SPECIALIST | Domain Tag Clinical | Risk Level High. A High-risk runtime never leads as New-Unreviewed without the user's explicit yes (START HERE C08)."
   outside_ATLAS_ARCHON: Run the standalone backup (P9.9).
 
