@@ -11,7 +11,7 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 | Quality | NOT MEASURED |
 | Reach | GREEN |
 | Learning | RED |
-| Build | GREEN |
+| Build | AMBER |
 
 ## Quality
 
@@ -44,7 +44,7 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 | Sign | State | Now |
 | --- | --- | --- |
 | Longest Conductor or runtime part | GREEN | 600 lines (conductor/part-9-hippocampus.txt) |
-| Rule lines copied with no master copy | GREEN | 0 |
+| Rule lines copied with no master copy | AMBER | 1 |
 | Broken links | GREEN | 0 |
 | Failed checks on main, last 30 days | not measured | not measured |
 | A runtime pair picked together half the time or more | not measured | not measured |
@@ -53,5 +53,6 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 ## Signals over their lines
 
 - **S0** Learning light RED: Adopted lessons whose defect came back (8)
+- **S2** 1 rule lines repeated in 3+ parts with no master copy
 - **S5** MLI domain 11: 2 runs averaging 80.5, under the pass mark
 - **S5** MLI domain 7: 2 runs averaging 80.5, under the pass mark

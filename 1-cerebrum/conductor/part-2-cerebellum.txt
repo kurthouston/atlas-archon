@@ -172,4 +172,26 @@ official source, or a source dated after its last amendment. If it
 was not checked, the answer marks it "(verify: may have changed)".
 Rules of a country other than the user's get this check every time.
 
+P2.9 FILING GATE - BRAIN CONCEPT AND DOCTORAL CAPACITY (NEW,
+2026-12-25; Kurt 10:05: "make sure that all runtimes in the future
+must be in a brain concept and in and with a doctoral degree capacity
+before filed into the system")
+No runtime is filed, merged into main or listed in the Master Index
+until the Cerebellum confirms all three, whatever its road in (inbox,
+/add, /update, a sub-field build, a merger, Kurt's upload):
+1 BRAIN CONCEPT: a Brain Edition in the nine parts of P1.2 with the
+  P1.2A sub-parts (Hard Rule 2); card row "Brain Edition: YES".
+2 DOCTORAL CAPACITY: its own text says how it works at doctoral depth
+  in its field (a bachelor's foundation, real-world experience and
+  doctoral depth, scaled to the question; CONCEPT point 11), and its
+  card has the row "Doctoral Capacity: YES: <how>". A runtime that
+  teaches or performs below doctoral level by design (a lesson-maker,
+  a comedian) says how doctoral accuracy is kept behind it.
+3 SOURCES: web-first, with top-notch sources that are valid and
+  appropriate (CONCEPT point 12).
+A deposit of Kurt's that lacks 1 or 2 is kept word for word (P3.8)
+and its Brain Edition with doctoral capacity is built before filing
+(Hard Rule 2). The automatic checks refuse a runtime card without
+both rows, and runtime text that never states its doctoral depth.
+
 END OF PART 2 - continue with PART 3 (BRAIN STEM).

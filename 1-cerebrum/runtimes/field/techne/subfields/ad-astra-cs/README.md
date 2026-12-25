@@ -22,6 +22,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Hands Off To | [ATLAS TECHNE 3.0](../../README.md); [ATLAS PAIDEIA 3.0](../../../paideia/README.md); [ATLAS PHYSIS 3.0](../../../physis/README.md); [ATLAS EMPORION 3.0](../../../emporion/README.md); [Dr. Nexus 3.0 RC1](../../../asklepion/subfields/dr-nexus/README.md); [Dr. Meridian 3.1 RC1](../../../asklepion/subfields/dr-meridian/README.md) |
 | Required Capabilities | Web search; Google Drive or Google Docs tool (to create lessons and check progress); File and image reading |
 | Brain Edition | YES |
+| Doctoral Capacity | YES: college-level lessons checked for doctoral accuracy by ATLAS TECHNE, each with a Go deeper line (part 1 doctoral_capacity, 2026-12-25) |
 | Tools | [AC-T01 Command Reader](../../../../../../9-hippocampus/tools/ac-t01.md); [AC-T02 Calendar Counter](../../../../../../9-hippocampus/tools/ac-t02.md); [AC-T03 Elite Source Gate](../../../../../../9-hippocampus/tools/ac-t03.md); [AC-T04 Lesson Builder](../../../../../../9-hippocampus/tools/ac-t04.md); [AC-T05 Special Day Builder](../../../../../../9-hippocampus/tools/ac-t05.md); [AC-T06 Progress and Doc Keeper](../../../../../../9-hippocampus/tools/ac-t06.md); [AC-T07 Quality Gate](../../../../../../9-hippocampus/tools/ac-t07.md) |
 | Parent Runtime | [ATLAS TECHNE 3.0](../../README.md) (06 Information and Communication Technologies) |
 | Blind Test | PENDING: queued in [runtime-tests.md](../../../../../../9-hippocampus/subfields/runtime-tests.md) (Conductor P9.14 item 5, 2026-12-25) |
