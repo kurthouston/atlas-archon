@@ -4,11 +4,11 @@ Kurt controls this by chat command (Conductor P9.13). Claude updates this page e
 
 | Setting | Value |
 | --- | --- |
-| State | PAUSED (Kurt, 2026-12-25 09:54: "first pause the MLI challenges schedule"); "MLI resume" turns it back on |
+| State | ON (Kurt, 2026-12-25 10:11: "MLI resume"); runs until Kurt says "MLI pause" or "MLI stop" |
 | When | Every 2 days at 12:00 am (midnight), Manila time: on odd dates (25, 27, 29, 31, then 1, 3, 5...). At the end of a 31-day month two runs fall one day apart (31st and 1st) |
 | Time zone | Asia/Manila |
 | Scheduled task name | ATLAS MLI challenge run (approval setting: automatic) |
-| Last change | 2026-12-25 09:54: Kurt paused it (the scheduled task is turned off; no run on Dec 27). Before: 2026-12-24 13:54, once every 2 days |
+| Last change | 2026-12-25 10:11: Kurt resumed it (next run Dec 27, 12:00 am Manila). Before: paused 2026-12-25 09:54; set to once every 2 days 2026-12-24 13:54 |
 | Runs per day (cap) | 3 (see AUTONOMY.md) |
 
 **Commands:** "MLI schedule [when] [time]", "MLI pause", "MLI resume", "MLI stop", "MLI run now", "MLI status", "MLI history", "MLI report".
