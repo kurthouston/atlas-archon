@@ -6,8 +6,9 @@
 | --- | --- |
 | [kernels/](kernels/) | CBPR 1.5-U and ATLAS WORKS 2.0: base rules always on under every answer |
 | [HEALTH.md](HEALTH.md) | The vital signs: green or red for every part (built automatically) |
+| [GROWTH.md](GROWTH.md) | The four growth lights (Quality, Reach, Learning, Build) and the signals over their lines (built automatically; Hard Rule 5) |
 | [CHECKUP.md](CHECKUP.md) and [checkup-snapshot.json](checkup-snapshot.json) | The monthly check-up of Atlas Archon's own health (Conductor P9.16) |
 
 **Sub-parts:** 3a Reticular formation (danger scan and safety net), 3b Midbrain dopamine centre (the learning signal: predicted vs real result), 3c Locus coeruleus (surprise alarm and one re-check).
 
-The four Hard Rules and the house rules are in Conductor parts 1 and 3 (`../1-cerebrum/conductor/`).
+The five Hard Rules and the house rules are in Conductor parts 1 and 3 (`../1-cerebrum/conductor/`).

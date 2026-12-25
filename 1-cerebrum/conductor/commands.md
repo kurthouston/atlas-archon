@@ -34,4 +34,12 @@ P1.10 COMMANDS (was C13)
   re-rated recipes, pruning review and proposals (P9.10, P9.11); changes
   nothing without Kurt's yes. /map: show the wiring map and any broken
   or retired links (P1.12).
+growth status: the four growth lights and what each means now
+  (P4.14). growth map: the top 5 places to grow next, with evidence.
+growth now: one growth cycle now (GROWTH-RULES G6). growth focus
+  [field]: that field first for 30 days. growth pause / growth resume:
+  growth building stops or starts; records and checks keep running.
+yes GR-NNN / no GR-NNN: Kurt decides one growth proposal (yes merges
+  it, MERGE LOCK; no rests it). undo GR-NNN: revert it by pull request
+  (the command is Kurt's yes for that undo); nothing is lost.
 ```

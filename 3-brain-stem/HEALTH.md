@@ -16,3 +16,4 @@ Green means the part is complete and every check passes. Red means something nee
 | Self-learning mode | AUTO |
 | Lessons for expansion | GREEN (last review 2026-12-25; 18 active, 0 promoted) |
 | Monthly check-up | GREEN (last 2026-12-25; [report](CHECKUP.md)) |
+| Growth | 2 of 4 lights green; growing next: Learning; not measured yet: Quality; 3 signal(s) ([page](GROWTH.md)) |

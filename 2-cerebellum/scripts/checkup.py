@@ -36,7 +36,7 @@ STANDARD = re.compile(r'^(BRAIN - |RUNTIME - |<!-- RECORD:|Load `part-1|END OF P
                       r'every check in 2-cerebellum/learned-checks|kind tag that fits the task|'
                       r'every APPROVED or AUTO-ADOPTED line|with those tags|TAGS: general|plus field|'
                       r'A learned check never weakens|Rule or a pass mark; if one seems|clash is logged as a defect)')
-SELFTEST_SCRIPTS = ('subfield_watch.py', 'checkup.py')   # scripts that must carry --selftest
+SELFTEST_SCRIPTS = ('subfield_watch.py', 'checkup.py', 'shared_rules.py', 'growth.py')   # scripts that must carry --selftest
 SINGLE_LINKS = ['GitHub repository kurthouston/atlas-archon (master copy)',
                 'NOTION_TOKEN secret (map job only)',
                 'Composio GitHub connection (tags, labels and branch deletion from chat sessions)',

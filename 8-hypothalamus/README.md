@@ -5,6 +5,7 @@
 | Item | What it is |
 | --- | --- |
 | [AUTONOMY.md](AUTONOMY.md) | The set points: learning mode, pass marks, retries, caps, helper permission. Kurt can change any line |
+| [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md) | Every number the Growth Engine uses (lines for the lights and signals, pace, proof margins). Kurt can change any line |
 | [how-to-use.md](how-to-use.md) | How to use ATLAS ARCHON: opening menu, Autopilot, shortcuts, commands, MLI |
 
 **Sub-part:** 8a Insula (TASK or REFLECT mode; effort budget).

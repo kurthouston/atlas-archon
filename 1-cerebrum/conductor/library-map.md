@@ -45,6 +45,12 @@ RUNTIME REPOSITORY .... 9-hippocampus/archive/ (old versions,
 HEALTH ................ 3-brain-stem/HEALTH (green or red for every
                         part)
 
+GROWTH ENGINE ......... rules 1-cerebrum/4-frontal-lobe/GROWTH-RULES.md;
+                        set points 8-hypothalamus/GROWTH-SETPOINTS.md;
+                        register, roadmap, measurements
+                        9-hippocampus/growth/; lights
+                        3-brain-stem/GROWTH.md (Hard Rule 5, P4.14)
+SHARED RULES .......... 1-cerebrum/runtimes/SHARED-RULES.md (P9.16)
 BRAIN LAYOUT - each file lives in the part whose job it does:
   AUTONOMY (set points) ......... 8-hypothalamus/AUTONOMY
   HEALTH (vital signs) .......... 3-brain-stem/HEALTH

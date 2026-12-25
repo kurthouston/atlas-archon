@@ -31,6 +31,15 @@ body:
       label: Self-score and adjusted upper bound
       description: The answer's own self-score, then the self-score minus the last known gap (lessons)
   - type: dropdown
+    id: fit
+    attributes:
+      label: Runtime fit
+      description: Did a filed runtime fit this enquiry? "No" counts toward the Reach light and growth signal S4 (Conductor P4.14, GROWTH-RULES G2-G3)
+      options:
+        - "Yes"
+        - "Partly"
+        - "No"
+  - type: dropdown
     id: ownrules
     attributes:
       label: Needs its own rules, tools or sources?

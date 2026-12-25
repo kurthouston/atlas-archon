@@ -26,6 +26,8 @@ jobs:
         run: python 2-cerebellum/scripts/checkup.py --selftest
       - name: Shared rules self-test
         run: python 2-cerebellum/scripts/shared_rules.py --selftest
+      - name: Growth engine self-test
+        run: python 2-cerebellum/scripts/growth.py --selftest
       - name: Readable tables, health page and links up to date
         run: python 2-cerebellum/scripts/build_pages.py --check
       - name: Structure checks
