@@ -19,7 +19,7 @@ This GitHub repository holds the **master text** of ATLAS ARCHON, and since 2026
 ## Self-learning (stage 5)
 
 - **Shadow mode** (planned for the first 10 graded challenges: check and retry, adopt nothing) was skipped: Kurt switched to AUTO on 2026-12-24.
-- In **auto mode**, it also adopts and retires lessons and updates records itself, through pull requests it merges after the checks pass. Each one is listed in the Sunday report, where Kurt can undo it. A merge, a runtime fix, a new sub-field and a reworded approved lesson always wait for Kurt's yes ([waiting-for-kurt](../../9-hippocampus/waiting-for-kurt.md); Conductor P9.14 item 9).
+- In **auto mode**, it also works out and tests lessons and record updates itself, and opens them as pull requests. **Nothing merges without Kurt's yes**, of any kind, in any combination (Kurt 2026-12-25 08:17; Conductor P3.8 MERGE LOCK). Each one is listed in the Sunday report, where Kurt can undo it. A runtime fix, a new sub-field and a reworded approved lesson also wait for Kurt's yes ([waiting-for-kurt](../../9-hippocampus/waiting-for-kurt.md); Conductor P9.14 item 9).
 - Settings and the stop switch: [AUTONOMY.md](../../8-hypothalamus/AUTONOMY.md). Rules: Conductor P2.8 and P9.12.
 
 ## Rules

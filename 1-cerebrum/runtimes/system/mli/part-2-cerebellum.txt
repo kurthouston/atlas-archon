@@ -174,8 +174,9 @@ RULE: COMPLETED is permitted only when required work is completed,
   material dependencies are resolved, and the outcome is verified.
   Otherwise report PARTIAL, BLOCKED, or UNRESOLVED.
 NEW in 3.0: a run is COMPLETED only when the results ticket exists
-  and the record update is merged (9.4). A run that could not record
-  is PARTIAL, and the final message says so.
+  and the record pull request is open with passing checks, waiting
+  for Kurt's yes to merge (9.4; MERGE LOCK 2026-12-25). A run that
+  could not record is PARTIAL, and the final message says so.
 
 ---------------------------------------------------------------------
 2.11 PREDICT, THEN COMPARE (Brain Standard 2.0)
