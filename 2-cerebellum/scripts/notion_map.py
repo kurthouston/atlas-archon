@@ -331,7 +331,10 @@ def build():
                                      'master-index.md — every runtime, one row each',
                                      'recipe-index.md — proven runtime combinations',
                                      'discovery-summary.md — current state',
-                                     'access-instructions.md — how an AI connects']),
+                                     'access-instructions.md — how an AI connects',
+                                     'library-map.md — where every kind of file lives',
+                                     'commands.md — the /commands',
+                                     'CONCEPT.md — the locked concept (Hard Rule 4)']),
         ('runtimes/', [('field/ — main fields', [
             (os.path.basename(m['folder']) + '/ — ' + m['name'],
              [(fo + '/', [os.path.basename(s['folder']) + '/ — ' + s['name']
@@ -339,7 +342,8 @@ def build():
               for fo, kd in (('subfields', 'real-world'), ('discovered', 'discovered'))
               if any(s['kind'] == kd for s in subs_of[m['name']])])
             for m in mains]),
-            ('system/', [os.path.basename(r['folder']) + '/ — ' + r['name'] for r in systems])]),
+            ('system/', [os.path.basename(r['folder']) + '/ — ' + r['name'] for r in systems]),
+            'SHARED-RULES.md — one master copy of rules many runtimes share']),
         ('4-frontal-lobe/', ['HOW-CHANGES-WORK.md', 'compatibility-matrix.md',
                              'tool-families.md']),
         ('5-parietal-lobe/', ['inbox for new runtimes (GitHub Issues)']),
@@ -408,7 +412,8 @@ def build():
              for kd in ('real-world', 'discovered') if any(s['kind'] == kd for s in subs_of.get(r['name'], []))] +
             ([('Main field', [f"{r['parent']} — {plain(f.get('Field Level', ''))}"])]
              if r['group'] == 'subfield' else []))
-        hands = list(dict.fromkeys(re.findall(r'ATLAS [A-Z]+|Dr\. Meridian', plain(f.get('Hands Off To', '')))))
+        hands = list(dict.fromkeys(re.findall(r'ATLAS [A-Z]+|Dr\. Meridian|Dr\. Nexus|MoMus KhaN|Ad Astra CS',
+                                                plain(f.get('Hands Off To', '')))))
         nsec = sum(len(runtime_sections(r['folder'], n, slug)) for n, _, _, slug in PARTS)
         about_story = ((f"{r['name']} is a {r['kind']} sub-field runtime under {r['parent']}. Its field is "
                         f"{plain(f.get('Field Level', '')).split(': ', 1)[-1]}. ")
@@ -482,7 +487,9 @@ def build():
              ('Files', ['quality-gate.md — pass mark 85+, five hard gates, retries',
                         'autonomy-tracker.md — self-learning decisions',
                         'brain-standard/ — the nine parts every runtime follows',
-                        'tests/ — ten sample enquiries', 'routing-log.md — summary of the log',
+                        'learned-checks.md — checks every runtime runs (from proven lessons)',
+                        'tests/ — sample enquiries and live test results',
+                        'routing-log.md — summary of the log',
                         'scripts/ — automatic checks run on every change'])])[1]),
            part_story('2', defs, subs) + ' Its files hold the quality gate, the self-learning '
            'tracker, the brain standard, the tests and the automatic checks.'),
@@ -503,17 +510,19 @@ def build():
     page('p3', '3 · Brain stem — breathing', 'home', defs.get('3', ('', ''))[1],
          [('What it is', tree('3 BRAIN STEM', part_node('3', defs, subs, [
              ('Files', ['kernels/ — CBPR 1.5-U and ATLAS WORKS 2.0 (always on)',
-                        'HEALTH.md — green or red for every part'])])[1]),
+                        'HEALTH.md — green or red for every part',
+                        'CHECKUP.md — the monthly check-up'])])[1]),
            part_story('3', defs, subs) + ' It also keeps the two always-on kernels and the health page.'),
           ('The rules that never bend', tree('RULES', [
               ('Hard Rules', ['1 Full utilization: use every needed part',
                               '2 Nine-part brain: every runtime in 9 parts',
-                              '3 Compatible by build: everything new must fit']),
+                              '3 Compatible by build: everything new must fit',
+                              '4 Concept lock: the concept never changes without Kurt']),
               ('Common gate scale', ['GREEN', 'YELLOW', 'AMBER', 'RED', 'EMERGENCY']),
               ('House rules', [short(x, 70) for x in re.findall(
                   r'^\d+\. (.+)$', read('1-cerebrum/conductor/part-3-brain-stem.txt').split('P3.8 HOUSE RULES', 1)[-1]
                   .split('P3.9', 1)[0], re.M)])]),
-           'These rules rank above everything else: three Hard Rules, one shared danger scale '
+           'These rules rank above everything else: four Hard Rules, one shared danger scale '
            f'from GREEN to EMERGENCY, and {len(house)} house rules that every answer must keep.')])
     page('p8', '8 · Hypothalamus — internal balance', 'home', defs.get('8', ('', ''))[1],
          [('What it is', tree('8 HYPOTHALAMUS', part_node('8', defs, subs, [
@@ -552,7 +561,9 @@ def build():
     watch_rows = watch_real + watch_disc
     page('p9', '9 · Hippocampus — memory formation', 'home', defs.get('9', ('', ''))[1],
          [('What it is', tree('9 HIPPOCAMPUS', part_node('9', defs, subs, [
-             ('Files', ['lessons.md', 'tools/ and recipes/ (one file each)',
+             ('Files', ['lessons.md and lesson-tags.md', 'tools/ and recipes/ (one file each)',
+                        'waiting-for-kurt.md — what needs Kurt\'s yes',
+                        'subfields/ — the sub-field watch and runtime tests',
                         'mli/ — results, no-repeat register, schedule',
                         'WHATS-NEW.md and CHANGELOG.md — history',
                         'archive/ — old versions, never used',

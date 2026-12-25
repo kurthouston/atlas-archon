@@ -2,6 +2,7 @@ name: ATLAS ARCHON checks
 
 on:
   push:
+    branches: ['**']   # every branch; tags are not re-checked (they point at checked commits)
   pull_request:
     types: [opened, synchronize, reopened, labeled, unlabeled]
 

@@ -5,12 +5,14 @@
 | Item | What it is |
 | --- | --- |
 | [runtimes-table.md](runtimes-table.md) | Every runtime: in use, kernels and retired (built automatically) |
-| [tools-table.md](tools-table.md) and [tools/](tools/) | 207 tools, one file each |
-| [recipes-table.md](recipes-table.md) and [recipes/](recipes/) | 15 recipes, one file each |
-| [lessons.md](lessons.md) | Lessons; only APPROVED and AUTO-ADOPTED ones are used |
+| [tools-table.md](tools-table.md) and [tools/](tools/) | Every tool, one file each |
+| [recipes-table.md](recipes-table.md) and [recipes/](recipes/) | Every recipe, one file each |
+| [lessons.md](lessons.md) and [lesson-tags.md](lesson-tags.md) | Lessons and their tags; only APPROVED and AUTO-ADOPTED ones are used |
+| [waiting-for-kurt.md](waiting-for-kurt.md) | Everything that needs Kurt's yes, and his answers |
+| [subfields/](subfields/) | The sub-field watch, evidence for discovered fields, and runtime blind tests |
 | [WHATS-NEW.md](WHATS-NEW.md) and [CHANGELOG.md](CHANGELOG.md) | History: plain words, and technical |
 | [mli/](mli/) | ATLAS MLI records: results, the no-repeat register and the schedule. No challenge text is kept |
-| [archive/](archive/) | 31 old versions and 12 retired cards (MLI-RUNTIME 2.1 added 2026-12-24). Never loaded |
+| [archive/](archive/) | Old versions and retired cards (counts: [Discovery Summary](../1-cerebrum/conductor/discovery-summary.md)). Never loaded |
 | [notion-backup/](notion-backup/) | Everything left from the Notion days (links, snapshots, old pages). Frozen; never loaded |
 
 **Sub-parts:** 9a Sleep replay (turns the routing log into lessons), 9b Pruning review (counts what is used; never removes anything).

@@ -3,7 +3,11 @@
 | Script | What it does | When it runs |
 | --- | --- | --- |
 | `check_atlas.py` | Structure, no lost rules, compatibility (Hard Rule 3), tool families | Every change (GitHub checks) |
-| `build_pages.py` | Rebuilds the readable tables and the health page; checks links | Every change (GitHub checks) |
+| `build_pages.py` | Rebuilds the readable tables and the health page, fills in the live numbers on the help pages; checks links | Every change (GitHub checks) |
+| `checkup.py` | The monthly check-up: eight health signs, fixes wrong counts, proposes design changes (Conductor P9.16) | First MLI run of each month; self-test on every change |
+| `shared_rules.py` | One master copy of rule lines repeated in 3+ parts: `--build`, `--sync`, `--check` | Drift check on every change; `--build` at each check-up |
+| `subfield_watch.py` | The four-sign watch for new sub-field runtimes (Conductor P9.14) | Every MLI run; self-test on every change |
+| `../../1-cerebrum/runtimes/system/mli/mli_pick.py` | Draws each MLI challenge at random, never repeated | Every MLI run |
 | `notion_map.py` | Rebuilds the read-only Notion map: every page as hierarchy trees, from this GitHub version | Every change to main (workflow "Update the Notion map") |
 
 ## Notion map: one-time setup (Kurt)

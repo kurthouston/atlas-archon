@@ -8,6 +8,9 @@ Builds:
   9-hippocampus/tools-table.md      from 9-hippocampus/tools/*.md
   9-hippocampus/recipes-table.md    from 9-hippocampus/recipes/*.md
   3-brain-stem/HEALTH.md            green or red for every part
+  live numbers                      every <!-- fact:NAME -->...<!-- /fact --> span in
+                                    the pages listed in FACT_PAGES (counts of runtimes,
+                                    tools, recipes, pairs ...), filled from the records
 The automatic checks run --check, so these pages never go out of date.
 """
 import glob
@@ -236,6 +239,49 @@ def health():
     return '\n'.join(lines) + '\n'
 
 
+def facts():
+    """Live numbers, counted from the record files (never typed by hand)."""
+    cur = [c for c in cards() if c[0] == 'current']
+    def n(part):
+        return sum(1 for c in cur if part in rel(c[1]))
+    f = {'runtimes': len(cur), 'sub': n('/subfields/'), 'discovered': n('/discovered/'),
+         'system': n('/system/')}
+    f['main'] = f['runtimes'] - f['sub'] - f['discovered'] - f['system']
+    f['kernels'] = sum(1 for c in cards() if c[0] == 'kernel')
+    f['retired'] = sum(1 for c in cards() if c[0] == 'retired')
+    f['old_versions'] = len([p for p in glob.glob(os.path.join(ROOT, '9-hippocampus/archive/*.md'))
+                             if not p.endswith('README.md')])
+    f['tools'] = len(glob.glob(os.path.join(ROOT, '9-hippocampus/tools/*.md')))
+    f['recipes'] = len(glob.glob(os.path.join(ROOT, '9-hippocampus/recipes/*.md')))
+    fam = open(os.path.join(ROOT, '1-cerebrum/4-frontal-lobe/tool-families.md'), encoding='utf-8').read()
+    rows = re.findall(r'^\| (TF\d+) [^|]*\|[^|]*\|[^|]*\| (\d+) \|$', fam, re.M)
+    f['field_tools'] = sum(int(c) for t, c in rows if t == 'TF99')
+    f['shared_tools'] = sum(int(c) for t, c in rows if t != 'TF99')
+    f['families'] = sum(1 for t, _ in rows if t != 'TF99')
+    mx = open(os.path.join(ROOT, '1-cerebrum/4-frontal-lobe/compatibility-matrix.md'), encoding='utf-8').read()
+    sec = mx.split('## Every pair', 1)[1].split('\n## ', 1)[0]
+    labs = re.findall(r'^\| [^|]+ \| [^|]+ \| (COMPATIBLE|CONDITIONALLY COMPATIBLE|OVERLAPPING|CONFLICTING) \|',
+                      sec, re.M)
+    f['pairs'] = len(labs)
+    for k, lab in (('compatible', 'COMPATIBLE'), ('conditional', 'CONDITIONALLY COMPATIBLE'),
+                   ('overlapping', 'OVERLAPPING'), ('conflicting', 'CONFLICTING')):
+        f[k] = labs.count(lab)
+    return {k: str(v) for k, v in f.items()}
+
+
+FACT_PAGES = ['README.md', '1-cerebrum/README.md', '1-cerebrum/conductor/discovery-summary.md',
+              '1-cerebrum/4-frontal-lobe/README.md']
+FACT = re.compile(r'<!-- fact:([a-z_]+) -->(.*?)<!-- /fact -->')
+
+
+def fill_facts(text, f):
+    def sub(m):
+        if m.group(1) not in f:
+            raise SystemExit(f'Unknown fact: {m.group(1)}')
+        return f'<!-- fact:{m.group(1)} -->{f[m.group(1)]}<!-- /fact -->'
+    return FACT.sub(sub, text)
+
+
 PAGES = {
     '9-hippocampus/runtimes-table.md': runtimes_table,
     '9-hippocampus/tools-table.md': tools_table,
@@ -251,6 +297,15 @@ def main():
         full = os.path.join(ROOT, path)
         new = fn().rstrip() + '\n'
         old = open(full, encoding='utf-8').read() if os.path.exists(full) else ''
+        if new != old:
+            stale.append(path)
+            if not check:
+                open(full, 'w', encoding='utf-8').write(new)
+    f = facts()
+    for path in FACT_PAGES:
+        full = os.path.join(ROOT, path)
+        old = open(full, encoding='utf-8').read()
+        new = fill_facts(old, f)
         if new != old:
             stale.append(path)
             if not check:

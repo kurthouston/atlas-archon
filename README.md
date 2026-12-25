@@ -9,7 +9,7 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 │
 ├── 1 CEREBRUM ............ thinking · holds the lobes
 │   ├── conductor/ .......... START HERE: the big brain's 9 parts   (1a cerebral cortex)
-│   ├── runtimes/ ........... the 13 small brains                   (1a cerebral cortex)
+│   ├── runtimes/ ........... the small brains (runtimes)           (1a cerebral cortex)
 │   │                         hand-offs and wiring between them     (1b corpus callosum)
 │   ├── 4 FRONTAL LOBE ...... decision · how changes are approved   (4a 4b 4c)
 │   ├── 5 PARIETAL LOBE ..... sensation · the inbox for new runtimes (5a thalamus)
@@ -24,7 +24,7 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 
 | Part | Open it | What it does | What lives here |
 | --- | --- | --- | --- |
-| 1 Cerebrum | [1-cerebrum/](1-cerebrum/) | Thinks; hosts the runtimes; holds the 4 lobes | [START HERE](1-cerebrum/conductor/), the [16 runtimes](9-hippocampus/runtimes-table.md) |
+| 1 Cerebrum | [1-cerebrum/](1-cerebrum/) | Thinks; hosts the runtimes; holds the 4 lobes | [START HERE](1-cerebrum/conductor/), the [<!-- fact:runtimes -->16<!-- /fact --> runtimes](9-hippocampus/runtimes-table.md) |
 | 4 Frontal lobe | [1-cerebrum/4-frontal-lobe/](1-cerebrum/4-frontal-lobe/) | Decides | [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md) |
 | 5 Parietal lobe | [1-cerebrum/5-parietal-lobe/](1-cerebrum/5-parietal-lobe/) | Reads all the input | The inbox for new runtimes |
 | 6 Temporal lobe | [1-cerebrum/6-temporal-lobe/](1-cerebrum/6-temporal-lobe/) | Checks it really understood | [Dictionary](1-cerebrum/6-temporal-lobe/DICTIONARY.md) |
@@ -41,23 +41,23 @@ Brain stem (danger scan) → Parietal (read the input) → Temporal (understand;
 ## How to use it
 
 - **Ask:** in a chat with Claude, say *"Atlas Archon, [your question]"*.
-- **Challenges:** say *"MLI run now"* for one, or *"MLI schedule daily 8pm"* to schedule them. Only results and lessons are kept ([results](9-hippocampus/mli/results.md)).
+- **Challenges:** say *"MLI run now"* for one. Scheduled challenges run by themselves every 2 days at 12:00 am Manila ([schedule](9-hippocampus/mli/schedule.md)). Only results and lessons are kept ([results](9-hippocampus/mli/results.md)).
 - **Add a new runtime:** open **Issues → New issue → New runtime** and paste it. Claude files it in nine parts.
 - **Change a rule or runtime:** Claude drafts it as a pull request. See [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md).
 
 ## Status
 
 - [Health](3-brain-stem/HEALTH.md): green or red for every part
-- Conductor 4.1 · 16 runtimes · 2 kernels · 207 tools · 15 recipes
-- Self-learning: [autonomy settings](8-hypothalamus/AUTONOMY.md) (shadow mode for 10 challenges, then automatic)
+- Conductor 4.1 · <!-- fact:runtimes -->16<!-- /fact --> runtimes (<!-- fact:main -->11<!-- /fact --> main fields, <!-- fact:sub -->4<!-- /fact --> sub-fields, <!-- fact:system -->1<!-- /fact --> system) · <!-- fact:kernels -->2<!-- /fact --> kernels · <!-- fact:tools -->207<!-- /fact --> tools · <!-- fact:recipes -->15<!-- /fact --> recipes · <!-- fact:pairs -->120<!-- /fact --> runtime pairs checked (numbers filled in automatically)
+- Self-learning: automatic (AUTO since 2026-12-24; [autonomy settings](8-hypothalamus/AUTONOMY.md)). Waiting for your yes: [waiting-for-kurt](9-hippocampus/waiting-for-kurt.md). Monthly check-up: [CHECKUP](3-brain-stem/CHECKUP.md)
 - GitHub is the only home since 2026-12-24 13:31. Notion shows a read-only map of it (hierarchy trees), rebuilt on every change.
 
 ## For an AI reading this
 
-1. Read the Conductor first: `1-cerebrum/conductor/part-1-cerebrum.txt` to `part-9-hippocampus.txt`, in order, as ONE runtime.
+1. Read the Conductor first: `1-cerebrum/conductor/part-1-cerebrum.txt` to `part-9-hippocampus.txt`, in order, as ONE runtime, with `library-map.md`, `commands.md` and `2-cerebellum/brain-standard/BRAIN-STANDARD-2.0.txt` (Conductor P1.9).
 2. Pick runtimes with `1-cerebrum/conductor/master-index.md` and the runtime cards (`README.md` in each runtime folder).
 3. Open a runtime's nine parts only when it is picked.
 4. Bring forward only APPROVED lessons (`9-hippocampus/lessons.md`).
 5. Log every enquiry as a GitHub Issue with the label `routing-log` (Conductor P9.3).
 6. Never load anything in `9-hippocampus/archive/` or `9-hippocampus/notion-backup/` to answer a question. Exception: `archive/records/` is opened while filing a runtime (Conductor P9.5).
-7. Where each file lives: Conductor P1.8 (BRAIN LAYOUT).
+7. Where each file lives: `1-cerebrum/conductor/library-map.md` (Conductor P1.8).
