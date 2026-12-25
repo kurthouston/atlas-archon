@@ -344,9 +344,8 @@ or dropped. FROM AN MLI CHALLENGE (Kurt, 2026-12-25): every defect
 kind a grader names is a CANDIDATE at once (once is enough), and the
 run trials it before it ends; a trial with no gain moves the lesson
 to "Tried, no gain" in lessons.md, so it is not tried again.
-RETIRED: an AUTO-ADOPTED lesson not used in 90 days, or
-shown by a later trial to give no gain; moved to the Retired list,
-never deleted.
+RETIRED: an AUTO-ADOPTED lesson not used in 90 days, or shown by a later
+trial to give no gain; moved to the Retired list, never deleted.
 COMPATIBLE BY BUILD: before AUTO-ADOPTED, the compatibility check of
 Hard Rule 3 (P1.0C) must pass; the lesson line then ends with "compat
 ok". A clash keeps it a CANDIDATE.
@@ -354,13 +353,14 @@ KURT'S LESSONS: lessons marked APPROVED are never changed or retired
 automatically. At most 30 active lessons; when full, merge or retire
 AUTO-ADOPTED lessons only, by trial evidence.
 WHAT IT MAY CHANGE ALONE (AUTO only): logs, grades, recipe ratings,
-lessons, recipe and tool notes, the health page. Always through a
-pull request with passing checks, which it merges itself (P3.8 rule
-16). Never alone: Conductor rules, runtime text, safety parts,
+lessons, recipe and tool notes, the health page. Always through a pull
+request with passing checks, merged only after Kurt's yes (P3.8 rule 16,
+MERGE LOCK). Never alone: Conductor rules, runtime text, safety parts,
 kernels, the quality gate, lower pass marks, or any deletion.
 Exception (P9.15, Kurt 2026-12-25 03:35, full auto): learned checks
-in 2-cerebellum/learned-checks.md are added, merged and retired
-alone; they only add care and never weaken safety or pass marks.
+in 2-cerebellum/learned-checks.md are added, combined and retired
+alone (merged only after Kurt's yes); they only add care and never
+weaken safety or pass marks.
 NIGHTLY: a scheduled run reads new tickets, finds candidates, runs at
 most 1 trial, and in AUTO adopts or retires. SUNDAY: a plain weekly
 report to Kurt: passes, retries, lessons adopted or retired, pass
@@ -372,19 +372,17 @@ the NIGHTLY and SUNDAY work, so no separate nightly task is needed.
 Trials: every waiting candidate, every MLI run (Kurt, 2026-12-25
 03:53), each with 4 blind pairs (MLI 9.8); this replaces "at most 1
 trial" above for MLI runs (P9.15 items 8 to 11).
-LEARN EVERY RUN (Kurt, 2026-12-25): every MLI run ends with a
-learning result: ADOPTED, NO GAIN, HELD (with the reason) or NOTHING
-TO LEARN (final grade 92 or more and no defect named). A run record
-without one fails the checks. The weekly report is opened
-by the first MLI run on a Sunday (Manila), or after 7 days without
-one.
+LEARN EVERY RUN (Kurt, 2026-12-25): every MLI run ends with a learning
+result: ADOPTED, NO GAIN, HELD (with the reason) or NOTHING TO LEARN
+(final grade 92 or more and no defect named). A run record without one
+fails the checks. The weekly report is opened by the first MLI run on a
+Sunday (Manila), or after 7 days without one.
 AUTO-UNDO: if HEALTH turns red, or the 10-test set scores fall after
-an automatic change, revert the last automatic change and tell Kurt.
-TRACKER: 2-cerebellum/autonomy-tracker.md (shadow count, decisions,
-trials).
+an automatic change, open a pull request that reverts it and ask Kurt
+at once (MERGE LOCK).
+TRACKER: 2-cerebellum/autonomy-tracker.md (decisions, trials).
 
-P9.13 ATLAS MLI SCHEDULE AND RUNS (NEW, stage 6, 2026-12-24; Kurt's
-yes)
+P9.13 ATLAS MLI SCHEDULE AND RUNS (stage 6, 2026-12-24; Kurt's yes)
 WHAT: ATLAS MLI 3.0 (1-cerebrum/runtimes/system/mli/) builds, solves,
 grades and learns from challenges in Kurt's fixed class: "Deep
 Multilevel · Multidisciplinary · Multidimensional · Real-World,
@@ -414,8 +412,11 @@ never kept or sent (MLI Part 3, 3.6).
 CAPS: at most 3 MLI runs a day; each uses at most 3 grading runs,
 inside the daily grading cap (AUTONOMY.md).
 RECORDS: each run writes one routing-log ticket (labels challenge,
-graded, mli) and merges one record update after passing checks
-(P3.8 rule 16): register row, results row, shadow count.
+graded, mli) and opens one record pull request with passing checks,
+merged only after Kurt's yes (P3.8 rule 16, MERGE LOCK): register row,
+results row, lessons. WAITING MERGE: while an earlier MLI pull request
+waits for Kurt, a scheduled run draws no new challenge (the no-repeat
+register must be merged first); it asks again and ends.
 SHADOW COUNT: each graded MLI run counts toward the 10 shadow
 challenges (P9.12). At the 10th, the record update sets MODE to AUTO
 and Kurt is told.
@@ -507,8 +508,9 @@ including overlap too much, get merged"):
   old two are archived, never deleted.
 8 NO RETIRING FOR NON-USE: an unused runtime stays.
 9 KURT DECIDES AND IS TOLD (Kurt, 2026-12-25 04:12: "merging need my
-  permission. and I must be informed"): a merge, a runtime fix, a
-  new sub-field and a reworded APPROVED lesson each need Kurt's yes;
+  permission. and I must be informed"; 08:17, P3.8 MERGE LOCK): every
+  merge of any kind, in any combination, a runtime fix, a new
+  sub-field and a reworded APPROVED lesson each need Kurt's yes;
   none is ever merged without it, in any mode. Each one is: (a) in
   the first lines of that run's final message, as one yes/no
   question; (b) on a GitHub issue labelled needs-kurt; (c) listed on
@@ -555,21 +557,21 @@ Lessons must serve every runtime, including ones built later.
   An APPROVED lesson whose defect came back gets a drafted better
   wording every run, sent to Kurt as one yes/no question each in
   the run's final message; it changes only on his yes.
-7 FULL AUTO: all of this runs without Kurt's yes, through pull
-  requests that pass every check, and is listed in the weekly report
-  so Kurt can undo any item ("undo 3"). Nothing here may weaken a
+7 FULL AUTO: all of this is worked out and prepared without asking,
+  as pull requests that pass every check; each is merged only after
+  Kurt's yes (P3.8 MERGE LOCK) and is listed in the weekly report so
+  Kurt can undo any item ("undo 3"). Nothing here may weaken a
   safety part, a Hard Rule, a house rule or a pass mark.
 
-P9.16 MONTHLY CHECK-UP - ATLAS ARCHON'S OWN HEALTH (NEW, 2026-12-25;
-Kurt: "build it")
+P9.16 MONTHLY CHECK-UP - ATLAS ARCHON'S OWN HEALTH (2026-12-25, Kurt)
 WHEN: the first MLI run of each month, or "check-up now" from Kurt.
 WHAT: 2-cerebellum/scripts/checkup.py measures eight signs: concept
 kept (Hard Rule 4); too big or tangled; copies that drift; rules that
 may clash; repeat process mistakes; strain; weak spots; map and
 links. The run reads 3-brain-stem/CHECKUP.md and acts on it:
 - FACTS FIX THEMSELVES: wrong counts (checkup.py --fix-facts) and
-  broken links, through the record pull request; listed in the
-  weekly report; Kurt can undo any.
+  broken links, in the record pull request (merged after Kurt's yes);
+  listed in the weekly report; Kurt can undo any.
 - DESIGN CHANGES ASK FIRST: splitting or tightening a part, one
   master copy for repeated rules, a clash, a weak spot. Each is a
   yes/no for Kurt (P9.14 item 9: first lines of the run's message,

@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-25 | Nothing merges without your yes any more, of any kind, in any combination. Challenge runs, lessons and fixes are prepared and tested by themselves, then wait for you. A challenge run will not start a new challenge while an earlier one still waits for your yes. |
 | 2026-12-25 | Debug and declutter. Fixed 9 small bugs, including a schedule slip (it would have run on Dec 31 and again on Jan 1) and old numbers on the help pages. Those numbers now update themselves. Removed leftover files, branches, tickets and labels; nothing that matters was deleted. |
 | 2026-12-25 | Both tidy-ups you said yes to are done. The Conductor's first part is shorter and cleaner (every rule kept, checked by an independent grader). Rules that many runtimes share now have one master copy: change it once and every runtime updates, and the checks catch any copy that drifts. |
 | 2026-12-25 | Atlas Archon now gives itself a monthly check-up. The first one found the concept intact, fixed out-of-date numbers on 15 runtime cards, and asks you two yes/no questions about tidying the design. |

@@ -244,15 +244,25 @@ P3.8 HOUSE RULES (was C14; permanent)
     updates are gathered into one pull request (at /sleep, or when
     Kurt asks). Filing a runtime from the inbox is a change: it needs
     a pull request.
-    AUTONOMY (P2.8, P9.12): in AUTO mode the system also merges its
-    own Level 1 and 2 changes (logs, grades, ratings, lessons, recipe
-    and tool notes) after passing checks, and lists them in the
-    weekly report. Everything else still needs Kurt's yes.
-    MLI RECORDS (stage 6, 2026-12-24; Kurt's yes): an MLI run's
-    record update (register row, results row, shadow count, HEALTH)
-    and the MLI schedule record are merged by the run or by Claude
-    after passing checks, in any mode (P9.13). They only add records;
-    they never change rules.
+    MERGE LOCK (Kurt, 2026-12-25 08:17: "Merge applies to all in any
+    combination. But strickly needs my permission."): every merge
+    into main needs Kurt's own yes for that merge, in chat or on the
+    pull request. It holds for every kind (records, results, lessons,
+    learned checks, cards, tools, recipes, pages, fixes, runtimes,
+    rules), in any combination, in every mode, whoever made it (a
+    run, Claude, a helper). Work stops at the open pull request with
+    passing checks; nothing merges by itself. An instruction to build
+    or change something is not a yes to merge: ask "Merge it?" and
+    wait. This replaces the earlier self-merge permissions (AUTONOMY
+    for Level 1 and 2 changes; MLI RECORDS), kept in the history.
+    AUTONOMY (P2.8, P9.12): in AUTO mode the system prepares its own
+    Level 1 and 2 changes (logs, grades, ratings, lessons, recipe and
+    tool notes) as pull requests with passing checks, lists them in
+    the weekly report, and merges each only after Kurt's yes.
+    MLI RECORDS (stage 6, 2026-12-24): an MLI run's record update
+    (register row, results row, HEALTH) and the MLI schedule record
+    go in one pull request per run, merged only after Kurt's yes
+    (P9.13). They only add records; they never change rules.
 
 P3.9 KERNEL (always-on rules underneath every enquiry)
 [F] CBPR 1.5-U - base answer rules

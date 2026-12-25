@@ -77,9 +77,9 @@ only adds rows: the register row (9.3), a results row in
 2-cerebellum/autonomy-tracker.md and the count in AUTONOMY.md. When
 the count reaches 10, the same pull request sets MODE to AUTO (Kurt's
 decision, 2026-12-24) and the final message says so.
-The run merges it itself after the checks pass (Kurt's yes for MLI
-record updates, Conductor P3.8 rule 16). If checks fail, it is not
-merged and the run is PARTIAL.
+It is merged only after Kurt's yes (Conductor P3.8 rule 16, MERGE
+LOCK, Kurt 2026-12-25 08:17); the run asks in its final message. If
+checks fail, the run is PARTIAL.
 
 ---------------------------------------------------------------------
 9.6 REPORTING (was 2.1 section 7, kept)
@@ -141,8 +141,9 @@ After the record update, run the Conductor's learning step:
     It goes in the Learning column of 9-hippocampus/mli/results.md.
  4. SHADOW: post the decision it would make as a comment on the
     tracker issue ("Self-learning tracker"); change nothing else.
-    AUTO: carry it out through a pull request merged after checks
-    (P9.12). APPROVED lessons are never changed.
+    AUTO: carry it out through a pull request with passing checks,
+    merged only after Kurt's yes (P9.12, MERGE LOCK). APPROVED
+    lessons are never changed.
     Before adopting, check the lesson against the pair rules, the
     common gate scale, the tool families, the Hard Rules and every
     runtime's safety part (Hard Rule 3, Conductor P1.0C). Clash: it
