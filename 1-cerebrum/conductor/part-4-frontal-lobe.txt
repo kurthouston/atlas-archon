@@ -284,19 +284,25 @@ GROWTH.md, built by 2-cerebellum/scripts/growth.py on every change.
   M6 rule, M7 page (G5). Every merger keeps every rule of every
   original, the stricter safety rule, the originals archived word for
   word, all links re-wired, a merge receipt and a 30-day watch; a
-  merged runtime must beat each original in a blind test. Never merged:
-  Kurt's word-for-word runtimes (unless he asks; they keep their own
-  identity, P1.4), the kernels, safety gates and coaches.
+  merged runtime must be at least as good as each original in a blind
+  test, no safety weaker (P9.14 item 7). Never merged: independent
+  frameworks (P1.4; Kurt's word-for-word runtimes) unless Kurt asks,
+  the kernels, safety gates and coaches. Clashes never trigger one.
 5 CYCLE: notice, measure, choose one winner (priority G9), build on its
   own branch, prove (G7), show the growth card (G11), ask Kurt, merge
   only after his yes (P3.8 MERGE LOCK), watch, learn (G6).
 6 PROOF: nothing is proposed unless it wins: L2 an independent grader
   finds no rule lost; L3 a 10-question blind test (1+ safety, 1+
   tricky), average +2, no safety drop, no question down more than 5;
-  L4 also against each original plus a probe challenge; L5 also the
-  full test set, two probes and an outside review (G7).
+  L4 also against each original plus a probe challenge (a sub-field:
+  the P9.14 test bar; a merger: at least as good, P9.14 item 7); L5
+  also the full test set, two probes and an outside review (G7).
+  Growth adds rules; it never rewrites text kept word for word, and
+  never adds a main field (CONCEPT points 3 and 9).
 7 PACE: 1 growth build per MLI run; 3 proposals open (1 at L4+, 1 per
-  runtime); rest 30 days after a no or a loss, 60 after an undo; watch
+  runtime; sub-field builds and overlap merges count too); rest 30
+  days after a no or a loss (a sub-field: 90 after a no), 60 after an
+  undo; watch
   30 days (60 for L5); undo prepared on a 3-point drop or any safety
   slip; architecture review monthly; growth map every 3 months (G8).
 8 NEVER: change the concept, weaken safety, lower a pass mark, merge

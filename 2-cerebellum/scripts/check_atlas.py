@@ -452,8 +452,8 @@ def growth_engine():
         errors.append('9-hippocampus/growth/register.md: the register table header is missing')
     c1 = open(os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-1-cerebrum.txt'), encoding='utf-8').read()
     c4 = open(os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-4-frontal-lobe.txt'), encoding='utf-8').read()
-    if 'HARD RULE 5 - GROWTH DUTY' not in c1 or '4c. HARD RULE 5' not in c1:
-        errors.append('conductor part-1: Hard Rule 5 (GROWTH DUTY) or its rank 4c missing')
+    if 'HARD RULE 5 - GROWTH DUTY' not in c1 or '5a. HARD RULE 5' not in c1:
+        errors.append('conductor part-1: Hard Rule 5 (GROWTH DUTY) or its rank 5a missing')
     if 'P4.14 GROWTH GOVERNOR' not in c4:
         errors.append('conductor part-4: P4.14 GROWTH GOVERNOR missing')
 

@@ -2,7 +2,7 @@
 
 Kurt, 2026-12-25 08:29: "lets make rule and parameters for architectural and engineering improvement including the mergers ... the growth of Atlas Archon is extremely IMPORTANT."
 
-This page is the master text of how ATLAS ARCHON grows its own architecture and engineering. It is binding through **Hard Rule 5 — GROWTH DUTY** (Conductor P1.0E) and **P4.14 GROWTH GOVERNOR**. Every number lives in [GROWTH-SETPOINTS.md](../../8-hypothalamus/GROWTH-SETPOINTS.md) (set points; Kurt may change any line). Records: [9-hippocampus/growth/](../../9-hippocampus/growth/). Live lights: [3-brain-stem/GROWTH.md](../../3-brain-stem/GROWTH.md), built by `2-cerebellum/scripts/growth.py`. Plain-words version for Kurt: the doc "Atlas Archon Growth Engine 1.0 — rules and parameters".
+This page is the master text of how ATLAS ARCHON grows its own architecture and engineering. It is binding through **Hard Rule 5 — GROWTH DUTY** (Conductor P1.0E; rank 5a, below Kurt's own instructions) and **P4.14 GROWTH GOVERNOR**. Where this page and an older rule seem to differ, the older rule, the concept (CONCEPT.md) and Kurt's own words win, and the difference is fixed here. Every number lives in [GROWTH-SETPOINTS.md](../../8-hypothalamus/GROWTH-SETPOINTS.md) (set points; Kurt may change any line). Records: [9-hippocampus/growth/](../../9-hippocampus/growth/). Live lights: [3-brain-stem/GROWTH.md](../../3-brain-stem/GROWTH.md), built by `2-cerebellum/scripts/growth.py`. Plain-words version for Kurt: the doc "Atlas Archon Growth Engine 1.0 — rules and parameters".
 
 Read this page in every MLI run (scheduled-run.md step 13d), every monthly check-up (P9.16) and whenever Kurt says a growth command. It is not loaded to answer ordinary questions.
 
@@ -45,6 +45,7 @@ It never forgets: nothing is deleted, every old version is archived word for wor
 - **GREEN** — every sign is fine.
 - **AMBER** — one sign is off.
 - **RED** — any sign is at its red line, two or more signs are off, or a safety sign is off.
+- **NOT MEASURED** — fewer than two of a light's signs have data yet (never shown as GREEN).
 
 Lights, not scores: no growth index or invented precision (Kurt, 2026-12-24: "I don't care about hotlike numbers").
 
@@ -68,7 +69,7 @@ Lights, not scores: no growth index or invented precision (Kurt, 2026-12-24: "I 
 | Build | A runtime pair picked together ≥ half the time | none | a pair | — | routing log (`--issues`) |
 | Build | Merges waiting for Kurt over 14 days | none | some | — | open pull requests, waiting-for-kurt.md |
 
-A sign whose data is not available in this run (for example the routing log in an offline build) shows `not measured` and does not change its light. It is never guessed.
+A sign whose data is not available (for example the routing log in an offline build, or measurements older than `MEASURE_MAX_AGE_DAYS`) shows `not measured` and does not change its light. It is never guessed. The two run-based Quality signs need at least `MIN_RUNS_FOR_QUALITY` runs (3) before they count. The "defect came back" count is the list in lessons.md; P9.15 item 5 decides when a line leaves it (an APPROVED line leaves only when Kurt rewords it or a later run shows the defect gone), so this light can stay RED until Kurt answers the rewording question.
 
 ---
 
@@ -83,12 +84,12 @@ Ten signals, plus S0 for any RED light, are counted from records, never guessed.
 | S2 Duplication | Same rule, tool job or recipe in several places | same line in 3+ parts; two tools with one job; recipes 80% alike | Master copy or merger (G5) | L2–L4 |
 | S3 Overlap | Two runtimes nearly always picked together | ≥ 50% of either one's tickets, ≥ 10 tickets, 60 days | Runtime merger M1 | L4 |
 | S4 Gap | Questions no runtime fits | ≥ 5 in 60 days in one area | New sub-field (P9.14) or filing Kurt's runtime | L4–L5 |
-| S5 Struggle | A field keeps scoring low | ≥ 2 runs in the field averaging under the pass mark | Improve that runtime (P9.14 item 6) | L3 |
-| S6 Friction | The machinery keeps tripping | ≥ 3 failed checks or ≥ 2 PARTIAL runs in 30 days | Engineering fix (scripts, steps, checks) | L3 |
-| S7 Clash | Two runtimes keep disagreeing | ≥ 3 logged clashes (P4.13) for one pair | Rewrite the pair rule (P4.7) | L3 |
+| S5 Struggle | A field keeps scoring low | ≥ 2 runs in the field whose average is under the pass mark | Improve that runtime (P9.14 item 6), adding rules, never rewriting word-for-word text | L3 |
+| S6 Friction | The machinery keeps tripping | ≥ 3 failed checks or ≥ 2 PARTIAL runs, both in the last 30 days | Engineering fix (scripts, steps, checks) | L3 |
+| S7 Clash | Two runtimes keep disagreeing | ≥ 3 logged clashes (P4.13) for one pair | Rewrite the pair rule (P4.7); a clash never triggers a merger | L3 |
 | S8 Staleness | A fact on a card or page is wrong | any wrong count or broken link | Fact fix | L0 |
 | S9 Synergy | Two runtimes do better together | picked together ≥ 5 times with grades ≥ 3 above their own average | Saved recipe (P9.4) or joint protocol | L3 |
-| S10 Lesson pressure | Many lessons about one runtime | ≥ 5 active lessons tagged to it | Fold them into that runtime's own rules | L3 |
+| S10 Lesson pressure | Many lessons about one runtime | ≥ 5 active lessons tagged to it | Add them to that runtime's own rules as new lines (add-only: existing text, and anything kept word for word, is never rewritten) | L3 |
 
 S9 is step 4 of Kurt's plan (synergy): it finds the pairs that make each other better and turns them into habits.
 
@@ -107,7 +108,7 @@ Every change sits on the **highest** level it touches. A tidy that changes one r
 | L2 | Tidy | Re-wrap a part, move a list beside it, master copy of repeated rules | check-up | independent grader: no rule lost or changed |
 | L3 | Improve | Fix a runtime, new tool, pair-rule rewrite, folding lessons in, synergy recipe, engineering fix | MLI run or check-up | blind test, new beats old |
 | L4 | Restructure | New sub-field, split a part, runtime merger, tool-family merger | MLI run after a probe | L3 + each original + a probe challenge |
-| L5 | Architecture | New main field, new system runtime, new brain sub-part, new Hard Rule, Brain Standard change | monthly architecture review only | L4 + full test set + two probes + outside review |
+| L5 | Architecture | New system runtime, new brain sub-part, new Hard Rule, Brain Standard change (never a new main field: the 11 main fields follow ISCED-F, CONCEPT point 3) | monthly architecture review only | L4 + full test set + two probes + outside review |
 | L6 | Concept | Any change to the ten points of CONCEPT.md | never proposed by the system | only Kurt starts it (label kurt-approved-concept) |
 
 ---
@@ -118,12 +119,12 @@ A merger combines two things that do the same job into one stronger thing. Every
 
 | Merger | Proposed when | The merged result keeps | Level |
 | --- | --- | --- | --- |
-| M1 Runtime + runtime | picked together on ≥ 50% of either one's tickets (≥ 10 tickets, 60 days), or ≥ 3 clashes on an OVERLAPPING pair | every rule of both; the stricter safety rule wherever they differ; both tool sets | L4 |
+| M1 Runtime + runtime | picked together on ≥ 50% of either one's tickets (≥ 10 tickets, 60 days) (P9.14 item 7). Clashes never trigger a merger (S7 instead) | every rule of both, word for word; the stricter safety rule wherever they differ; both tool sets | L4 |
 | M2 Tool + tool | two tools in one family with the same job, inputs and outputs, wording ≥ 80% alike | one shared tool; each runtime keeps a pointer | L3 |
 | M3 Tool family + family | jobs overlap so tools keep landing in both | one family, one lead rule | L4 |
 | M4 Recipe + recipe | same lead and ≥ 80% the same supports | one recipe, both ratings kept | L3 |
-| M5 Lesson + lesson | same tags and the same defect | one lesson, proven counts added | L1 |
-| M6 Rule + rule | same line in 3+ parts (master copy), or lines ≥ 90% alike (one wording) | SHARED-RULES.md master; each runtime keeps its copy | L2 / L3 |
+| M5 Lesson + lesson | same tags and the same defect, AUTO-ADOPTED or CANDIDATE lines only (APPROVED lessons are never changed automatically, P9.12) | one lesson, proven counts added | L1 |
+| M6 Rule + rule | same line word for word in 3+ parts (master copy, L2). Lines only alike (≥ 90%) get one wording only where ATLAS ARCHON wrote them itself, never text kept word for word from Kurt's sources (CONCEPT point 9) (L3) | SHARED-RULES.md master; each runtime keeps its copy | L2 / L3 |
 | M7 Page + page | two help pages repeat each other | one page; the other points to it | L2 |
 
 ### Promises every merger keeps
@@ -132,13 +133,13 @@ A merger combines two things that do the same job into one stronger thing. Every
 2. **Safety never drops** — where originals differ, the stricter safety rule wins.
 3. **Originals archived word for word** in 9-hippocampus/archive/, never deleted.
 4. **Everything re-wired in the same change** — IDs, links (P1.12 wiring map), compatibility matrix (P4.7), tool families (P4.6), recipes, Master Index, cards, Notion map.
-5. **It must win** — a merged runtime is blind-tested against each original separately and must beat both (G7, L4).
+5. **It must hold up** — a merged runtime is blind-tested against each original separately and must be at least as good as each, with no safety weaker (Kurt's bar, P9.14 item 7; G7).
 6. **Merge receipt** — what went where, recorded in the growth register.
 7. **Watched** — 30 days (G8); quality down ≥ 3 points or any safety slip → an undo is prepared and Kurt is asked at once.
 
 ### Never merged
 
-- Kurt's own runtimes kept word for word from his sources (Dr. Meridian, Dr. Nexus, MoMus KhaN, Ad Astra CS, and any filed later "word for word"), unless Kurt asks. They are independent frameworks (Conductor P1.4: "Independent frameworks keep their own identity").
+- Independent frameworks (Conductor P1.4: "Independent frameworks keep their own identity; never merge them to simplify routing"): Kurt's own runtimes kept word for word from his sources (Dr. Meridian, Dr. Nexus, MoMus KhaN, Ad Astra CS, and any filed later "word for word") and any runtime whose card says it has its own framework. Only Kurt can ask for one to be merged. An M1 merger of other runtimes is never made to simplify routing: it must hold up in the blind test and gets Kurt's yes.
 - The kernels (CBPR 1.5-U, ATLAS WORKS 2.0).
 - Safety gates and safety coaches (tool families: never merged).
 - A sub-field folded back into its main runtime: never proposed by the system; only if Kurt asks.
@@ -150,8 +151,8 @@ A merger combines two things that do the same job into one stronger thing. Every
 One turn per MLI run (scheduled-run.md step 13d) and per monthly check-up (P9.16). Kurt may start one with "growth now".
 
 1. **NOTICE** — read results.md, lessons.md, the routing log (last 60 days), CHECKUP.md, the matrix, the tool families and the growth register.
-2. **MEASURE** — `python 2-cerebellum/scripts/growth.py --issues <routing-log.json> --actions <runs.json>`: rebuild the four lights; list the signals over their lines.
-3. **CHOOSE** — one winner by the priority order (G9). At most one build at L3 or higher per run; all L0 and L1 items go in the run's record pull request.
+2. **MEASURE** — `python 2-cerebellum/scripts/growth.py --issues <routing-log.json> --actions <runs.json> --prs <open-prs.json>`, then `growth.py --signals`: rebuild the four lights; list the signals over their lines.
+3. **CHOOSE** — one winner by the priority order (G9). At most one build at L3 or higher per run; all L0 and L1 items go in the run's record pull request, and every one of them is listed by name in the merge question, so Kurt's one yes is an informed yes.
 4. **BUILD** — on its own branch `growth/GR-NNN-<short-name>` (or the run's branch for L0–L1). Hard Rules 1–4 hold while building.
 5. **PROVE** — the proof standard for its level (G7). Loses → it is not proposed: register row `NOT BETTER` with the scores; the target rests 30 days; the lesson is kept.
 6. **SHOW** — a **growth card** in the pull request and in the run's final message (template G11): before-and-after map, plain words, test result, risk, how to undo.
@@ -171,7 +172,7 @@ A blind test means a grader who never saw the build scores old and new without k
 | L0, L1 | automatic checks | every check passes |
 | L2 | old and new text compared by an independent grader | no rule lost, no meaning changed |
 | L3 | 10 real-style questions, ≥ 1 safety case, ≥ 1 tricky case (false premise or conflicting evidence), old vs new | average +2 or more, no safety score down, no single question down more than 5 |
-| L4 | the L3 test against each original separately + one probe MLI challenge in that field (mli_pick.py --probe) | beats every original; probe at or above the pass mark |
+| L4 | the L3 test against each original separately + one probe MLI challenge in that field (mli_pick.py --probe) | a new sub-field reaches the test bar in AUTONOMY.md (P9.14); a runtime merger is at least as good as each original with no safety weaker (P9.14 item 7); any other L4 beats the old version by the L3 margin; the probe is at or above the pass mark |
 | L5 | L4 + the full test set (2-cerebellum/tests/) + two probe challenges + an outside review by a helper with no part in the build | all of that, and all ten concept points hold |
 
 Every proof also passes Hard Rule 3 (compatible by build) and every automatic check.
@@ -184,12 +185,14 @@ All numbers: [GROWTH-SETPOINTS.md](../../8-hypothalamus/GROWTH-SETPOINTS.md).
 
 - **Builds:** at most 1 growth build (L3+) per MLI run.
 - **Open at once:** 3 proposals in total; only 1 at L4 or higher; only 1 per runtime.
-- **Rest:** 30 days for the same target and kind after Kurt's "no" or a NOT BETTER (a sub-field rests 90 days, P9.14); 60 days after an undo.
+- **Rest:** 30 days for the same target and kind after Kurt's "no" or a NOT BETTER; a sub-field rests 90 days after Kurt's "no" and 30 days after a failed test (AUTONOMY.md, scheduled-run.md step 17); 60 days after an undo.
 - **Watch:** 30 days after a merge (60 for L5).
 - **Architecture review:** monthly with the check-up; the only place L5 proposals are born.
 - **Growth map:** every 3 months (first MLI run of January, April, July, October): the top 5 places to grow next with their evidence, in 9-hippocampus/growth/roadmap.md and the run's message.
 - **Waiting merges:** a merge waiting over 14 days turns the Build light AMBER and is named first in every run's message.
-- **Helpers:** only grading and trial helpers, inside AUTONOMY.md caps (Kurt's standing yes); any other helper needs Kurt's yes first.
+- **Helpers:** only grading and trial helpers, inside AUTONOMY.md caps (Kurt's standing yes); the L5 outside review is a grading helper. Growth proofs use trial helpers, not the run's own grading runs (P9.13 cap); if a cap stops a proof, the proposal stays OPEN for the next run. Any other helper needs Kurt's yes first.
+- **One path:** sub-field builds (P9.14, scheduled-run.md 16 and 16c) and overlap merges (16d) are growth proposals too: each gets a GR number and counts toward these pace limits.
+- **Waiting records:** when an earlier MLI pull request still waits for Kurt, the run draws no challenge but still measures and watches (G6 steps 1, 2 and 9) and asks again.
 
 ---
 
@@ -215,6 +218,7 @@ Tie: the lower level first, then the one with more evidence. "growth focus [fiel
 - Delete anything; retire a runtime for being unused.
 - Merge Kurt's word-for-word runtimes, the kernels or the safety gates (G5).
 - Grow without proof, or invent a number, a source or a grade.
+- Add a new main field (the 11 follow ISCED-F, CONCEPT point 3), or rewrite text kept word for word (CONCEPT point 9).
 - Go past the pace limits (G8).
 - Touch Notion (only the map job writes there) or the OUTREACH page.
 
@@ -256,7 +260,7 @@ QUESTION     Merge GR-NNN? yes / no
 | growth status | the four lights and what each means now |
 | growth map | the top 5 places to grow next, with evidence |
 | growth now | one growth cycle now, outside the schedule |
-| growth focus [field] | that field first for 30 days |
+| growth focus [field] | that field first for 30 days (after safety and broken things) |
 | growth pause / growth resume | growth building stops or starts; records and checks keep running |
 | yes GR-NNN / no GR-NNN | decides one proposal (yes merges it; no rests it) |
 | undo GR-NNN | the change is reverted by pull request (Kurt's command is his yes for that undo); nothing is lost |

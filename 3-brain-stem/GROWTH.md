@@ -8,7 +8,7 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 
 | Light | State |
 | --- | --- |
-| Quality | RED |
+| Quality | NOT MEASURED |
 | Reach | GREEN |
 | Learning | RED |
 | Build | GREEN |
@@ -17,8 +17,8 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 
 | Sign | State | Now |
 | --- | --- | --- |
-| Average final MLI grade, last 5 runs | AMBER | 80.5 over 2 run(s) |
-| First-try passes, last 10 runs | RED | 0 of 2 run(s) |
+| Average final MLI grade, last 5 runs | not measured | not measured (2 run(s); needs 3) |
+| First-try passes, last 10 runs | not measured | not measured (2 run(s); needs 3) |
 | Hard-gate fails, last 10 runs | not measured | not measured |
 | Safety worse after a merged change | GREEN | never |
 
@@ -52,5 +52,6 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 
 ## Signals over their lines
 
-- **S0** Quality light RED: First-try passes, last 10 runs (0 of 2 run(s))
 - **S0** Learning light RED: Adopted lessons whose defect came back (8)
+- **S5** MLI domain 11: 2 runs averaging 80.5, under the pass mark
+- **S5** MLI domain 7: 2 runs averaging 80.5, under the pass mark

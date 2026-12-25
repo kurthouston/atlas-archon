@@ -28,6 +28,10 @@ REGISTER = '9-hippocampus/growth/register.md'
 MEASURED = '9-hippocampus/growth/measurements.json'
 PAGE = '3-brain-stem/GROWTH.md'
 NAMES = re.compile(r'ATLAS [A-Z]{3,}|Dr\. Meridian|Dr\. Nexus|MoMus KhaN|Ad Astra CS')
+NOT_FIELD = {'ATLAS ARCHON', 'ATLAS MLI', 'ATLAS WORKS'}   # the library, the challenge runtime, a kernel
+CLASH = re.compile(r'\bclash(?:es|ed)?\b', re.I)
+NO_CLASH = re.compile(r'\bno clash|clash(?:es)?\s*[:=]\s*(?:none|no|0)\b|without (?:a )?clash|UNVERIFIED', re.I)
+HARD_FAIL = re.compile(r'hard[- ]gate\s*\d*\s*(?:\(|:)?\s*fail|fail(?:ed|s)?\s+(?:on\s+)?hard[- ]gate', re.I)
 NOTE = ('<!-- Built automatically by 2-cerebellum/scripts/growth.py (also run by build_pages.py). '
         'Do not edit by hand. -->')
 
@@ -81,11 +85,18 @@ def section_lines(text, heading):
     return [l for l in part.split('\n') if l.startswith('- ')]
 
 
-def measured(root=None):
+def measured(root=None, sp=None, today=None):
+    """Outside measurements, or {} when older than MEASURE_MAX_AGE_DAYS (stale data is not measured)."""
     try:
-        return json.loads(read(MEASURED, root) or '{}')
+        m = json.loads(read(MEASURED, root) or '{}')
     except ValueError:
         return {}
+    age = (sp or {}).get('MEASURE_MAX_AGE_DAYS')
+    if m.get('measured_at') and age is not None:
+        today = today or datetime.now(timezone(timedelta(hours=8))).date()
+        if (today - date.fromisoformat(m['measured_at'])).days > age:
+            return {'measured_at': m['measured_at'] + ' (too old: not used)'}
+    return m
 
 
 # ---------------------------------------------------------------- signs and lights
@@ -102,8 +113,8 @@ def grade(value, green, amber, higher_is_better=True):
 def light(signs):
     """RED if any sign is at its red line or two or more are off; AMBER if one is off."""
     st = [s for _, s, _ in signs if s != 'N']
-    if not st:
-        return 'NOT MEASURED'
+    if not st or (len(st) < 2 and len(signs) >= 3 and 'R' not in st):
+        return 'NOT MEASURED'          # too little data to call it GREEN
     off = [s for s in st if s in 'AR']
     if 'R' in st or len(off) >= 2:
         return 'RED'
@@ -112,17 +123,18 @@ def light(signs):
 
 def quality_signs(sp, rows, meas, register):
     finals = [num(r.get('Final grade')) for r in rows if num(r.get('Final grade')) is not None]
+    need = int(sp.get('MIN_RUNS_FOR_QUALITY', 3))
     last = finals[-int(sp['QUALITY_RUNS']):]
-    avg = sum(last) / len(last) if last else None
+    avg = sum(last) / len(last) if len(finals) >= need else None
     s1 = ('Average final MLI grade, last %d runs' % int(sp['QUALITY_RUNS']),
           grade(avg, sp['PASS_MARK'], sp['QUALITY_AMBER_FLOOR']),
-          'not measured (no runs yet)' if avg is None else f'{avg:.1f} over {len(last)} run(s)')
+          f'not measured ({len(finals)} run(s); needs {need})' if avg is None else f'{avg:.1f} over {len(last)} run(s)')
     firsts = [r.get('First grade', '') for r in rows][-10:]
     passes = sum(1 for f in firsts if num(f) is not None and num(f) >= sp['PASS_MARK'] and 'FAIL' not in f)
-    share = passes / len(firsts) * 10 if firsts else None
+    share = passes / len(firsts) * 10 if len(firsts) >= need else None
     s2 = ('First-try passes, last 10 runs',
           grade(share, sp['FIRST_TRY_GREEN'], sp['FIRST_TRY_AMBER']),
-          'not measured (no runs yet)' if share is None else f'{passes} of {len(firsts)} run(s)')
+          f'not measured ({len(firsts)} run(s); needs {need})' if share is None else f'{passes} of {len(firsts)} run(s)')
     hg = meas.get('hard_gate_fails_last10')
     s3 = ('Hard-gate fails, last 10 runs',
           'N' if hg is None else ('G' if hg == 0 else ('A' if hg < sp['HARD_GATE_RED'] else 'R')),
@@ -202,9 +214,15 @@ def build_signs(sp, meas):
 
 def signals(sp, rows, meas, sizes, copies, links, root):
     out = []
+    try:
+        before = json.loads(read('3-brain-stem/checkup-snapshot.json', root) or '{}').get('lines', {})
+    except ValueError:
+        before = {}
     for n, p in sorted(sizes, reverse=True):
         if n > sp['PART_MAX_LINES']:
             out.append(('S1', f'{p} has {n} lines (limit {int(sp["PART_MAX_LINES"])})'))
+        elif before.get(p, 0) >= 100 and n >= before[p] * (1 + sp['PART_GROWTH_PCT'] / 100):
+            out.append(('S1', f'{p} grew from {before[p]} to {n} lines since the last check-up'))
     if copies:
         out.append(('S2', f'{copies} rule lines repeated in 3+ parts with no master copy'))
     for pair in meas.get('overlap_pairs') or []:
@@ -215,16 +233,17 @@ def signals(sp, rows, meas, sizes, copies, links, root):
     for name, n in sorted((meas.get('not_filed_asks') or {}).items()):
         if n >= sp['NOT_FILED_ASKS']:
             out.append(('S4', f'Kurt\'s not-filed runtime {name} asked for {n} times'))
-    low = {}
+    by_dom = {}
     for r in rows:
         g = num(r.get('Final grade'))
-        if g is not None and g < sp['PASS_MARK']:
+        if g is not None:
             for d in re.findall(r'\d+', (r.get('Fields', '').split('(', 1) + [''])[1]):
-                low[d] = low.get(d, 0) + 1
-    for d, n in sorted(low.items()):
-        if n >= sp['STRUGGLE_RUNS']:
-            out.append(('S5', f'MLI domain {d}: {n} runs under the pass mark'))
-    partial = sum(1 for r in rows if 'PARTIAL' in r.get('Result', ''))
+                by_dom.setdefault(d, []).append(g)
+    for d, gs in sorted(by_dom.items()):
+        if len(gs) >= sp['STRUGGLE_RUNS'] and sum(gs) / len(gs) < sp['PASS_MARK']:
+            out.append(('S5', f'MLI domain {d}: {len(gs)} runs averaging {sum(gs) / len(gs):.1f}, under the pass mark'))
+    month = (datetime.now(timezone(timedelta(hours=8))).date() - timedelta(days=30)).isoformat()
+    partial = sum(1 for r in rows if 'PARTIAL' in r.get('Result', '') and r.get('Date (Manila)', '') >= month)
     if (meas.get('ci_fail_30d') or 0) >= sp['FRICTION_CI'] or partial >= sp['FRICTION_PARTIAL']:
         out.append(('S6', f'{meas.get("ci_fail_30d", "?")} failed checks, {partial} PARTIAL runs'))
     for pair, n in sorted((meas.get('clashes') or {}).items()):
@@ -249,7 +268,7 @@ def report(root=None):
     root = root or ROOT
     sp = setpoints(root)
     rows = results(root)
-    meas = measured(root)
+    meas = measured(root, sp)
     reg = read(REGISTER, root)
     b, sizes, copies, links = build_signs(sp, meas)
     groups = [('Quality', quality_signs(sp, rows, meas, reg)), ('Reach', reach_signs(sp, meas, root)),
@@ -287,9 +306,12 @@ def health_row(root=None):
     _, groups, sig, _ = report(root)
     # Growth lights show where to grow next; they are not a system fault, so the health page
     # (which fails on a red part) shows only how many lights are green.
-    need = [n for (n, s) in groups if light(s) not in ('GREEN', 'NOT MEASURED')]
-    ok = len(groups) - len(need)
+    states = [(n, light(s)) for n, s in groups]
+    ok = sum(1 for _, l in states if l == 'GREEN')
+    need = [n for n, l in states if l in ('AMBER', 'RED')]
+    unmeasured = [n for n, l in states if l == 'NOT MEASURED']
     return ('Growth', f'{ok} of {len(groups)} lights green' + (f'; growing next: {", ".join(need)}' if need else '')
+            + (f'; not measured yet: {", ".join(unmeasured)}' if unmeasured else '')
             + f'; {len(sig)} signal(s) ([page](GROWTH.md))')
 
 
@@ -310,7 +332,7 @@ def measure(issues=None, actions=None, prs=None, sp=None, today=None, root=None)
         hard = 0
         mli = [i for i in issues if 'mli' in [x if isinstance(x, str) else x.get('name') for x in i.get('labels', [])]]
         for i in sorted(mli, key=lambda i: i.get('created_at', ''))[-10:]:
-            if re.search(r'hard gate', i.get('body') or '', re.I):
+            if HARD_FAIL.search(i.get('body') or ''):
                 hard += 1
         out['hard_gate_fails_last10'] = hard
         names_nf = nf_names(root)
@@ -321,19 +343,25 @@ def measure(issues=None, actions=None, prs=None, sp=None, today=None, root=None)
             if title.startswith(('TEST', 'Log: TEST')) or '**Enquiry Summary:** TEST' in body or 'TEST - ' in body[:200]:
                 continue
             lead = ' '.join(re.findall(r'^\| (?:Lead|Support)[^|]*\| (.+?) \|$', body, re.M))
-            rts = sorted(set(NAMES.findall(lead)))
-            g = re.search(r'Final grade[^0-9]{0,20}(\d{2,3})', body)
+            form = re.search(r'### Runtimes, versions and percentages\s+(.+?)(?:\n### |\Z)', body, re.S)
+            lead += ' ' + (form.group(1) if form else '')
+            rts = sorted(set(NAMES.findall(lead)) - NOT_FIELD)
+            g = re.search(r'Final grade[^0-9]{0,30}(\d{2,3})', body)
             nofit = bool(re.search(r'no (?:filed|fitting) runtime|NO-FIT|\| Runtime fit \| No|### Runtime fit\s+No\b',
                                    body, re.I))
-            area = (re.search(r'^\| Field[^|]*\| (.+?) \|$', body, re.M) or [None, 'unknown'])[1]
-            clash = bool(re.search(r'\bclash', body, re.I)) and len(rts) >= 2
+            area = (re.search(r'^\| (?:Field|Domain)[^|]*\| (.+?) \|$', body, re.M)
+                    or re.search(r'### Field of study[^\n]*\s+(.+)', body) or [None, 'unknown'])[1].strip()
+            comp = ' '.join(re.findall(r'^\| Compatibility[^|]*\| (.+?) \|$', body, re.M))
+            cform = re.search(r'### Compatibility check\s+(.+?)(?:\n### |\Z)', body, re.S)
+            comp += ' ' + (cform.group(1) if cform else '')
+            clash = bool(CLASH.search(comp)) and not NO_CLASH.search(comp) and len(rts) >= 2
             tickets.append({'rts': rts, 'grade': int(g.group(1)) if g else None, 'nofit': nofit, 'clash': clash})
             if nofit:
                 areas[area] = areas.get(area, 0) + 1
             for n in names_nf:
                 if n in body:
                     nf_count[n] = nf_count.get(n, 0) + 1
-        out['no_fit_pct'] = round(100 * sum(t['nofit'] for t in tickets) / len(tickets), 1) if tickets else 0.0
+        out['no_fit_pct'] = round(100 * sum(t['nofit'] for t in tickets) / len(tickets), 1) if tickets else None
         out['no_fit_areas'] = areas
         out['not_filed_asks'] = nf_count
         per, pairs, pgr, clashes = {}, {}, {}, {}
@@ -375,7 +403,7 @@ def measure(issues=None, actions=None, prs=None, sp=None, today=None, root=None)
 # ---------------------------------------------------------------- self-test
 
 def selftest():
-    sp = {'PASS_MARK': 85, 'QUALITY_AMBER_FLOOR': 80, 'QUALITY_RUNS': 5, 'FIRST_TRY_GREEN': 5, 'FIRST_TRY_AMBER': 3,
+    sp = {'PASS_MARK': 85, 'QUALITY_AMBER_FLOOR': 80, 'QUALITY_RUNS': 5, 'MIN_RUNS_FOR_QUALITY': 3, 'FIRST_TRY_GREEN': 5, 'FIRST_TRY_AMBER': 3,
           'HARD_GATE_RED': 2, 'WINDOW_DAYS': 60, 'OVERLAP_MIN_TICKETS': 2, 'OVERLAP_PCT': 50, 'SYNERGY_TOGETHER': 2,
           'SYNERGY_GAIN': 3}
     # 1 lights: one amber = AMBER, two = RED, one red = RED, all not measured
@@ -383,9 +411,13 @@ def selftest():
     assert light([('a', 'A', ''), ('b', 'A', '')]) == 'RED'
     assert light([('a', 'R', ''), ('b', 'G', '')]) == 'RED'
     assert light([('a', 'N', '')]) == 'NOT MEASURED'
+    assert light([('a', 'G', ''), ('b', 'N', ''), ('c', 'N', '')]) == 'NOT MEASURED'
     # 2 quality from results rows
     rows = [{'Run': '1', 'First grade': '80 (FAIL)', 'Final grade': '86', 'Learning': 'HELD'},
             {'Run': '2', 'First grade': '88', 'Final grade': '90', 'Learning': 'ADOPTED'}]
+    q = quality_signs(sp, rows, {}, '')
+    assert q[0][1] == 'N' and q[1][1] == 'N', q          # 2 runs: too few to judge
+    rows.append({'Run': '3', 'First grade': '86', 'Final grade': '87', 'Learning': 'ADOPTED'})
     q = quality_signs(sp, rows, {}, '')
     assert q[0][1] == 'G' and q[1][1] == 'G' and q[2][1] == 'N' and q[3][1] == 'G', q
     # 3 table parser
@@ -405,10 +437,23 @@ def selftest():
     assert m['tickets_counted'] == 4 and m['overlap_pairs'] == [['ATLAS AGORA', 'Dr. Nexus']], m
     assert m['synergy_pairs'] == [['ATLAS AGORA', 'Dr. Nexus']] and m['no_fit_pct'] == 25.0, m
     assert m['ci_fail_30d'] == 1 and m['waiting_merge_days_max'] == 24, m
-    # 5 the real page builds and names every light
+    # 5 real ticket formats: a Notion-era log (table) and an MLI ticket that lists "the 5 hard gates"
+    real = ('**Enquiry summary:** Challenge 03 Round 10\n\n| Field | Value |\n| --- | --- |\n'
+            '| Domain | ISCED 10, 07 |\n| Lead Runtime | ATLAS HERMES 1.0 (retired) |\n'
+            '| Support Runtimes | ATLAS TEKTON 1.0 (retired); ATLAS WORKS 2.0 |\n'
+            '| Compatibility Check | UNVERIFIED |\n| Outcome | PARTIAL |\n')
+    mli = ('**Enquiry Summary:** TEST - ATLAS MLI run 1\n| Lead | ATLAS MLI 3.0 |\n| Outcome | PASS. '
+           'Final grade 86/100; all 5 hard gates passed |')
+    m2 = measure([{'title': 'Log ARX-LOG-13: Challenge 03', 'created_at': '2026-12-20', 'body': real},
+                  {'title': 'MLI run 1 - level 5 - PASS (86)', 'created_at': '2026-12-25', 'body': mli,
+                   'labels': [{'name': 'mli'}]}], sp=sp, today=date(2026, 12, 25), root=ROOT)
+    assert m2['tickets_counted'] == 1 and m2['hard_gate_fails_last10'] == 0 and m2['clashes'] == {}, m2
+    assert m2['no_fit_areas'] == {} and m2['overlap_pairs'] == [], m2
+    assert measure([], sp=sp, today=date(2026, 12, 25), root=ROOT)['no_fit_pct'] is None
+    # 6 the real page builds and names every light
     p = page()
     assert all(f'| {n} |' in p for n in ('Quality', 'Reach', 'Learning', 'Build')), p
-    print('Growth self-test passed (5 cases).')
+    print('Growth self-test passed (6 cases).')
 
 
 def main():

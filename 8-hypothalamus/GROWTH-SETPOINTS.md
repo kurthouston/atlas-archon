@@ -8,6 +8,8 @@ Every number the Growth Engine uses ([GROWTH-RULES.md](../1-cerebrum/4-frontal-l
 | PASS_MARK | Pass mark used by the Quality light (the quality gate's) | 85 |
 | QUALITY_AMBER_FLOOR | Average grade below this is RED | 80 |
 | QUALITY_RUNS | Runs in the average | 5 |
+| MIN_RUNS_FOR_QUALITY | Runs needed before the two run-based Quality signs count | 3 |
+| MEASURE_MAX_AGE_DAYS | Outside measurements older than this count as not measured (days) | 14 |
 | FIRST_TRY_GREEN | First-try passes in the last 10 runs for GREEN | 5 |
 | FIRST_TRY_AMBER | First-try passes in the last 10 runs for AMBER | 3 |
 | HARD_GATE_RED | Hard-gate fails in the last 10 runs for RED | 2 |
@@ -37,14 +39,15 @@ Every number the Growth Engine uses ([GROWTH-RULES.md](../1-cerebrum/4-frontal-l
 | SYNERGY_TOGETHER | Times picked together before S9 | 5 |
 | SYNERGY_GAIN | Grade gain over their own average for S9 (points) | 3 |
 | LESSON_PRESSURE | Active lessons tagged to one runtime before S10 | 5 |
-| TOOL_SIMILAR_PCT | Wording overlap for a tool merger M2 (%) | 80 |
-| RECIPE_SIMILAR_PCT | Same supports for a recipe merger M4 (%) | 80 |
-| RULE_SIMILAR_PCT | Line similarity for one wording M6 (%) | 90 |
+| TOOL_SIMILAR_PCT | Wording overlap for a tool merger M2 (%; checked by the run when it builds the merger) | 80 |
+| RECIPE_SIMILAR_PCT | Same supports for a recipe merger M4 (%; checked by the run when it builds the merger) | 80 |
+| RULE_SIMILAR_PCT | Line similarity for one wording M6 (%; checked by the run; never for word-for-word text) | 90 |
 | BUILDS_PER_RUN | Growth builds (L3+) per MLI run | 1 |
 | OPEN_TOTAL | Growth proposals open at once | 3 |
 | OPEN_L4_PLUS | Of those, at level L4 or higher | 1 |
 | OPEN_PER_RUNTIME | Of those, per runtime | 1 |
 | REST_AFTER_NO_DAYS | Rest for the same target and kind after "no" or NOT BETTER | 30 |
+| SUBFIELD_REST_AFTER_NO_DAYS | A sub-field's rest after Kurt's "no" (P9.14; a failed test rests 30, AUTONOMY.md) | 90 |
 | REST_AFTER_UNDO_DAYS | Rest after an undo | 60 |
 | WATCH_DAYS | Watch after a merge | 30 |
 | WATCH_DAYS_L5 | Watch after an L5 merge | 60 |
