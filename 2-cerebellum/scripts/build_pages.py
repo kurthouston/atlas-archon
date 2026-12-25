@@ -8,6 +8,7 @@ Builds:
   9-hippocampus/tools-table.md      from 9-hippocampus/tools/*.md
   9-hippocampus/recipes-table.md    from 9-hippocampus/recipes/*.md
   3-brain-stem/HEALTH.md            green or red for every part
+  3-brain-stem/GROWTH.md            the four growth lights and signals (growth.py)
   live numbers                      every <!-- fact:NAME -->...<!-- /fact --> span in
                                     the pages listed in FACT_PAGES (counts of runtimes,
                                     tools, recipes, pairs ...), filled from the records
@@ -193,6 +194,18 @@ def autonomy():
     return out
 
 
+def growth_health():
+    sys.path.insert(0, os.path.join(ROOT, '2-cerebellum', 'scripts'))
+    import growth
+    return growth.health_row(ROOT)
+
+
+def growth_page():
+    sys.path.insert(0, os.path.join(ROOT, '2-cerebellum', 'scripts'))
+    import growth
+    return growth.page(ROOT)
+
+
 def health():
     def status(ok):
         return 'GREEN' if ok else 'RED'
@@ -228,6 +241,7 @@ def health():
         ('Self-learning mode', autonomy()),
         lesson_health(),
         checkup_health(),
+        growth_health(),
     ]
     lines = ['# Health', '', NOTE, '',
              'Green means the part is complete and every check passes. '
@@ -287,6 +301,7 @@ PAGES = {
     '9-hippocampus/tools-table.md': tools_table,
     '9-hippocampus/recipes-table.md': recipes_table,
     '3-brain-stem/HEALTH.md': health,
+    '3-brain-stem/GROWTH.md': growth_page,
 }
 
 

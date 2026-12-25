@@ -563,7 +563,7 @@ Lessons must serve every runtime, including ones built later.
   Kurt can undo any item ("undo 3"). Nothing here may weaken a
   safety part, a Hard Rule, a house rule or a pass mark.
 
-P9.16 MONTHLY CHECK-UP - ATLAS ARCHON'S OWN HEALTH (2026-12-25, Kurt)
+P9.16 MONTHLY CHECK-UP = ARCHITECTURE REVIEW (2026-12-25, Kurt; P4.14)
 WHEN: the first MLI run of each month, or "check-up now" from Kurt.
 WHAT: 2-cerebellum/scripts/checkup.py measures eight signs: concept
 kept (Hard Rule 4); too big or tangled; copies that drift; rules that

@@ -58,3 +58,11 @@ The words used in ATLAS ARCHON, in plain language.
 | Answer first | A question asked together with "Atlas Archon" is answered straight away with the default settings; the settings menu comes after, as one line. |
 | Slot is called | A SUPPORT runtime waits until the answer reaches the part it owns; then its slot is called and it adds that part (one-winner gate, P4.12). Its safety part is never held: it loads at selection. |
 | Load message | The one line a runtime shows the first time it is used in a session: its name and what it does. |
+| Growth Engine | How Atlas Archon grows its own architecture and engineering: four lights, ten signals, a change ladder, mergers, proof and pace (Hard Rule 5; 4-frontal-lobe/GROWTH-RULES.md). |
+| Growth light | One of four plain lights (Quality, Reach, Learning, Build) on the GROWTH page: GREEN, AMBER or RED, never a score. |
+| Growth signal | A count from the records that crosses its line (S0 to S10) and opens a growth proposal. |
+| GR number | The ID of one growth proposal (GR-001 ...), tracked in the growth register from notice to watch. |
+| Change ladder | The seven levels of change, L0 fact fix to L6 concept; the higher the level, the more proof it needs. |
+| Merger | Two things that do the same job combined into one (runtimes, tools, families, recipes, lessons, rules, pages), keeping every rule and the stricter safety rule. |
+| Growth card | The one-page before-and-after summary shown with every growth proposal, ending with a yes-or-no question for Kurt. |
+| Watch | The 30 days after a merge when grades and safety are compared; a drop prepares an undo. |

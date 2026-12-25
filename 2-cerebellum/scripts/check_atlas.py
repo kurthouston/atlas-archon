@@ -26,6 +26,8 @@ Checks:
    card says UNVERIFIED; every recipe uses filed runtimes and has a
    Compatibility Status that matches the pair labels of its runtimes;
    every AUTO-ADOPTED lesson ends with "compat ok".
+11. Growth Engine (Hard Rule 5): rules G1-G13, every set point growth.py
+   uses, the register, Hard Rule 5 and P4.14 in the Conductor.
 10. Shared rules: every copy of a repeated rule line matches its master
    in 1-cerebrum/runtimes/SHARED-RULES.md (shared_rules.py).
 """
@@ -427,6 +429,35 @@ def concept_lock(base=None):
                           'kurt-approved-concept (Hard Rule 4)')
 
 
+def growth_engine():
+    """HARD RULE 5 - GROWTH DUTY (Conductor P1.0E, P4.14; Kurt 2026-12-25 08:29)."""
+    rules = os.path.join(ROOT, '1-cerebrum', '4-frontal-lobe', 'GROWTH-RULES.md')
+    sp = os.path.join(ROOT, '8-hypothalamus', 'GROWTH-SETPOINTS.md')
+    reg = os.path.join(ROOT, '9-hippocampus', 'growth', 'register.md')
+    for p in (rules, sp, reg):
+        if not os.path.exists(p):
+            errors.append(f'{os.path.relpath(p, ROOT)}: missing (Hard Rule 5, Growth Engine)')
+    if os.path.exists(rules):
+        text = open(rules, encoding='utf-8').read()
+        for n in range(1, 14):
+            if not re.search(rf'^## G{n}\. ', text, re.M):
+                errors.append(f'GROWTH-RULES.md: section G{n} missing')
+    if os.path.exists(sp):
+        g = open(os.path.join(ROOT, '2-cerebellum', 'scripts', 'growth.py'), encoding='utf-8').read()
+        need = set(re.findall(r"sp\['([A-Z_]+)'\]", g))
+        have = set(re.findall(r'^\| ([A-Z0-9_]+) \| [^|]+ \| [0-9.]+ \|$', open(sp, encoding='utf-8').read(), re.M))
+        for k in sorted(need - have):
+            errors.append(f'GROWTH-SETPOINTS.md: set point {k} missing or not a plain number')
+    if os.path.exists(reg) and '| GR | Opened | Signal | Level |' not in open(reg, encoding='utf-8').read():
+        errors.append('9-hippocampus/growth/register.md: the register table header is missing')
+    c1 = open(os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-1-cerebrum.txt'), encoding='utf-8').read()
+    c4 = open(os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-4-frontal-lobe.txt'), encoding='utf-8').read()
+    if 'HARD RULE 5 - GROWTH DUTY' not in c1 or '4c. HARD RULE 5' not in c1:
+        errors.append('conductor part-1: Hard Rule 5 (GROWTH DUTY) or its rank 4c missing')
+    if 'P4.14 GROWTH GOVERNOR' not in c4:
+        errors.append('conductor part-4: P4.14 GROWTH GOVERNOR missing')
+
+
 def shared_rules():
     """One master copy for repeated rule lines (Kurt's yes 2026-12-25, #95):
     every copy listed in 1-cerebrum/runtimes/SHARED-RULES.md must match it."""
@@ -438,6 +469,7 @@ def shared_rules():
 if __name__ == '__main__':
     structure()
     shared_rules()
+    growth_engine()
     subfield_rule()
     compatibility()
     tool_families()

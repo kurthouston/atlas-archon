@@ -263,4 +263,47 @@ runtimes only, in the workspace (no second pass). Write each clash
 with how it is resolved (P1.4). An unresolved clash blocks
 the gate until it is resolved or disclosed.
 
+P4.14 GROWTH GOVERNOR (NEW, 2026-12-25; Hard Rule 5; Kurt 08:29: "lets
+make rule and parameters for architectural and engineering improvement
+including the mergers ... the growth of Atlas Archon is extremely
+IMPORTANT")
+The Frontal lobe decides how ATLAS ARCHON grows its own architecture
+and engineering, by the Growth Engine. Master text: 1-cerebrum/
+4-frontal-lobe/GROWTH-RULES.md (G1 to G13). Numbers: 8-hypothalamus/
+GROWTH-SETPOINTS.md (Kurt may change any line). Records: 9-hippocampus/
+growth/ (register, roadmap, measurements). Lights: 3-brain-stem/
+GROWTH.md, built by 2-cerebellum/scripts/growth.py on every change.
+1 FOUR LIGHTS: Quality, Reach, Learning, Build (G2). Plain lights, no
+  index. A RED light is always a signal (S0).
+2 SIGNALS: S0 to S10, each counted from records against its set point
+  (G3); a signal over its line opens a proposal GR-NNN in the register.
+3 LADDER: every change sits on the highest level it touches, L0 fact
+  fix to L5 architecture (G4). L6 concept is never proposed by the
+  system (Hard Rule 4).
+4 MERGERS: M1 runtime, M2 tool, M3 tool family, M4 recipe, M5 lesson,
+  M6 rule, M7 page (G5). Every merger keeps every rule of every
+  original, the stricter safety rule, the originals archived word for
+  word, all links re-wired, a merge receipt and a 30-day watch; a
+  merged runtime must beat each original in a blind test. Never merged:
+  Kurt's word-for-word runtimes (unless he asks; they keep their own
+  identity, P1.4), the kernels, safety gates and coaches.
+5 CYCLE: notice, measure, choose one winner (priority G9), build on its
+  own branch, prove (G7), show the growth card (G11), ask Kurt, merge
+  only after his yes (P3.8 MERGE LOCK), watch, learn (G6).
+6 PROOF: nothing is proposed unless it wins: L2 an independent grader
+  finds no rule lost; L3 a 10-question blind test (1+ safety, 1+
+  tricky), average +2, no safety drop, no question down more than 5;
+  L4 also against each original plus a probe challenge; L5 also the
+  full test set, two probes and an outside review (G7).
+7 PACE: 1 growth build per MLI run; 3 proposals open (1 at L4+, 1 per
+  runtime); rest 30 days after a no or a loss, 60 after an undo; watch
+  30 days (60 for L5); undo prepared on a 3-point drop or any safety
+  slip; architecture review monthly; growth map every 3 months (G8).
+8 NEVER: change the concept, weaken safety, lower a pass mark, merge
+  without Kurt's yes, delete, retire for non-use, grow without proof,
+  or invent a number (G10).
+9 COMMANDS (Kurt): growth status, growth map, growth now, growth focus
+  [field], growth pause, growth resume, yes GR-NNN, no GR-NNN, undo
+  GR-NNN (G13; commands.md).
+
 END OF PART 4 - continue with PART 5 (PARIETAL LOBE).

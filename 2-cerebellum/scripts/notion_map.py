@@ -345,7 +345,8 @@ def build():
             ('system/', [os.path.basename(r['folder']) + '/ — ' + r['name'] for r in systems]),
             'SHARED-RULES.md — one master copy of rules many runtimes share']),
         ('4-frontal-lobe/', ['HOW-CHANGES-WORK.md', 'compatibility-matrix.md',
-                             'tool-families.md']),
+                             'tool-families.md',
+                             'GROWTH-RULES.md — how Atlas Archon grows (Hard Rule 5)']),
         ('5-parietal-lobe/', ['inbox for new runtimes (GitHub Issues)']),
         ('6-temporal-lobe/', ['DICTIONARY.md']),
         ('7-occipital-lobe/', ['image rules (in the Conductor, part 7)'])])
@@ -511,22 +512,25 @@ def build():
          [('What it is', tree('3 BRAIN STEM', part_node('3', defs, subs, [
              ('Files', ['kernels/ — CBPR 1.5-U and ATLAS WORKS 2.0 (always on)',
                         'HEALTH.md — green or red for every part',
-                        'CHECKUP.md — the monthly check-up'])])[1]),
+                        'CHECKUP.md — the monthly check-up',
+                        'GROWTH.md — the four growth lights'])])[1]),
            part_story('3', defs, subs) + ' It also keeps the two always-on kernels and the health page.'),
           ('The rules that never bend', tree('RULES', [
               ('Hard Rules', ['1 Full utilization: use every needed part',
                               '2 Nine-part brain: every runtime in 9 parts',
                               '3 Compatible by build: everything new must fit',
-                              '4 Concept lock: the concept never changes without Kurt']),
+                              '4 Concept lock: the concept never changes without Kurt',
+                              '5 Growth duty: keep growing, with proof and Kurt\'s yes']),
               ('Common gate scale', ['GREEN', 'YELLOW', 'AMBER', 'RED', 'EMERGENCY']),
               ('House rules', [short(x, 70) for x in re.findall(
                   r'^\d+\. (.+)$', read('1-cerebrum/conductor/part-3-brain-stem.txt').split('P3.8 HOUSE RULES', 1)[-1]
                   .split('P3.9', 1)[0], re.M)])]),
-           'These rules rank above everything else: four Hard Rules, one shared danger scale '
+           'These rules rank above everything else: five Hard Rules, one shared danger scale '
            f'from GREEN to EMERGENCY, and {len(house)} house rules that every answer must keep.')])
     page('p8', '8 · Hypothalamus — internal balance', 'home', defs.get('8', ('', ''))[1],
          [('What it is', tree('8 HYPOTHALAMUS', part_node('8', defs, subs, [
              ('Files', ['AUTONOMY.md — learning mode, pass marks, limits',
+                        'GROWTH-SETPOINTS.md — every number of the Growth Engine',
                         'how-to-use.md — menus, shortcuts, commands'])])[1]),
            part_story('8', defs, subs)),
           ('How to use', tree('HOW TO USE', [
@@ -564,6 +568,7 @@ def build():
              ('Files', ['lessons.md and lesson-tags.md', 'tools/ and recipes/ (one file each)',
                         'waiting-for-kurt.md — what needs Kurt\'s yes',
                         'subfields/ — the sub-field watch and runtime tests',
+                        'growth/ — growth register, growth map, measurements',
                         'mli/ — results, no-repeat register, schedule',
                         'WHATS-NEW.md and CHANGELOG.md — history',
                         'archive/ — old versions, never used',
