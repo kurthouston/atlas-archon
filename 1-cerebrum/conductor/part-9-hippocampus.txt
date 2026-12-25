@@ -415,8 +415,8 @@ RECORDS: each run writes one routing-log ticket (labels challenge,
 graded, mli) and opens one record pull request with passing checks,
 merged only after Kurt's yes (P3.8 rule 16, MERGE LOCK): register row,
 results row, lessons. WAITING MERGE: while an earlier MLI pull request
-waits for Kurt, a run draws no new challenge (the no-repeat register
-must merge first); it measures growth (P4.14), asks again and ends.
+waits for Kurt, a scheduled run draws no new challenge (the no-repeat
+register must be merged first); it asks again and ends.
 SHADOW COUNT: each graded MLI run counts toward the 10 shadow
 challenges (P9.12). At the 10th, the record update sets MODE to AUTO
 and Kurt is told.
@@ -563,7 +563,7 @@ Lessons must serve every runtime, including ones built later.
   Kurt can undo any item ("undo 3"). Nothing here may weaken a
   safety part, a Hard Rule, a house rule or a pass mark.
 
-P9.16 MONTHLY CHECK-UP = ARCHITECTURE REVIEW (2026-12-25, Kurt; P4.14)
+P9.16 MONTHLY CHECK-UP - ATLAS ARCHON'S OWN HEALTH (2026-12-25, Kurt)
 WHEN: the first MLI run of each month, or "check-up now" from Kurt.
 WHAT: 2-cerebellum/scripts/checkup.py measures eight signs: concept
 kept (Hard Rule 4); too big or tangled; copies that drift; rules that

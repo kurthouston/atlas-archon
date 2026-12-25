@@ -273,6 +273,14 @@ and engineering, by the Growth Engine. Master text: 1-cerebrum/
 GROWTH-SETPOINTS.md (Kurt may change any line). Records: 9-hippocampus/
 growth/ (register, roadmap, measurements). Lights: 3-brain-stem/
 GROWTH.md, built by 2-cerebellum/scripts/growth.py on every change.
+HARD RULE 5 IN FULL (P1.0E): ATLAS ARCHON must keep growing: better
+answers, wider reach, faster learning, cleaner build. Every MLI run and
+every check-up turns one growth cycle and leaves it better or says
+plainly why not. Growth never outranks safety, Hard Rules 1-4 or
+Kurt's yes (MERGE LOCK); it ranks below Kurt's own instructions, and
+"growth pause" stops it. The monthly check-up (P9.16) is the growth
+architecture review. A run waiting for an earlier MLI merge (P9.13)
+still measures and watches growth, without a build.
 1 FOUR LIGHTS: Quality, Reach, Learning, Build (G2). Plain lights, no
   index. A RED light is always a signal (S0).
 2 SIGNALS: S0 to S10, each counted from records against its set point
