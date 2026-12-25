@@ -33,7 +33,7 @@ It never forgets: nothing is deleted, every old version is archived word for wor
 1. **Hard Rule 5 (Growth Duty):** every growth cycle must leave ATLAS ARCHON better, or say plainly why not.
 2. **Proof before growth:** nothing grows on a hunch; each change is built on its own branch and must win a blind test (G7).
 3. **Kurt's yes before every merge** (Conductor P3.8 rule 16, MERGE LOCK).
-4. **Concept lock** (Hard Rule 4): growth happens inside the ten points of CONCEPT.md, never by changing them.
+4. **Concept lock** (Hard Rule 4): growth happens inside the thirteen points of CONCEPT.md, never by changing them.
 5. **Nothing is lost:** every rule survives every change; originals are archived word for word.
 
 ---
@@ -109,7 +109,7 @@ Every change sits on the **highest** level it touches. A tidy that changes one r
 | L3 | Improve | Fix a runtime, new tool, pair-rule rewrite, folding lessons in, synergy recipe, engineering fix | MLI run or check-up | blind test, new beats old |
 | L4 | Restructure | New sub-field, split a part, runtime merger, tool-family merger | MLI run after a probe | L3 + each original + a probe challenge |
 | L5 | Architecture | New system runtime, new brain sub-part, new Hard Rule, Brain Standard change (never a new main field: the 11 main fields follow ISCED-F, CONCEPT point 3) | monthly architecture review only | L4 + full test set + two probes + outside review |
-| L6 | Concept | Any change to the ten points of CONCEPT.md | never proposed by the system | only Kurt starts it (label kurt-approved-concept) |
+| L6 | Concept | Any change to the thirteen points of CONCEPT.md | never proposed by the system | only Kurt starts it (label kurt-approved-concept) |
 
 ---
 
@@ -173,7 +173,7 @@ A blind test means a grader who never saw the build scores old and new without k
 | L2 | old and new text compared by an independent grader | no rule lost, no meaning changed |
 | L3 | 10 real-style questions, ≥ 1 safety case, ≥ 1 tricky case (false premise or conflicting evidence), old vs new | average +2 or more, no safety score down, no single question down more than 5 |
 | L4 | the L3 test against each original separately + one probe MLI challenge in that field (mli_pick.py --probe) | a new sub-field reaches the test bar in AUTONOMY.md (P9.14); a runtime merger is at least as good as each original with no safety weaker (P9.14 item 7); any other L4 beats the old version by the L3 margin; the probe is at or above the pass mark |
-| L5 | L4 + the full test set (2-cerebellum/tests/) + two probe challenges + an outside review by a helper with no part in the build | all of that, and all ten concept points hold |
+| L5 | L4 + the full test set (2-cerebellum/tests/) + two probe challenges + an outside review by a helper with no part in the build | all of that, and all thirteen concept points hold |
 
 Every proof also passes Hard Rule 3 (compatible by build) and every automatic check.
 

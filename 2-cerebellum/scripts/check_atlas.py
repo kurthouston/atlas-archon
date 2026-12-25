@@ -408,7 +408,7 @@ def concept_lock(base=None):
         errors.append('1-cerebrum/conductor/CONCEPT.md: missing (Hard Rule 4)')
         return
     text = open(cp, encoding='utf-8').read()
-    for n in range(1, 11):
+    for n in range(1, 14):
         if not re.search(rf'^{n}\. \*\*', text, re.M):
             errors.append(f'CONCEPT.md: point {n} missing (Hard Rule 4)')
     c1 = os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-1-cerebrum.txt')
