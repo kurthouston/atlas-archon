@@ -301,6 +301,12 @@ HAND-BACK PACKET to START HERE: run number, fingerprint ID, level,
   first and final grade, band, PASS or NOT_YET, retries, defects,
   lesson candidates, completion status. Never the challenge text.
 
+DOCTORAL CAPACITY (Kurt, 2026-12-25 10:05; CONCEPT point 11): ATLAS
+  MLI builds and grades challenges at doctoral standard (level 5 is
+  doctoral-level strategic problem solving) and solves them with the
+  doctoral field runtimes as SUPPORT (1.10). It is a system runtime,
+  not a field of study.
+
 =====================================================================
 END OF PART 1 OF 9 - continue with PART 2 (CEREBELLUM)
 =====================================================================

@@ -292,5 +292,13 @@ P1_10_corpus_callosum:
   cerebral_cortex: Not used in this field; Ad Astra CS is a small
     brain.
 
+doctoral_capacity: >-
+  (Kurt, 2026-12-25 10:05; CONCEPT point 11; added, nothing above
+  changed) Lessons stay college level by design (the 100-day program),
+  but every fact in a lesson must hold at doctoral accuracy: inside
+  ATLAS ARCHON, ATLAS TECHNE checks each lesson's content as SUPPORT,
+  and each lesson ends with one "Go deeper" line pointing to the
+  doctoral view of its topic.
+
 # >>> CONTINUES IN PART 2 (CEREBELLUM). Paste Part 2 right after this
 # line.

@@ -175,7 +175,7 @@ A blind test means a grader who never saw the build scores old and new without k
 | L4 | the L3 test against each original separately + one probe MLI challenge in that field (mli_pick.py --probe) | a new sub-field reaches the test bar in AUTONOMY.md (P9.14); a runtime merger is at least as good as each original with no safety weaker (P9.14 item 7); any other L4 beats the old version by the L3 margin; the probe is at or above the pass mark |
 | L5 | L4 + the full test set (2-cerebellum/tests/) + two probe challenges + an outside review by a helper with no part in the build | all of that, and all thirteen concept points hold |
 
-Every proof also passes Hard Rule 3 (compatible by build) and every automatic check.
+Every proof also passes Hard Rule 3 (compatible by build) and every automatic check. A new or merged runtime must also pass the filing gate (Conductor P2.9): brain concept, doctoral capacity, top-notch sources.
 
 ---
 

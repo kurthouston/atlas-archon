@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Paste the runtime exactly as you have it. The original is never changed.
-        Claude reads it, builds the nine-part version and files it through a pull request for your yes.
+        Claude reads it, builds the nine-part brain version with doctoral capacity (Conductor P2.9 filing gate: brain concept, doctoral depth, top-notch sources), places it under its main field of study and files it through a pull request for your yes.
   - type: input
     id: name
     attributes:

@@ -26,6 +26,8 @@ Checks:
    card says UNVERIFIED; every recipe uses filed runtimes and has a
    Compatibility Status that matches the pair labels of its runtimes;
    every AUTO-ADOPTED lesson ends with "compat ok".
+12. Filing gate (P2.9): every runtime card has Brain Edition YES and
+   Doctoral Capacity YES rows, and its parts state its doctoral depth.
 11. Growth Engine (Hard Rule 5): rules G1-G13, every set point growth.py
    uses, the register, Hard Rule 5 and P4.14 in the Conductor.
 10. Shared rules: every copy of a repeated rule line matches its master
@@ -458,6 +460,24 @@ def growth_engine():
         errors.append('conductor part-4: P4.14 GROWTH GOVERNOR missing')
 
 
+def filing_gate():
+    """P2.9 FILING GATE (Kurt 2026-12-25 10:05): every runtime is a Brain Edition with doctoral capacity."""
+    base = os.path.join(ROOT, '1-cerebrum', 'runtimes')
+    cards = []
+    for g in ('field/*', 'field/*/subfields/*', 'field/*/discovered/*', 'system/*'):
+        cards += glob.glob(os.path.join(base, g, 'README.md'))
+    for card in sorted(cards):
+        rel = os.path.relpath(card, ROOT)
+        text = open(card, encoding='utf-8').read()
+        if not re.search(r'^\| Brain Edition \| YES', text, re.M):
+            errors.append(f'{rel}: no "Brain Edition | YES" row (P2.9 filing gate, Hard Rule 2)')
+        if not re.search(r'^\| Doctoral Capacity \| YES', text, re.M):
+            errors.append(f'{rel}: no "Doctoral Capacity | YES" row (P2.9 filing gate, CONCEPT point 11)')
+        parts = ''.join(open(p, encoding='utf-8').read() for p in glob.glob(os.path.join(os.path.dirname(card), 'part-*.txt')))
+        if 'doctoral' not in parts.lower():
+            errors.append(f'{os.path.dirname(rel)}: its parts never state its doctoral depth (P2.9 filing gate)')
+
+
 def shared_rules():
     """One master copy for repeated rule lines (Kurt's yes 2026-12-25, #95):
     every copy listed in 1-cerebrum/runtimes/SHARED-RULES.md must match it."""
@@ -470,6 +490,7 @@ if __name__ == '__main__':
     structure()
     shared_rules()
     growth_engine()
+    filing_gate()
     subfield_rule()
     compatibility()
     tool_families()
