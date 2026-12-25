@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-25 | The locked concept now has 13 points. New: doctoral depth across every UNESCO field of study, top-notch valid sources, and new sub-fields born from challenges or your uploads. MLI challenges are paused until you say "MLI resume". |
 | 2026-12-25 | Atlas Archon now has a Growth Engine. Four lights (Quality, Reach, Learning, Build) show where it should grow. Ten signals turn into growth proposals, every change must win a blind test, and seven kinds of merger have firm promises: nothing lost, safety never weaker. You say yes to every merge. Growing is now Hard Rule 5. |
 | 2026-12-25 | Nothing merges without your yes any more, of any kind, in any combination. Challenge runs, lessons and fixes are prepared and tested by themselves, then wait for you. A challenge run will not start a new challenge while an earlier one still waits for your yes. |
 | 2026-12-25 | Debug and declutter. Fixed 9 small bugs, including a schedule slip (it would have run on Dec 31 and again on Jan 1) and old numbers on the help pages. Those numbers now update themselves. Removed leftover files, branches, tickets and labels; nothing that matters was deleted. |
