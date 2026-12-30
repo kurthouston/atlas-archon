@@ -10,5 +10,5 @@ Rules (full auto, Kurt 2026-12-25 03:35):
 
 | ID | Check | Tags | Source lesson | Since |
 | --- | --- | --- | --- | --- |
-
-None yet: no lesson has reached proven 3 (counting started 2026-12-25).
+| LC-001 | For "which first" questions, cite evidence of what the fix achieved, plus at least one piece of counter-evidence | evidence, strategy | Evidence showed how big a problem is, not that the fix works | 2026-12-31 (MLI run 4, proven 3) |
+| LC-002 | Ground each causal link in evidence; test sensitivity by adding plausible links as well as removing them; call a model result a "finding" only if it survives both | numbers, strategy | A causal model's headline came from the author's own choice of links | 2026-12-31 (MLI run 4, proven 3) |

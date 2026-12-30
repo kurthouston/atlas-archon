@@ -1,7 +1,7 @@
 {
  "ci_fail_30d": 0,
  "clashes": {},
- "hard_gate_fails_last10": 2,
+ "hard_gate_fails_last10": 3,
  "measured_at": "2026-12-31",
  "no_fit_areas": {},
  "no_fit_pct": 0.0,
