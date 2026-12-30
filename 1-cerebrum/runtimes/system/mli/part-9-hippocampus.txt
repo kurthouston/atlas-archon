@@ -135,6 +135,14 @@ After the record update, run the Conductor's learning step:
     Decide by P9.12: average up 2 points or more, no safety score
     down, no pair down more than 5. No gain: the lesson moves to
     "Tried, no gain" with its scores.
+    TRIAL TASKS (Kurt, 2026-12-31: "I will only settle for 85 and
+    above score"): pair (b) changes. The 3 tests are tasks where the
+    lesson can apply: 2 short tasks of the lesson's tag kind, written
+    fresh for the trial (a process, checklist or layout lesson gets
+    short challenge-style tasks), and 1 test from the 10-test set as
+    a no-harm check. A lesson is no longer judged on tests it cannot
+    touch. Lessons already in "Tried, no gain" stay there unless Kurt
+    asks for a re-trial.
     LEARNING RESULT (every run): ADOPTED, NO GAIN, HELD (a clash, a
     cap or no permission; reason written; first in line next run)
     or NOTHING TO LEARN (final grade 92 or more, no defect named).

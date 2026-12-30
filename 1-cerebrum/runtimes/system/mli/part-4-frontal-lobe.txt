@@ -358,6 +358,15 @@ Every answer to Kurt's class delivers, in this order:
     changes the answer (remove it and the answer changes).
  l. Limits: uncertainty, assumptions labelled, self-score as an
     upper bound, offer of independent grading (always done here).
+ANSWER FRAME (Kurt, 2026-12-31: "I will only settle for 85 and above
+  score"): the answer is written into the skeleton made by
+  python -I mli_frame.py skeleton CARD ANSWER (this folder): a short
+  FRONT for Kurt (decision, why, money, how sure, first steps; at most
+  700 words, plain words), one section per card deliverable, an
+  execution map, annexes for models, ledger, sources and tables, and
+  the release checks. Steps a to l above live inside those sections.
+  Figures come from the model's results file (mli_numbers.py). Release
+  only after the release gate (2.12) passes.
 
 ---------------------------------------------------------------------
 4.10 TWIST HANDLING (NEW in 3.0)

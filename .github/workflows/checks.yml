@@ -28,6 +28,10 @@ jobs:
         run: python 2-cerebellum/scripts/shared_rules.py --selftest
       - name: Growth engine self-test
         run: python 2-cerebellum/scripts/growth.py --selftest
+      - name: MLI answer frame and numbers self-tests
+        run: |
+          python -I 1-cerebrum/runtimes/system/mli/mli_frame.py selftest
+          python -I 1-cerebrum/runtimes/system/mli/mli_numbers.py selftest
       - name: Readable tables, health page and links up to date
         run: python 2-cerebellum/scripts/build_pages.py --check
       - name: Structure checks
