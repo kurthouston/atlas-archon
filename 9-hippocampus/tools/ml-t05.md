@@ -10,7 +10,7 @@
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T05 |
 | Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
-| Validation Requirements | Omega lessons built in; numbers re-run in code. |
+| Validation Requirements | Omega lessons built in; numbers re-run in code. Since 2026-12-31 (Kurt: "only 85 and above"): written into the mli_frame.py skeleton, figures rendered by mli_numbers.py, release gate (Part 2, 2.12) passed before grading. |
 | Status | Active |
 | Trigger | Solving a card |
 | Overlaps With | ML-T06, ML-T07 |

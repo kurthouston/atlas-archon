@@ -10,7 +10,7 @@
 | Dependencies | ATLAS MLI 3.0 Part 4 (4.7) |
 | Tool ID | ML-T07 |
 | Tool Family | TF18 MLI challenge tools (1-cerebrum/4-frontal-lobe/tool-families.md) |
-| Validation Requirements | New grader each time. |
+| Validation Requirements | New grader each time. Since 2026-12-31 (Kurt: "only 85 and above"): changes only the items the grader named, each fix noted, no restructuring; the frame check and release checks run again before the new grade (Part 2, 2.8 RETRY SCOPE). |
 | Status | Active |
 | Trigger | NOT_YET or a hard-gate fail |
 | Overlaps With | ML-T06 |

@@ -26,7 +26,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Tools | [ML-T01 Challenge Draw](../../../../9-hippocampus/tools/ml-t01.md); [ML-T02 No-Repeat Guard](../../../../9-hippocampus/tools/ml-t02.md); [ML-T03 Challenge Card Builder](../../../../9-hippocampus/tools/ml-t03.md); [ML-T04 Answer Key Writer](../../../../9-hippocampus/tools/ml-t04.md); [ML-T05 Strategic Solve Frame](../../../../9-hippocampus/tools/ml-t05.md); [ML-T06 Independent Grader Brief](../../../../9-hippocampus/tools/ml-t06.md); [ML-T07 Retry Coach](../../../../9-hippocampus/tools/ml-t07.md); [ML-T08 Results and Lesson Recorder](../../../../9-hippocampus/tools/ml-t08.md); [ML-T09 Schedule Keeper](../../../../9-hippocampus/tools/ml-t09.md) |
 | Runtime ID | ARX-MLI-01 |
 | Version | 3.0 Brain Edition (RC) |
-| Last Updated | 2026-12-24 |
+| Last Updated | 2026-12-31 |
 | Previous Version | [MLI-RUNTIME 2.1](../../../../9-hippocampus/archive/mli-2.1.md) (kept word for word; Brain Edition NO; never routed) |
 | Hand-offs Not Filed | ATLAS STRATEGOS; ATLAS VERITAS; ATLAS ETHOS (domains they would serve are solved under MLI with the same checks) |
 | Verification State | UNVERIFIED |
@@ -38,8 +38,8 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Risk Level | Medium |
 | Layer | TRAINER |
 | Built On | MLI-RUNTIME 2.1 (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; Kurt's challenge class (2026-12-24); the Omega lessons |
-| Dependencies | START HERE (Conductor) P2.8, P9.12, P9.13; AUTONOMY.md; 9-hippocampus/mli/ (register, results, schedule); 1-cerebrum/runtimes/system/mli/mli_pick.py; CBPR 1.5-U kernel |
-| Changelog | 2026-12-24: 3.0 Brain Edition (RC) - MLI-RUNTIME 2.1 rebuilt in the nine brain parts with every rule kept; Kurt's fixed challenge class; random draw by code; no-repeat register; only results and lessons kept; ATLAS quality gate and retry; learning step after every run; schedule by Kurt's chat commands. |
+| Dependencies | START HERE (Conductor) P2.8, P9.12, P9.13; AUTONOMY.md; 9-hippocampus/mli/ (register, results, schedule); 1-cerebrum/runtimes/system/mli/mli_pick.py; mli_frame.py, mli_numbers.py and release-checklist.md (same folder, 2026-12-31); CBPR 1.5-U kernel |
+| Changelog | 2026-12-31: quality plan (Kurt: "I will only settle for 85 and above score") - answer frame and release gate (mli_frame.py; Part 2, 2.12; Part 4, 4.9), numbers rendered from code (mli_numbers.py), lessons run as a 12-item release checklist (release-checklist.md), retries limited to named fixes (2.8), lesson trials on tasks where the lesson applies (9.8); every earlier rule kept. 2026-12-24: 3.0 Brain Edition (RC) - MLI-RUNTIME 2.1 rebuilt in the nine brain parts with every rule kept; Kurt's fixed challenge class; random draw by code; no-repeat register; only results and lessons kept; ATLAS quality gate and retry; learning step after every run; schedule by Kurt's chat commands. |
 | Short Description | intelligence challenges and grading |
 | Family | ATLAS |
 | Use When | "MLI ..." commands: a new challenge, a full run now, a scheduled run, history, status or the weekly report. |

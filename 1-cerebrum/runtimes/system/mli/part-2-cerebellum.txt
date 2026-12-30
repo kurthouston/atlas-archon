@@ -153,6 +153,11 @@ if a retry scores lower than the one before; keep the better version.
 After the last retry, record the best grade with what failed and why.
 A safety-gate fail is never delivered or kept as a pass: the run is
 held and Kurt is told at once.
+RETRY SCOPE (Kurt, 2026-12-31: "I will only settle for 85 and above
+  score"): a retry changes only the items the grader named, and notes
+  each fix. No restructuring, new layout or new sections unless a
+  grader asked for them. The frame check and the release checks (2.12)
+  run again before the new grade.
 
 ---------------------------------------------------------------------
 2.9 GAP FIX RULE
@@ -184,6 +189,29 @@ NEW in 3.0: a run is COMPLETED only when the results ticket exists
 Before solving, write a predicted grade (0-100) and the area most
 likely to fail. After grading, compare: the gap goes to 3.10, a
 surprise goes to 3.11. Predictions are recorded with the results.
+
+---------------------------------------------------------------------
+2.12 RELEASE GATE (Kurt, 2026-12-31: "I will only settle for 85 and
+     above score")
+---------------------------------------------------------------------
+Before an answer goes to a grader (first grade and every retry):
+  1. Frame check: python -I mli_frame.py check CARD ANSWER (this
+     folder). Every card deliverable has its own section, filled or
+     with its gap stated ("GAP: ..."); every execution item points to
+     a section; the front page is at most 700 words; no placeholder
+     is left. Not ready: fix first. The grader never sees a draft
+     that fails.
+  2. Numbers check: every figure is rendered from the model's results
+     file (python -I mli_numbers.py render), then audited (audit);
+     each flagged number is a cited source figure or a labelled
+     assumption.
+  3. Release checks: the answer ends with the table of
+     release-checklist.md (C01 to C12, this folder): PASS or N/A with
+     a reason, and where it is shown. The checklist groups every
+     APPROVED and AUTO-ADOPTED lesson and every learned check, so
+     the lessons run as checks, not as advice.
+This gate adds care only. It never weakens Part 3, a Hard Rule or a
+pass mark, and it never lowers the pass mark of 2.6.
 
 ---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
