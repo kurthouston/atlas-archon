@@ -4,11 +4,11 @@
 
 How ATLAS ARCHON is growing: four lights, rebuilt on every change (Conductor Hard Rule 5; [rules](../1-cerebrum/4-frontal-lobe/GROWTH-RULES.md), [set points](../8-hypothalamus/GROWTH-SETPOINTS.md), [register](../9-hippocampus/growth/register.md)). A light is GREEN when every sign is fine, AMBER when one is off, RED when one is at its red line or two or more are off. A sign with no data is "not measured": it is never guessed.
 
-Growth building: **ON** · outside data measured: not yet (the next MLI run measures it)
+Growth building: **ON** · outside data measured: 2026-12-31
 
 | Light | State |
 | --- | --- |
-| Quality | NOT MEASURED |
+| Quality | RED |
 | Reach | GREEN |
 | Learning | RED |
 | Build | AMBER |
@@ -17,9 +17,9 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 
 | Sign | State | Now |
 | --- | --- | --- |
-| Average final MLI grade, last 5 runs | not measured | not measured (2 run(s); needs 3) |
-| First-try passes, last 10 runs | not measured | not measured (2 run(s); needs 3) |
-| Hard-gate fails, last 10 runs | not measured | not measured |
+| Average final MLI grade, last 5 runs | RED | 78.7 over 3 run(s) |
+| First-try passes, last 10 runs | RED | 0 of 3 run(s) |
+| Hard-gate fails, last 10 runs | RED | 2 |
 | Safety worse after a merged change | GREEN | never |
 
 ## Reach
@@ -27,8 +27,8 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 | Sign | State | Now |
 | --- | --- | --- |
 | Main fields of study with a runtime | GREEN | 11 of 11 |
-| Questions with no fitting runtime, last 60 days | not measured | not measured |
-| A not-filed runtime of Kurt's asked for, last 60 days | not measured | not measured |
+| Questions with no fitting runtime, last 60 days | GREEN | 0% |
+| A not-filed runtime of Kurt's asked for, last 60 days | GREEN | ATLAS STRATEGOS: 1 times |
 | A sub-field ready to build, waiting | GREEN | none ready |
 
 ## Learning
@@ -36,7 +36,7 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 | Sign | State | Now |
 | --- | --- | --- |
 | Lessons processed after every run | GREEN | every run |
-| Adopted lessons whose defect came back | RED | 8 |
+| Adopted lessons whose defect came back | RED | 11 |
 | Learned checks in use (cap 40) | GREEN | 0 |
 
 ## Build
@@ -46,13 +46,18 @@ Growth building: **ON** · outside data measured: not yet (the next MLI run meas
 | Longest Conductor or runtime part | GREEN | 600 lines (conductor/part-9-hippocampus.txt) |
 | Rule lines copied with no master copy | AMBER | 1 |
 | Broken links | GREEN | 0 |
-| Failed checks on main, last 30 days | not measured | not measured |
-| A runtime pair picked together half the time or more | not measured | not measured |
-| Merges waiting for Kurt over 14 days | not measured | not measured |
+| Failed checks on main, last 30 days | GREEN | 0 |
+| A runtime pair picked together half the time or more | GREEN | none |
+| Merges waiting for Kurt over 14 days | GREEN | oldest 0 days |
 
 ## Signals over their lines
 
-- **S0** Learning light RED: Adopted lessons whose defect came back (8)
+- **S0** Quality light RED: Average final MLI grade, last 5 runs (78.7 over 3 run(s))
+- **S0** Quality light RED: First-try passes, last 10 runs (0 of 3 run(s))
+- **S0** Quality light RED: Hard-gate fails, last 10 runs (2)
+- **S0** Learning light RED: Adopted lessons whose defect came back (11)
 - **S2** 1 rule lines repeated in 3+ parts with no master copy
 - **S5** MLI domain 11: 2 runs averaging 80.5, under the pass mark
-- **S5** MLI domain 7: 2 runs averaging 80.5, under the pass mark
+- **S5** MLI domain 3: 2 runs averaging 80.5, under the pass mark
+- **S5** MLI domain 7: 3 runs averaging 78.7, under the pass mark
+- **S5** MLI domain 8: 2 runs averaging 80.5, under the pass mark
