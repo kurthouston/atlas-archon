@@ -2,7 +2,7 @@
 
 > Written by `2-cerebellum/scripts/subfield_watch.py`. Do not edit by hand. Rule: Conductor P9.14. Numbers: [AUTONOMY.md](../../8-hypothalamus/AUTONOMY.md).
 
-Last checked: 2026-12-31 00:06 Manila · review period 30 days · lasting = 2 periods in a row
+Last checked: 2026-12-31 01:07 Manila · review period 30 days · lasting = 2 periods in a row
 
 Two kinds, kept apart. A field gets its own sub-field runtime only when all its lights are green: **demand**, **struggle**, **own rules** and **lasting**; a discovered topic also needs **real** (independent sources show it exists). Then ATLAS ARCHON builds it, tests it blind against the main runtime, and asks Kurt yes or no.
 
