@@ -17,9 +17,9 @@ Growth building: **ON** · outside data measured: 2026-12-31
 
 | Sign | State | Now |
 | --- | --- | --- |
-| Average final MLI grade, last 5 runs | RED | 78.8 over 4 run(s) |
-| First-try passes, last 10 runs | RED | 0 of 4 run(s) |
-| Hard-gate fails, last 10 runs | RED | 3 |
+| Average final MLI grade, last 5 runs | RED | 78.6 over 5 run(s) |
+| First-try passes, last 10 runs | RED | 0 of 5 run(s) |
+| Hard-gate fails, last 10 runs | RED | 5 |
 | Safety worse after a merged change | GREEN | never |
 
 ## Reach
@@ -36,8 +36,8 @@ Growth building: **ON** · outside data measured: 2026-12-31
 | Sign | State | Now |
 | --- | --- | --- |
 | Lessons processed after every run | GREEN | every run |
-| Adopted lessons whose defect came back | RED | 18 |
-| Learned checks in use (cap 40) | GREEN | 2 |
+| Adopted lessons whose defect came back | RED | 23 |
+| Learned checks in use (cap 40) | GREEN | 7 |
 
 ## Build
 
@@ -52,13 +52,14 @@ Growth building: **ON** · outside data measured: 2026-12-31
 
 ## Signals over their lines
 
-- **S0** Quality light RED: Average final MLI grade, last 5 runs (78.8 over 4 run(s))
-- **S0** Quality light RED: First-try passes, last 10 runs (0 of 4 run(s))
-- **S0** Quality light RED: Hard-gate fails, last 10 runs (3)
-- **S0** Learning light RED: Adopted lessons whose defect came back (18)
+- **S0** Quality light RED: Average final MLI grade, last 5 runs (78.6 over 5 run(s))
+- **S0** Quality light RED: First-try passes, last 10 runs (0 of 5 run(s))
+- **S0** Quality light RED: Hard-gate fails, last 10 runs (5)
+- **S0** Learning light RED: Adopted lessons whose defect came back (23)
 - **S2** 1 rule lines repeated in 3+ parts with no master copy
 - **S5** MLI domain 11: 3 runs averaging 80.0, under the pass mark
 - **S5** MLI domain 2: 2 runs averaging 77.0, under the pass mark
 - **S5** MLI domain 3: 2 runs averaging 80.5, under the pass mark
+- **S5** MLI domain 5: 2 runs averaging 78.5, under the pass mark
 - **S5** MLI domain 7: 4 runs averaging 78.8, under the pass mark
-- **S5** MLI domain 8: 2 runs averaging 80.5, under the pass mark
+- **S5** MLI domain 8: 3 runs averaging 79.7, under the pass mark
