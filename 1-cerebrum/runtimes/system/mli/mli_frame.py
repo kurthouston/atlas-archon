@@ -22,6 +22,15 @@ kept (ATLAS MLI Part 3, 3.6). This script reads them; it stores nothing.
     python -I mli_frame.py check CARD.md ANSWER.md --done MARK [--front-max 400]
     python -I mli_frame.py selftest
 
+Answer checks (Kurt, 2026-12-31: "I need to do what has not been done now. and
+going forward"; ATLAS MLI 2.16). Four mistakes kept coming back although a lesson
+covered them, so code now looks for them: a stale quote in a proof row; a main part
+that is too long (BODY_MAX words before the annexes); and the three tables
+[A-facts], [A-law] and [A-shared], plus [A-range] for the front page. A yes in a
+table is not proof that it is right: the grader still checks that.
+
+    python -I mli_frame.py reader ANSWER.md COPY.md    # the reader's copy, without the internal tables
+
 Card size (Kurt, 2026-12-31: "half the size but same level"; ATLAS MLI 6.2A):
 skeleton refuses a card outside SIZE. A size Kurt names himself: --any-size.
 
@@ -44,6 +53,8 @@ QUOTE_REUSE = 2       # one quote may prove at most this many checks
 SIZE = {'required answers': '10 to 12', 'submission items': '5 to 8', 'constraints': '4 to 5'}
 STAGE_MIN = 2         # required answers in each of the five stages, at least
 FRONT_MAX = 400       # words on the front page
+BODY_MAX = 5000       # words before the annexes
+FACTS_MIN = 5         # rows of [A-facts], at least
 DONE_WORDS = 3        # each cell of the "Done first" table has at least this many words
 
 
@@ -127,7 +138,23 @@ def skeleton(card_text, lessons=''):
     s += ['## Execution map', '', '| Item | Where |', '| --- | --- |']
     s += [f'| [{k}] {t} | TODO: [D?.?] or [A-?] |' for k, t in e.items()]
     s += ['', '## Annexes (models, ledger, sources, tables)', '',
-          'Annex headings start "## [A-<name>]".', '']
+          'Annex headings start "## [A-<name>]".', '',
+          '## [A-facts] Facts looked up', '',
+          'The facts the decision rests on. Opened is YES (the original page was opened) or (verify).', '',
+          '| Fact | Exact words or figure on the page | Original source | Opened |', '| --- | --- | --- | --- |',
+          '| TODO | TODO | TODO: link | TODO: YES or (verify) |', '',
+          '## [A-law] Law and safety limits behind each step', '',
+          'One row per step that a law or a safety limit governs. None: write "N/A (why)" on one line instead.', '',
+          '| Step | Act or standard, and section | Version date | Opened |', '| --- | --- | --- | --- |',
+          '| TODO | TODO | TODO | TODO: YES or (verify) |', '',
+          '## [A-shared] Assumptions used in two or more places', '',
+          'The same value must stand in every section named. State the time lag of anything that must be built or trained first.', '',
+          '| Assumption | Value as written | Sections |', '| --- | --- | --- |',
+          '| TODO | TODO | TODO: [D?.?] [A-?] |', '',
+          '## [A-range] Front page figures with their range', '',
+          'Every modelled figure on the front page. The front page carries the middle result, not a better base case.', '',
+          '| Figure as written on the front page | Base case | Middle run | Low to high |', '| --- | --- | --- | --- |',
+          '| TODO | TODO | TODO | TODO |', '']
     if lessons:
         s += ['## Top lessons', '', lessons.strip(), '']
     s += [
@@ -207,6 +234,90 @@ def lesson_errors(sec):
     return errs
 
 
+def rows(body, cells):
+    """Data rows of a table with this many cells (header and rule lines left out)."""
+    out = []
+    for l in body.split('\n'):
+        if not l.startswith('|') or re.match(r'^\|[\s:|-]+\|$', l):
+            continue
+        c = [x.strip() for x in l.strip().strip('|').split('|')]
+        if len(c) == cells:
+            out.append(c)
+    return out[1:]
+
+
+def stale_quotes(sec, already=()):
+    """Every quote in a proof row must be in the section named before it, not only one of them."""
+    errs = []
+    for table in ('Top lessons', 'Release checks'):
+        for l in sec.get(table, '').split('\n'):
+            if not re.match(r'^\|\s*(L\d+|C\d{2})\s*\|', l):
+                continue
+            cell = l.rstrip().rstrip('|').rsplit('|', 1)[-1].replace('\u201c', '"').replace('\u201d', '"')
+            at = None
+            for m in re.finditer(r'\[([A-Z][\w.\-]*)\]|"([^"]+)"', cell):
+                if m.group(1):
+                    at = m.group(1)
+                elif at in sec and plain(m.group(2)) not in plain(sec[at]):
+                    k = re.match(r'^\|\s*(L\d+|C\d{2})', l).group(1)
+                    if any(k in x for x in already):
+                        continue      # this row is refused already
+                    errs.append(f'{table} {k}: stale quote, not in [{at}]: "{m.group(2)[:50]}"')
+    return errs
+
+
+def table_errors(sec, answer):
+    """The four tables behind mistakes that kept coming back (ATLAS MLI 2.16)."""
+    errs = []
+    body = answer.split('\n## Annexes', 1)[0]
+    if words(body) > BODY_MAX:
+        errs.append(f'main part has {words(body)} words before the annexes (limit {BODY_MAX}): move detail to an annex')
+    for k in ('A-facts', 'A-law', 'A-shared', 'A-range'):
+        if k not in sec:
+            errs.append(f'[{k}] table missing')
+    facts = rows(sec.get('A-facts', ''), 4)
+    if 'A-facts' in sec and len(facts) < FACTS_MIN:
+        errs.append(f'[A-facts] has {len(facts)} rows (at least {FACTS_MIN})')
+    for c in facts:
+        if 'http' not in c[2]:
+            errs.append(f'[A-facts] no source link: {c[0][:40]}')
+    law = rows(sec.get('A-law', ''), 4)
+    if 'A-law' in sec and not law:
+        m = re.search(r'^N/A(.*)$', sec['A-law'], re.M)
+        if not m or words(m.group(1)) < REASON_WORDS:
+            errs.append('[A-law] needs its rows, or "N/A (why)" on one line')
+    for name, rr in (('A-facts', facts), ('A-law', law)):
+        for c in rr:
+            if c[3] not in ('YES', '(verify)'):
+                errs.append(f'[{name}] last cell must be YES or (verify): {c[0][:40]}')
+    shared = rows(sec.get('A-shared', ''), 3)
+    if 'A-shared' in sec and not shared:
+        errs.append('[A-shared] needs at least one assumption')
+    for c in shared:
+        at = re.findall(r'\[([A-Z][\w.\-]*)\]', c[2])
+        if len(at) < 2:
+            errs.append(f'[A-shared] name two or more sections: {c[0][:40]}')
+        for a in at:
+            if a not in sec or plain(c[1]) not in plain(sec[a]):
+                errs.append(f'[A-shared] "{c[1][:30]}" is not in [{a}]: {c[0][:40]}')
+    rng = rows(sec.get('A-range', ''), 4)
+    if 'A-range' in sec and not rng:
+        errs.append('[A-range] needs the modelled figures of the front page')
+    for c in rng:
+        if plain(c[0]) not in plain(sec.get('FRONT', '')):
+            errs.append(f'[A-range] figure is not on the front page as written: {c[0][:40]}')
+        if len(re.findall(r'\d[\d,.]*', c[3])) < 2:
+            errs.append(f'[A-range] needs a low and a high: {c[0][:40]}')
+    return errs
+
+
+def reader_copy(answer):
+    """The answer without the tables that only the run and the grader need."""
+    parts = re.split(r'(?=^## )', answer, flags=re.M)
+    inner = ('## Done first', '## Top lessons', '## Release checks', '## Execution map', '## [A-shared]', '## [A-range]')
+    return ''.join(p for p in parts if not p.startswith(inner))
+
+
 def proof_errors(sec, ids):
     """Each release check: PASS with a real section and a real quote, or N/A with a reason."""
     errs, used = [], {}
@@ -281,6 +392,8 @@ def check(card_text, answer, front_max=FRONT_MAX, mark=''):
     if 'Top lessons' not in sec:
         errs.append('Top lessons section missing (skeleton --lessons, from top_lessons.py --table)')
     errs += proof_errors(sec, c)
+    errs += stale_quotes(sec, [x for x in errs if x.startswith(('release check', 'top lesson'))])
+    errs += table_errors(sec, answer)
     for bad in ('TODO', '{{'):
         n = answer.count(bad)
         if n:
@@ -314,8 +427,33 @@ def selftest():
     for i in range(1, len(c) + 1):
         ans = re.sub(r'TODO: PASS or N/A \(reason\) \| TODO[^|]*\|',
                      f'PASS | [D1.1] "fact{i} costs {i} pesos" |', ans, count=1)
+    empty = {k: ans.split(f'## [{k}]', 1)[1].split('\n## ', 1)[0] for k in ('A-facts', 'A-law', 'A-shared', 'A-range')}
+    full = {
+        'A-facts': '| Fact | Words | Source | Opened |\n| --- | --- | --- | --- |\n' + ''.join(
+            f'| f{i} | {i} pesos | [page](https://example.org/{i}) | {"YES" if i % 2 else "(verify)"} |\n' for i in range(5)),
+        'A-law': 'N/A (no law governs any step here)\n',
+        'A-shared': '| Assumption | Value | Sections |\n| --- | --- | --- |\n| price | 3 pesos | [D1.1] [D1.2] |\n',
+        'A-range': '| Figure | Base | Middle | Range |\n| --- | --- | --- | --- |\n| Short plain | 5 | 4 | 2 to 7 |\n'}
+    for k in full:
+        ans = ans.replace(f'## [{k}]' + empty[k], f'## [{k}] table\n\n' + full[k])
     errs = check(SELF_CARD, ans)
     assert errs == [], errs
+    old = {   # one change each, and the mistake that must be named
+        '| f1 | 1 pesos | [page](https://example.org/1) | YES |': ('| f1 | 1 pesos | a book | YES |', 'no source link'),
+        '| f3 | 3 pesos | [page](https://example.org/3) | YES |': ('| f3 | 3 pesos | [page](https://example.org/3) | I think so |', 'YES or (verify)'),
+        'N/A (no law governs any step here)': ('N/A', '[A-law] needs'),
+        '| price | 3 pesos | [D1.1] [D1.2] |': ('| price | 33 pesos | [D1.1] [D1.2] |', 'is not in [D1.1]'),
+        '| Short plain | 5 | 4 | 2 to 7 |': ('| Short plain | 5 | 4 | about 5 |', 'a low and a high'),
+    }
+    for a, (b, why) in old.items():
+        assert a in ans, a
+        assert any(why in x for x in check(SELF_CARD, ans.replace(a, b, 1))), (why, check(SELF_CARD, ans.replace(a, b, 1)))
+    two = ans.replace('[D1.2] "fact9 costs 9 pesos"', '[D1.2] "fact9 costs 9 pesos"; [D1.1] "an older draft said this"')
+    assert any('stale quote' in x for x in check(SELF_CARD, two)), check(SELF_CARD, two)
+    heavy = ans.replace('fact1 costs 1 pesos.', 'fact1 costs 1 pesos. ' + 'word ' * (BODY_MAX + 1), 1)
+    assert any('main part has' in x for x in check(SELF_CARD, heavy))
+    cut = reader_copy(ans)
+    assert 'Release checks' not in cut and '[A-facts]' in cut and '## [D1.1]' in cut
     gap = ans.replace('## [D2.1] third item\n\n' + filler, '## [D2.1] third item\n\nGAP: not found, stated')
     assert check(SELF_CARD, gap) == [], check(SELF_CARD, gap)
     long_front = ans.replace('Short plain summary.', ' '.join(['w'] * 800))
@@ -373,7 +511,7 @@ def selftest():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['skeleton', 'done', 'check', 'selftest'])
+    ap.add_argument('cmd', choices=['skeleton', 'done', 'check', 'reader', 'selftest'])
     ap.add_argument('card', nargs='?')
     ap.add_argument('answer', nargs='?')
     ap.add_argument('--front-max', type=int, default=FRONT_MAX)
@@ -386,6 +524,11 @@ def main():
         return 0
     if not (a.card and a.answer):
         ap.error('card and answer paths are needed')
+    if a.cmd == 'reader':
+        with open(a.answer, 'w', encoding='utf-8') as f:
+            f.write(reader_copy(read(a.card)))
+        print(f'reader copy written: {words(read(a.answer))} words')
+        return 0
     card = read(a.card)
     if a.cmd == 'skeleton':
         if not a.lessons:

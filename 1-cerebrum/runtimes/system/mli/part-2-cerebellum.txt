@@ -330,6 +330,58 @@ B4 No habit here adds length for its own sake, weakens Part 3 or a
   itself: no helpers.
 
 ---------------------------------------------------------------------
+2.16 CHECKS FOR MISTAKES THAT KEEP RETURNING (Kurt, 2026-12-31: "I
+     need to do what has not been done now. and going forward")
+---------------------------------------------------------------------
+Lessons covered these mistakes, and they still came back. So code looks
+for them: mli_frame.py check refuses release until each is met.
+K1 STALE QUOTE: every quote in "Top lessons" and "Release checks" is
+  really in the section named before it, not only one of them.
+K2 TOO LONG: at most 5000 words before the annexes. mli_frame.py
+  reader makes a copy without the internal tables, so the grader can
+  judge the layout a reader would see. It is a workspace file, never
+  kept or sent (3.6).
+K3 [A-facts]: each fact the decision rests on, the exact words or
+  figure on the page, the original source link, and YES (opened) or
+  (verify). At least 5 rows.
+K4 [A-law]: each step that a law or a safety limit governs, with the
+  Act and section, the version date, and YES or (verify). None: "N/A
+  (why)".
+K5 [A-shared]: each assumption used in two or more places, with the
+  same value in every section named, and the time lag of anything that
+  must be built or trained first.
+K6 [A-range]: each modelled figure on the front page with its base
+  case, its middle run and its low and high. The front page carries
+  the middle run.
+A filled table is not proof that it is right: the grader still checks.
+2.12, 2.13 and 2.14 stay as they are; where two differ, the stricter
+one wins.
+
+---------------------------------------------------------------------
+2.17 DONE FROM A TO Z (Kurt, 2026-12-31: "I need to do what has not
+     been done now. and going forward")
+---------------------------------------------------------------------
+Z1 RUN SHEET: every run starts one (2-cerebellum/scripts/run_sheet.py
+  new, a workspace file) and marks each step DONE with its proof, NOT
+  DUE with the reason, or OPEN.
+Z2 OPEN needs one of three reasons: CAP (a cap in AUTONOMY.md is used
+  up), KURT (only he can say yes) or DOWN (a tool is down after two
+  tries), and the date it will be done. "No time", "next run" and
+  "this session has read the keys" are not reasons.
+Z3 KEYS READ: a session that has read the keys of the fixed test set
+  never answers it. A fresh trial helper answers instead, from a clean
+  copy with no keys, no scores and no history (within the caps).
+Z4 KEEP ROOM: before the first grade, count the grading runs left
+  today. Grades and retries come first, then the double grade, lesson
+  trials, the due re-trials, and the fixed test. A run that cannot fit
+  them all says so at the start, not at the end.
+Z5 LAST WORD: run_sheet.py check runs before the final message. Only
+  when it prints DONE FROM A TO Z may the run say it is finished.
+  Else the first lines tell Kurt what is open, why, and when.
+Z6 This never weakens Part 3, a Hard Rule, a cap or a pass mark, and
+  it never holds back a safety message.
+
+---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
 ---------------------------------------------------------------------
 Before release, also run:

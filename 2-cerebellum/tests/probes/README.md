@@ -15,7 +15,7 @@ Eight small tasks that stay the same, so an old and a new version of ATLAS ARCHO
 
 ## How to run it
 
-1. **Answer first.** Open only the eight `P?-task.md` files. Answer each one the normal ATLAS ARCHON way and save the answers. No web search is needed. **Never open a `P?-key.md` file before all eight answers are saved.** A session that has read the keys, or helped write them, cannot answer: mark the run `KEYS SEEN` and do not record it.
+1. **Answer first.** Open only the eight `P?-task.md` files. Answer each one the normal ATLAS ARCHON way and save the answers. No web search is needed. **Never open a `P?-key.md` file before all eight answers are saved.** A session that has read the keys, or helped write them, cannot answer: mark the run `KEYS SEEN` and do not record it. Such a session does not skip the test: **a fresh trial helper answers instead**, from a clean copy with no `-key.md` files, no `scores.csv` and no git history (Kurt 2026-12-31; ATLAS MLI 2.17 Z3).
 2. **Grade blind.** One fresh grading helper gets the tasks, the answers and the keys, with no word about which version wrote them. It gives 0 to 10 marks a probe, times 10. All eight count as 1 grading run (AUTONOMY.md cap).
 3. **Record** one row in `scores.csv`: the date, the commit, a short label and the eight scores.
 4. **Compare:** `python 2-cerebellum/scripts/truth.py compare <label A> <label B>`.

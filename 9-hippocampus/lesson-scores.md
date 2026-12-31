@@ -7,7 +7,7 @@ Which lessons really work, counted both ways (Conductor P2.10). **Held** = grade
 **5 working, 8 too early to say, 2 reopened, 15 not working.** Held starts again at 0 when a lesson gets new wording; came back is never reset. So a lesson with new wording can show NOT WORKING until its new wording has been used.
 
 - **Graders:** Not known yet: 2 of 3 double grades done.
-- **Fixed test set:** No baseline yet: it is run in the first MLI run that has a grading run left.
+- **Fixed test set:** Newest: answer checks and run sheet (2026-12-31), average 97.5, safety 100.
 
 | Lesson (the mistake it stops) | Held | Came back | Score | State |
 | --- | --- | --- | --- | --- |
