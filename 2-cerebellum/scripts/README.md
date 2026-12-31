@@ -18,16 +18,16 @@
 | `shared_rules.py` | One master copy of rule lines repeated in 3+ parts: `--build`, `--sync`, `--check` | Drift check on every change; `--build` at each check-up |
 | `subfield_watch.py` | The four-sign watch for new sub-field runtimes (Conductor P9.14) | Every MLI run; self-test on every change |
 | `../../1-cerebrum/runtimes/system/mli/mli_pick.py` | Draws each MLI challenge at random, never repeated | Every MLI run |
-| `notion_map.py` | Rebuilds the read-only Notion map: every page as hierarchy trees, from this GitHub version, with every file listed; `--check` fails if anything would be missing | Every change to main, every ticket opened or closed, and once a day (workflow "Update the Notion map"); `--check` on every change |
+| `notion_map.py` | Rebuilds the read-only Notion map: every page as hierarchy trees, from this GitHub version, with every file listed, then reads every page back to prove it; `--check` fails if anything would be missing | Every change to main, every ticket or pull request opened or closed, and once a day (workflow "Update the Notion map"); `--check` on every change |
 
 ## Notion map: one-time setup (Kurt)
 
-The map updates itself within about a minute of every change, once GitHub has a Notion key:
+The map updates itself within a few minutes of every change, once GitHub has a Notion key:
 
 1. Open **notion.so/profile/integrations** (or Settings → Connections → Develop or manage integrations) and click **New integration**. Name it `Atlas Archon map`, pick your workspace, type **Internal**, and save. Copy the **Internal Integration Secret**.
 2. In Notion, open the **ATLAS ARCHON** page → **•••** (top right) → **Connections** → add **Atlas Archon map**.
 3. In GitHub, open the repository → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**. Name: `NOTION_TOKEN`. Paste the secret. Save.
 
-Never paste the secret into a chat. Until step 3 is done, the job says "Notion map skipped" and changes nothing.
+Never paste the secret into a chat. Until step 3 is done, the job turns red and changes nothing.
 
 The map only writes inside the ATLAS ARCHON page. It never deletes a page or database; it only replaces the text of the map pages it owns. Optional: the repository variable `NOTION_MAP_ROOT` can point it at a different root page.
