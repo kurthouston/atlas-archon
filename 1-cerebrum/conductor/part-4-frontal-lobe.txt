@@ -136,6 +136,10 @@ SH-02 Career and Licence Guide give the steps for every field. The
 runtime that owns the question still leads, gives the facts and adds
 its own lines. A runtime's own copy of these two jobs is used only
 outside ATLAS ARCHON. Safety tools are never shared or merged.
+THINKING TOOLS (2026-12-31, Phase 3): SH-03 Red Team, SH-04 Systems
+Thinking, SH-05 Root Cause, SH-06 First Principles, SH-07 Several
+Angles, same folder. The LEAD uses at most two, only when they change
+the answer.
 ONE LEAD PER SUB-QUESTION (live tests D32): when one question has
 several sub-questions for the same family (for example business
 permits and factory permits), one tool leads per sub-question.

@@ -9,11 +9,17 @@ Real proof (Kurt, 2026-12-31, Phase 1; ATLAS MLI 2.14): a PASS names a real
 section and quotes words that are really in it: [D1.1] "the words". "PASS,
 see above" is refused. N/A gives its reason: N/A (why it does not apply here).
 
+Done first and top lessons (Kurt, 2026-12-31, Phase 3; ATLAS MLI 2.15): each
+deliverable says what done means, what must not happen and how it is checked,
+before any solving. The mark shows if that was changed later. Each top lesson
+(top_lessons.py --table) needs the same real proof as a release check.
+
 The card and the answer live in the run's workspace only and are never
 kept (ATLAS MLI Part 3, 3.6). This script reads them; it stores nothing.
 
-    python -I mli_frame.py skeleton CARD.md ANSWER.md
-    python -I mli_frame.py check CARD.md ANSWER.md [--front-max 700]
+    python -I mli_frame.py skeleton CARD.md ANSWER.md --lessons LESSONS.md
+    python -I mli_frame.py done CARD.md ANSWER.md      # before solving: "done" is written; prints its mark
+    python -I mli_frame.py check CARD.md ANSWER.md --done MARK [--front-max 700]
     python -I mli_frame.py selftest
 
 Card conventions (ATLAS MLI 4.4A): level deliverables are numbered
@@ -21,6 +27,7 @@ Card conventions (ATLAS MLI 4.4A): level deliverables are numbered
 final submission items as "1 text; 2 text" or one per line ("1. text").
 """
 import argparse
+import hashlib
 import os
 import re
 import sys
@@ -31,6 +38,7 @@ MIN_WORDS = 15
 QUOTE_WORDS = 4       # a proof quote has at least this many words
 REASON_WORDS = 4      # an N/A reason has at least this many words
 QUOTE_REUSE = 2       # one quote may prove at most this many checks
+DONE_WORDS = 3        # each cell of the "Done first" table has at least this many words
 
 
 def read(p):
@@ -69,7 +77,7 @@ def checklist_ids():
     return re.findall(r'^\| (C\d{2}) \|', read(CHECKLIST), re.M)
 
 
-def skeleton(card_text):
+def skeleton(card_text, lessons=''):
     d, e, c = deliverables(card_text), execution_items(card_text), checklist_ids()
     s = ['# Answer', '',
          '**Completion status:** TODO (COMPLETED, or PARTIAL with each gap named)', '',
@@ -77,12 +85,18 @@ def skeleton(card_text):
          'TODO: plain summary for the owner: the decision, why, money, how sure, '
          'the first steps. At most 700 words; abbreviations defined once; '
          'no internal terms.', '']
+    s += ['## Done first', '',
+          '| Deliverable | Done means | Must not happen | Checked by |', '| --- | --- | --- | --- |']
+    s += [f'| [{k}] {t.replace("|", "/")} | TODO | TODO | TODO |' for k, t in d.items()] + ['']
     for k, t in d.items():
         s += [f'## [{k}] {t}', '', 'TODO', '']
     s += ['## Execution map', '', '| Item | Where |', '| --- | --- |']
     s += [f'| [{k}] {t} | TODO: [D?.?] or [A-?] |' for k, t in e.items()]
     s += ['', '## Annexes (models, ledger, sources, tables)', '',
-          'Annex headings start "## [A-<name>]".', '',
+          'Annex headings start "## [A-<name>]".', '']
+    if lessons:
+        s += ['## Top lessons', '', lessons.strip(), '']
+    s += [
           '## Release checks', '',
           '| Check | Result | Where |', '| --- | --- | --- |']
     s += [f'| {k} | TODO: PASS or N/A (reason) | TODO: [section] "exact words from it" |' for k in c]
@@ -110,6 +124,53 @@ def plain(t):
     t = t.translate(str.maketrans({'\u201c': '"', '\u201d': '"', '\u2019': "'", '\u2018': "'", '\u00a0': ' '}))
     t = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', t)
     return ' '.join(re.sub(r'[*_`|]', ' ', t).split()).lower()
+
+
+def done_errors(sec, d):
+    """Each deliverable: what done means, what must not happen, how it is checked."""
+    errs, table = [], sec.get('Done first', '')
+    for k in d:
+        m = re.search(r'^\|\s*\[' + re.escape(k) + r'\][^|]*\|([^|]*)\|([^|]*)\|([^|]*)\|\s*$', table, re.M)
+        if not m:
+            errs.append(f'done first: no row for [{k}]')
+            continue
+        thin = [n for n, c in zip(('done means', 'must not happen', 'checked by'), m.groups())
+                if words(c) < DONE_WORDS or 'TODO' in c]
+        if thin:
+            errs.append(f'done first [{k}]: {", ".join(thin)} not filled ({DONE_WORDS} words or more)')
+    return errs
+
+
+def done_mark(sec):
+    """Fingerprint of the Done first rows, without later "Changed:" lines."""
+    rows = [plain(l) for l in sec.get('Done first', '').split('\n') if l.startswith('| [')]
+    return hashlib.sha256('\n'.join(rows).encode('utf-8')).hexdigest()[:12]
+
+
+def lesson_errors(sec):
+    """Each top lesson is shown with a real quote, or is N/A with a reason."""
+    errs, used = [], {}
+    for l in sec.get('Top lessons', '').split('\n'):
+        m = re.match(r'^\|\s*(L\d+)\s*\|.*\|\s*([^|]*?)\s*\|\s*$', l)
+        if not m:
+            continue
+        k, where = m.groups()
+        if where.startswith('N/A'):
+            if words(where[3:]) < REASON_WORDS:
+                errs.append(f'top lesson {k}: N/A needs its reason ({REASON_WORDS} words or more)')
+            continue
+        at = re.search(r'\[([A-Z][\w.\-]*)\]', where)
+        body = sec.get(at.group(1)) if at else None
+        quotes = re.findall(r'"([^"]+)"', where.replace('\u201c', '"').replace('\u201d', '"'))
+        good = [q for q in quotes if body and words(q) >= QUOTE_WORDS and plain(q) in plain(body)]
+        if not good:
+            errs.append(f'top lesson {k}: show it with a real section and {QUOTE_WORDS} words or more that are '
+                        'really in it, or N/A with a reason')
+        for q in {plain(x) for x in good}:
+            used.setdefault(q, []).append(k)
+    errs += [f'one quote shows {len(ks)} lessons ({", ".join(ks)}): at most {QUOTE_REUSE}'
+             for ks in used.values() if len(ks) > QUOTE_REUSE]
+    return errs
 
 
 def proof_errors(sec, ids):
@@ -148,7 +209,7 @@ def proof_errors(sec, ids):
     return errs
 
 
-def check(card_text, answer, front_max=700):
+def check(card_text, answer, front_max=700, mark=''):
     errs = []
     d, e, c = deliverables(card_text), execution_items(card_text), checklist_ids()
     if not d:
@@ -178,6 +239,13 @@ def check(card_text, answer, front_max=700):
         targets = re.findall(r'\[([A-Z][\w.\-]*)\]', m.group(1))
         if not targets or not all(t in sec for t in targets):
             errs.append(f'execution item [{k}] points to a missing section: {m.group(1)[:40]}')
+    errs += done_errors(sec, d)
+    if mark and done_mark(sec) != mark and \
+            not re.search(r'^Changed: .*(?:\w+\W+){4}', sec.get('Done first', ''), re.M):
+        errs.append('done first was changed after the work started: add a line "Changed: what and why" under the table')
+    errs += lesson_errors(sec)
+    if 'Top lessons' not in sec:
+        errs.append('Top lessons section missing (skeleton --lessons, from top_lessons.py --table)')
     errs += proof_errors(sec, c)
     for bad in ('TODO', '{{'):
         n = answer.count(bad)
@@ -196,10 +264,14 @@ SELF_CARD = """**3 FIVE-LEVEL**
 
 
 def selftest():
-    sk, d, e, c = skeleton(SELF_CARD)
+    lessons = ('| Lesson | Mistake | Do | Shown where |\n| --- | --- | --- | --- |\n'
+               '| L1 | bad thing | good thing | TODO: [section] "exact words from it" |\n')
+    sk, d, e, c = skeleton(SELF_CARD, lessons)
     assert list(d) == ['D1.1', 'D1.2', 'D2.1'], d
     assert list(e) == ['E1', 'E2', 'E3'], e
     assert check(SELF_CARD, sk), 'an empty skeleton must fail'
+    sk = sk.replace('| TODO | TODO | TODO |', '| it answers the question | no made up facts | read it once more |')
+    sk = sk.replace('| TODO: [section] "exact words from it" |\n\n## Release', '| [D1.2] "fact9 costs 9 pesos" |\n\n## Release')
     filler = ' '.join(f'fact{i} costs {i} pesos.' for i in range(1, 21))
     ans = sk.replace('TODO (COMPLETED, or PARTIAL with each gap named)', 'COMPLETED')
     ans = re.sub(r'TODO: plain summary[^\n]*', 'Short plain summary.', ans)
@@ -235,15 +307,29 @@ def selftest():
     assert check(SELF_CARD, marks) == [], check(SELF_CARD, marks)
     lazy = re.sub(r'"fact\d+ costs \d+ pesos"', '"fact1 costs 1 pesos"', ans)
     assert any('at most' in x for x in check(SELF_CARD, lazy))
+    thin = ans.replace('| no made up facts |', '| nothing |', 1)
+    assert any('must not happen not filled' in x for x in check(SELF_CARD, thin)), check(SELF_CARD, thin)
+    mark = done_mark(sections(ans))
+    assert check(SELF_CARD, ans, mark=mark) == []
+    moved = ans.replace('| it answers the question |', '| it says something nice |', 1)
+    assert any('changed after' in x for x in check(SELF_CARD, moved, mark=mark))
+    told = moved.replace('\n## [D1.1]', '\nChanged: the brief asked for a list, not an answer\n\n## [D1.1]')
+    assert check(SELF_CARD, told, mark=mark) == [], check(SELF_CARD, told, mark=mark)
+    fake = ans.replace('[D1.2] "fact9 costs 9 pesos"', '[D1.2] "this is not in there"')
+    assert any('top lesson L1' in x for x in check(SELF_CARD, fake))
+    skip = ans.replace('[D1.2] "fact9 costs 9 pesos"', 'N/A')
+    assert any('top lesson L1' in x for x in check(SELF_CARD, skip))
     print('selftest ok:', len(cases), 'bad proofs refused,', len(d), 'deliverables,', len(e), 'execution items,', len(c), 'release checks')
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['skeleton', 'check', 'selftest'])
+    ap.add_argument('cmd', choices=['skeleton', 'done', 'check', 'selftest'])
     ap.add_argument('card', nargs='?')
     ap.add_argument('answer', nargs='?')
     ap.add_argument('--front-max', type=int, default=700)
+    ap.add_argument('--lessons', help='table made by top_lessons.py --table')
+    ap.add_argument('--done', default='', help='the mark printed by "done"')
     a = ap.parse_args()
     if a.cmd == 'selftest':
         selftest()
@@ -252,7 +338,9 @@ def main():
         ap.error('card and answer paths are needed')
     card = read(a.card)
     if a.cmd == 'skeleton':
-        sk, d, e, c = skeleton(card)
+        if not a.lessons:
+            ap.error('give the top lessons: --lessons FILE (top_lessons.py --challenge --table FILE tags...)')
+        sk, d, e, c = skeleton(card, read(a.lessons))
         if os.path.exists(a.answer):
             print('answer file exists; not overwritten', file=sys.stderr)
             return 2
@@ -260,7 +348,15 @@ def main():
             f.write(sk)
         print(f'skeleton written: {len(d)} deliverables, {len(e)} execution items, {len(c)} release checks')
         return 0
-    errs = check(card, read(a.answer), a.front_max)
+    if a.cmd == 'done':
+        sec = sections(read(a.answer))
+        errs = done_errors(sec, deliverables(card))
+        started = [k for k in deliverables(card) if sec.get(k, '') not in ('', 'TODO')]
+        if started:
+            errs.append(f'solving has already started ({", ".join(started[:5])}): "done" is written first')
+        print('\n'.join(['NOT YET:'] + [f' - {x}' for x in errs]) if errs else f'DONE IS WRITTEN. Mark: {done_mark(sec)}')
+        return 1 if errs else 0
+    errs = check(card, read(a.answer), a.front_max, a.done)
     if errs:
         print('NOT READY FOR RELEASE:')
         for x in errs:

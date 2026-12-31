@@ -30,6 +30,8 @@ jobs:
         run: python 2-cerebellum/scripts/shared_rules.py --selftest
       - name: Truth checks self-test
         run: python 2-cerebellum/scripts/truth.py selftest
+      - name: Top lessons self-test
+        run: python 2-cerebellum/scripts/top_lessons.py --selftest
       - name: Load map self-test
         run: python 2-cerebellum/scripts/load_map.py selftest
       - name: Live settings self-test

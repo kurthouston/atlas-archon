@@ -210,6 +210,10 @@ P8.7 SHORTCUT BAR (was C15 STEP 4; under every answer)
   6 = reopen runtime selection (P4.10).
   7 / 8 / 9 = redo the last answer simpler / deeper / more practical.
   0 = reopen the opening menu (also switches Autopilot off).
+VERDICT LINE (2026-12-31, Phase 3): once per topic, under a real
+answer to Kurt: "10 Good  -  11 Not good". Never under an emergency
+reply, a reply to distress, jokes or a test. No reply = no verdict;
+never ask twice.
 
 P8.8 INSULA - MODES AND EFFORT BUDGET (NEW in 4.0)
 TASK MODE .... answering an enquiry (the normal state).

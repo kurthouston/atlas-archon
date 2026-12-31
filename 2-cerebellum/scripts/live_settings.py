@@ -90,6 +90,7 @@ SETTINGS = [
       (R + 'r3-merging.txt', r'is (\d+) or more points below the average'),
       (R + 'r4-growth.txt', r'undo prepared on a (\d+)-point drop'),
       (MLI + 'scheduled-run.md', r'average (\d+) or more points below the 3 runs before')]),
+    ('Top lessons picked for one task', (GROW, key('TOP_LESSONS')), []),
     ('Growth builds per MLI run', (GROW, key('BUILDS_PER_RUN')),
      [(R + 'r4-growth.txt', r'7 PACE: (\d+) growth build per MLI run'), (RULES, r'at most (\d+) growth build')]),
     ('Watch after a growth merge (days)', (GROW, key('WATCH_DAYS')), [(R + 'r4-growth.txt', r'watch (\d+) days \(60 for L5\)')]),

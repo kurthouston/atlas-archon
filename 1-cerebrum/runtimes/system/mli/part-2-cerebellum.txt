@@ -308,6 +308,28 @@ T5 FIXED TEST SET: run it as its README says. The answers are written
   before any key is opened.
 
 ---------------------------------------------------------------------
+2.15 THINK BETTER (Kurt, 2026-12-31, improvement plan Phase 3;
+     Conductor P5.2, P4.6, P9.6)
+---------------------------------------------------------------------
+B1 DONE FIRST: before solving, fill the "Done first" table of the
+  skeleton: for each deliverable what done means, what must not happen
+  and how it is checked. mli_frame.py done gives it a mark. A later
+  change needs a line "Changed: what and why"; making it easier to
+  pass is not a reason.
+B2 TOP LESSONS: top_lessons.py --challenge picks the lessons that fit
+  the drawn tags, weakest first. Each is shown in the answer with a
+  real section and quote (T1), or N/A with a reason. The rest still
+  run in the release checks (2.12). This sharpens H1.
+B3 THINKING TOOLS: SH-04 Systems Thinking before the options are
+  written, SH-03 Red Team on the chosen plan before the front page is
+  written; one more (SH-05, SH-06 or SH-07) only if it fits the
+  challenge. A FATAL finding with no answer changes the decision. The
+  results go into the sections they change, not into extra pages.
+B4 No habit here adds length for its own sake, weakens Part 3 or a
+  Hard Rule, or lowers a pass mark. All of it is done by the run
+  itself: no helpers.
+
+---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
 ---------------------------------------------------------------------
 Before release, also run:

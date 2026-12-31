@@ -21,6 +21,7 @@ Every number the Growth Engine uses ([GROWTH-RULES.md](../1-cerebrum/4-frontal-l
 | DEFECT_BACK_AMBER | Adopted lessons whose defect came back, AMBER from | 2 |
 | DEFECT_BACK_RED | Adopted lessons whose defect came back, RED from | 4 |
 | LEARNED_CHECKS_CAP | Learned checks cap | 40 |
+| TOP_LESSONS | Lessons picked for one task by top_lessons.py (Conductor P9.6) | 8 |
 | LEARNED_CHECKS_AMBER | Learned checks, AMBER from | 36 |
 | PART_MAX_LINES | Longest part allowed (preserved runtimes exempt) | 600 |
 | CORE_MAX_WORDS | Words allowed in the always-read Conductor, Parts 1 to 9 (Conductor P1.13) | 17000 |
