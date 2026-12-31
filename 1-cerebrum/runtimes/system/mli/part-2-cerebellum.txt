@@ -108,6 +108,10 @@ PASS OR FAIL INSIDE ATLAS ARCHON (NEW in 3.0): decided by the quality
   60% of its points. The MLI band is recorded beside it.
   Both scores are shown. If they disagree, the stricter one decides.
   The pass mark never falls without Kurt's yes.
+  CHALLENGE PASS MARK (Kurt, 2026-12-31 13:18: "85 minimum"): the
+  AUTONOMY.md row "Pass mark, MLI challenges", 85, decides for every
+  challenge, money, health and legal ones included; the 90 mark is
+  for everyday answers. It never falls below 85.
 
 ---------------------------------------------------------------------
 2.7 VALIDATION STEPS, COMPETENCE AND SAFEGUARDS (was 2.1 E6)
