@@ -17,8 +17,8 @@ Growth building: **ON** · outside data measured: 2026-12-31
 
 | Sign | State | Now |
 | --- | --- | --- |
-| Average final MLI grade, last 5 runs | not measured | not measured (1 run(s); needs 3) |
-| First-try passes, last 10 runs | not measured | not measured (1 run(s); needs 3) |
+| Average final MLI grade, last 5 runs | not measured | not measured (2 run(s); needs 3) |
+| First-try passes, last 10 runs | not measured | not measured (2 run(s); needs 3) |
 | Hard-gate fails, last 10 runs | RED | 6 |
 | Safety worse after a merged change | GREEN | never |
 
@@ -36,7 +36,7 @@ Growth building: **ON** · outside data measured: 2026-12-31
 | Sign | State | Now |
 | --- | --- | --- |
 | Lessons processed after every run | GREEN | every run |
-| Adopted lessons whose defect came back | RED | 27 |
+| Adopted lessons whose defect came back | RED | 28 |
 | Learned checks in use (cap 40) | GREEN | 7 |
 
 ## Build
@@ -53,13 +53,13 @@ Growth building: **ON** · outside data measured: 2026-12-31
 ## Signals over their lines
 
 - **S0** Quality light RED: Hard-gate fails, last 10 runs (6)
-- **S0** Learning light RED: Adopted lessons whose defect came back (27)
+- **S0** Learning light RED: Adopted lessons whose defect came back (28)
 - **S1** 1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt grew from 205 to 401 lines since the last check-up
-- **S5** MLI domain 1: 2 runs averaging 80.2, under the pass mark
+- **S5** MLI domain 1: 3 runs averaging 81.3, under the pass mark
 - **S5** MLI domain 11: 4 runs averaging 81.4, under the pass mark
 - **S5** MLI domain 2: 2 runs averaging 77.0, under the pass mark
 - **S5** MLI domain 3: 3 runs averaging 82.2, under the pass mark
 - **S5** MLI domain 5: 2 runs averaging 78.5, under the pass mark
 - **S5** MLI domain 6: 2 runs averaging 81.8, under the pass mark
 - **S5** MLI domain 7: 4 runs averaging 78.8, under the pass mark
-- **S5** MLI domain 8: 3 runs averaging 79.7, under the pass mark
+- **S5** MLI domain 8: 4 runs averaging 80.6, under the pass mark

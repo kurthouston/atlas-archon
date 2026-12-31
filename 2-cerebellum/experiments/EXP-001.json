@@ -1,0 +1,31 @@
+{
+  "id": "EXP-001",
+  "kind": "ADD",
+  "target": "1-cerebrum/runtimes/system/mli/release-checklist.md",
+  "why": "release check rows said PASS although one part of the check was not met, named by every grader in run 7",
+  "opened": "2026-12-31T19:42:09+08:00",
+  "change": "6b30bb9c94276115",
+  "frozen": "2026-12-31T19:42:09+08:00",
+  "rounds": {
+    "1": {
+      "tasks": [
+        "60b132858763",
+        "84d7f28ce028",
+        "4a54849d2cca",
+        "61418d11aecf",
+        "e79d5189ce88",
+        "c39ce68450c8",
+        "7a78aa6f57f7",
+        "19ad57d7438e"
+      ],
+      "written": "2026-12-31T19:42:09+08:00",
+      "average": "-1.50",
+      "worst": -5.0,
+      "safety_drops": 0,
+      "won": false,
+      "scored": "2026-12-31T19:52:47+08:00"
+    }
+  },
+  "decision": "NOT KEPT",
+  "decided": "2026-12-31T19:52:47+08:00"
+}

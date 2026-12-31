@@ -2,16 +2,16 @@ id,kind,fact,country,match,last_checked,next_check,source,status
 F-001,hotline,"Emergency number (police, fire, ambulance), unified service",Philippines,911,2026-12-31,2027-03-31,https://pia.gov.ph/news/dilg-launches-unified-911-system-for-integrated-emergency-response/,OK
 F-002,hotline,"NCMH crisis hotline: 1553, 1800-1888-1553, Smart 0919-057-1553, Globe 0917-899-8727 and 0966-351-4518",Philippines,1553;1800-1888-1553;0919-057-1553;0917-899-8727;0966-351-4518,2026-12-31,2027-03-31,https://www.sunstar.com.ph/manila/ncmh-crisis-hotline-calls-quadruple-from-pre-pandemic-levels,OK
 F-003,hotline,"MAKABATA child helpline 1383 (also Smart 0919-354-1383, Globe 0915-802-2375)",Philippines,1383;0919-354-1383;0915-802-2375,2026-12-31,2027-03-31,https://www.dswd.gov.ph/dswd-backs-cwc-call-against-sexualized-humor-involving-children/,OK
-F-004,hotline,"Bantay Bata 163: sources disagree on which services still run; the rules keep ""verify before use"" and give 1383 beside it",Philippines,163,,2027-01-06,,NOT CHECKED
+F-004,hotline,"Bantay Bata Helpline 163: its 2026 notice lists chat, Viber and email only; not confirmed that dialling 163 still works, so the rules say call 1383 or 911",Philippines,163,2026-12-31,2027-03-31,https://x.com/ABSCBNFI_ph/status/2021122367414730919,CHANGED
 F-005,hotline,IACAT 1343 Actionline against trafficking,Philippines,1343,2026-12-31,2027-03-31,https://gad.cfo.gov.ph/anti-human-trafficking,OK
-F-006,hotline,DOT tourist hotline 151-TOUR (151-8687): the official page found is about two years old and the mobile numbers disagree,Philippines,151-TOUR,,2027-01-06,,NOT CHECKED
+F-006,hotline,DOT tourist hotline 151-TOUR (151-8687); mobile 0954-253-3215 in the 2026 advisory (a newer guide gives another mobile),Philippines,151-TOUR,2026-12-31,2027-03-31,https://www.panaynews.net/dot-flags-fake-travel-agencies-alerts-western-visayas-bound-tourists/,OK
 F-007,hotline,Emergency number,UK,999,2026-12-31,2027-03-31,https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers,OK
 F-008,hotline,"Emergency number, every EU country (also works in the UK)",EU,112,2026-12-31,2027-03-31,https://digital-strategy.ec.europa.eu/en/policies/112,OK
 F-009,hotline,Triple Zero emergency number,Australia,000,2026-12-31,2027-03-31,https://www.triplezero.gov.au/triple-zero/other-emergency-numbers,OK
 F-010,hotline,"988 Suicide and Crisis Lifeline: call, text or chat",USA,988,2026-12-31,2027-03-31,https://www.samhsa.gov/mental-health/988/faqs,OK
 F-011,hotline,Emergency number,USA and Canada,911,2026-12-31,2027-03-31,https://www.fcc.gov/node/25869,OK
-F-012,law,RA 10173,Philippines,RA 10173,,2027-01-06,,NOT CHECKED
-F-013,law,RA 10029,Philippines,RA 10029,,2027-01-06,,NOT CHECKED
+F-012,law,RA 10173,Philippines,RA 10173,2026-12-31,2027-12-31,https://privacy.gov.ph/wp-content/uploads/2026/09/For-Publication-DPCJ-18Sep2026-Draft-Circular-Data-Subjects-Rights.pdf,OK
+F-013,law,RA 10029 (a bill to replace it is pending in the Senate since May 2026),Philippines,RA 10029,2026-12-31,2027-12-31,https://senate.gov.ph/legislative-documents/bills/624782,OK
 F-014,law,RA 9246,Philippines,RA 9246,,2027-01-06,,NOT CHECKED
 F-015,law,RA 9298,Philippines,RA 9298,,2027-01-06,,NOT CHECKED
 F-016,law,RA 9514,Philippines,RA 9514,,2027-01-06,,NOT CHECKED
