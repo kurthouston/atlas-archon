@@ -337,8 +337,10 @@ Lessons covered these mistakes, and they still came back. So code looks
 for them: mli_frame.py check refuses release until each is met.
 K1 STALE QUOTE: every quote in "Top lessons" and "Release checks" is
   really in the section named before it, not only one of them.
-K2 TOO LONG: at most 5000 words before the annexes. Kurt gets the
-  reader's copy (mli_frame.py reader), without the internal tables.
+K2 TOO LONG: at most 5000 words before the annexes. mli_frame.py
+  reader makes a copy without the internal tables, so the grader can
+  judge the layout a reader would see. It is a workspace file, never
+  kept or sent (3.6).
 K3 [A-facts]: each fact the decision rests on, the exact words or
   figure on the page, the original source link, and YES (opened) or
   (verify). At least 5 rows.
