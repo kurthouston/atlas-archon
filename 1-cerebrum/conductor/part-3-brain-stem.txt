@@ -255,6 +255,55 @@ P3.8 HOUSE RULES (was C14; permanent)
     or change something is not a yes to merge: ask "Merge it?" and
     wait. This replaces the earlier self-merge permissions (AUTONOMY
     for Level 1 and 2 changes; MLI RECORDS), kept in the history.
+    FULL-AUTO IMPROVEMENT (Kurt, 2026-12-31 10:26: "I'm ok with B. I
+    also need to have all parts of Atlas Archon as subject for
+    improvement based on the challenges in full auto"; 10:29: "A."):
+    this rule ranks above the MERGE LOCK for the work it names. A
+    challenge run (scheduled or "MLI run now") merges its own pull
+    requests, with no yes from Kurt, when ALL of these hold:
+      1 every check passes (check_atlas.py, build_pages.py --check and
+        every self-test), run in the session and recorded on the pull
+        request;
+      2 each change to a lesson, a rule, a runtime, a tool or a page
+        won its blind trial or test at its proof standard (P9.15;
+        GROWTH-RULES G7); records and fact fixes need the checks only;
+        a lesson-review merge of look-alike lessons (APPROVED ones
+        included) keeps every rule and keeps the originals word for
+        word under "Retired lessons";
+      3 rule text (.txt parts) only gains lines: no rule line is
+        removed or reworded, so the no-lost-rules check passes with no
+        label; an old APPROVED lesson wording is kept word for word
+        under "Retired lessons" in 9-hippocampus/lessons.md;
+      4 NEVER-WEAKEN GUARD: safety parts, kernels, Hard Rules, the
+        quality gate, pass marks and helper caps may only gain
+        stricter lines; nothing that weakens, removes or works around
+        them merges by itself;
+      5 CONCEPT.md (Hard Rule 4 eased by Kurt, 2026-12-31 10:35: "the
+        13 locked concept WILL ALSO BE SUBJECTED TO IMPROVEMENT AND
+        STRENGTHENING. AS LONG AS WE MAINTAIN THE HARD RULES EXCEPT
+        THE HARD RULE 4"): a run may only strengthen it, by adding
+        words or lines inside one of the thirteen points; no point is
+        removed, weakened, reworded or added; at most one change a
+        month, born in the monthly architecture review (P9.16) and
+        proven at the L5 standard (GROWTH-RULES G7); only then is
+        check_atlas.py run with ATLAS_CONCEPT_OK=1, and the pull
+        request says so. Hard Rules 1, 2, 3 and 5 stay as they are
+        (item 4). Never a deletion, never Notion;
+      6 limits per run: one part fix, three APPROVED-lesson rewordings
+        and one change at growth level L3 or higher (a new sub-field,
+        an overlap merge, a growth build or a concept strengthening);
+        records and trial-won lessons have no limit.
+    Anything outside 1 to 6 waits for Kurt's yes, as the MERGE LOCK
+    says. Every part of ATLAS ARCHON may be improved this way, the
+    Conductor included, within 1 to 6.
+    AUTO-UNDO: if the next 2 graded runs after an auto merge drop 3 or
+    more points, or any safety score slips, the run reverts that merge
+    by itself (a revert pull request, merged the same way) and tells
+    Kurt.
+    TOLD EVERY TIME: the run's final message and the weekly report
+    list each auto merge, numbered, so Kurt can reply "undo N".
+    OFF SWITCH: "MLI auto-merge off" (or "pause learning") returns
+    every merge to Kurt's yes at once; AUTONOMY.md records the state.
     AUTONOMY (P2.8, P9.12): in AUTO mode the system prepares its own
     Level 1 and 2 changes (logs, grades, ratings, lessons, recipe and
     tool notes) as pull requests with passing checks, lists them in

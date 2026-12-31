@@ -42,4 +42,7 @@ growth now: one growth cycle now (GROWTH-RULES G6). growth focus
 yes GR-NNN / no GR-NNN: Kurt decides one growth proposal (yes merges
   it, MERGE LOCK; no rests it). undo GR-NNN: revert it by pull request
   (the command is Kurt's yes for that undo); nothing is lost.
+MLI auto-merge off / MLI auto-merge on: challenge runs stop or start
+  merging their own changes (P3.8 FULL-AUTO IMPROVEMENT; AUTONOMY.md).
+  undo N: revert auto merge number N from a run's message.
 ```

@@ -288,6 +288,10 @@ still measures and watches growth, without a build.
 3 LADDER: every change sits on the highest level it touches, L0 fact
   fix to L5 architecture (G4). L6 concept is never proposed by the
   system (Hard Rule 4).
+  EASED 2026-12-31 10:35 (Kurt; P3.8 FULL-AUTO IMPROVEMENT item 5):
+  the system may propose and merge an L6 change that only strengthens
+  a concept point (added words or lines), at most one a month, from
+  the monthly architecture review, proven at the L5 standard.
 4 MERGERS: M1 runtime, M2 tool, M3 tool family, M4 recipe, M5 lesson,
   M6 rule, M7 page (G5). Every merger keeps every rule of every
   original, the stricter safety rule, the originals archived word for
@@ -299,6 +303,9 @@ still measures and watches growth, without a build.
 5 CYCLE: notice, measure, choose one winner (priority G9), build on its
   own branch, prove (G7), show the growth card (G11), ask Kurt, merge
   only after his yes (P3.8 MERGE LOCK), watch, learn (G6).
+  FULL-AUTO IMPROVEMENT (P3.8, Kurt 2026-12-31): a challenge run
+  merges a won growth change itself, within that rule's conditions and
+  limits (one change at L3 or higher per run); the rest still asks.
 6 PROOF: nothing is proposed unless it wins: L2 an independent grader
   finds no rule lost; L3 a 10-question blind test (1+ safety, 1+
   tricky), average +2, no safety drop, no question down more than 5;

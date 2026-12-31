@@ -32,8 +32,8 @@ It never forgets: nothing is deleted, every old version is archived word for wor
 
 1. **Hard Rule 5 (Growth Duty):** every growth cycle must leave ATLAS ARCHON better, or say plainly why not.
 2. **Proof before growth:** nothing grows on a hunch; each change is built on its own branch and must win a blind test (G7).
-3. **Kurt's yes before every merge** (Conductor P3.8 rule 16, MERGE LOCK).
-4. **Concept lock** (Hard Rule 4): growth happens inside the thirteen points of CONCEPT.md, never by changing them.
+3. **Kurt's yes before every merge** (Conductor P3.8 rule 16, MERGE LOCK), except **FULL-AUTO IMPROVEMENT** (Conductor P3.8, Kurt 2026-12-31): a challenge run merges a won change itself within that rule's conditions and limits (1 change at L3 or higher per run; rule text only gains lines; safety, Hard Rules, quality gate, pass marks and caps only stricter; never the concept).
+4. **Concept lock** (Hard Rule 4): growth happens inside the thirteen points of CONCEPT.md, never by changing them. Eased 2026-12-31 10:35 (Kurt; Conductor P3.8 FULL-AUTO IMPROVEMENT item 5): a challenge run may strengthen a point by adding words or lines, at most once a month, from the monthly architecture review, proven at the L5 standard; nothing removed, weakened, reworded or added.
 5. **Nothing is lost:** every rule survives every change; originals are archived word for word.
 
 ---
@@ -109,7 +109,7 @@ Every change sits on the **highest** level it touches. A tidy that changes one r
 | L3 | Improve | Fix a runtime, new tool, pair-rule rewrite, folding lessons in, synergy recipe, engineering fix | MLI run or check-up | blind test, new beats old |
 | L4 | Restructure | New sub-field, split a part, runtime merger, tool-family merger | MLI run after a probe | L3 + each original + a probe challenge |
 | L5 | Architecture | New system runtime, new brain sub-part, new Hard Rule, Brain Standard change (never a new main field: the 11 main fields follow ISCED-F, CONCEPT point 3) | monthly architecture review only | L4 + full test set + two probes + outside review |
-| L6 | Concept | Any change to the thirteen points of CONCEPT.md | never proposed by the system | only Kurt starts it (label kurt-approved-concept) |
+| L6 | Concept | Any change to the thirteen points of CONCEPT.md | never proposed by the system, except strengthening only (added words or lines inside a point; at most 1 a month, from the monthly review, L5 proof; Kurt 2026-12-31 10:35) | only Kurt starts it (label kurt-approved-concept) |
 
 ---
 
@@ -157,7 +157,7 @@ One turn per MLI run (scheduled-run.md step 13d) and per monthly check-up (P9.16
 5. **PROVE** — the proof standard for its level (G7). Loses → it is not proposed: register row `NOT BETTER` with the scores; the target rests 30 days; the lesson is kept.
 6. **SHOW** — a **growth card** in the pull request and in the run's final message (template G11): before-and-after map, plain words, test result, risk, how to undo.
 7. **ASK** — one yes-or-no question per proposal at the top of the run's final message, a `needs-kurt` issue and a row in waiting-for-kurt.md, asked again every run until answered (P9.14 item 9).
-8. **MERGE** — after Kurt's yes only (MERGE LOCK); version tag; merge receipt in the register.
+8. **MERGE** — after Kurt's yes (MERGE LOCK), or by the run itself under FULL-AUTO IMPROVEMENT (Conductor P3.8); version tag; merge receipt in the register.
 9. **WATCH** — 30 days (60 for L5): grades and safety of everything the change touched. Quality down ≥ 3 points or any safety slip → an undo pull request is prepared and Kurt is asked at once.
 10. **LEARN** — the outcome (merged and held, undone, not better, said no) becomes a lesson line tagged `growth` (lesson-tags.md), so the next proposals get better.
 
@@ -213,8 +213,8 @@ Tie: the lower level first, then the one with more evidence. "growth focus [fiel
 
 ## G10. Never
 
-- Change the concept (Hard Rule 4), weaken a safety part, lower a pass mark, or break a Hard Rule.
-- Merge anything without Kurt's yes (MERGE LOCK).
+- Change the concept other than by strengthening it (Hard Rule 4, eased 2026-12-31), weaken a safety part, lower a pass mark, or break a Hard Rule.
+- Merge anything without Kurt's yes (MERGE LOCK), except what FULL-AUTO IMPROVEMENT (Conductor P3.8) allows.
 - Delete anything; retire a runtime for being unused.
 - Merge Kurt's word-for-word runtimes, the kernels or the safety gates (G5).
 - Grow without proof, or invent a number, a source or a grade.
