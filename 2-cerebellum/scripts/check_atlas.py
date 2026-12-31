@@ -14,7 +14,9 @@ Checks:
 5. No Tagalog or Filipino word lists (Kurt's rule, 2026-12-24).
 6. With a base commit: no rule line was removed from the Conductor or a
    runtime, except version, header and banner lines. Removals need a
-   pull request labelled "kurt-approved-removal".
+   pull request labelled "kurt-approved-removal". The settings pages
+   (AUTONOMY.md, GROWTH-SETPOINTS.md, quality-gate.md) lose no line and
+   no pass mark falls or cap rises (Conductor P3.8 SETTINGS PAGES).
 7. Compatibility (stage 8): every pair of filed runtimes has a row in
    1-cerebrum/4-frontal-lobe/compatibility-matrix.md, every runtime card
    has a Compatibility value from Conductor P4.7, and every runtime is
@@ -427,8 +429,64 @@ def concept_lock(base=None):
     if base and os.environ.get('ATLAS_CONCEPT_OK') != '1':
         changed = git('diff', '--name-only', base, '--', '1-cerebrum/conductor/CONCEPT.md').strip()
         if changed:
-            errors.append('CONCEPT.md changed without Kurt\'s yes: needs the pull request label '
-                          'kurt-approved-concept (Hard Rule 4)')
+            if os.environ.get('ATLAS_CONCEPT_ADD_ONLY') == '1':
+                # concept strengthening by a run (Conductor P3.8 item 5; Kurt 2026-12-31 10:35):
+                # only added words or lines; every old line must survive inside the new text
+                lost = only_added(base, '1-cerebrum/conductor/CONCEPT.md')
+                for l in lost:
+                    errors.append('CONCEPT.md: a strengthening may only add words or lines; '
+                                  f'this line was removed or reworded: {l[:60]}')
+            else:
+                errors.append('CONCEPT.md changed without Kurt\'s yes: needs the pull request label '
+                              'kurt-approved-concept (Hard Rule 4), or auto-concept-strengthening '
+                              'for an add-only strengthening by a run (Conductor P3.8)')
+
+
+def only_added(base, path):
+    """Lines of PATH at BASE that no longer appear inside the new text (words may be
+    appended to a line; nothing may be removed or reworded). Returns the lost lines."""
+    diff = git('diff', '--unified=0', base, '--', path)
+    removed, added = [], []
+    for line in diff.splitlines():
+        if line.startswith('-') and not line.startswith('---'):
+            removed.append(' '.join(line[1:].split()))
+        elif line.startswith('+') and not line.startswith('+++'):
+            added.append(' '.join(line[1:].split()))
+    joined = ' '.join(added)
+    return [r for r in removed if r and r.rstrip(' |') not in joined]
+
+
+SETTINGS_PAGES = ('8-hypothalamus/AUTONOMY.md', '8-hypothalamus/GROWTH-SETPOINTS.md',
+                  '2-cerebellum/quality-gate.md')
+
+
+def settings_guard(base):
+    """Never-weaken guard for the settings pages (Conductor P3.8 SETTINGS PAGES; debug
+    2026-12-31): no line removed or reworded (words may be appended), no pass mark lower
+    and no cap higher than at BASE. Kurt's label kurt-approved-removal skips this check."""
+    for path in SETTINGS_PAGES:
+        for l in only_added(base, path):
+            errors.append(f'{path}: settings line removed or reworded (needs Kurt\'s label '
+                          f'kurt-approved-removal): {l[:60]}')
+    try:
+        old = git('show', f'{base}:8-hypothalamus/AUTONOMY.md')
+    except Exception:
+        return
+    new = open(os.path.join(ROOT, '8-hypothalamus', 'AUTONOMY.md'), encoding='utf-8').read()
+
+    def rows(text):
+        out = {}
+        for m in re.finditer(r'^\| ([^|]+?) \| (\d+)\b', text, re.M):
+            out[m.group(1).strip()] = int(m.group(2))
+        return out
+    o, n = rows(old), rows(new)
+    for k, v in o.items():
+        if k not in n:
+            continue
+        if k.lower().startswith('pass mark') and n[k] < v:
+            errors.append(f'AUTONOMY.md: "{k}" lowered from {v} to {n[k]} (needs Kurt\'s label)')
+        if '(cap)' in k and n[k] > v:
+            errors.append(f'AUTONOMY.md: "{k}" raised from {v} to {n[k]} (needs Kurt\'s label)')
 
 
 def growth_engine():
@@ -500,6 +558,7 @@ if __name__ == '__main__':
     concept_lock(cbase if cbase and not cbase.endswith('/') else None)
     if len(sys.argv) > 1:
         lost_rules(sys.argv[1])
+        settings_guard(sys.argv[1])
     if errors:
         print('ATLAS ARCHON checks FAILED:')
         for e in errors:

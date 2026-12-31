@@ -1,6 +1,6 @@
 # ATLAS MLI release checklist
 
-Kurt, 2026-12-31: "I will only settle for 85 and above score." The 30 active lessons in [lessons.md](../../../../9-hippocampus/lessons.md) and the learned checks in [learned-checks.md](../../../../2-cerebellum/learned-checks.md) are grouped here into 12 checks that run before every MLI answer is released (ATLAS MLI Part 2, 2.12). Every lesson keeps its own line, status and proven count in lessons.md; this page only groups them so they run as a checklist instead of being read as advice.
+Kurt, 2026-12-31: "I will only settle for 85 and above score." The active lessons in [lessons.md](../../../../9-hippocampus/lessons.md) and the learned checks in [learned-checks.md](../../../../2-cerebellum/learned-checks.md) are grouped here into 12 checks that run before every MLI answer is released (ATLAS MLI Part 2, 2.12). Every lesson keeps its own line, status and proven count in lessons.md; this page only groups them so they run as a checklist instead of being read as advice.
 
 How it runs: the answer ends with a "Release checks" table, one row per check: PASS or N/A (with the reason), and where in the answer it is shown. `mli_frame.py check` refuses release while any row is missing. The grader checks whether each PASS is true.
 

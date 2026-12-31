@@ -8,7 +8,7 @@ Short and current. The long Notion-era history of scans is kept in [notion-backu
 - **Brain Edition:** every filed runtime is a Brain Edition (kernels exempt; checked by the automatic checks).
 - **Layout:** brain-shaped (stage 7). Where each file lives: [library map](library-map.md).
 - **Health:** see [HEALTH](../../3-brain-stem/HEALTH.md). Monthly check-up: [CHECKUP](../../3-brain-stem/CHECKUP.md).
-- **Self-learning:** AUTO mode; MLI challenges every 2 days at 12:00 am Manila.
+- **Self-learning:** AUTO mode; MLI challenges every 5 days at 12:00 am Manila (1st, 6th, 11th, 16th, 21st and 26th); full auto from 2026-12-31 (Conductor P3.8).
 - **Compatibility:** all <!-- fact:pairs -->120<!-- /fact --> runtime pairs labelled (<!-- fact:compatible -->20<!-- /fact --> COMPATIBLE, <!-- fact:conditional -->79<!-- /fact --> CONDITIONALLY COMPATIBLE, <!-- fact:overlapping -->21<!-- /fact --> OVERLAPPING, <!-- fact:conflicting -->0<!-- /fact --> CONFLICTING); common gate scale P1.6B; live tests run 2026-12-24.
 - **Tool compatibility:** <!-- fact:tools -->207<!-- /fact --> tools: <!-- fact:shared_tools -->144<!-- /fact --> in <!-- fact:families -->18<!-- /fact --> shared families (one leads per answer; safety tools never merged), <!-- fact:field_tools -->63<!-- /fact --> field-specific.
 - **Shared rules:** one master copy of every rule line repeated in 3 or more parts ([SHARED-RULES](../runtimes/SHARED-RULES.md)); copies cannot drift.

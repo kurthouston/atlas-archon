@@ -1,6 +1,8 @@
 # Waiting for Kurt
 
-Everything here needs Kurt's yes before it happens (Conductor P9.14 item 9; Kurt 2026-12-25 04:12: "merging need my permission. and I must be informed"). Each item is also a GitHub issue labelled `needs-kurt`, and every MLI run asks again in its final message until Kurt answers. Nothing listed here is merged without his yes.
+Everything here needs Kurt's yes before it happens (Conductor P9.14 item 9; Kurt 2026-12-25 04:12: "merging need my permission. and I must be informed"). Each item is also a GitHub issue labelled `needs-kurt`, and every MLI run asks again in its final message until Kurt answers. Nothing listed here is merged without his yes. Challenge runs merge their own proven changes by themselves (Conductor P3.8 FULL-AUTO IMPROVEMENT, from 2026-12-31); only what falls outside that rule comes here.
+
+## Answered (kept, never deleted)
 
 | # | What | Kind | Issue | Asked since | Answer |
 | --- | --- | --- | --- | --- | --- |
@@ -16,3 +18,8 @@ Everything here needs Kurt's yes before it happens (Conductor P9.14 item 9; Kurt
 | 10 | Better wording for 1 more APPROVED lesson whose defect came back ("A causal model's headline came from the author's own choice of links") | Reworded APPROVED lesson (P9.15 item 11) | [#113](https://github.com/kurthouston/atlas-archon/issues/113) | 2026-12-31 | yes (Kurt 2026-12-31, in chat: "yes" to all 13 rewordings); applied in the lesson-rewordings pull request |
 | 11 | Merge the performance habits (ATLAS MLI 2.13 and 4.15, five run steps, "proof, not PASS") and the early lesson review (2 AUTO-ADOPTED merges, 2 held winners adopted; only new rule lines) | Merge (MERGE LOCK); runtime text | [#116](https://github.com/kurthouston/atlas-archon/issues/116) | 2026-12-31 | yes (Kurt 2026-12-31 10:17, in chat); merged (pull request #117) |
 | 12 | Merge 3 look-alike lesson pairs that include an APPROVED line (rivals + costs; facts + primary sources; model results + every run quoted) | Lesson review (P9.15), APPROVED lines | [#116](https://github.com/kurthouston/atlas-archon/issues/116) | 2026-12-31 | yes to all 3 (Kurt 2026-12-31 10:17, in chat); applied in the APPROVED lesson merges pull request |
+
+## Waiting (new items go in this table)
+
+| # | What | Kind | Issue | Asked since | Answer |
+| --- | --- | --- | --- | --- | --- |

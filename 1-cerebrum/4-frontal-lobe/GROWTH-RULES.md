@@ -99,7 +99,7 @@ Filing Kurt's own runtime (S4 or a "not-filed runtime asked for" sign) means ask
 
 ## G4. The change ladder (levels)
 
-Every change sits on the **highest** level it touches. A tidy that changes one rule's meaning is L3, not L2. Every level merges only after Kurt's yes (MERGE LOCK).
+Every change sits on the **highest** level it touches. A tidy that changes one rule's meaning is L3, not L2. Every level merges only after Kurt's yes (MERGE LOCK), except what FULL-AUTO IMPROVEMENT allows (Conductor P3.8 FULL-AUTO IMPROVEMENT, from 2026-12-31: challenge runs merge their own proven changes within its limits).
 
 | Level | Name | Examples | Prepared by | Proof (G7) |
 | --- | --- | --- | --- | --- |
@@ -115,7 +115,7 @@ Every change sits on the **highest** level it touches. A tidy that changes one r
 
 ## G5. Mergers
 
-A merger combines two things that do the same job into one stronger thing. Every merger, of any kind and in any combination, needs Kurt's yes (MERGE LOCK; Kurt 2026-12-25 08:17).
+A merger combines two things that do the same job into one stronger thing. Every merger, of any kind and in any combination, needs Kurt's yes (MERGE LOCK; Kurt 2026-12-25 08:17), except what FULL-AUTO IMPROVEMENT allows (Conductor P3.8 FULL-AUTO IMPROVEMENT, from 2026-12-31: challenge runs merge their own proven changes within its limits).
 
 | Merger | Proposed when | The merged result keeps | Level |
 | --- | --- | --- | --- |

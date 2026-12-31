@@ -181,6 +181,10 @@ strengthened (added words or lines inside a point, at most once a
 month, from the monthly review; Kurt 2026-12-31 10:35). Where 9.4 to
 9.8 say "after Kurt's yes", this decides first. Every auto merge is
 listed, numbered, in the final message.
+Item 4 of 9.8 ("APPROVED lessons are never changed") yields to the
+13a2 rewordings and the lesson-review merges of scheduled-run.md. A
+part fix and a growth change merge only after winning their own
+blind test (debug, 2026-12-31).
 
 ---------------------------------------------------------------------
 9.9 RUNTIME DIRECTIVE AND FINAL PRINCIPLE (was 2.1 section 11)

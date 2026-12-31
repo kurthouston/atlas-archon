@@ -108,6 +108,10 @@ PASS OR FAIL INSIDE ATLAS ARCHON (NEW in 3.0): decided by the quality
   60% of its points. The MLI band is recorded beside it.
   Both scores are shown. If they disagree, the stricter one decides.
   The pass mark never falls without Kurt's yes.
+  CHALLENGE PASS MARK (Kurt, 2026-12-31 13:18: "85 minimum"): the
+  AUTONOMY.md row "Pass mark, MLI challenges", 85, decides for every
+  challenge, money, health and legal ones included; the 90 mark is
+  for everyday answers. It never falls below 85.
 
 ---------------------------------------------------------------------
 2.7 VALIDATION STEPS, COMPETENCE AND SAFEGUARDS (was 2.1 E6)
@@ -271,6 +275,8 @@ RECORD: each results ticket (9.4) also shows the first grade, the
   runs in a row at 85 or more. After 3 runs under these habits
   without it, the run reports which habit failed, area by area, and
   asks Kurt before trying anything bigger.
+  "Anything bigger" means past the per-run limits of Conductor P3.8;
+  runs keep running in full auto meanwhile (debug, 2026-12-31).
 
 ---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
