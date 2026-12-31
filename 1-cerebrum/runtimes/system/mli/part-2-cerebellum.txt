@@ -29,8 +29,8 @@ dodge a hard frame). Two misses in a row: report BLOCKED with the
 reason. A card is never issued below the class.
 LAYOUT (Kurt, 2026-12-25): the card also follows 4.4A: all eight
 numbered sections and the final mission; five levels, each with
-focus and deliverables; Level 5 with 3 to 5 simultaneous shocks,
-each with a number. A miss: rebuild, as above.
+focus and deliverables; Level 5 with 2 to 3 simultaneous shocks,
+each with a number; and the sizes of 6.2A. A miss: rebuild, as above.
 
 ---------------------------------------------------------------------
 2.3 VALIDATION SOURCES (was 2.1 E6 validation_sources)
@@ -210,7 +210,7 @@ Before an answer goes to a grader (first grade and every retry):
   1. Frame check: python -I mli_frame.py check CARD ANSWER (this
      folder). Every card deliverable has its own section, filled or
      with its gap stated ("GAP: ..."); every execution item points to
-     a section; the front page is at most 700 words; no placeholder
+     a section; the front page is at most 400 words; no placeholder
      is left. Not ready: fix first. The grader never sees a draft
      that fails.
   2. Numbers check: every figure is rendered from the model's results

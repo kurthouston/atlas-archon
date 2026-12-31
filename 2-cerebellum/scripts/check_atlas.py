@@ -301,7 +301,11 @@ def compatible_by_build():
                 if 'Learning' not in head:
                     errors.append('mli/results.md: no Learning column (LEARN EVERY RUN)')
                     break
+                if 'Size' not in head:
+                    errors.append('mli/results.md: no Size column (ATLAS MLI 6.2A)')
                 continue
+            if head and 'Size' in head and re.match(r'\d+$', cells[0]) and cells[-1] not in ('FULL', 'HALF'):
+                errors.append(f'mli/results.md: run {cells[0]} has no Size, FULL or HALF (ATLAS MLI 6.2A)')
             if head is None or set(cells[0]) <= set('- '):
                 continue
             cell = cells[head.index('Learning')] if len(cells) == len(head) else ''

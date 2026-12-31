@@ -17,6 +17,13 @@ The one value that counts for each setting. To change one, change its **master**
 | Grading runs per day | **15** | [AUTONOMY.md](AUTONOMY.md) | [r2-grading.txt](../1-cerebrum/conductor/recall/r2-grading.txt), [part-8-hypothalamus.txt](../1-cerebrum/runtimes/system/mli/part-8-hypothalamus.txt) |
 | MLI runs per day | **3** | [AUTONOMY.md](AUTONOMY.md) | [r9-mli.txt](../1-cerebrum/conductor/recall/r9-mli.txt), [part-8-hypothalamus.txt](../1-cerebrum/runtimes/system/mli/part-8-hypothalamus.txt) |
 | Lesson trials per MLI run | **ALL** | [AUTONOMY.md](AUTONOMY.md) | [part-8-hypothalamus.txt](../1-cerebrum/runtimes/system/mli/part-8-hypothalamus.txt) |
+| Challenge size | **HALF** | [AUTONOMY.md](AUTONOMY.md) | [mli_pick.py](../1-cerebrum/runtimes/system/mli/mli_pick.py) |
+| Challenge: fields | **2 to 5** | [AUTONOMY.md](AUTONOMY.md) | [mli_pick.py](../1-cerebrum/runtimes/system/mli/mli_pick.py), [part-6-temporal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-6-temporal-lobe.txt), [part-4-frontal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-4-frontal-lobe.txt), [part-1-cerebrum.txt](../1-cerebrum/runtimes/system/mli/part-1-cerebrum.txt) |
+| Challenge: required answers | **10 to 12** | [AUTONOMY.md](AUTONOMY.md) | [mli_frame.py](../1-cerebrum/runtimes/system/mli/mli_frame.py), [part-6-temporal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-6-temporal-lobe.txt), [part-4-frontal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-4-frontal-lobe.txt) |
+| Challenge: submission items | **5 to 8** | [AUTONOMY.md](AUTONOMY.md) | [mli_frame.py](../1-cerebrum/runtimes/system/mli/mli_frame.py), [part-6-temporal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-6-temporal-lobe.txt), [part-4-frontal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-4-frontal-lobe.txt) |
+| Challenge: constraints | **4 to 5** | [AUTONOMY.md](AUTONOMY.md) | [mli_frame.py](../1-cerebrum/runtimes/system/mli/mli_frame.py), [part-6-temporal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-6-temporal-lobe.txt), [part-4-frontal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-4-frontal-lobe.txt) |
+| Challenge: shocks at the same time | **2 to 3** | [AUTONOMY.md](AUTONOMY.md) | [part-6-temporal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-6-temporal-lobe.txt), [part-4-frontal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-4-frontal-lobe.txt), [part-2-cerebellum.txt](../1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt) |
+| Challenge: front page, most words | **400** | [AUTONOMY.md](AUTONOMY.md) | [mli_frame.py](../1-cerebrum/runtimes/system/mli/mli_frame.py), [part-2-cerebellum.txt](../1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt), [part-6-temporal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-6-temporal-lobe.txt), [part-4-frontal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-4-frontal-lobe.txt) |
 | Active lessons, most | **30** | [AUTONOMY.md](AUTONOMY.md) | [r9-learning.txt](../1-cerebrum/conductor/recall/r9-learning.txt) |
 | Learned checks, most | **40** | [AUTONOMY.md](AUTONOMY.md) | [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md), [r9-learning.txt](../1-cerebrum/conductor/recall/r9-learning.txt) |
 | Lesson score needed to become a learned check | **0.6** | [truth.py](../2-cerebellum/scripts/truth.py) | [scheduled-run.md](../1-cerebrum/runtimes/system/mli/scheduled-run.md), [part-2-cerebellum.txt](../1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt), [r9-learning.txt](../1-cerebrum/conductor/recall/r9-learning.txt) |
@@ -42,3 +49,10 @@ Old values, kept so nobody mistakes them for live ones.
 | Challenges run every (days) | ~~2~~ | 5 | 2026-12-31 | Kurt: "ones every 5 days" |
 | Lesson trials per MLI run | ~~at most 1~~ | ALL | 2026-12-25 | Kurt: "all lesson to be processed every after MLI challenges" |
 | Menu default: runtime choice | ~~ask~~ | Auto | 2026-12-31 | The help page still said ask each topic; the Conductor (P8.2) says Auto |
+| Challenge size | ~~FULL~~ | HALF | 2026-12-31 | Kurt: "half the size but same level" |
+| Challenge: fields | ~~2 to 10~~ | 2 to 5 | 2026-12-31 | Kurt: "half the size but same level" |
+| Challenge: required answers | ~~20 to 35~~ | 10 to 12 | 2026-12-31 | Kurt: "half the size but same level" |
+| Challenge: submission items | ~~10 to 15~~ | 5 to 8 | 2026-12-31 | Kurt: "half the size but same level" |
+| Challenge: constraints | ~~8 to 10~~ | 4 to 5 | 2026-12-31 | Kurt: "half the size but same level" |
+| Challenge: shocks at the same time | ~~3 to 5~~ | 2 to 3 | 2026-12-31 | Kurt: "half the size but same level" |
+| Challenge: front page, most words | ~~700~~ | 400 | 2026-12-31 | Kurt: "half the size but same level" |

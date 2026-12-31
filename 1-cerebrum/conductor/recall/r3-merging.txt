@@ -63,6 +63,10 @@ Conductor part each rule came from.
     lines is undone by adding one line under them: "SUSPENDED by
     AUTO-UNDO <date>: the lines above no longer apply"; removing them
     waits for Kurt.
+    SAME SIZE ONLY (Kurt's half-size challenges, 2026-12-31): these
+    averages use runs of one size (Size in results.md). With fewer
+    than 3 earlier runs of that size there is no average to compare;
+    a safety slip still undoes the change at once.
     SETTINGS PAGES: a self-merged pull request never changes
     8-hypothalamus/AUTONOMY.md, 8-hypothalamus/GROWTH-SETPOINTS.md or
     2-cerebellum/quality-gate.md beyond record rows; the checks refuse
