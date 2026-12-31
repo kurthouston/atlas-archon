@@ -143,6 +143,14 @@ After the record update, run the Conductor's learning step:
     a no-harm check. A lesson is no longer judged on tests it cannot
     touch. Lessons already in "Tried, no gain" stay there unless Kurt
     asks for a re-trial.
+    FAIR WRITING (Kurt, 2026-12-31 21:11: "YES"): the run never
+    writes the pairs itself. One fresh trial helper, the writer,
+    writes both sets: first every answer WITHOUT the lessons, saved
+    and not changed; only then it reads the lessons and writes them
+    again. ANOTHER fresh helper scores the pairs blind, in random
+    order. The writer counts as 1 grading run in the daily cap. No
+    room for both: the trials are HELD, never done the old way.
+    Steps: scheduled-run.md 12a-2.
     LEARNING RESULT (every run): ADOPTED, NO GAIN, HELD (a clash, a
     cap or no permission; reason written; first in line next run)
     or NOTHING TO LEARN (final grade 92 or more, no defect named).
