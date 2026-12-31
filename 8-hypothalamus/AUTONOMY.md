@@ -5,7 +5,10 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Setting | Value |
 | --- | --- |
 | MODE | AUTO |
-| Merging | **Only with Kurt's yes, every time, any kind, any combination** (Kurt 2026-12-25 08:17; Conductor P3.8 MERGE LOCK). Nothing merges by itself |
+| Merging | **Kurt's yes for every merge** (Kurt 2026-12-25 08:17; Conductor P3.8 MERGE LOCK), **except FULL-AUTO IMPROVEMENT** (Kurt 2026-12-31: "I'm ok with B", "all parts of Atlas Archon as subject for improvement based on the challenges in full auto", "A."; Conductor P3.8): a challenge run merges its own pull requests when every check passes, every change won its blind trial or test, rule text only gains lines, safety parts, kernels, Hard Rules, the quality gate, pass marks and caps only get stricter, and CONCEPT.md is untouched. Everything else waits for Kurt's yes |
+| Auto-merge (challenge cycle) | ON (Kurt 2026-12-31). "MLI auto-merge off" or "pause learning" turns it off at once |
+| Auto-merge limits per run | 1 part fix (any part of ATLAS ARCHON, the Conductor included); 3 APPROVED-lesson rewordings (each must win a blind trial against the old wording); 1 change at growth level L3 or higher (new sub-field, overlap merge or growth build); records, trial-won lessons and lesson-review merges of look-alike lessons (APPROVED included; every rule kept; originals kept word for word): no limit |
+| Auto-undo | ON: if the next 2 graded runs after an auto merge drop 3 or more points, or any safety score slips, the run reverts it by itself and tells Kurt |
 | Shadow challenges graded | Skipped: Kurt switched to AUTO on 2026-12-24 13:48 ("have the 12:00am every day in full Auto"), before any shadow challenge |
 | Grading helpers | Standing permission: GRANTED by Kurt in chat, 2026-12-24 12:58 Manila. Grading and trial helpers only, within the caps below. Kurt can withdraw it at any time |
 | Pass mark, everyday answers and tests | 85 |
@@ -34,14 +37,14 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Sub-field proposals open at once (cap) | 1 of each kind (real-world and discovered) |
 | Sub-field probe | A field with demand plus one more light is probed: the next MLI run draws it on purpose (mli_pick.py --probe), at most every other run (Conductor P9.14 item 1) |
 | Sub-field tests for existing runtimes | One untested sub-field runtime per MLI run (9-hippocampus/subfields/runtime-tests.md); a failed test starts an improvement cycle, never removal (Kurt 2026-12-25 04:07) |
-| Overlap merge | Two runtimes picked together on 50% or more of either one's routing-log tickets over 60 days: build a merged runtime, test it blind, ask Kurt yes/no; originals archived (P9.14 item 7) Growth proposal M1 (GROWTH-RULES G5): counts toward the growth pace; never for independent frameworks (P1.4) |
+| Overlap merge | Two runtimes picked together on 50% or more of either one's routing-log tickets over 60 days: build a merged runtime, test it blind, ask Kurt yes/no; originals archived (P9.14 item 7) Growth proposal M1 (GROWTH-RULES G5): counts toward the growth pace; never for independent frameworks (P1.4). From 2026-12-31: FULL-AUTO IMPROVEMENT (Conductor P3.8) lets a challenge run merge this itself within the auto-merge limits above |
 | Monthly check-up | First MLI run of each month, or "check-up now" (Conductor P9.16). Facts fix themselves (counts, links); design changes wait for Kurt's yes; the locked concept never changes. HEALTH turns red after 45 days without one |
-| Growth engine | Every MLI run measures the four growth lights and signals and may build ONE growth change (L3 or higher) on its own branch; fact fixes and records ride in the run's record pull request. Proof first (GROWTH-RULES G7); every merge waits for Kurt's yes (MERGE LOCK). Numbers: [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md). Kurt: "growth pause" / "growth resume" (Hard Rule 5, Conductor P4.14) |
+| Growth engine | Every MLI run measures the four growth lights and signals and may build ONE growth change (L3 or higher) on its own branch; fact fixes and records ride in the run's record pull request. Proof first (GROWTH-RULES G7); every merge waits for Kurt's yes (MERGE LOCK). Numbers: [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md). Kurt: "growth pause" / "growth resume" (Hard Rule 5, Conductor P4.14). From 2026-12-31: FULL-AUTO IMPROVEMENT (Conductor P3.8) lets a challenge run merge this itself within the auto-merge limits above |
 | Runtime retirement for non-use | Never (Kurt 2026-12-25 04:07) |
-| Sub-field merge | Only after Kurt's yes (Conductor P9.14). Never automatic, in any mode |
+| Sub-field merge | Until 2026-12-31: only after Kurt's yes (Conductor P9.14), never automatic. From 2026-12-31: FULL-AUTO IMPROVEMENT (Conductor P3.8) lets a challenge run merge this itself within the auto-merge limits above |
 
 **Modes:**
 
 - **OFF:** every change waits for Kurt's yes, as before stage 5.
 - **SHADOW:** answers are checked and retried; lesson decisions are worked out and reported, but nothing is adopted.
-- **AUTO:** the system also works out, tests and prepares lesson and record changes itself, as pull requests with passing checks. **Every merge needs Kurt's yes** (Kurt 2026-12-25 08:17: "Merge applies to all in any combination. But strickly needs my permission."; Conductor P3.8 MERGE LOCK). Rules, runtimes, safety and kernels need Kurt's yes as before.
+- **AUTO:** the system also works out, tests and prepares lesson and record changes itself, as pull requests with passing checks. **Every merge needs Kurt's yes** (Kurt 2026-12-25 08:17: "Merge applies to all in any combination. But strickly needs my permission."; Conductor P3.8 MERGE LOCK). Rules, runtimes, safety and kernels need Kurt's yes as before. From 2026-12-31, FULL-AUTO IMPROVEMENT (Conductor P3.8): challenge runs merge their own pull requests within the auto-merge limits above; everything else still waits for Kurt's yes.

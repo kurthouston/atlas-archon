@@ -182,6 +182,11 @@ NEW in 3.0: a run is COMPLETED only when the results ticket exists
   and the record pull request is open with passing checks, waiting
   for Kurt's yes to merge (9.4; MERGE LOCK 2026-12-25). A run that
   could not record is PARTIAL, and the final message says so.
+FULL-AUTO IMPROVEMENT (Conductor P3.8, Kurt 2026-12-31): while
+  AUTONOMY.md shows auto-merge ON, the run merges its own record pull
+  request and its trial-won changes when that rule's conditions hold;
+  COMPLETED then means merged. A pull request outside the conditions
+  waits for Kurt's yes, as above.
 
 ---------------------------------------------------------------------
 2.11 PREDICT, THEN COMPARE (Brain Standard 2.0)
