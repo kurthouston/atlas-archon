@@ -214,6 +214,60 @@ This gate adds care only. It never weakens Part 3, a Hard Rule or a
 pass mark, and it never lowers the pass mark of 2.6.
 
 ---------------------------------------------------------------------
+2.13 PERFORMANCE HABITS (Kurt, 2026-12-31: "I agree" to the
+     performance concept, all eight changes, and the lesson review)
+---------------------------------------------------------------------
+These habits change how the existing parts are used. They add no
+part, tool or script, and never weaken Part 3, a Hard Rule, the
+quality gate or the 85 pass mark. Where one is stricter than 2.8 or
+2.12, the stricter rule wins.
+H1 REPEAT OFFENDERS FIRST (before solving, with 2.11): name every
+  lesson listed under "Defect came back" in 9-hippocampus/lessons.md
+  and the area predicted weakest. Each is checked first and twice:
+  once by its release check (2.12), once in the grader's-eye review
+  (H3).
+H2 NUMBERS FIRST, WORDS SECOND (4.9): no prose is written until the
+  model is finished, its results file is saved and the numbers audit
+  is clean. Every comparison names its unit, its time basis (mean or
+  peak; daily, monthly or yearly) and the period it covers, the
+  high-risk season included. Words are written around the settled
+  numbers, never the other way round.
+H3 GRADER'S-EYE REVIEW (after the release gate, before each grade):
+  score the answer with the grader brief in
+  2-cerebellum/quality-gate.md, all seven areas, starting from the
+  last measured gap between self-score and grade (3.10). Find at
+  least five faults a grader could take points for, fix them and
+  note each fix. A review that finds fewer than five runs again,
+  harder.
+H4 PROOF, NOT PASS (2.12 step 3): the "where" cell of each release
+  check holds the evidence: the section and the exact line, figure,
+  source link or test result. A PASS with no evidence counts as not
+  done.
+H5 FIELD RUNTIMES SHOW THEIR CHECKS (in a challenge only): each
+  SUPPORT field runtime's quiet 12-check and its field checks go in
+  one annex table: runtime, check name, result, what was compared.
+  Everyday answers stay quiet, as each runtime's Part 2 says.
+H6 A FRONT PAGE KURT CAN ACT ON (4.9 ANSWER FRAME, FRONT section):
+  plain words, no jargon or unexplained abbreviations; the decision
+  first, then 3 to 5 actions, each with an owner, a date, a cost and
+  the expected benefit. Technical detail goes to the annexes.
+H7 SMARTER RETRIES (adds to 2.8): a retry starts from the best
+  version so far. A second retry runs only when the first retry
+  scored 80 or more and the fixes the grader named are small;
+  otherwise the best version is kept. Retries come before lesson
+  trials in the daily grading cap (8-hypothalamus/AUTONOMY.md).
+H8 AIM FOR 88 INSIDE (adds to 2.12): an answer goes to a grader only
+  when its self-score, minus the last measured gap, is 88 or more.
+  After two grader's-eye rounds still below 88, it goes anyway, and
+  the record says so. The pass mark stays 85 (2.6).
+RECORD: each results ticket (9.4) also shows the first grade, the
+  prediction gap, how many "Defect came back" lessons came back
+  again, and how many PASS rows a grader found untrue. The goal is 3
+  runs in a row at 85 or more. After 3 runs under these habits
+  without it, the run reports which habit failed, area by area, and
+  asks Kurt before trying anything bigger.
+
+---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
 ---------------------------------------------------------------------
 Before release, also run:

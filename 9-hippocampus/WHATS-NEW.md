@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-31 | Challenge runs work in a smarter way, aiming for 85 and above. They fix the mistakes that came back last time first, settle the numbers before writing, grade themselves the way the strict grader does and fix at least five faults before grading, show proof for every check, show the field runtimes' checks, start with a plain front page you can act on, spend retries more wisely, and aim for 88 inside. The lessons were tidied: 2 look-alike pairs merged (nothing lost), 2 proven lessons added. Nothing new was built, and no rule or pass mark was lowered. |
 | 2026-12-25 | Every runtime now has doctoral capacity, written into its own rules and its card. From now on, no runtime can be filed unless it is built in the brain shape and has doctoral capacity; the automatic checks block it. |
 | 2026-12-25 | The locked concept now has 13 points. New: doctoral depth across every UNESCO field of study, top-notch valid sources, and new sub-fields born from challenges or your uploads. MLI challenges are paused until you say "MLI resume". |
 | 2026-12-25 | Atlas Archon now has a Growth Engine. Four lights (Quality, Reach, Learning, Build) show where it should grow. Ten signals turn into growth proposals, every change must win a blind test, and seven kinds of merger have firm promises: nothing lost, safety never weaker. You say yes to every merge. Growing is now Hard Rule 5. |
