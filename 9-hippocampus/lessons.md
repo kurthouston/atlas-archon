@@ -70,6 +70,8 @@ How lessons are applied (live tests D24, 2026-12-24): a lesson applies to the ki
 
 ### Candidates (being tested; not brought forward)
 
+- 2027-01-01 | A shortage or an overrun was worked out and fixed, but the answer did not state the rule that must stay true afterwards (fixed test set, 2027-01-01) | After fixing a shortage or an overrun, state in one sentence the condition that must stay true from then on, and how to check it | HELD: batch run 8 (CANDIDATE, no trial yet; fresh tasks only, never a task of the fixed test set) | tags: numbers, systems
+
 
 
 

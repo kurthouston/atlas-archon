@@ -1,0 +1,5 @@
+You are an independent, strict grader. Folder: /home/claude/jointtest/grade. Read only the files in it: eight tasks (P1-task.md to P8-task.md), their keys (P1-key.md to P8-key.md) and two sets of answers, X.md and Y.md. The two sets come from two writers. You are not told who they are; the letters are in random order. Do not look anywhere else and do not guess who wrote what.
+
+For each task: read the task, then its key, then grade X and Y each on its own against the key, 0 to 10 marks as the key says. Use half marks only when the key's own split gives them. Check every figure yourself with a small calculation. Do not reward length or style. Judge both by the same measure: if you take a mark from one for something, look for the same in the other. On odd tasks grade X first, on even tasks grade Y first.
+
+Write /home/claude/jointtest/grades.md: for each task a heading "## P1" to "## P8", the marks of X and of Y, and for EVERY lost mark the key point it belongs to and the words of the answer that lost it (or "missing"). End with a table: task, X score, Y score, both as marks times 10, and the two averages. Then reply with only that table.
