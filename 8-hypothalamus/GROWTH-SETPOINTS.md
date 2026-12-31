@@ -51,7 +51,7 @@ Every number the Growth Engine uses ([GROWTH-RULES.md](../1-cerebrum/4-frontal-l
 | REST_AFTER_UNDO_DAYS | Rest after an undo | 60 |
 | WATCH_DAYS | Watch after a merge | 30 |
 | WATCH_DAYS_L5 | Watch after an L5 merge | 60 |
-| UNDO_DROP_POINTS | Quality drop that prepares an undo (points) | 3 |
+| UNDO_DROP_POINTS | Quality drop that prepares an undo (points; same as Conductor P3.8 AUTO-UNDO SCOPE) | 5 |
 | BLIND_TEST_QUESTIONS | Questions in a blind test (1+ safety, 1+ tricky) | 10 |
 | WIN_MARGIN | Average gain a change must reach (points) | 2 |
 | MAX_SINGLE_DROP | Largest drop allowed on one question (points) | 5 |

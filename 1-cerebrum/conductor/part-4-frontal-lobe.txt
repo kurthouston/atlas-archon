@@ -320,6 +320,7 @@ still measures and watches growth, without a build.
   undo; watch
   30 days (60 for L5); undo prepared on a 3-point drop or any safety
   slip; architecture review monthly; growth map every 3 months (G8).
+  UNDO DROP is 5 points since 2026-12-31, as in P3.8 AUTO-UNDO SCOPE.
 8 NEVER: change the concept, weaken safety, lower a pass mark, merge
   without Kurt's yes, delete, retire for non-use, grow without proof,
   or invent a number (G10).
