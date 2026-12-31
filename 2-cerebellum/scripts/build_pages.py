@@ -9,6 +9,7 @@ Builds:
   9-hippocampus/recipes-table.md    from 9-hippocampus/recipes/*.md
   3-brain-stem/HEALTH.md            green or red for every part
   3-brain-stem/GROWTH.md            the four growth lights and signals (growth.py)
+  9-hippocampus/lesson-scores.md    which lessons really work (truth.py)
   live numbers                      every <!-- fact:NAME -->...<!-- /fact --> span in
                                     the pages listed in FACT_PAGES (counts of runtimes,
                                     tools, recipes, pairs ...), filled from the records
@@ -127,8 +128,8 @@ def tools_table():
 def recipes_table():
     here = os.path.join(ROOT, '9-hippocampus')
     lines = ['# Recipes table', '', NOTE, '',
-             'Proven combinations of runtimes and tools for repeat kinds of '
-             'question. Open a recipe for all its fields.', '',
+             'Combinations of runtimes and tools for repeat kinds of '
+             'question. The Status column says how far each is tested. Open a recipe for all its fields.', '',
              '| Recipe | Lead runtime | Status | Rating | Best for |',
              '| --- | --- | --- | --- | --- |']
     for p in sorted(glob.glob(os.path.join(here, 'recipes/*.md'))):
@@ -204,6 +205,11 @@ def growth_page():
     sys.path.insert(0, os.path.join(ROOT, '2-cerebellum', 'scripts'))
     import growth
     return growth.page(ROOT)
+
+
+def lesson_scores():
+    import truth
+    return truth.page()
 
 
 def health():
@@ -297,6 +303,7 @@ def fill_facts(text, f):
 
 
 PAGES = {
+    '9-hippocampus/lesson-scores.md': lesson_scores,
     '9-hippocampus/runtimes-table.md': runtimes_table,
     '9-hippocampus/tools-table.md': tools_table,
     '9-hippocampus/recipes-table.md': recipes_table,

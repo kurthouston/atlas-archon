@@ -4,6 +4,8 @@ Kurt, 2026-12-31: "I will only settle for 85 and above score." The active lesson
 
 How it runs: the answer ends with a "Release checks" table, one row per check: PASS or N/A (with the reason), and where in the answer it is shown. `mli_frame.py check` refuses release while any row is missing. The grader checks whether each PASS is true.
 
+**Real proof, checked by code** (ATLAS MLI Part 2, 2.14 T1; Kurt 2026-12-31, Phase 1): a PASS row reads `| C01 | PASS | [D1.1] "the exact words from that section" |`. The section must exist and the words (4 or more) must really be in it. An N/A row reads `| C01 | N/A (why it does not apply here) | |`. One quote proves at most 2 checks. `mli_frame.py check` refuses anything else.
+
 **Proof, not PASS** (ATLAS MLI Part 2, 2.13 H4; Kurt 2026-12-31): the "Where" cell of each row holds the evidence, not only a section name: the section plus the exact line, figure, source link or test result. A PASS with no evidence counts as not done. The lessons listed under "Defect came back" in lessons.md are checked first, and again in the grader's-eye review (2.13 H1 and H3).
 
 A new lesson that fits a check is added to that check's row in the same pull request that adopts it. A lesson that fits none gets a new row (C13 ...).

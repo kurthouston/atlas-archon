@@ -3,7 +3,11 @@
 Turns a challenge card into a numbered answer skeleton, then refuses release
 until every slot is filled (or its gap is stated), the front page is short,
 every execution item points to a section, the release checks are answered
-and no placeholder is left.
+with proof and no placeholder is left.
+
+Real proof (Kurt, 2026-12-31, Phase 1; ATLAS MLI 2.14): a PASS names a real
+section and quotes words that are really in it: [D1.1] "the words". "PASS,
+see above" is refused. N/A gives its reason: N/A (why it does not apply here).
 
 The card and the answer live in the run's workspace only and are never
 kept (ATLAS MLI Part 3, 3.6). This script reads them; it stores nothing.
@@ -24,6 +28,9 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 CHECKLIST = os.path.join(HERE, 'release-checklist.md')
 MIN_WORDS = 15
+QUOTE_WORDS = 4       # a proof quote has at least this many words
+REASON_WORDS = 4      # an N/A reason has at least this many words
+QUOTE_REUSE = 2       # one quote may prove at most this many checks
 
 
 def read(p):
@@ -78,7 +85,7 @@ def skeleton(card_text):
           'Annex headings start "## [A-<name>]".', '',
           '## Release checks', '',
           '| Check | Result | Where |', '| --- | --- | --- |']
-    s += [f'| {k} | TODO: PASS or N/A (reason) | TODO |' for k in c]
+    s += [f'| {k} | TODO: PASS or N/A (reason) | TODO: [section] "exact words from it" |' for k in c]
     return '\n'.join(s) + '\n', d, e, c
 
 
@@ -96,6 +103,49 @@ def sections(answer):
 
 def words(t):
     return len(re.findall(r"[A-Za-z0-9][\w'.%-]*", t))
+
+
+def plain(t):
+    """Text without Markdown marks, table bars, curly quotes and extra spaces."""
+    t = t.translate(str.maketrans({'\u201c': '"', '\u201d': '"', '\u2019': "'", '\u2018': "'", '\u00a0': ' '}))
+    t = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', t)
+    return ' '.join(re.sub(r'[*_`|]', ' ', t).split()).lower()
+
+
+def proof_errors(sec, ids):
+    """Each release check: PASS with a real section and a real quote, or N/A with a reason."""
+    errs, used = [], {}
+    rc = sec.get('Release checks', '')
+    for k in ids:
+        m = re.search(r'^\|\s*' + k + r'\s*\|\s*([^|]*?)\s*\|\s*(.*?)\s*\|\s*$', rc, re.M)
+        if not m:
+            errs.append(f'release check {k} has no row')
+            continue
+        result, where = m.group(1), m.group(2)
+        if result.startswith('N/A'):
+            if words(result[3:]) < REASON_WORDS:
+                errs.append(f'release check {k}: N/A needs its reason in the same cell ({REASON_WORDS} words or more)')
+            continue
+        if result != 'PASS':
+            errs.append(f'release check {k} not answered (PASS, or N/A with a reason)')
+            continue
+        at = re.search(r'\[([A-Z][\w.\-]*)\]', where)
+        body = sec.get(at.group(1)) if at and at.group(1) != 'Release checks' else None
+        if body is None:
+            errs.append(f'release check {k}: PASS must name a real section, like [D1.1] or [FRONT]')
+            continue
+        quotes = re.findall(r'"([^"]+)"', where.replace('\u201c', '"').replace('\u201d', '"'))
+        good = [q for q in quotes if words(q) >= QUOTE_WORDS and plain(q) in plain(body)]
+        if not good:
+            errs.append(f'release check {k}: PASS must quote {QUOTE_WORDS} words or more that are really in '
+                        f'[{at.group(1)}], in "quotation marks"')
+            continue
+        for q in {plain(x) for x in good}:
+            used.setdefault(q, []).append(k)
+    for q, ks in used.items():
+        if len(ks) > QUOTE_REUSE:
+            errs.append(f'one quote proves {len(ks)} checks ({", ".join(ks)}): at most {QUOTE_REUSE}')
+    return errs
 
 
 def check(card_text, answer, front_max=700):
@@ -128,11 +178,7 @@ def check(card_text, answer, front_max=700):
         targets = re.findall(r'\[([A-Z][\w.\-]*)\]', m.group(1))
         if not targets or not all(t in sec for t in targets):
             errs.append(f'execution item [{k}] points to a missing section: {m.group(1)[:40]}')
-    rc = sec.get('Release checks', '')
-    for k in c:
-        m = re.search(r'^\|\s*' + k + r'\s*\|\s*(PASS|N/A[^|]*?)\s*\|\s*([^|]+?)\s*\|', rc, re.M)
-        if not m:
-            errs.append(f'release check {k} not answered (PASS or N/A with a reason, and where)')
+    errs += proof_errors(sec, c)
     for bad in ('TODO', '{{'):
         n = answer.count(bad)
         if n:
@@ -154,19 +200,42 @@ def selftest():
     assert list(d) == ['D1.1', 'D1.2', 'D2.1'], d
     assert list(e) == ['E1', 'E2', 'E3'], e
     assert check(SELF_CARD, sk), 'an empty skeleton must fail'
-    filler = ' '.join(['word'] * 20)
+    filler = ' '.join(f'fact{i} costs {i} pesos.' for i in range(1, 21))
     ans = sk.replace('TODO (COMPLETED, or PARTIAL with each gap named)', 'COMPLETED')
     ans = re.sub(r'TODO: plain summary[^\n]*', 'Short plain summary.', ans)
     ans = ans.replace('\nTODO\n', '\n' + filler + '\n')
     ans = re.sub(r'TODO: \[D\?\.\?\] or \[A-\?\]', '[D1.1]', ans)
-    ans = re.sub(r'TODO: PASS or N/A \(reason\) \| TODO', 'PASS | [D1.1]', ans)
+    for i in range(1, len(c) + 1):
+        ans = re.sub(r'TODO: PASS or N/A \(reason\) \| TODO[^|]*\|',
+                     f'PASS | [D1.1] "fact{i} costs {i} pesos" |', ans, count=1)
     errs = check(SELF_CARD, ans)
     assert errs == [], errs
     gap = ans.replace('## [D2.1] third item\n\n' + filler, '## [D2.1] third item\n\nGAP: not found, stated')
     assert check(SELF_CARD, gap) == [], check(SELF_CARD, gap)
     long_front = ans.replace('Short plain summary.', ' '.join(['w'] * 800))
     assert any('FRONT has' in x for x in check(SELF_CARD, long_front))
-    print('selftest ok:', len(d), 'deliverables,', len(e), 'execution items,', len(c), 'release checks')
+    good = '| C01 | PASS | [D1.1] "fact1 costs 1 pesos" |'
+    assert good in ans
+    cases = {
+        '| C01 | PASS | see above |': 'real section',
+        '| C01 | PASS | [D9.9] "fact1 costs 1 pesos" |': 'real section',
+        '| C01 | PASS | [D1.1] |': 'must quote',
+        '| C01 | PASS | [D1.1] "fact1 costs" |': 'must quote',
+        '| C01 | PASS | [D1.1] "words that are not there" |': 'must quote',
+        '| C01 | PASS | [Release checks] "fact1 costs 1 pesos" |': 'real section',
+        '| C01 | N/A | none |': 'needs its reason',
+        '| C01 | DONE | [D1.1] "fact1 costs 1 pesos" |': 'not answered',
+    }
+    for row, why in cases.items():
+        got = check(SELF_CARD, ans.replace(good, row))
+        assert len(got) == 1 and why in got[0], (row, got)
+    na = ans.replace(good, '| C01 | N/A (this task has no money in it) | |')
+    assert check(SELF_CARD, na) == [], check(SELF_CARD, na)
+    marks = ans.replace(good, '| C01 | PASS | [D1.1] \u201c**fact1** costs  1 pesos\u201d |')
+    assert check(SELF_CARD, marks) == [], check(SELF_CARD, marks)
+    lazy = re.sub(r'"fact\d+ costs \d+ pesos"', '"fact1 costs 1 pesos"', ans)
+    assert any('at most' in x for x in check(SELF_CARD, lazy))
+    print('selftest ok:', len(cases), 'bad proofs refused,', len(d), 'deliverables,', len(e), 'execution items,', len(c), 'release checks')
 
 
 def main():
@@ -197,7 +266,7 @@ def main():
         for x in errs:
             print(' -', x)
         return 1
-    print('READY: every slot filled or its gap stated; front within limit; release checks answered')
+    print('READY: every slot filled or its gap stated; front within limit; release checks proven with real quotes')
     return 0
 
 

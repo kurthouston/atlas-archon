@@ -194,4 +194,29 @@ and its Brain Edition with doctoral capacity is built before filing
 (Hard Rule 2). The automatic checks refuse a runtime card without
 both rows, and runtime text that never states its doctoral depth.
 
+P2.10 TELL THE TRUTH (NEW, 2026-12-31; Kurt: "make sure we understand
+the strengths and weakness of each system"; improvement plan, Phase 1)
+The Cerebellum compares the goal with the REAL result, so its measures
+must be real. Five habits; none lowers a pass mark or a safety part:
+1 REAL PROOF: a release check passes only with a real section and words
+  that are really in it. "PASS, see above" is refused by code (ATLAS
+  MLI 2.14).
+2 TEST THE GRADER: each MLI run has one answer graded twice, blind.
+  The average difference shows how much a score moves by chance. It
+  explains scores; it never turns a fail into a pass.
+3 FIX THE CAUSE: every returned mistake gets one cause.
+  MISSING ...... no rule covers it: write a lesson as before.
+  NOT APPLIED .. a rule covers it and was not used: do not write more
+                 words. Twice: fix it with a script check, a required
+                 table or a change in the order of steps.
+  WRONG ........ the rule was used and did not help: reword it, and
+                 trial the new wording.
+4 FAIR LESSON SCORE: count when a lesson held AND when its mistake came
+  back (9-hippocampus/lesson-scores.md). A learned check whose mistake
+  returns is marked REOPENED; it still runs while its cause is fixed.
+5 FIXED TEST SET: eight tasks that never change between versions
+  (2-cerebellum/tests/probes/). A bigger change is kept only if it wins
+  there; a drop on the safety task always loses.
+Records are checked on every change (2-cerebellum/scripts/truth.py).
+
 END OF PART 2 - continue with PART 3 (BRAIN STEM).
