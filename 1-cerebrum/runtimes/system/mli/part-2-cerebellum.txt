@@ -191,6 +191,9 @@ FULL-AUTO IMPROVEMENT (Conductor P3.8, Kurt 2026-12-31): while
   request and its trial-won changes when that rule's conditions hold;
   COMPLETED then means merged. A pull request outside the conditions
   waits for Kurt's yes, as above.
+  A waiting pull request no longer stops the next run: it copies the
+  waiting run's register and results rows first, then runs as usual
+  (scheduled-run.md step 0b; Kurt 2026-12-31).
 
 ---------------------------------------------------------------------
 2.11 PREDICT, THEN COMPARE (Brain Standard 2.0)

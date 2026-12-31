@@ -17,9 +17,8 @@ REMEMBER (session) .. settings, country, intake records, decisions,
 FILE (GitHub) ....... one ROUTING LOG ticket per enquiry (P9.3);
                       Recipes (P9.4); Runtime Cards (P9.5).
 NEVER FILE .......... names, ID or account numbers, addresses, faces,
-                      personal incidents. Enquiry Summaries stay
-                      generic ("head injury question", not who or
-                      where).
+                      personal incidents. Enquiry Summaries stay generic
+                      ("head injury question", not who or where).
 FORGET .............. on request, remove it and anything made only
                       from it. Never runtime history.
 
@@ -317,10 +316,9 @@ No write access: give Kurt the full sleep report instead.
 P9.11 PRUNING REVIEW (NEW in 4.0; Hard Rule 1 still rules)
 Count how often each runtime, tool, recipe and link was used in the
 ROUTING LOG. Count TEST records separately; "rarely used" uses real
-records only. List any not used in the last 30 records as "rarely
-used", with a reason if known. Never retire, delete or weaken
-anything: unused is not the same as unnecessary, and retiring needs
-Kurt's yes (P1.0).
+records only. List any not used in the last 30 records as "rarely used",
+with a reason if known. Never retire, delete or weaken anything: unused
+is not the same as unnecessary, and retiring needs Kurt's yes (P1.0).
 
 Where P9.12 to P9.16 say "Kurt's yes", P3.8 FULL-AUTO decides first.
 P9.12 AUTONOMOUS LEARNING (NEW, stage 5, 2026-12-24; Kurt's yes)
@@ -394,11 +392,10 @@ are his request to use ATLAS ARCHON for that run.
 COMMANDS (Kurt only; each one is his yes for that one action):
   MLI run now ........ one full cycle now (MLI Part 4, 4.8).
   MLI schedule [when] [time]
-                       create or change the scheduled task "ATLAS
-                       MLI challenge run" (Asia/Manila). Kurt approves
-                       it on a card. Its prompt tells each run to
-                       follow 1-cerebrum/runtimes/system/mli/
-                       scheduled-run.md.
+                       create or change the scheduled task "ATLAS MLI
+                       challenge run" (Asia/Manila). Kurt approves it on
+                       a card. Its prompt tells each run to follow
+                       1-cerebrum/runtimes/system/mli/scheduled-run.md.
   MLI pause, MLI resume
                        turn the scheduled task off or on.
   MLI stop ........... remove the scheduled task; records stay.
@@ -417,6 +414,9 @@ merged only after Kurt's yes (P3.8 rule 16, MERGE LOCK): register row,
 results row, lessons. WAITING MERGE: while an earlier MLI pull request
 waits for Kurt, a scheduled run draws no new challenge (the no-repeat
 register must be merged first); it asks again and ends.
+WAITING MERGE EASED (Kurt 2026-12-31): the run copies the waiting
+run's register and results rows into its own records first, then
+draws a new challenge as usual (scheduled-run.md step 0b).
 SHADOW COUNT: each graded MLI run counts toward the 10 shadow
 challenges (P9.12). At the 10th, the record update sets MODE to AUTO
 and Kurt is told.
@@ -433,10 +433,9 @@ discovered ones"), in separate tables and separate folders:
     runtimes/field/<main>/subfields/<name>/; Field Level starts
     "Real-world sub-field"; main card row Real-world Sub-fields.
   DISCOVERED: a topic ATLAS ARCHON notices that is not on the list;
-    folder runtimes/field/<main>/discovered/<name>/; Field Level
-    starts "Discovered sub-field"; main card row Discovered
-    Sub-fields. Its parent is the main runtime of its closest
-    official field.
+    folder runtimes/field/<main>/discovered/<name>/; Field Level starts
+    "Discovered sub-field"; main card row Discovered Sub-fields. Its
+    parent is the main runtime of its closest official field.
 WATCH: 2-cerebellum/scripts/subfield_watch.py counts the signs for
 each narrow field or discovered topic in the ROUTING LOG, per review
 period. Numbers live in AUTONOMY.md (Kurt may change them):

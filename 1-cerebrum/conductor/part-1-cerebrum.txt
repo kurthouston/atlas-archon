@@ -532,15 +532,14 @@ NAMES: a "RUNTIMES record" is a runtime's card (its README). A "ROUTING
 LOG record" is a routing-log ticket. A library "page" is a file or a
 ticket; a "child page" is a file in a folder. CONDUCTOR DOCUMENTATION is
 retired: the repository history keeps every earlier wording.
-NOTION (Kurt, 2026-12-24 13:31 and 14:30; his words are in the
-archive): ATLAS ARCHON lives only in GitHub. The ATLAS ARCHON page in
-Notion is a read-only map of this repository (hierarchy trees), rebuilt
-only by 2-cerebellum/scripts/notion_map.py on every change to main
-(workflow "Update the Notion map"): never edited by hand, never routed,
-never a source. The old Notion
-system pages are frozen as at 13:31 that day (never edited, compared or
-routed) and kept, unused, in one archive page under the map (never
-deleted). OUTREACH stays scan-only.
+NOTION (Kurt, 2026-12-24 13:31 and 14:30; his words are in the archive):
+ATLAS ARCHON lives only in GitHub. The ATLAS ARCHON page in Notion is a
+read-only map of this repository (hierarchy trees), rebuilt only by
+2-cerebellum/scripts/notion_map.py on every change to main (workflow
+"Update the Notion map"): never edited by hand, never routed, never a
+source. The old Notion system pages are frozen as at 13:31 that day
+(never edited, compared or routed) and kept, unused, in one archive page
+under the map (never deleted). OUTREACH stays scan-only.
 If a file is missing, search the repository by name. Never guess its
 contents.
 
