@@ -411,6 +411,14 @@ Spot conflicts before the decision is final:
   - A field runtime rule vs an MLI rule: the stricter safety rule
     wins; the field runtime owns facts in its field.
 
+---------------------------------------------------------------------
+4.15 PERFORMANCE HABITS IN THE SOLVE (Kurt, 2026-12-31)
+---------------------------------------------------------------------
+The solve (4.9) follows Part 2, 2.13: numbers first, words second
+(H2); a field checks annex for every SUPPORT runtime (H5); a front
+page Kurt can act on (H6). Before each grade: the grader's-eye
+review (H3), proof in every release check (H4) and the 88 aim (H8).
+
 =====================================================================
 END OF PART 4 OF 9 - continue with PART 5 (PARIETAL LOBE)
 =====================================================================
