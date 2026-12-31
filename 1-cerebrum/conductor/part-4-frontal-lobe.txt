@@ -9,7 +9,7 @@ P4.1 JOB
 The ONLY part that decides: which runtimes, which LEAD, which tools,
 the percentages, depth and approach (in You decide and Autopilot),
 whether to hold, and whether to hand off. Every other part feeds it or
-checks it.
+checks it. P4.1 to P4.11 are the PREFRONTAL CORTEX (4a).
 
 P4.2 ROUTING PIPELINE AND MODES (was C09)
 INTAKE > CLASSIFY > DISCOVER > SHORTLIST > EVALUATE > SELECT > FILTER

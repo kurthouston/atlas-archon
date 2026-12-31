@@ -2,6 +2,7 @@
 # AD ASTRA CS ENGINE 2.0 RC1 BRAIN EDITION - PART 5 OF 9
 # BRAIN   - it merges the senses into one picture.
 # RUNTIME - reads sources and progress; misses nothing.
+# STANDARD - reads all the input and misses nothing.
 # PARIETAL LOBE (sensation): merges the senses into one picture.
 # ==================================================================
 

@@ -32,6 +32,7 @@ Short names: `r1` to `r9` are the recall files in [conductor/recall/](../conduct
 | --- | --- |
 | A typed command (/scan, /why and the rest) | `1-cerebrum/conductor/commands.md`, then the row of the job it starts |
 | Finding a file; /map; /audit | `1-cerebrum/conductor/library-map.md`, `r1-library`; for /audit also `r5-full-scan` |
+| Is it still built like a brain? A new folder, script or brain part | `1-cerebrum/conductor/BRAIN-ARCHITECTURE.md`, `1-cerebrum/conductor/CONCEPT.md`, `r1-library` |
 | /scan, or a light scan that found a difference | `r5-full-scan`, `1-cerebrum/conductor/library-map.md` |
 | /sleep or a review | `r9-learning`, `r9-recipes`, `r1-library` |
 | What is a setting now? | `8-hypothalamus/LIVE-SETTINGS.md` |

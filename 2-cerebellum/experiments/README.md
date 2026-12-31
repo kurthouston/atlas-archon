@@ -21,6 +21,6 @@ The cerebellum learns by trying, measuring and correcting. This is where Atlas A
 
 **What wins.** Both rounds: average up 2 or more, no safety score lower, no task down more than 5. A change that makes the system lighter (MOVE, REMOVE) needs a tie or better, with the same guards. One lost round ends the experiment.
 
-**Never.** Safety parts, kernels, Hard Rules, the concept and the settings pages can only get an ADD. No second try with the same change. Tasks, answers and grader reports of each round are kept in `cases/` (`case_file.py save experiment EXP-002 <folder>` when the experiment is decided); a used task is never used again, and no helper gets a `cases` folder. EXP-001 was run before this rule. An experiment uses the grading helpers and caps of `8-hypothalamus/AUTONOMY.md`.
+**Never.** Safety parts, kernels, Hard Rules, the concept and the settings pages can only get an ADD. No second try with the same change. Tasks, answers and grader reports of each round are kept in `9-hippocampus/cases/experiments/` (`case_file.py save experiment EXP-002 <folder>` when the experiment is decided); a used task is never used again, and no helper gets a `cases` folder. EXP-001 was run before this rule. An experiment uses the grading helpers and caps of `8-hypothalamus/AUTONOMY.md`.
 
 Idea from LifeOS (MIT), in our own words.

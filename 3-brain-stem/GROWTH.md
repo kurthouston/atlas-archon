@@ -11,7 +11,7 @@ Growth building: **ON** · outside data measured: 2026-12-31
 | Quality | RED |
 | Reach | GREEN |
 | Learning | RED |
-| Build | GREEN |
+| Build | AMBER |
 
 ## Quality
 
@@ -44,7 +44,7 @@ Growth building: **ON** · outside data measured: 2026-12-31
 | Sign | State | Now |
 | --- | --- | --- |
 | Longest Conductor or runtime part | GREEN | 590 lines (conductor/part-1-cerebrum.txt) |
-| Rule lines copied with no master copy | GREEN | 0 |
+| Rule lines copied with no master copy | AMBER | 5 |
 | Broken links | GREEN | 0 |
 | Failed checks on main, last 30 days | GREEN | 0 |
 | A runtime pair picked together half the time or more | GREEN | none |
@@ -55,6 +55,7 @@ Growth building: **ON** · outside data measured: 2026-12-31
 - **S0** Quality light RED: Hard-gate fails, last 10 runs (6)
 - **S0** Learning light RED: Adopted lessons whose defect came back (28)
 - **S1** 1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt grew from 205 to 457 lines since the last check-up
+- **S2** 5 rule lines repeated in 3+ parts with no master copy
 - **S5** MLI domain 1: 3 runs averaging 81.3, under the pass mark
 - **S5** MLI domain 11: 4 runs averaging 81.4, under the pass mark
 - **S5** MLI domain 2: 2 runs averaging 77.0, under the pass mark

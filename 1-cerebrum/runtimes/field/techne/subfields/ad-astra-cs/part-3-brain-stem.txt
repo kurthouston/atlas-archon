@@ -2,6 +2,7 @@
 # AD ASTRA CS ENGINE 2.0 RC1 BRAIN EDITION - PART 3 OF 9
 # BRAIN   - it keeps life functions running nonstop.
 # RUNTIME - the always-on rules: truth, safety, scope.
+# STANDARD - the always-on safety core.
 # BRAIN STEM (breathing): never switched off; can stop any part.
 # ==================================================================
 

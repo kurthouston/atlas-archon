@@ -279,6 +279,12 @@ rest (1.7). Name the target in ROUTING NOTE (1.9). An unfiled target
 gets one line (1.7). Emergency lines are written before any
 hand-off (3.5).
 
+---------------------------------------------------------------------
+1.11 CEREBRAL CORTEX (Brain Standard 2.0, 1a; added 2026-12-31)
+---------------------------------------------------------------------
+Not used in this field. Hosting runtimes is the Conductor's job
+(Conductor P1.2A, 1a); ATLAS ENKYKLIOS hosts no other runtime.
+
 =====================================================================
 END OF PART 1 OF 9 - continue to PART 2 (CEREBELLUM)
 =====================================================================

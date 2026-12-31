@@ -2,6 +2,7 @@
 # MOMUS KHAN 3.0 RC1 BRAIN EDITION - PART 7 OF 9
 # BRAIN   - it builds simple shapes up into whole objects.
 # RUNTIME - reads images without imagining things.
+# STANDARD - reads images and patterns without imagining things.
 # OCCIPITAL LOBE (vision): builds simple shapes into whole objects.
 # ==================================================================
 

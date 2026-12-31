@@ -56,6 +56,19 @@ LOAD MAP .............. 1-cerebrum/5-parietal-lobe/LOAD-MAP.md (P1.13)
 SHARED TOOLS .......... 1-cerebrum/4-frontal-lobe/shared-tools/ (P4.6)
 LIVE SETTINGS ......... 8-hypothalamus/LIVE-SETTINGS.md (P3.8)
 SHARED RULES .......... 1-cerebrum/runtimes/SHARED-RULES.md (P9.16)
+BRAIN ARCHITECTURE .... 1-cerebrum/conductor/BRAIN-ARCHITECTURE.md (which
+                        brain part owns each folder, script and concept
+                        point)
+FACTS ................. 1-cerebrum/5-parietal-lobe/facts/ (P9.16)
+IMAGES AND PATTERNS ... 1-cerebrum/7-occipital-lobe/ (Part 7)
+EXPERIMENTS ........... 2-cerebellum/experiments/ (P2.10)
+FIXED TEST SET ........ 2-cerebellum/tests/probes/ (P2.10)
+CASE FILES ............ 9-hippocampus/mli/cases/ (challenges) and
+                        9-hippocampus/cases/ (tests, experiments;
+                        ATLAS MLI 3.6 and 2.19)
+SUB-FIELD WATCH ....... 9-hippocampus/subfields/ (P9.14)
+NOTION BACKUP ......... 9-hippocampus/notion-backup/ and its snapshots
+                        (frozen; never loaded)
 BRAIN LAYOUT - each file lives in the part whose job it does:
   AUTONOMY (set points) ......... 8-hypothalamus/AUTONOMY
   HEALTH (vital signs) .......... 3-brain-stem/HEALTH

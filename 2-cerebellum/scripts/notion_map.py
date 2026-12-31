@@ -509,7 +509,7 @@ def build():
         rstat[st or 'No status'] = rstat.get(st or 'No status', 0) + 1
     rwords = and_list([f'{v} {k}' for k, v in sorted(rstat.items())])
     kernels = [f for f in tracked() if f.startswith('3-brain-stem/kernels/') and f.endswith('.yaml')]
-    nfam = len(re.findall(r'^\| TF\d\d ', read('1-cerebrum/4-frontal-lobe/tool-families.md'), re.M))
+    nfam = len(re.findall(r'^\| TF(?!99)\d\d ', read('1-cerebrum/4-frontal-lobe/tool-families.md'), re.M))
     numbers = tree('ATLAS ARCHON in numbers', [
         f'{len(rts)} runtimes + {len(kernels)} kernels', f'{ntools} tools ({nfam} shared families + field-only tools)',
         f'{len(recipes)} recipes ({rwords})',

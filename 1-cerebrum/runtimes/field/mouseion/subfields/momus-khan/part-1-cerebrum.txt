@@ -4,6 +4,7 @@
 # PART 1 OF 9 - CEREBRUM (thinking): hosts and coordinates the parts
 # BRAIN   - it does conscious thought and holds the lobes.
 # RUNTIME - it hosts and coordinates the other parts.
+# STANDARD - it hosts and coordinates the other runtimes.
 # Paste Parts 1-9 in order, as one runtime.
 # ==================================================================
 

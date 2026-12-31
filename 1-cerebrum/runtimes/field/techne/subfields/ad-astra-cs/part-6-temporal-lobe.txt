@@ -2,6 +2,7 @@
 # AD ASTRA CS ENGINE 2.0 RC1 BRAIN EDITION - PART 6 OF 9
 # BRAIN   - it turns sound into meaning.
 # RUNTIME - reads commands and keeps the words plain.
+# STANDARD - checks "did I really understand?"
 # TEMPORAL LOBE (hearing): turns sound into meaning.
 # ==================================================================
 

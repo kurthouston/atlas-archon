@@ -6,7 +6,7 @@
 | --- | --- |
 | [HOW-CHANGES-WORK.md](HOW-CHANGES-WORK.md) | How a change is proposed, checked and approved |
 | [tool-families.md](tool-families.md) | How the <!-- fact:tools -->207<!-- /fact --> tools work together: <!-- fact:families -->18<!-- /fact --> families, one tool leads per family, safety tools never merged |
-| [shared-tools/](shared-tools/) | One strong tool for one job: the Concept Explainer and the Career and Licence Guide, used by every field (Conductor P4.6) |
+| [shared-tools/](shared-tools/) | One strong tool for one job, used by every field: the Concept Explainer, the Career and Licence Guide and five thinking tools (Conductor P4.6) |
 | [GROWTH-RULES.md](GROWTH-RULES.md) | The Growth Engine: how Atlas Archon grows its architecture and engineering: lights, signals, change ladder, mergers, proof, pace (Hard Rule 5, Conductor P4.14) |
 | [compatibility-matrix.md](compatibility-matrix.md) | How every pair of runtimes works together: label and who leads for what (<!-- fact:pairs -->120<!-- /fact --> pairs + kernels) |
 

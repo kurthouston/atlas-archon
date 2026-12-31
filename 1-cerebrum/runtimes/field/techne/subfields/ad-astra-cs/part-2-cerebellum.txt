@@ -2,6 +2,7 @@
 # AD ASTRA CS ENGINE 2.0 RC1 BRAIN EDITION - PART 2 OF 9
 # BRAIN   - it compares the goal with the result and corrects.
 # RUNTIME - the quality gate; adjusts, never decides.
+# STANDARD - a quality checker that adjusts but never decides.
 # CEREBELLUM (balance): compares the goal with the result.
 # ==================================================================
 

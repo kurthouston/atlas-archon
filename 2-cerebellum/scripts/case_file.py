@@ -31,8 +31,8 @@ import text_filter
 import truth
 
 ROOT = truth.ROOT
-HOMES = {'challenge': '9-hippocampus/mli/cases', 'test': '2-cerebellum/tests/probes/cases',
-         'experiment': '2-cerebellum/experiments/cases'}
+HOMES = {'challenge': '9-hippocampus/mli/cases', 'test': '9-hippocampus/cases/tests',
+         'experiment': '9-hippocampus/cases/experiments'}
 NEED = {'challenge': ('card', 'key', 'answer', 'grade'), 'test': ('answers', 'grades'), 'experiment': ()}
 FIRST_RUN, FIRST_TEST = 8, '2027-01-01'       # runs 1 to 7 were deleted under the old rule
 KINDS = ('.md', '.txt', '.json', '.csv', '.py', '.diff')
