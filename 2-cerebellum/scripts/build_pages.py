@@ -212,6 +212,11 @@ def lesson_scores():
     return truth.page()
 
 
+def live_settings():
+    import live_settings as ls
+    return ls.page()
+
+
 def health():
     def status(ok):
         return 'GREEN' if ok else 'RED'
@@ -304,6 +309,7 @@ def fill_facts(text, f):
 
 PAGES = {
     '9-hippocampus/lesson-scores.md': lesson_scores,
+    '8-hypothalamus/LIVE-SETTINGS.md': live_settings,
     '9-hippocampus/runtimes-table.md': runtimes_table,
     '9-hippocampus/tools-table.md': tools_table,
     '9-hippocampus/recipes-table.md': recipes_table,

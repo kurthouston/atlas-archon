@@ -37,6 +37,7 @@ def norm(line):
 
 def parts(root):
     out = glob.glob(os.path.join(root, '1-cerebrum', 'conductor', 'part-*.txt'))
+    out += glob.glob(os.path.join(root, '1-cerebrum', 'conductor', 'recall', '*.txt'))  # moved rules (P1.13)
     out += glob.glob(os.path.join(root, '1-cerebrum', 'runtimes', '**', 'part-*.txt'), recursive=True)
     return sorted(out)
 

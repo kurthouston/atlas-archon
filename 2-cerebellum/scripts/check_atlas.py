@@ -36,6 +36,9 @@ Checks:
    in 1-cerebrum/runtimes/SHARED-RULES.md (shared_rules.py).
 13. Truth checks (P2.10): lessons counted both ways, a cause on every
    returned mistake, grader records, the locked test set (truth.py).
+14. Lighter brain (P1.13): the load map and recall files lose nothing and
+   no safety rule moves out (load_map.py); each setting says the same
+   value everywhere (live_settings.py).
 """
 import glob
 import os
@@ -132,7 +135,7 @@ def git(*args):
 def lost_rules(base):
     diff = git('diff', '-M', '--unified=0', base, '--', 'START-HERE', 'runtimes',
                '1-cerebrum')
-    removed, added, current = [], set(), None
+    removed, added, current, recall = [], set(), None, set()
     joined = {}  # added text per file, joined, so a re-wrapped line is not "lost" (live tests D13)
     for line in diff.splitlines():
         if line.startswith('+++ '):
@@ -143,6 +146,8 @@ def lost_rules(base):
             removed.append((current, line[1:]))
         elif line.startswith('+') and not line.startswith('+++'):
             added.add(' '.join(line[1:].split()))
+            if current.startswith('1-cerebrum/conductor/recall/'):
+                recall.add(' '.join(line[1:].split()))
             joined[current] = joined.get(current, '') + ' ' + ' '.join(line[1:].split())
             if len(line) - 1 > 72 and 'notion' not in line and 'collection' not in line \
                     and 'http' not in line:  # a web address cannot be wrapped (Dr. Nexus filing)
@@ -155,6 +160,12 @@ def lost_rules(base):
         if s in joined.get(path, ''):  # same words, only re-wrapped
             continue
         errors.append(f'{path}: rule line removed: {s[:70]}')
+    # P1.13 item 5: a rule leaves the always-read Parts only with Kurt's yes
+    moved = [l for p, l in removed if p.startswith('1-cerebrum/conductor/part-')
+             and len(l.split()) > 2 and ' '.join(l.split()) in recall]
+    if moved:
+        errors.append(f'{len(moved)} rule lines moved out of the always-read Conductor into recall files: '
+                      'needs Kurt\'s label kurt-approved-removal (Conductor P1.13)')
 
 
 
@@ -514,6 +525,8 @@ def growth_engine():
         errors.append('9-hippocampus/growth/register.md: the register table header is missing')
     c1 = open(os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-1-cerebrum.txt'), encoding='utf-8').read()
     c4 = open(os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-4-frontal-lobe.txt'), encoding='utf-8').read()
+    r4 = os.path.join(ROOT, '1-cerebrum', 'conductor', 'recall', 'r4-growth.txt')  # P4.14 in full (P1.13)
+    c4 += open(r4, encoding='utf-8').read() if os.path.exists(r4) else ''
     if 'HARD RULE 5 - GROWTH DUTY' not in c1 or '5a. HARD RULE 5' not in c1 or 'HARD RULE 5 IN FULL' not in c4:
         errors.append('conductor part-1: Hard Rule 5 (GROWTH DUTY) or its rank 5a missing')
     if 'P4.14 GROWTH GOVERNOR' not in c4:
@@ -544,6 +557,14 @@ def truth_checks():
     errors.extend(truth.problems())
 
 
+def lighter_brain():
+    """Load map, recall files and one live value per setting (Conductor P1.13, P3.8 rule 17)."""
+    import live_settings
+    import load_map
+    errors.extend(load_map.problems())
+    errors.extend(live_settings.problems())
+
+
 def shared_rules():
     """One master copy for repeated rule lines (Kurt's yes 2026-12-25, #95):
     every copy listed in 1-cerebrum/runtimes/SHARED-RULES.md must match it."""
@@ -556,6 +577,7 @@ if __name__ == '__main__':
     structure()
     shared_rules()
     truth_checks()
+    lighter_brain()
     growth_engine()
     filing_gate()
     subfield_rule()

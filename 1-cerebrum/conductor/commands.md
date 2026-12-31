@@ -1,6 +1,6 @@
 # COMMANDS (Conductor P1.10 command list)
 
-Read at boot with Conductor Part 1 (P1.10, P1.9). Moved here from Part 1,
+Opened when a command is typed (Conductor P1.10, P1.13). Moved here from Part 1,
 same meaning, in the 2026-12-25 tidy-up (Kurt's yes, check-up #94).
 
 ```

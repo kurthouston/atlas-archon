@@ -6,7 +6,7 @@
 
 | Folder | Brain part | What it holds |
 | --- | --- | --- |
-| [conductor/](conductor/) | 1a Cerebral cortex | START HERE: the Conductor's nine parts (load in order), plus the library map, command list, concept lock (CONCEPT.md), Master Index, Recipe Index, Discovery Summary and access instructions |
+| [conductor/](conductor/) | 1a Cerebral cortex | START HERE: the Conductor's nine parts (load in order), the [recall files](conductor/recall/) with rules for special jobs (opened only when the load map says so), plus the library map, command list, concept lock (CONCEPT.md), Master Index, Recipe Index, Discovery Summary and access instructions |
 | [runtimes/](runtimes/) | 1a Cerebral cortex | The <!-- fact:runtimes -->16<!-- /fact --> small brains: [field/](runtimes/field/) (<!-- fact:main -->11<!-- /fact --> main fields, ISCED 00 to 10, with their <!-- fact:sub -->4<!-- /fact --> sub-field runtimes inside, for example Dr. Meridian and Dr. Nexus under [asklepion/subfields/](runtimes/field/asklepion/subfields/)), [system/](runtimes/system/) (ATLAS MLI). Rules shared by many runtimes: [SHARED-RULES.md](runtimes/SHARED-RULES.md) |
 | (inside the Conductor) | 1b Corpus callosum | Hand-offs, the shared workspace and the wiring map (Conductor P1.6, P1.6A, P1.12) |
 | [4-frontal-lobe/](4-frontal-lobe/) | 4 Frontal lobe | Decision: how runtimes are picked and how changes are approved |

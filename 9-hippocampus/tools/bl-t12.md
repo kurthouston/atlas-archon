@@ -10,6 +10,7 @@
 | Dependencies | Part 5.5 country alert |
 | Tool ID | BL-T12 |
 | Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
+| Shared Tool | [SH-02 Career and Licence Guide](../../1-cerebrum/4-frontal-lobe/shared-tools/career-guide.md) gives the steps inside ATLAS ARCHON; this copy is used only when its runtime runs outside |
 | Validation Requirements | Official regulator page, dated. |
 | Status | Active |
 | Trigger | "How to become", CPA, Bar, board exam, "do I need a licence" |

@@ -27,7 +27,7 @@ NEW in 3.0: messages to Kurt use simple, short, plain words. The
 - MLI runs per day (Manila): at most 3. Each run uses at most 3
   grading runs (1 grade + 2 retries), inside the daily grading cap
   of 15.
-- Lesson trials: at most 1 per day across all runs.
+- Lesson trials: ALL waiting candidates, every run (AUTONOMY.md).
 - A cap reached: the run stops before drawing, says so, and the
   weekly report counts it.
 

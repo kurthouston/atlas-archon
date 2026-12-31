@@ -30,6 +30,10 @@ jobs:
         run: python 2-cerebellum/scripts/shared_rules.py --selftest
       - name: Truth checks self-test
         run: python 2-cerebellum/scripts/truth.py selftest
+      - name: Load map self-test
+        run: python 2-cerebellum/scripts/load_map.py selftest
+      - name: Live settings self-test
+        run: python 2-cerebellum/scripts/live_settings.py selftest
       - name: Growth engine self-test
         run: python 2-cerebellum/scripts/growth.py --selftest
       - name: MLI answer frame and numbers self-tests

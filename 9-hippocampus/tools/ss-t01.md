@@ -10,6 +10,7 @@
 | Dependencies | Part 5 sources |
 | Tool ID | SS-T01 |
 | Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
+| Shared Tool | [SH-01 Concept Explainer](../../1-cerebrum/4-frontal-lobe/shared-tools/concept-explainer.md) gives the steps inside ATLAS ARCHON; this copy is used only when its runtime runs outside |
 | Validation Requirements | Textbook-level or official definition with source and year. |
 | Status | Active |
 | Trigger | "What is", "explain", "meaning of", a named theory |

@@ -8,7 +8,7 @@ Each file starts with a note giving its Notion page link and when it was last ed
 
 | Group | Files |
 | --- | --- |
-| Conductor | conductor-2.0, conductor-2.1, conductor-3.0, conductor-4.0, start-here-2.0, conductor-4.1-part-1-before-tidy (Part 1 word for word before the 2026-12-25 tidy-up) |
+| Conductor | conductor-2.0, conductor-2.1, conductor-3.0, conductor-4.0, start-here-2.0, conductor-4.1-part-1-before-tidy (Part 1 word for word before the 2026-12-25 tidy-up), conductor-4.1-rules-joined-in-phase-2 (old wording of the rules joined on 2026-12-31) |
 | Brain Standard | brain-standard-1.0 |
 | Home page | home-page-before-brain-layout |
 | Field runtimes 1.0 | agora, asklepion, emporion, enkyklios, georgos, hermes, mouseion, paideia, physis, techne, tekton |

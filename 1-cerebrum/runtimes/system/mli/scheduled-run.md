@@ -19,7 +19,8 @@ Repository: `kurthouston/atlas-archon` (private).
 Read, in this order, and follow them. If anything below differs from them, they win.
 
 - `1-cerebrum/runtimes/system/mli/part-1-cerebrum.txt` to `part-9-hippocampus.txt` (ATLAS MLI 3.0, one runtime)
-- `1-cerebrum/conductor/part-1-cerebrum.txt` sections P1.0 to P1.0E (the Hard Rules), `part-2-cerebellum.txt` section P2.8, `part-3-brain-stem.txt` section P3.8 (the MERGE LOCK and FULL-AUTO IMPROVEMENT, which decides first where the others say "Kurt's yes"), and `part-9-hippocampus.txt` sections P9.12 and P9.13
+- `1-cerebrum/conductor/part-1-cerebrum.txt` sections P1.0 to P1.0E (the Hard Rules) and P1.13 (the load map), `part-2-cerebellum.txt` section P2.8, `part-3-brain-stem.txt` in full (the danger scan and P3.8, the MERGE LOCK)
+- the recall files of a full MLI run, in `1-cerebrum/conductor/recall/` (Conductor P1.13; since Phase 2 the full text of these sections lives there): `r3-merging.txt` (FULL-AUTO IMPROVEMENT, which decides first where the others say "Kurt's yes"), `r2-grading.txt` (P2.8 grading, P2.10), `r9-mli.txt` (P9.13), `r9-learning.txt` (P9.12, P9.15), `r4-growth.txt` (P4.14), `r9-subfields.txt` (P9.14); in the first run of a month also `r9-checkup.txt` (P9.16); before building a runtime also `r9-filing.txt` (P9.8, P2.9). If one cannot be read, do not do the steps it governs and say so
 - `2-cerebellum/quality-gate.md`, `8-hypothalamus/AUTONOMY.md`, `9-hippocampus/lessons.md` (APPROVED and AUTO-ADOPTED lines only)
 - `9-hippocampus/mli/schedule.md`, `9-hippocampus/mli/results.md`, `9-hippocampus/mli/fingerprints.csv`
 

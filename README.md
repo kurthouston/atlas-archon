@@ -54,7 +54,8 @@ Brain stem (danger scan) → Parietal (read the input) → Temporal (understand;
 
 ## For an AI reading this
 
-1. Read the Conductor first: `1-cerebrum/conductor/part-1-cerebrum.txt` to `part-9-hippocampus.txt`, in order, as ONE runtime, with `library-map.md`, `commands.md` and `2-cerebellum/brain-standard/BRAIN-STANDARD-2.0.txt` (Conductor P1.9).
+1. Read the Conductor first: `1-cerebrum/conductor/part-1-cerebrum.txt` to `part-9-hippocampus.txt`, in order, as ONE runtime (Conductor P1.9). All safety rules and Hard Rules are in these nine parts.
+1b. Read the [load map](1-cerebrum/5-parietal-lobe/LOAD-MAP.md) and open only the files it lists for this job (Conductor P1.13). In doubt, open the file. Never do a special job from the short line in a part.
 2. Pick runtimes with `1-cerebrum/conductor/master-index.md` and the runtime cards (`README.md` in each runtime folder).
 3. Open a runtime's nine parts only when it is picked.
 4. Bring forward only APPROVED lessons (`9-hippocampus/lessons.md`).

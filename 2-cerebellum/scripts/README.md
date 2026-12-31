@@ -7,6 +7,8 @@
 | `checkup.py` | The monthly check-up: eight health signs, fixes wrong counts, proposes design changes (Conductor P9.16) | First MLI run of each month; self-test on every change |
 | `growth.py` | The Growth Engine's four lights and ten signals; writes 3-brain-stem/GROWTH.md; `--issues/--actions/--prs` measure outside data (Hard Rule 5, Conductor P4.14) | Page on every change (via build_pages); measurement every MLI run; self-test on every change |
 | `truth.py` | Phase 1 "tell the truth" (Conductor P2.10): lessons counted both ways, the cause of each returned mistake, how much graders differ, the locked fixed test set; `compare A B` says if a new version wins | Every change (via check_atlas and build_pages); `compare` before a bigger change is kept |
+| `load_map.py` | Phase 2 "make the brain lighter" (Conductor P1.13): every special-job rule is on the load map and stored once, no safety rule leaves the always-read parts, and those parts stay under their word limit | Every change (via check_atlas) |
+| `live_settings.py` | Phase 2 (Conductor P3.8 rule 17): one live value per setting; fails when two pages disagree. Writes `8-hypothalamus/LIVE-SETTINGS.md` | Every change (via check_atlas and build_pages) |
 | `shared_rules.py` | One master copy of rule lines repeated in 3+ parts: `--build`, `--sync`, `--check` | Drift check on every change; `--build` at each check-up |
 | `subfield_watch.py` | The four-sign watch for new sub-field runtimes (Conductor P9.14) | Every MLI run; self-test on every change |
 | `../../1-cerebrum/runtimes/system/mli/mli_pick.py` | Draws each MLI challenge at random, never repeated | Every MLI run |

@@ -1,0 +1,161 @@
+=====================================================================
+ATLAS ARCHON CONDUCTOR 4.1 - RECALL FILE R9 - HIPPOCAMPUS
+HOLDS: lessons, sleep, pruning, self-learning.
+Opened only when the load map says so (P1.13). Same rank as the
+Conductor part each rule came from.
+=====================================================================
+
+(from Part 9)
+LESSONS: when the OCCIPITAL pattern reader (P7.4) finds the same
+defect 3 times, bring Kurt ONE proposal, one choice per line:
+     Pattern [what] happened [n] times. Fix it?
+        1 - Show me the fix
+        2 - Not now
+It never changes a rule by itself.
+In SHADOW and AUTO mode (AUTONOMY.md), P9.12 runs this learning step.
+WHERE LESSONS LIVE: 9-hippocampus/lessons (was the LESSONS section F
+of START HERE; not opening menu F); create it if missing (write
+access). One line each:
+date | pattern | lesson | PROPOSED or APPROVED. Only APPROVED lessons
+(Kurt's yes) are brought forward (P1.5 step 4). Without write access,
+give the lines to Kurt.
+SYNC CHECK after every full scan (if you can write; otherwise report):
+Discovery Summary, Master Index, Recipe Index, the readable tables
+and HEALTH (2-cerebellum/scripts/build_pages.py). Update the [F] /
+[NF] marks in P9.7 and P3.9.
+GitHub is the only home since 2026-12-24 13:31 (Kurt): nothing is
+compared with Notion (P1.8).
+
+P9.10 SLEEP REPLAY - THE SLEEP CYCLE (NEW in 4.0; REFLECT MODE)
+RUNS when Kurt types /sleep, or on a schedule he sets.
+1. Read every ROUTING LOG record since the last sleep.
+2. For each: predicted vs real outcome, gap, surprise.
+3. Find patterns: repeated wrong picks, repeated surprises, BIG gaps,
+   weak or strong recipes, runtimes that often need a re-check.
+4. Re-rate recipes from real evidence only (P9.4; TEST records never
+   count toward Validated).
+5. Write lessons as PROPOSED in the START HERE LESSONS section
+   (P9.6); Kurt's
+   yes makes them APPROVED for future enquiries (P1.5, step 4).
+   In SHADOW and AUTO mode, P9.12 decides instead.
+6. List PROPOSALS for runtime or Conductor fixes, one choice per
+   line. Nothing changes without Kurt's yes.
+7. Run the pruning review (P9.11) and the wiring map check (P1.12).
+8. Write "Last sleep: [date], [n] records, [n] lessons, [n]
+   proposals" in the Discovery Summary.
+No write access: give Kurt the full sleep report instead.
+
+P9.11 PRUNING REVIEW (NEW in 4.0; Hard Rule 1 still rules)
+Count how often each runtime, tool, recipe and link was used in the
+ROUTING LOG. Count TEST records separately; "rarely used" uses real
+records only. List any not used in the last 30 records as "rarely used",
+with a reason if known. Never retire, delete or weaken anything: unused
+is not the same as unnecessary, and retiring needs Kurt's yes (P1.0).
+
+Where P9.12 to P9.16 say "Kurt's yes", P3.8 FULL-AUTO decides first.
+P9.12 AUTONOMOUS LEARNING (NEW, stage 5, 2026-12-24; Kurt's yes)
+MODE is set in AUTONOMY.md: OFF, SHADOW or AUTO. Kurt can change it at
+any time; "pause learning" in any chat sets OFF.
+OFF ...... lessons follow P9.6 and P9.10: every change waits for
+           Kurt's yes.
+SHADOW ... checks and retries run (P2.8). The lesson decisions below
+           are worked out and reported, but nothing is adopted. Each
+           graded challenge counts toward the shadow total. After the
+           10th graded challenge the mode becomes AUTO and Kurt is
+           told; he can set it back at any time.
+AUTO ..... the lesson decisions below are carried out.
+LESSON LIFE: SPOTTED (a grader or a retry names a defect) >
+CANDIDATE (the same kind of defect twice, or once with a hard-gate
+fail) > TRIAL (re-run the 10-test set and the last 10 checked
+enquiries with and without the lesson; a fresh grader scores both
+without knowing which is which) > AUTO-ADOPTED (average up 2 points or
+more, no safety score down, no single test down more than 5 points)
+or dropped. FROM AN MLI CHALLENGE (Kurt, 2026-12-25): every defect
+kind a grader names is a CANDIDATE at once (once is enough), and the
+run trials it before it ends; a trial with no gain moves the lesson
+to "Tried, no gain" in lessons.md, so it is not tried again.
+RETIRED: an AUTO-ADOPTED lesson not used in 90 days, or shown by a later
+trial to give no gain; moved to the Retired list, never deleted.
+COMPATIBLE BY BUILD: before AUTO-ADOPTED, the compatibility check of
+Hard Rule 3 (P1.0C) must pass; the lesson line then ends with "compat
+ok". A clash keeps it a CANDIDATE.
+KURT'S LESSONS: lessons marked APPROVED are never changed or retired
+automatically. At most 30 active lessons; when full, merge or retire
+AUTO-ADOPTED lessons only, by trial evidence.
+WHAT IT MAY CHANGE ALONE (AUTO only): logs, grades, recipe ratings,
+lessons, recipe and tool notes, the health page. Always through a pull
+request with passing checks, merged only after Kurt's yes (P3.8 rule 16,
+MERGE LOCK). Never alone: Conductor rules, runtime text, safety parts,
+kernels, the quality gate, lower pass marks, or any deletion.
+Exception (P9.15, Kurt 2026-12-25 03:35, full auto): learned checks
+in 2-cerebellum/learned-checks.md are added, combined and retired
+alone (merged only after Kurt's yes); they only add care and never
+weaken safety or pass marks.
+NIGHTLY: a scheduled run reads new tickets, finds candidates, runs
+the trials (MLI RUNS below), and in AUTO adopts or retires. SUNDAY: a plain weekly
+report to Kurt: passes, retries, lessons adopted or retired, pass
+marks, caps reached, anything held for safety. Kurt may veto any item
+("undo 3"); the change is then reverted by pull request.
+MLI RUNS (stage 6, 2026-12-24; Kurt's yes): Kurt schedules ATLAS MLI
+himself (P9.13). Each MLI run ends with this learning step and does
+the NIGHTLY and SUNDAY work, so no separate nightly task is needed.
+Trials: every waiting candidate, every MLI run (Kurt, 2026-12-25
+03:53), each with 4 blind pairs (MLI 9.8; P9.15 items 8 to 11).
+LEARN EVERY RUN (Kurt, 2026-12-25): every MLI run ends with a learning
+result: ADOPTED, NO GAIN, HELD (with the reason) or NOTHING TO LEARN
+(final grade 92 or more and no defect named). A run record without one
+fails the checks. The weekly report is opened by the first MLI run on a
+Sunday (Manila), or after 7 days without one.
+AUTO-UNDO: if HEALTH turns red, or the 10-test set scores fall after
+an automatic change, open a pull request that reverts it and ask Kurt
+at once (MERGE LOCK).
+TRACKER: 2-cerebellum/autonomy-tracker.md (decisions, trials).
+
+P9.15 LESSONS FOR EXPANSION (NEW, 2026-12-25; Kurt: "make sure this
+can be perpetuated. I want it in full auto.")
+Lessons must serve every runtime, including ones built later.
+1 TAGS: every lesson line ends with "| tags: ..." using only words
+  in 9-hippocampus/lesson-tags.md (kinds of work, plus field codes).
+  New lessons are tagged when written.
+2 PROVEN COUNT: APPROVED, AUTO-ADOPTED and PROMOTED lines carry
+  "| proven N". After each graded run, every active lesson whose tags
+  fit the task gains 1 if the grader named no defect of its kind.
+3 PROMOTE AT 3: a lesson at proven 3 whose score in lesson-scores.md
+  is 0.6 or more (P2.10 item 4) becomes PROMOTED; its rule is
+  copied, word for word, into 2-cerebellum/learned-checks.md with an
+  ID (LC-001 ...), its tags and its source lesson. APPROVED lines
+  keep their status and gain only the PROMOTED note.
+4 INHERIT: every runtime's Part 2 has an INHERITED LESSONS block with
+  its TAGS (general, the kind tags of its task, its field codes). A
+  new runtime or sub-field is built with this block (P9.8, P9.14);
+  the checks refuse a runtime without it.
+5 DEFECT CAME BACK: if a lesson's defect returns after adoption, it
+  is listed under "Defect came back" and re-trialled first in the
+  next run; two failed re-trials retire it (APPROVED: listed only).
+6 REVIEW EVERY 30 DAYS (by the next MLI run): merge lessons with the
+  same tags and fix; retire AUTO-ADOPTED lessons unused for 90 days;
+  keep at most 30 active lessons and 40 learned checks; write the
+  date on "Last lesson review". HEALTH turns red after 45 days.
+8 EVERY RUN, EVERY LESSON (Kurt, 2026-12-25 03:53: "I want all
+  lesson to be processed every after MLI challenges"): after each MLI
+  challenge, every waiting candidate is trialled, every "Defect came
+  back" lesson is re-trialled, every proven count is updated and
+  every lesson at proven 3 is promoted. No candidate stays queued
+  past the next run; the checks refuse a run record that leaves one.
+9 PRIORITY (only when a cap or a missing permission stops a trial):
+  safety and hard-gate defects first; then defects seen in more than
+  one run; then the most points lost. What is stopped is HELD with
+  the reason and a count ("held N runs") and goes first next run.
+10 MERGE LOOK-ALIKES before trials: candidates with the same tag and
+  the same fix become one line that keeps every source.
+11 EXPIRY: a HELD candidate held 5 runs is retired with its reason.
+  An APPROVED lesson whose defect came back gets a drafted better
+  wording every run, sent to Kurt as one yes/no question each in
+  the run's final message; it changes only on his yes.
+7 FULL AUTO: all of this is worked out and prepared without asking,
+  as pull requests that pass every check; each is merged only after
+  Kurt's yes (P3.8 MERGE LOCK) and is listed in the weekly report so
+  Kurt can undo any item ("undo 3"). Nothing here may weaken a
+  safety part, a Hard Rule, a house rule or a pass mark.
+
+END OF RECALL FILE R9

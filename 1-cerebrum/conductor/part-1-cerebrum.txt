@@ -26,6 +26,8 @@ BEFORE WORK - list every needed part:
 - the user's settings (menus A-F) and the effort dial;
 - Recipes (P9.4), the ROUTING LOG record (P9.3), runtime carding (P9.5)
   and lessons and sync (P9.6).
+THE LOAD MAP (P1.13) says which files each kind of job needs. A file
+it does not list for this job is not needed; in doubt, it is needed.
 DURING WORK - use each one. Never leave a needed part asleep, unplugged,
 skipped or half-used.
 AFTER WORK - the Cerebellum (Part 2) checks that each needed part really
@@ -201,7 +203,8 @@ on) is read by its job against P1.2 and P1.2A (P1.7).
 P1.2A THE SUB-PARTS (BRAIN STANDARD 2.0; Kurt's approval 2026-12-24)
 Each sub-part works inside its part and does only its own job. Their
 BRAIN definitions, word for word, are in 2-cerebellum/brain-standard/
-BRAIN-STANDARD-2.0.txt (read with this part). RUNTIME jobs:
+BRAIN-STANDARD-2.0.txt (opened to build a runtime, P1.13). RUNTIME
+jobs:
 1a Cerebral cortex (Cerebrum): hosts the runtimes (the small brains).
 1b Corpus callosum (Cerebrum): carries messages between parts; keeps the
    shared workspace (P1.6A) and the wiring map (P1.12).
@@ -501,52 +504,25 @@ P1.8 LIBRARY MAP (was C02; in GitHub since stage 4, 2026-12-24)
 Repository: github.com/kurthouston/atlas-archon (private). Where each
 kind of record lives (runtimes, sub-fields, tools, recipes, routing
 log, inbox, kernels, lessons, tests, archive, health, matrix, tool
-families): 1-cerebrum/conductor/library-map.md, read at boot with this
-part (P1.9). ROUTING LOG and inbox are GitHub Issues (labels
+families): 1-cerebrum/conductor/library-map.md, opened when a file
+must be found (P1.13). ROUTING LOG and inbox are GitHub Issues (labels
 routing-log and inbox). The RUNTIME REPOSITORY is 9-hippocampus/
 archive/ (old versions, ARCHIVED, never routed).
-SUB-FIELD RULE (2026-12-24 15:23, Kurt: "sub fields of study must be
-under its main fields of study"): a runtime for a narrower field (an
-ISCED-F narrow or detailed field, such as 0912 Medicine) is filed under
-the runtime of its main field, in runtimes/field/<main>/
-subfields/<name>/. Its card names its Parent Runtime and Field Level;
-the Master Index lists it right under its parent. Being under a parent
-changes only where it lives and is listed: each runtime keeps its own
-lead, safety and hand-off rules. Dr. Meridian (0912 Medicine, family
-medicine) sits under ATLAS ASKLEPION (09 Health and welfare). A runtime
-that fits no field of study stays in runtimes/system/.
-POPULAR FIELDS: every main field runtime card lists well-known fields of
-study it covers, in plain words (row Popular Fields).
-SUB-FIELD GROWTH: when a new sub-field runtime is due is decided by the
-four-sign watch in P9.14; Kurt says yes or no to each one.
-TWO KINDS (Kurt, 2026-12-24 15:43): real-world sub-fields (on the
-official ISCED-F list) live in subfields/; discovered sub-fields (found
-by ATLAS ARCHON, not on the list) live in discovered/, inside the same
-main field. They are kept in separate tables (P9.14).
-BRAIN LAYOUT (stage 7, 2026-12-24; Kurt's request): the folders follow
-P1.2. The four lobes sit inside the cerebrum (it "holds the lobes"):
-1-cerebrum/4-frontal-lobe/ to 7-occipital-lobe/. Each file lives in the
-part whose job it does (list in library-map.md). Part numbers and the
-order of work (P1.5) are unchanged.
+SUB-FIELDS, FOLDERS AND NOTION: recall/r1-library.txt. In short: a
+sub-field runtime lives under its main field and keeps its own lead,
+safety and hand-off rules; the ATLAS ARCHON page in Notion is a
+read-only map, never edited, never routed, never a source.
 NAMES: a "RUNTIMES record" is a runtime's card (its README). A "ROUTING
 LOG record" is a routing-log ticket. A library "page" is a file or a
 ticket; a "child page" is a file in a folder. CONDUCTOR DOCUMENTATION is
 retired: the repository history keeps every earlier wording.
-NOTION (Kurt, 2026-12-24 13:31 and 14:30; his words are in the archive):
-ATLAS ARCHON lives only in GitHub. The ATLAS ARCHON page in Notion is a
-read-only map of this repository (hierarchy trees), rebuilt only by
-2-cerebellum/scripts/notion_map.py on every change to main (workflow
-"Update the Notion map"): never edited by hand, never routed, never a
-source. The old Notion system pages are frozen as at 13:31 that day
-(never edited, compared or routed) and kept, unused, in one archive page
-under the map (never deleted). OUTREACH stays scan-only.
 If a file is missing, search the repository by name. Never guess its
 contents.
 
 P1.9 BOOT (was C06) - whenever you receive the ATLAS ARCHON link
 1. Open START HERE.
-2. Read this complete Conductor runtime: Parts 1 to 9, with its library
-   map, command list and the Brain Standard file (P1.8, P1.10, P1.2A).
+2. Read this complete Conductor runtime: Parts 1 to 9. Then open only
+   what the load map lists for this job (P1.13).
 3. Read the Master Index.
 4. Read the Recipe Index and the APPROVED lines of the LESSONS section
    (P9.6).
@@ -564,8 +540,8 @@ boot runs afterwards (P3.4).
 P1.10 COMMANDS (was C13)
 The full command list (/scan, /route, /use, /list, /tools, /why,
 /audit, /add, /review, /update, /retire, /recipe save, /brain, /sleep,
-/map) is in 1-cerebrum/conductor/commands.md, read at boot with this
-part (P1.9). Every command keeps safety and the Hard Rules; /add and
+/map) is in 1-cerebrum/conductor/commands.md, opened when the user
+types a command (P1.13). Every command keeps safety and the Hard Rules; /add and
 /update build Brain Editions (Hard Rule 2); /review never sets STABLE
 on its own; /sleep and broken-link fixes change nothing without
 Kurt's yes.
@@ -585,14 +561,29 @@ has menu F, Location). An old code "C15 STEP n" maps to the section
 marked "was C15 STEP n"; other old codes such as C08 map to the
 section marked "(was C08)".
 
-P1.12 WIRING MAP (corpus callosum; NEW in 4.0)
-The map of every link in the library: runtime hand-offs (Hands Off
-To), recipe links (Lead, Support, Kernel), tool parents, and the
-Master Index and Recipe Index rows.
-HUBS: this Conductor, the four tables and the two kernels. Hub links are
-never changed without Kurt's yes.
-CHECK: on /map, /audit and /sleep the CEREBELLUM checks every link. A
-link to a missing, ARCHIVED or Retired record is reported as BROKEN and
-fixed only with Kurt's yes.
+P1.12 WIRING MAP - in recall/r1-library.txt
+Open for /map, /audit, /sleep or any change to a link. A broken link
+is fixed only with Kurt's yes.
+
+P1.13 LOAD MAP (2026-12-31, improvement plan Phase 2: "Load only what
+is needed. Safety and Hard Rules always load")
+Map: 1-cerebrum/5-parietal-lobe/LOAD-MAP.md, read at boot. For each
+kind of job it lists the files to open.
+ALWAYS READ: Parts 1 to 9 of this Conductor (all safety rules and Hard
+Rules stay here), then every picked runtime as P4.8 says.
+RECALL FILES (1-cerebrum/conductor/recall/, r1 to r9, numbered by brain
+part) hold rules for special jobs, word for word. They are this
+Conductor's own rules with the same rank; "P9.14" means that section
+wherever it is stored.
+1 Before a special job starts, open every file its row lists. Never do
+  the job from the short line in a Part, or from an earlier session.
+2 Two kinds of job at once: open both rows. In doubt: open it.
+3 A recall file that cannot be read: say so, and do not do that job.
+4 An emergency waits for no file (P3.4).
+5 A rule leaves the always-read Parts only with Kurt's yes. Safety
+  rules (P3.1 to P3.7), Hard Rules and the gate scale never leave.
+SIZE: the always-read Parts stay under the word limit in
+GROWTH-SETPOINTS.md (CORE_MAX_WORDS). A new rule for a special job goes
+into its recall file. Checks: 2-cerebellum/scripts/load_map.py.
 
 END OF PART 1 - continue with PART 2 (CEREBELLUM).
