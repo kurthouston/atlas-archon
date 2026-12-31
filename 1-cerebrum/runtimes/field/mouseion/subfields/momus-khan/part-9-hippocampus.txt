@@ -2,6 +2,7 @@
 # MOMUS KHAN 3.0 RC1 BRAIN EDITION - PART 9 OF 9
 # BRAIN   - it turns short-term memory into long-term memory.
 # RUNTIME - keeps the audience card for this chat, and the modes.
+# STANDARD - decides what to remember and file.
 # HIPPOCAMPUS (memory formation): decides what to remember.
 # ==================================================================
 

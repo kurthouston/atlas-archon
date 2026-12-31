@@ -26,12 +26,12 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 | --- | --- | --- | --- |
 | 1 Cerebrum | [1-cerebrum/](1-cerebrum/) | Thinks; hosts the runtimes; holds the 4 lobes | [START HERE](1-cerebrum/conductor/), the [<!-- fact:runtimes -->16<!-- /fact --> runtimes](9-hippocampus/runtimes-table.md) |
 | 4 Frontal lobe | [1-cerebrum/4-frontal-lobe/](1-cerebrum/4-frontal-lobe/) | Decides | [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md) |
-| 5 Parietal lobe | [1-cerebrum/5-parietal-lobe/](1-cerebrum/5-parietal-lobe/) | Reads all the input | The inbox for new runtimes |
+| 5 Parietal lobe | [1-cerebrum/5-parietal-lobe/](1-cerebrum/5-parietal-lobe/) | Reads all the input | The inbox for new runtimes, the load map, facts with an end date |
 | 6 Temporal lobe | [1-cerebrum/6-temporal-lobe/](1-cerebrum/6-temporal-lobe/) | Checks it really understood | [Dictionary](1-cerebrum/6-temporal-lobe/DICTIONARY.md) |
 | 7 Occipital lobe | [1-cerebrum/7-occipital-lobe/](1-cerebrum/7-occipital-lobe/) | Reads images and patterns | Image rules |
 | 8 Hypothalamus | [8-hypothalamus/](8-hypothalamus/) | Keeps tone, effort and settings in range | [Autonomy settings](8-hypothalamus/AUTONOMY.md), how to use, MLI commands |
-| 9 Hippocampus | [9-hippocampus/](9-hippocampus/) | Remembers and files | Lessons, tools, recipes, MLI results, [what's new](9-hippocampus/WHATS-NEW.md), old versions |
-| 2 Cerebellum | [2-cerebellum/](2-cerebellum/) | Checks the result and corrects | Quality gate, tests, Brain Standard, automatic checks |
+| 9 Hippocampus | [9-hippocampus/](9-hippocampus/) | Remembers and files | Lessons, tools, recipes, MLI results, case files, [what's new](9-hippocampus/WHATS-NEW.md), old versions |
+| 2 Cerebellum | [2-cerebellum/](2-cerebellum/) | Checks the result and corrects | Quality gate, tests, experiments, Brain Standard, automatic checks |
 | 3 Brain stem | [3-brain-stem/](3-brain-stem/) | Always-on safety | Kernels, [health page](3-brain-stem/HEALTH.md) |
 
 ## How a question flows through the brain
@@ -41,7 +41,7 @@ Brain stem (danger scan) → Parietal (read the input) → Temporal (understand;
 ## How to use it
 
 - **Ask:** in a chat with Claude, say *"Atlas Archon, [your question]"*.
-- **Challenges:** say *"MLI run now"* for one. Scheduled challenges run by themselves 3 times a month at 12:00 am Manila (10th, 20th and last day) ([schedule](9-hippocampus/mli/schedule.md)). Results, lessons and every challenge are kept ([results](9-hippocampus/mli/results.md), [case files](9-hippocampus/mli/cases/README.md)).
+- **Challenges:** say *"MLI run now"* for one. Scheduled challenges run by themselves 3 times a month at 12:00 am Manila (10th, 20th and last day) ([schedule](9-hippocampus/mli/schedule.md)). Results, lessons and every challenge are kept ([results](9-hippocampus/mli/results.md), [case files](9-hippocampus/cases/README.md)).
 - **Add a new runtime:** open **Issues → New issue → New runtime** and paste it. Claude files it in nine parts.
 - **Change a rule or runtime:** Claude drafts it as a pull request. See [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md).
 

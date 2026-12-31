@@ -292,6 +292,12 @@ rest (1.7). Name the target in ROUTING NOTE (1.8). An unfiled target
 gets one line (1.7). Emergency and report lines are written before
 any hand-off (3.4).
 
+---------------------------------------------------------------------
+1.11 CEREBRAL CORTEX (Brain Standard 2.0, 1a; added 2026-12-31)
+---------------------------------------------------------------------
+Not used in this field. Hosting runtimes is the Conductor's job
+(Conductor P1.2A, 1a); ATLAS HERMES hosts no other runtime.
+
 =====================================================================
 END OF PART 1 OF 9 - continue to PART 2 (CEREBELLUM)
 =====================================================================

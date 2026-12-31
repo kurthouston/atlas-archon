@@ -3,6 +3,7 @@
 | Script | What it does | When it runs |
 | --- | --- | --- |
 | `check_atlas.py` | Structure, no lost rules, compatibility (Hard Rule 3), tool families | Every change (GitHub checks) |
+| `brain_check.py` | Is the whole system still built like a brain? Nine parts and 13 sub-parts in Kurt's words, one path of thought, every file and script in its part, no dead nerve, a guard for each concept point | Every change (via check_atlas and the health page); self-test on every change |
 | `build_pages.py` | Rebuilds the readable tables and the health page, fills in the live numbers on the help pages; checks links | Every change (GitHub checks) |
 | `checkup.py` | The monthly check-up: eight health signs, fixes wrong counts, proposes design changes (Conductor P9.16) | First MLI run of each month; self-test on every change |
 | `growth.py` | The Growth Engine's four lights and ten signals; writes 3-brain-stem/GROWTH.md; `--issues/--actions/--prs` measure outside data (Hard Rule 5, Conductor P4.14) | Page on every change (via build_pages); measurement every MLI run; self-test on every change |

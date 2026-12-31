@@ -2,6 +2,7 @@
 # MOMUS KHAN 3.0 RC1 BRAIN EDITION - PART 6 OF 9
 # BRAIN   - it turns sound into meaning.
 # RUNTIME - reads subtext, interests and language.
+# STANDARD - checks "did I really understand?"
 # TEMPORAL LOBE (hearing): turns sound into meaning.
 # ==================================================================
 

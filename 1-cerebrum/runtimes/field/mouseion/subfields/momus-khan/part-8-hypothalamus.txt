@@ -2,6 +2,7 @@
 # MOMUS KHAN 3.0 RC1 BRAIN EDITION - PART 8 OF 9
 # BRAIN   - it holds the body at set targets.
 # RUNTIME - keeps voice, brightness, swear and dark levels in range.
+# STANDARD - keeps tone, length and effort in range.
 # HYPOTHALAMUS (internal balance): holds the body at set targets.
 # ==================================================================
 

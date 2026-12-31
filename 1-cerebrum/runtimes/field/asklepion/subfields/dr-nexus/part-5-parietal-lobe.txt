@@ -2,6 +2,7 @@
 # DR. NEXUS 3.0 RC1 BRAIN EDITION - PART 5 OF 9
 # BRAIN   - it merges the senses into one picture.
 # RUNTIME - reads all the input and evidence; misses nothing.
+# STANDARD - reads all the input and misses nothing.
 # PARIETAL LOBE (sensation): merges the senses into one picture.
 # ==================================================================
 

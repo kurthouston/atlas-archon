@@ -20,6 +20,9 @@ import os
 import re
 import sys
 
+import brain_check
+
+
 def _find_root():
     d = os.path.dirname(os.path.abspath(__file__))
     while not os.path.isdir(os.path.join(d, '.github')):
@@ -243,6 +246,7 @@ def health():
         last_run = m.group(1).strip() if m else last_run
     rows = [
         ('Conductor, 9 parts', status(conductor)),
+        ('Brain concept ([how it is built](../1-cerebrum/conductor/BRAIN-ARCHITECTURE.md))', brain_check.health()),
         (f'Runtimes ({len(rts)}), 9 parts and a card each', status(rt_ok)),
         ('INSTALL & ACTIVATE last everywhere', status(last_ok)),
         (f'Tables: {len(rts)} runtimes, {ntools} tools, {nrec} recipes', status(ntools > 0 and nrec > 0)),

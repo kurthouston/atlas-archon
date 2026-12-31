@@ -13,7 +13,8 @@
 | [waiting-for-kurt.md](waiting-for-kurt.md) | Everything that needs Kurt's yes, and his answers |
 | [subfields/](subfields/) | The sub-field watch, evidence for discovered fields, and runtime blind tests |
 | [WHATS-NEW.md](WHATS-NEW.md) and [CHANGELOG.md](CHANGELOG.md) | History: plain words, and technical |
-| [mli/](mli/) | ATLAS MLI records: results, the no-repeat register and the schedule. Each challenge is kept in `mli/cases/` |
+| [mli/](mli/) | ATLAS MLI records: results, the no-repeat register and the schedule. |
+| [cases/](cases/README.md) | The case file of every challenge, fixed test and experiment, kept for the review of low scores (ATLAS MLI 3.6 and 2.19) |
 | [archive/](archive/) | Old versions and retired cards (counts: [Discovery Summary](../1-cerebrum/conductor/discovery-summary.md)). Never loaded |
 | [notion-backup/](notion-backup/) | Everything left from the Notion days (links, snapshots, old pages). Frozen; never loaded |
 

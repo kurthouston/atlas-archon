@@ -7,6 +7,7 @@ Green means the part is complete and every check passes. Red means something nee
 | Part | State |
 | --- | --- |
 | Conductor, 9 parts | GREEN |
+| Brain concept ([how it is built](../1-cerebrum/conductor/BRAIN-ARCHITECTURE.md)) | GREEN (7 of 7 looks pass; 17 brains, 13 sub-parts each) |
 | Runtimes (16), 9 parts and a card each | GREEN |
 | INSTALL & ACTIVATE last everywhere | GREEN |
 | Tables: 16 runtimes, 207 tools, 15 recipes | GREEN |
@@ -16,4 +17,4 @@ Green means the part is complete and every check passes. Red means something nee
 | Self-learning mode | AUTO |
 | Lessons for expansion | GREEN (last review 2026-12-31; 30 active, 7 promoted) |
 | Monthly check-up | GREEN (last 2026-12-25; [report](CHECKUP.md)) |
-| Growth | 2 of 4 lights green; growing next: Quality, Learning; 11 signal(s) ([page](GROWTH.md)) |
+| Growth | 1 of 4 lights green; growing next: Quality, Learning, Build; 12 signal(s) ([page](GROWTH.md)) |

@@ -586,6 +586,12 @@ def improve_safely(base=None):
         errors.append(f"{text_filter.APPROVED} changed without Kurt's yes: needs the pull request label kurt-approved-text")
 
 
+def brain_concept():
+    """Is the whole system still built like a brain? (Kurt 2026-12-31 22:45; BRAIN-ARCHITECTURE.md)"""
+    import brain_check
+    errors.extend(brain_check.problems())
+
+
 def shared_rules():
     """One master copy for repeated rule lines (Kurt's yes 2026-12-25, #95):
     every copy listed in 1-cerebrum/runtimes/SHARED-RULES.md must match it."""
@@ -596,6 +602,7 @@ def shared_rules():
 
 if __name__ == '__main__':
     structure()
+    brain_concept()
     shared_rules()
     truth_checks()
     lighter_brain()

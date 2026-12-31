@@ -29,6 +29,11 @@ P1.2. The four lobes sit inside the cerebrum (it "holds the lobes"):
 1-cerebrum/4-frontal-lobe/ to 7-occipital-lobe/. Each file lives in the
 part whose job it does (list in library-map.md). Part numbers and the
 order of work (P1.5) are unchanged.
+BRAIN CHECK (Kurt, 2026-12-31 22:45: "MAKE SURE IT IS ARCHITECED AND
+ENGINEERED IN THE BRAIN CONCEPT"): BRAIN-ARCHITECTURE.md says which
+part owns each folder, script and concept point. A new file, script or
+part gets its owner there in the same change; brain_check.py stops a
+change that does not fit. /audit reports its result first.
 
 (from Part 1)
 NOTION (Kurt, 2026-12-24 13:31 and 14:30; his words are in the archive):

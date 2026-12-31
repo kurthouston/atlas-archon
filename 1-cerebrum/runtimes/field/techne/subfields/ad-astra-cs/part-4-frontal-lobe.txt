@@ -2,6 +2,7 @@
 # AD ASTRA CS ENGINE 2.0 RC1 BRAIN EDITION - PART 4 OF 9
 # BRAIN   - it plans, decides and stops impulses.
 # RUNTIME - decides how each lesson teaches.
+# STANDARD - the decision-maker.
 # FRONTAL LOBE (decision): plans and decides.
 # ==================================================================
 
