@@ -19,6 +19,9 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Retries, tests, challenges and high-stakes answers | 2 |
 | Grading runs per day (cap) | 15 |
 | Lesson trials per MLI run | ALL waiting candidates, every MLI run (Kurt, 2026-12-25 03:53: "I want all lesson to be processed every after MLI challenges"), after look-alikes are merged. One trial helper scores up to 40 blind pairs; more pairs, one more helper; each helper counts as 1 grading run. If the daily grading cap stops some, they are HELD in the priority order (Conductor P9.15 item 9) and go first next run |
+| Helpers in one MLI run (cap) | 4 (Kurt 2026-12-31 21:21: "YES, DO IT... THIS MUST HAPPEN WITHIN THE CYCLE GOING FORWARD"; ATLAS MLI 2.18; held by `helper_plan.py`). It stands beside the daily cap and never raises it |
+| Helpers in one batch MLI run (cap) | 8 (even run numbers: lesson trials and one experiment round). The fixed test set, when due, is 2 more in any run; a safety lesson is 2 more in a normal run |
+| When lessons are tried | In batch runs, from 2026-12-31 21:21 (this changes the row "Lesson trials per MLI run"). Safety and hard-gate lessons: at once |
 | Active lessons (cap) | 30 |
 | Lessons for expansion | FULL AUTO (Kurt, 2026-12-25 03:35: "make sure this can be perpetuated. I want it in full auto."): tags, proven counts, promotion to learned checks at proven 3, inheritance by every runtime, re-trial when a defect comes back, review every 30 days (Conductor P9.15). Prepared automatically; merged only after Kurt's yes (MERGE LOCK, 08:17). Listed in the weekly report; Kurt can undo any item. (Conductor P3.8 FULL-AUTO IMPROVEMENT, from 2026-12-31: challenge runs merge their own proven changes within its limits) |
 | Learned checks (cap) | 40 |

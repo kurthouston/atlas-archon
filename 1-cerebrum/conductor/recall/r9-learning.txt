@@ -142,6 +142,11 @@ Lessons must serve every runtime, including ones built later.
   back" lesson is re-trialled, every proven count is updated and
   every lesson at proven 3 is promoted. No candidate stays queued
   past the next run; the checks refuse a run record that leaves one.
+  FROM 2026-12-31 21:21 (Kurt: "YES, DO IT... THIS MUST HAPPEN WITHIN
+  THE CYCLE GOING FORWARD"; ATLAS MLI 2.18): trials run in batch runs
+  (even run numbers). In between, a lesson waits as HELD: batch run.
+  Safety and hard-gate lessons are tried at once. A returned lesson
+  with cause NOT APPLIED gets a script check, not a new trial.
 9 PRIORITY (only when a cap or a missing permission stops a trial):
   safety and hard-gate defects first; then defects seen in more than
   one run; then the most points lost. What is stopped is HELD with
