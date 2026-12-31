@@ -569,6 +569,21 @@ def lighter_brain():
     errors.extend(live_settings.problems())
 
 
+def improve_safely(base=None):
+    """Phase 4 (Kurt 2026-12-31: "finish phase 4"): facts with an end date, the safety filter on
+    saved text, and experiment records (Conductor P9.16, P5.4, P2.10)."""
+    import experiment
+    import facts
+    import text_filter
+    errors.extend(facts.problems(facts.load(), facts.texts()))
+    errors.extend(text_filter.problems())
+    errors.extend(experiment.problems())
+    if base and os.environ.get('ATLAS_TEXT_OK') != '1' and \
+            git('ls-tree', '--name-only', base, text_filter.APPROVED).strip() and \
+            git('diff', '--name-only', base, '--', text_filter.APPROVED).strip():
+        errors.append(f"{text_filter.APPROVED} changed without Kurt's yes: needs the pull request label kurt-approved-text")
+
+
 def shared_rules():
     """One master copy for repeated rule lines (Kurt's yes 2026-12-25, #95):
     every copy listed in 1-cerebrum/runtimes/SHARED-RULES.md must match it."""
@@ -590,7 +605,9 @@ if __name__ == '__main__':
     compatible_by_build()
     lessons_for_expansion()
     cbase = sys.argv[1] if len(sys.argv) > 1 else os.environ.get('ATLAS_BASE', '')
-    concept_lock(cbase if cbase and not cbase.endswith('/') else None)
+    cbase = cbase if cbase and not cbase.endswith('/') else None
+    concept_lock(cbase)
+    improve_safely(cbase)
     if len(sys.argv) > 1:
         lost_rules(sys.argv[1])
         settings_guard(sys.argv[1])

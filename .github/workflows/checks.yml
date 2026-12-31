@@ -15,6 +15,8 @@ jobs:
       ATLAS_CONCEPT_OK: ${{ contains(github.event.pull_request.labels.*.name, 'kurt-approved-concept') && '1' || '0' }}
       # Conductor P3.8 item 5: a run's add-only concept strengthening (Kurt 2026-12-31 10:35)
       ATLAS_CONCEPT_ADD_ONLY: ${{ contains(github.event.pull_request.labels.*.name, 'auto-concept-strengthening') && '1' || '0' }}
+      # Conductor P9.16 SAVED TEXT: approved-text.csv changes only with this label
+      ATLAS_TEXT_OK: ${{ contains(github.event.pull_request.labels.*.name, 'kurt-approved-text') && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,6 +36,11 @@ jobs:
         run: python 2-cerebellum/scripts/top_lessons.py --selftest
       - name: Run sheet self-test
         run: python 2-cerebellum/scripts/run_sheet.py selftest
+      - name: Phase 4 self-tests (facts, safety filter, experiments)
+        run: |
+          python 2-cerebellum/scripts/facts.py selftest
+          python 2-cerebellum/scripts/text_filter.py selftest
+          python 2-cerebellum/scripts/experiment.py selftest
       - name: Load map self-test
         run: python 2-cerebellum/scripts/load_map.py selftest
       - name: Live settings self-test

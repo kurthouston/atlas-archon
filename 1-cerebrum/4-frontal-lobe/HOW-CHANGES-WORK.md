@@ -26,6 +26,8 @@ This GitHub repository holds the **master text** of ATLAS ARCHON, and since 2026
 
 ## Rules
 
+- A new law or hotline in a rule needs its row in `1-cerebrum/5-parietal-lobe/facts/registry.csv`; otherwise the checks fail.
+- Saved text that gives orders, hides characters or holds a secret needs Kurt's yes and the PR label `kurt-approved-text`; otherwise the checks fail.
 - A removed or changed rule line needs Kurt's yes and the PR label `kurt-approved-removal`; otherwise the checks fail.
 - With that yes, a rule may also be **joined** with a newer one (old wording kept word for word in the archive) or **moved** to a recall file (Conductor P1.13). Challenge runs can do neither by themselves: for them, rule text still only gains lines. Safety rules and Hard Rules never move out of the always-read parts.
 - Nothing is ever deleted: old versions stay in the history, in tags and in `9-hippocampus/archive/`.

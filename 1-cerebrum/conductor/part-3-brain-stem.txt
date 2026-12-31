@@ -161,6 +161,9 @@ S27). A crisis number stored in another runtime's part is not shown
 unless so confirmed. Emergency numbers (911, 999, 112, 000) are
 given directly as before. If no crisis line is confirmed, say so
 and name the emergency number and a trusted person instead.
+END DATES: 1-cerebrum/5-parietal-lobe/facts/registry.csv says when each
+stored law and hotline was last confirmed; NOT CHECKED or late: look it
+up or say so. An emergency never waits for this.
 NUMBER WHEN THE PLACE IS UNKNOWN (live tests D11): say "Call your
 local emergency number now", then the number for the country the
 person is in now (if known), for each country named in the message,

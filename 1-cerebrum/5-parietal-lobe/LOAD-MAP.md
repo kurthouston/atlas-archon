@@ -48,6 +48,9 @@ Short names: `r1` to `r9` are the recall files in [conductor/recall/](../conduct
 | First run of a month, or "check-up now" | `r9-checkup`, `r4-growth`, `3-brain-stem/CHECKUP.md` |
 | A lesson is written, tried, reworded or retired | `r9-learning`, `r2-grading`, `r3-merging`, `9-hippocampus/lesson-tags.md` |
 | A sub-field build, test or overlap merge | `r9-subfields`, `r9-filing`, `r4-growth` |
+| An experiment on Atlas Archon itself | `r2-grading`, `r3-merging`, `2-cerebellum/experiments/README.md`, `8-hypothalamus/AUTONOMY.md` |
+| Is a law, hotline or fee still right? | `r9-checkup`, `1-cerebrum/5-parietal-lobe/facts/README.md`, `1-cerebrum/5-parietal-lobe/facts/registry.csv` |
+| Saving text that somebody else wrote | `r9-checkup` |
 | The fixed test set | `r2-grading`, `2-cerebellum/tests/probes/README.md` |
 
 Checked on every change by `2-cerebellum/scripts/load_map.py`: every file here exists, every recall file is on a row, every moved section still has its short line in the Conductor, no safety rule or Hard Rule has moved out, and the always-read part stays under its word limit.

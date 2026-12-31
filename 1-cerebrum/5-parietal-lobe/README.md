@@ -6,6 +6,8 @@
 
 **The load map** ([LOAD-MAP.md](LOAD-MAP.md)) lists what each kind of job must open, so the brain reads only what it needs (Conductor P1.13). Safety and Hard Rules are always read.
 
+**Facts with an end date** ([facts/](facts/)): every law and hotline in the rules, when it was last confirmed, and when it must be checked again.
+
 **Sub-part:** 5a Thalamus (the input gate: PASS, HOLD or DROP each piece of input, with a reason).
 
 Rules: Conductor part 5 (`../conductor/part-5-parietal-lobe.txt`): intake, live discovery scan, input gate.
