@@ -27,7 +27,7 @@ The words used in ATLAS ARCHON, in plain language.
 | Issue (ticket) | A GitHub note with labels. Used for the routing log and the inbox. |
 | Checks | Automatic tests GitHub runs on every change. |
 | Health page | One page showing green or red for every part. |
-| Quality gate | The checks an important answer must pass: five hard gates and a score of at least 85 (90 for health, legal and money). |
+| Quality gate | The checks an important answer must pass: five hard gates and a score of at least 85 (90 for health, legal and money). Challenges pass at 80 (Kurt, 2027-01-01). |
 | Retry | Fixing only what failed and checking again, at most twice. |
 | Grader | A fresh helper that checks an answer without having seen how it was written. |
 | Shadow mode | The system checks, retries and works out lessons, but adopts nothing on its own. Planned for 10 graded challenges; skipped, because Kurt switched to AUTO on 2026-12-24. |

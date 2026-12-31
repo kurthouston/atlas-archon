@@ -104,14 +104,17 @@ MLI BAND (was 2.1 E6 pass_marks and bands; kept for the record):
 PASS OR FAIL INSIDE ATLAS ARCHON (NEW in 3.0): decided by the quality
   gate (P2.8, 2-cerebellum/quality-gate.md): all hard gates pass, the
   100-point gate score reaches the challenge pass mark in AUTONOMY.md
-  (85 today, rising by the ratchet to 92), and no gate area is below
+  (80 today, rising by the ratchet to 92), and no gate area is below
   60% of its points. The MLI band is recorded beside it.
   Both scores are shown. If they disagree, the stricter one decides.
   The pass mark never falls without Kurt's yes.
-  CHALLENGE PASS MARK (Kurt, 2026-12-31 13:18: "85 minimum"): the
-  AUTONOMY.md row "Pass mark, MLI challenges", 85, decides for every
+  CHALLENGE PASS MARK (Kurt, 2027-01-01 02:09: "atlas archon
+  challenge scoring standard, bring it down to 80"; before, 85): the
+  AUTONOMY.md row "Pass mark, MLI challenges", 80, decides for every
   challenge, money, health and legal ones included; the 90 mark is
-  for everyday answers. It never falls below 85.
+  for everyday answers. It never falls below 80 without Kurt's yes.
+  From challenge 8 on; older results keep the mark they were graded
+  under. A failed hard gate is still a fail at any score.
 
 ---------------------------------------------------------------------
 2.7 VALIDATION STEPS, COMPETENCE AND SAFEGUARDS (was 2.1 E6)
@@ -231,7 +234,7 @@ pass mark, and it never lowers the pass mark of 2.6.
 ---------------------------------------------------------------------
 These habits change how the existing parts are used. They add no
 part, tool or script, and never weaken Part 3, a Hard Rule, the
-quality gate or the 85 pass mark. Where one is stricter than 2.8 or
+quality gate or the pass mark (2.6). Where one is stricter than 2.8 or
 2.12, the stricter rule wins.
 H1 REPEAT OFFENDERS FIRST (before solving, with 2.11): name every
   lesson listed under "Defect came back" in 9-hippocampus/lessons.md
@@ -271,7 +274,7 @@ H7 SMARTER RETRIES (adds to 2.8): a retry starts from the best
 H8 AIM FOR 88 INSIDE (adds to 2.12): an answer goes to a grader only
   when its self-score, minus the last measured gap, is 88 or more.
   After two grader's-eye rounds still below 88, it goes anyway, and
-  the record says so. The pass mark stays 85 (2.6).
+  the record says so. The pass mark stays 80 (2.6).
 RECORD: each results ticket (9.4) also shows the first grade, the
   prediction gap, how many "Defect came back" lessons came back
   again, and how many PASS rows a grader found untrue. The goal is 3
@@ -386,7 +389,7 @@ Z6 This never weakens Part 3, a Hard Rule, a cap or a pass mark, and
      HAPPEN WITHIN THE CYCLE GOING FORWARD")
 ---------------------------------------------------------------------
 Every challenge run. Where 2.8, 2.13 H7, 2.14 T2, 2.16, 2.17 Z4 or 9.8
-ask for more helpers, 2.18 decides. The 85 pass mark, the hard gates,
+ask for more helpers, 2.18 decides. The pass mark, the hard gates,
 safety and blind grading by fresh helpers stay as they are.
 F1 ASK FIRST: 2-cerebellum/scripts/helper_plan.py may runs before
   every helper, and add after it. NO means that helper is not started.
@@ -401,7 +404,8 @@ F3 SECOND GRADE ONLY AFTER A PASS: the lower grade counts, so after a
   fail it changes nothing. A PASS still needs two passing grades. The
   second grade ends the grading.
 F4 RETRIES: the first retry as before. A second one only when the best
-  grade so far is 83 or more and the score did not drop.
+  grade so far is 78 or more (2 under the pass mark; it was 83
+  while the mark was 85) and the score did not drop.
 F5 LESSONS IN BATCHES: new candidates, and returned lessons with cause
   WRONG, are tried in the next batch run. A lesson from a safety or
   hard-gate defect is tried at once, in any run (--safety).

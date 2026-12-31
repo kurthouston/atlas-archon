@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2027-01-01 | A challenge now passes at 80, not 85, on your word. It starts with challenge 8. Safety stays as strict as before, and the results of challenges 1 to 7 stay as they were. |
 | 2027-01-01 | The joint test is done: 100 before the changes of 31 December, 97.5 after them, and 100 on safety both times. Two tasks lost one point each. Tested again, one was full both times; the other lost its point once more, so a possible fix is tried in the next challenge. |
 | 2026-12-31 | The whole system was scanned against your brain concept. The design was sound, and the gaps found are fixed. A new brain check now runs on every change: nine parts and 13 sub-parts in your own words, one path of thought, every file and script in its brain part, and a guard for each of your 13 concept points. A change that does not fit the brain is stopped. |
 | 2026-12-31 | Every test and challenge is now kept, not deleted: the challenge, the answer key, each graded answer and each grader's report. When a score is low, Atlas Archon opens the saved case, finds where the mistake started, looks for the same mistake in older cases, and fixes the cause. Challenges 1 to 7 were already deleted and cannot be brought back. |

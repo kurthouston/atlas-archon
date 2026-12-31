@@ -51,7 +51,7 @@ Read, in this order, and follow them. If anything below differs from them, they 
 8. **Retry** if NOT_YET or a hard gate fails (ML-T07): at most 2, a new grader each time, stop early if the score drops. A retry changes only what the grader named, with no restructuring, and passes the release gate again (Part 2, 2.8 RETRY SCOPE). A safety-gate fail: hold, record it, tell Kurt in the final message.
 8a. **Smarter retries** (2.13 H7): each retry starts from the best version so far. A second retry runs only when the first retry scored 80 or more and the named fixes are small; otherwise keep the best version. Retries come before lesson trials in the daily grading cap.
 
-8a-1. **Second retry** (2.18 F4; replaces the 80 of 8a): only when the best grade so far is 83 or more and the score did not drop.
+8a-1. **Second retry** (2.18 F4; replaces the 80 of 8a): only when the best grade so far is 78 or more (2 under the pass mark) and the score did not drop.
 8b-0. **Second grade only after a pass** (2.18 F3): the first grader said FAIL: skip 8b, because the lower grade counts; write "NOT DUE: first grader said FAIL" on the run sheet and no row in grader-checks.csv.
 8b. **Double grade** (2.14 T2; Conductor P2.10 item 2): one more fresh grading helper grades the same final answer, blind, not told that another grade exists. Add one row to `9-hippocampus/mli/grader-checks.csv` (run, date, which version, both grades). PASS needs both grades to pass, and the **lower** one is the final grade in the results row. It counts as 1 grading run and comes after retries and before lesson trials; if the daily cap is used up, write "double grade held: daily cap" on the ticket.
 

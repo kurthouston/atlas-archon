@@ -13,7 +13,7 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Grading helpers | Standing permission: GRANTED by Kurt in chat, 2026-12-24 12:58 Manila. Grading and trial helpers only, within the caps below. Kurt can withdraw it at any time |
 | Pass mark, everyday answers and tests | 85 |
 | Pass mark, health, legal and money answers | 90 |
-| Pass mark, MLI challenges | 85 | (Kurt 2026-12-31 13:18: "85 minimum": every challenge is graded at 85 or more, even when it involves money, health or legal decisions; the 90 mark above is for everyday answers; rises only by the ratchet or Kurt, never below 85) |
+| Pass mark, MLI challenges | 80 | (Kurt 2027-01-01 02:09: "atlas archon challenge scoring standard, bring it down to 80", from challenge 8 on; it was 85, Kurt 2026-12-31 13:18: "85 minimum". It holds for every challenge, also when it involves money, health or legal decisions; the 90 mark above is for everyday answers. The five hard gates stay. Rises only by the ratchet or Kurt, never below 80 without Kurt) |
 | Pass mark ceiling | 92 |
 | Retries, everyday answers | 1 |
 | Retries, tests, challenges and high-stakes answers | 2 |

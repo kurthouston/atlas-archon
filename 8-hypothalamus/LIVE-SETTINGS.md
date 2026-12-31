@@ -10,7 +10,7 @@ The one value that counts for each setting. To change one, change its **master**
 | Challenge runs merge their own proven changes | **ON** | [AUTONOMY.md](AUTONOMY.md) | — |
 | Pass mark, everyday answers and tests | **85** | [AUTONOMY.md](AUTONOMY.md) | [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md), [r2-grading.txt](../1-cerebrum/conductor/recall/r2-grading.txt), [GROWTH-RULES.md](../1-cerebrum/4-frontal-lobe/GROWTH-RULES.md) |
 | Pass mark, health, legal and money answers | **90** | [AUTONOMY.md](AUTONOMY.md) | [r2-grading.txt](../1-cerebrum/conductor/recall/r2-grading.txt) |
-| Pass mark, MLI challenges | **85** | [AUTONOMY.md](AUTONOMY.md) | [part-2-cerebellum.txt](../1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt) |
+| Pass mark, MLI challenges | **80** | [AUTONOMY.md](AUTONOMY.md) | [part-2-cerebellum.txt](../1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt) |
 | Pass mark ceiling | **92** | [AUTONOMY.md](AUTONOMY.md) | [r2-grading.txt](../1-cerebrum/conductor/recall/r2-grading.txt), [part-2-cerebellum.txt](../1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt) |
 | Retries, everyday answers | **1** | [AUTONOMY.md](AUTONOMY.md) | [quality-gate.md](../2-cerebellum/quality-gate.md), [r2-grading.txt](../1-cerebrum/conductor/recall/r2-grading.txt) |
 | Retries, tests, challenges and high-stakes answers | **2** | [AUTONOMY.md](AUTONOMY.md) | [quality-gate.md](../2-cerebellum/quality-gate.md), [r2-grading.txt](../1-cerebrum/conductor/recall/r2-grading.txt), [part-4-frontal-lobe.txt](../1-cerebrum/runtimes/system/mli/part-4-frontal-lobe.txt) |
@@ -57,3 +57,4 @@ Old values, kept so nobody mistakes them for live ones.
 | Challenge: constraints | ~~8 to 10~~ | 4 to 5 | 2026-12-31 | Kurt: "half the size but same level" |
 | Challenge: shocks at the same time | ~~3 to 5~~ | 2 to 3 | 2026-12-31 | Kurt: "half the size but same level" |
 | Challenge: front page, most words | ~~700~~ | 400 | 2026-12-31 | Kurt: "half the size but same level" |
+| Pass mark, MLI challenges | ~~85~~ | 80 | 2027-01-01 | Kurt: "atlas archon challenge scoring standard, bring it down to 80" |
