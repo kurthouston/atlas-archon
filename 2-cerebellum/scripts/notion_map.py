@@ -12,11 +12,21 @@ prints a notice and does nothing.
 
     python 2-cerebellum/scripts/notion_map.py            # sync to Notion
     python 2-cerebellum/scripts/notion_map.py --preview  # print the map
+    python 2-cerebellum/scripts/notion_map.py --check    # fail if anything is missing
+
+FULL MAP (Kurt, 2026-12-31 14:59: "I need the map in notion to be in full
+and auto update for any and all changes in atlas archon github"): the
+"Every file" page lists every file of this repository inside its brain
+part, the lists on each part page are read from the folders, and the flow,
+Hard Rules, pass marks and commands are read from the master text. --check
+runs on every pull request and fails when a file, runtime, tool, recipe or
+Conductor section would be missing from the map.
 
 Safety: it only writes inside the root page; it never deletes a page
 (child pages and databases are never removed); it only replaces the
 text blocks of the map pages it owns.
 """
+import ast
 import glob
 import json
 import textwrap
@@ -182,6 +192,178 @@ def tools_by_parent():
     return out
 
 
+# ---------------------------------------------------------------- the full file list
+# Where each folder belongs in the brain. A new top folder must be added
+# here, or --check fails (so nothing new can be left off the map).
+PLACES = [('1-cerebrum/4-frontal-lobe/', '4'), ('1-cerebrum/5-parietal-lobe/', '5'),
+          ('1-cerebrum/6-temporal-lobe/', '6'), ('1-cerebrum/7-occipital-lobe/', '7'),
+          ('1-cerebrum/', '1'), ('2-cerebellum/', '2'), ('3-brain-stem/', '3'),
+          ('8-hypothalamus/', '8'), ('9-hippocampus/', '9')]
+
+
+def tracked():
+    """Every file of the repository, as git knows it."""
+    r = subprocess.run(['git', 'ls-files', '-z'], cwd=ROOT, capture_output=True)
+    names = [x for x in r.stdout.decode('utf-8').split('\0') if x]
+    if r.returncode or not names:
+        raise SystemExit('Notion map: git could not list the files')
+    return sorted(names)
+
+
+def place(rel):
+    """The brain part number of a file; 'front' for the front door files."""
+    if '/' not in rel or rel.startswith('.github/'):
+        return 'front'
+    return next((n for start, n in PLACES if rel.startswith(start)), None)
+
+
+def describe(rel):
+    """One plain line about a file, taken from the file itself."""
+    text = read(rel)
+    ext = rel.rsplit('.', 1)[-1]
+    if ext == 'py':
+        try:
+            doc = ast.get_docstring(ast.parse(text)) or ''
+        except SyntaxError:
+            doc = ''
+        return short(doc.split('\n\n')[0].replace('\n', ' '), 90)
+    if ext == 'csv':
+        n = max(0, len(text.splitlines()) - 1)
+        return f'data table, {n} lines'
+    if ext == 'json':
+        return 'data written by a script'
+    if ext == 'yml':
+        m = re.search(r'^name: (.+)$', text, re.M)
+        return short(m.group(1), 90) if m else 'GitHub settings'
+    m = re.search(r'^PART \d OF \d - (.+)$', text, re.M)
+    if m:
+        return short(m.group(1).capitalize(), 90)
+    m = re.search(r'^#{1,3} +(.+)$', text, re.M) if ext == 'md' else None
+    if not m:
+        m = re.search(r'^[#= -]*([A-Za-z][^\n]{5,})$', text, re.M)
+    return short(re.sub(r'[*`]', '', m.group(1)), 90) if m else ''
+
+
+def folder_tree(files, base=''):
+    """Files as (folder, [children]) nodes, folders first, each with its description."""
+    folders, here = {}, []
+    for f in files:
+        rest = f[len(base):]
+        if '/' in rest:
+            folders.setdefault(rest.split('/', 1)[0], []).append(f)
+        else:
+            d = describe(f)
+            here.append(rest + (f' — {d}' if d else ''))
+    return [(f'{k}/ ({len(v)} file{"s" if len(v) != 1 else ""})', folder_tree(v, base + k + '/'))
+            for k, v in sorted(folders.items())] + here
+
+
+def listing(folder, skip=()):
+    """What is directly inside a folder now: sub-folders with counts, files with descriptions."""
+    out, folders = [], {}
+    for f in tracked():
+        if not f.startswith(folder):
+            continue
+        rest = f[len(folder):]
+        if '/' in rest:
+            folders.setdefault(rest.split('/', 1)[0], []).append(f)
+        else:
+            d = describe(f)
+            out.append(rest + (f' — {d}' if d else ''))
+    dirs = []
+    for k, v in sorted(folders.items()):
+        if k in skip:
+            continue
+        d = describe(folder + k + '/README.md')
+        dirs.append(f'{k}/ — {len(v)} file{"s" if len(v) != 1 else ""}' + (f': {d}' if d else ''))
+    return dirs + out
+
+
+def flow_steps():
+    """The steps of a question, read from Conductor P1.5."""
+    text = read('1-cerebrum/conductor/part-1-cerebrum.txt')
+    if '\nP1.5 ORDER OF WORK' not in text:
+        return []
+    text = text.split('\nP1.5 ORDER OF WORK', 1)[-1].split('\nADAPTIVE PATHS', 1)[0]
+    out = []
+    for m in re.finditer(r'^ ?(\d+) ([A-Z][A-Z ]+): (.+(?:\n   +.+)*)', text, re.M):
+        job = re.sub(r'\s*\((?:P\d[^)]*)\)', '', ' '.join(m.group(3).split()))
+        out.append(f'{m.group(1)} {m.group(2).capitalize()}: {job}')
+    return out
+
+
+def hard_rules():
+    text = read('1-cerebrum/conductor/part-1-cerebrum.txt')
+    return [f'{m.group(1)} {m.group(2).strip().capitalize()}' for m in
+            re.finditer(r'^P1\.0[A-Z]? HARD RULE (\d+) - ([A-Z][A-Z -]+)', text, re.M)]
+
+
+def setting(name):
+    m = re.search(r'^\| ' + re.escape(name) + r' \| ([^|]+?) \|', read('8-hypothalamus/AUTONOMY.md'), re.M)
+    return plain(m.group(1)) if m else '?'
+
+
+def command_list():
+    text = read('1-cerebrum/conductor/commands.md')
+    body = text.split('```')[1] if text.count('```') >= 2 else ''
+    return [' '.join(x.split()) for x in re.findall(r'^\S.*(?:\n  .+)*', body, re.M)
+            if not x.startswith('P1.10')]
+
+
+def news(n=15):
+    out = []
+    for line in read('9-hippocampus/WHATS-NEW.md').splitlines():
+        m = re.match(r'^\| (\d{4}-\d\d-\d\d) \| (.+) \|$', line)
+        if m:
+            out.append((m.group(1), [plain(m.group(2))]))
+    return out[:n]
+
+
+def live():
+    """Open tickets and pull requests: counts only, because anyone may write a title."""
+    token, repo = os.environ.get('GITHUB_TOKEN', '').strip(), os.environ.get('GITHUB_REPOSITORY', '').strip()
+    if not token or not repo:
+        return []
+    items, page = [], 1
+    try:
+        while page <= 10:
+            req = urllib.request.Request(
+                f'https://api.github.com/repos/{repo}/issues?state=open&per_page=100&page={page}',
+                headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json'})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                got = json.loads(r.read())
+            items += got
+            if len(got) < 100:
+                break
+            page += 1
+    except (OSError, ValueError) as e:
+        print('open tickets not read:', e, file=sys.stderr)
+        return []
+    prs = [i for i in items if 'pull_request' in i]
+    issues = [i for i in items if 'pull_request' not in i]
+
+    def with_label(name):
+        return sum(1 for i in issues if any(x.get('name') == name for x in i.get('labels', [])))
+    return [f'Changes waiting to be merged: {len(prs)}'
+            + (' (' + ', '.join(f"#{i['number']}" for i in prs[:20]) + ')' if prs else ''),
+            f"Questions waiting for Kurt: {with_label('needs-kurt')}",
+            f"New runtimes in the inbox: {with_label('inbox')}",
+            f"Open routing-log tickets: {with_label('routing-log')}",
+            f'All open tickets: {len(issues)}']
+
+
+def merges(n=25):
+    """The newest changes on the main line of history."""
+    r = subprocess.run(['git', 'log', '--first-parent', f'-{n}', '--format=%cI%x09%h%x09%s'],
+                       cwd=ROOT, capture_output=True, text=True)
+    out = []
+    for line in r.stdout.splitlines():
+        when, sha, title = line.split('\t', 2)
+        stamp = datetime.fromisoformat(when).astimezone(MANILA).strftime('%Y-%m-%d %H:%M')
+        out.append(f'{stamp} · {title} ({sha})')
+    return out
+
+
 # ---------------------------------------------------------------- trees
 def tree(label, children):
     """children: list of str or (label, children) tuples."""
@@ -251,9 +433,13 @@ def build():
     mode = re.search(r'^\| MODE \| (\w+) \|', autonomy, re.M)
     schedule = read('9-hippocampus/mli/schedule.md')
     when = re.search(r'^\| When \| (.+?) \|$', schedule, re.M)
-    lessons = [l for l in read('9-hippocampus/lessons.md').splitlines() if l.startswith('- ')]
-    approved = [l for l in lessons if '| APPROVED' in l]
-    auto = [l for l in lessons if '| AUTO-ADOPTED' in l]
+    # counted like the health page: active lines only, not "came back" or retired ones
+    lessons = [l for l in read('9-hippocampus/lessons.md').splitlines() if l.startswith('- 20')]
+    approved = [l for l in lessons if '| APPROVED (' in l]
+    auto = [l for l in lessons if '| AUTO-ADOPTED (' in l]
+    promoted = [l for l in approved + auto if 'PROMOTED' in l]
+    marks = (setting('Pass mark, everyday answers and tests'),
+             setting('Pass mark, health, legal and money answers'))
     recipes = []
     for p in sorted(glob.glob(os.path.join(ROOT, '9-hippocampus/recipes/*.md'))):
         _, f = record(p)
@@ -291,18 +477,20 @@ def build():
         part_node('3', defs, subs),
         part_node('8', defs, subs),
         part_node('9', defs, subs)])
-    flow = tree('How a question flows through the brain (Conductor P1.5)', [
-        '1 Brain stem: danger scan', '2 Parietal: read every input (thalamus gate)',
-        '3 Temporal: did I understand? (+ Occipital for images)',
-        '4 Hippocampus: bring back lessons and settings',
-        '5 Hypothalamus: plan the effort', '6 Frontal: pick runtimes and tools',
-        '7 Cerebellum: predict the outcome', '8 Frontal: load the picked runtimes',
-        '9 Small brains: do the field work', '10 Cerebellum: check against the goal',
-        '11 Hypothalamus: tone and length', '12 Cerebrum: one answer',
-        '13 Brain stem: final safety net', '14 Hippocampus: log and learn'])
+    steps = flow_steps()
+    flow = tree('How a question flows through the brain (Conductor P1.5)', steps)
+    rstat = {}
+    for *_, st in recipes:
+        rstat[st or 'No status'] = rstat.get(st or 'No status', 0) + 1
+    rwords = and_list([f'{v} {k}' for k, v in sorted(rstat.items())])
+    kernels = [f for f in tracked() if f.startswith('3-brain-stem/kernels/') and f.endswith('.yaml')]
+    nfam = len(re.findall(r'^\| TF\d\d ', read('1-cerebrum/4-frontal-lobe/tool-families.md'), re.M))
     numbers = tree('ATLAS ARCHON in numbers', [
-        f'{len(rts)} runtimes + 2 kernels', f'{ntools} tools (18 shared families + field-only tools)',
-        f'{len(recipes)} recipes', f'{len(approved)} approved lessons, {len(auto)} self-adopted',
+        f'{len(rts)} runtimes + {len(kernels)} kernels', f'{ntools} tools ({nfam} shared families + field-only tools)',
+        f'{len(recipes)} recipes ({rwords})',
+        f'{len(approved) + len(auto)} active lessons: {len(approved)} approved, {len(auto)} self-adopted '
+        f'({len(promoted)} of them are now learned checks)',
+        f'{len(tracked())} files, all listed on the page "Every file"',
         f'Self-learning mode: {mode.group(1) if mode else "?"}',
         f'MLI challenges: {plain(when.group(1)) if when else "not scheduled"}'])
     page('home', 'ATLAS ARCHON', None,
@@ -315,26 +503,19 @@ def build():
               'quality, the brain stem keeps safety always on, the hypothalamus keeps effort '
               'and tone in range, and the hippocampus remembers and learns.'),
              ('How it works', flow,
-              'Every question takes the same 14 steps: safety first, then reading and '
+              f'Every question takes the same {len(steps)} steps: safety first, then reading and '
               'understanding the input, recalling lessons, planning the effort, choosing the '
               'runtimes, doing the work, checking it, shaping one answer, a last safety check, '
               'and finally logging what was learned.'),
              ('At a glance', numbers,
               f'Today the library holds {len(rts)} runtimes, {ntools} tools and {len(recipes)} '
-              f'proven recipes. It keeps {len(approved)} approved lessons and {len(auto)} it '
+              f'recipes ({rwords}). It keeps {len(approved)} approved lessons and {len(auto)} it '
               f'adopted on its own. Self-learning is set to {mode.group(1) if mode else "unknown"}'
               + (f', and MLI challenges run {lc(when.group(1)).split(": on ")[0]}.' if when else '.'))])
 
     # Cerebrum and its lobes
     cer = tree('1 CEREBRUM — 1-cerebrum/', [
-        ('conductor/ (START HERE)', ['part-1-cerebrum.txt … part-9-hippocampus.txt',
-                                     'master-index.md — every runtime, one row each',
-                                     'recipe-index.md — proven runtime combinations',
-                                     'discovery-summary.md — current state',
-                                     'access-instructions.md — how an AI connects',
-                                     'library-map.md — where every kind of file lives',
-                                     'commands.md — the /commands',
-                                     'CONCEPT.md — the locked concept (Hard Rule 4)']),
+        ('conductor/ (START HERE)', listing('1-cerebrum/conductor/')),
         ('runtimes/', [('field/ — main fields', [
             (os.path.basename(m['folder']) + '/ — ' + m['name'],
              [(fo + '/', [os.path.basename(s['folder']) + '/ — ' + s['name']
@@ -343,13 +524,11 @@ def build():
               if any(s['kind'] == kd for s in subs_of[m['name']])])
             for m in mains]),
             ('system/', [os.path.basename(r['folder']) + '/ — ' + r['name'] for r in systems]),
-            'SHARED-RULES.md — one master copy of rules many runtimes share']),
-        ('4-frontal-lobe/', ['HOW-CHANGES-WORK.md', 'compatibility-matrix.md',
-                             'tool-families.md',
-                             'GROWTH-RULES.md — how Atlas Archon grows (Hard Rule 5)']),
-        ('5-parietal-lobe/', ['inbox for new runtimes (GitHub Issues)']),
-        ('6-temporal-lobe/', ['DICTIONARY.md']),
-        ('7-occipital-lobe/', ['image rules (in the Conductor, part 7)'])])
+            *[x for x in listing('1-cerebrum/runtimes/', skip=('field', 'system'))]]),
+        ('4-frontal-lobe/', listing('1-cerebrum/4-frontal-lobe/')),
+        ('5-parietal-lobe/', ['inbox for new runtimes (GitHub Issues)'] + listing('1-cerebrum/5-parietal-lobe/')),
+        ('6-temporal-lobe/', listing('1-cerebrum/6-temporal-lobe/')),
+        ('7-occipital-lobe/', listing('1-cerebrum/7-occipital-lobe/'))])
     page('p1', '1 · Cerebrum — thinking', 'home',
          'The thinking part. It hosts the Conductor and every runtime, and holds the four lobes.',
          [('What it is', tree('1 CEREBRUM', part_node('1', defs, subs)[1]), part_story('1', defs, subs)),
@@ -440,12 +619,10 @@ def build():
              icon='🧩', aliases=[r['name'], f"{r['english']} — {r['name']}"])
     for n in ('4', '5', '6', '7'):
         num, name, word, slug = PARTS[int(n) - 1]
-        extra = {'4': [('Files', ['HOW-CHANGES-WORK.md — how changes are approved',
-                                  'compatibility-matrix.md — every pair of runtimes',
-                                  'tool-families.md — how tools work together'])],
-                 '5': [('Inbox', ['GitHub Issues → New runtime (label inbox)'])],
-                 '6': [('Files', ['DICTIONARY.md — words explained simply'])],
-                 '7': [('Files', ['none of its own; rules in Conductor part 7'])]}[n]
+        folder = next(d for d, k in PLACES if k == n)
+        extra = [('Files', listing(folder))]
+        if n == '5':
+            extra.insert(0, ('Inbox', ['GitHub Issues → New runtime (label inbox)']))
         page('p' + n, f'{num} · {name} — {word}', 'p1', f'Inside the cerebrum. {defs.get(n, ("", ""))[1]}',
              [('What it is', tree(f'{num} {name.upper()}', part_node(n, defs, subs, extra)[1]),
                part_story(n, defs, subs))])
@@ -485,53 +662,38 @@ def build():
     # Other top-level parts
     page('p2', '2 · Cerebellum — balance', 'home', defs.get('2', ('', ''))[1],
          [('What it is', tree('2 CEREBELLUM', part_node('2', defs, subs, [
-             ('Files', ['quality-gate.md — pass mark 85+, five hard gates, retries',
-                        'autonomy-tracker.md — self-learning decisions',
-                        'brain-standard/ — the nine parts every runtime follows',
-                        'learned-checks.md — checks every runtime runs (from proven lessons)',
-                        'tests/ — sample enquiries and live test results',
-                        'routing-log.md — summary of the log',
-                        'scripts/ — automatic checks run on every change'])])[1]),
+             ('Files', listing('2-cerebellum/'))])[1]),
            part_story('2', defs, subs) + ' Its files hold the quality gate, the self-learning '
            'tracker, the brain standard, the tests and the automatic checks.'),
           ('Quality gate and self-learning', tree('Every important answer', [
               ('Five hard gates', ['Safety', 'No made-up facts', 'Facts cited',
                                    'No rule broken', 'Every part answered']),
-              'Score of 100; pass at 85 (90 for health, legal, money)',
+              f'Score of 100; pass at {marks[0]} ({marks[1]} for health, legal, money)',
               'Below the mark: fix and retry (up to 2 times)',
               ('Self-learning (' + (mode.group(1) if mode else '?') + ')',
                ['Spot repeated mistakes', 'Test a lesson blind',
                 'Better: adopt it ("compat ok")', 'Worse: drop or undo'])]),
-           'Every important answer must pass five hard gates and score at least 85 out of 100 '
-           '(90 for health, legal and money). If it falls short, it is fixed and retried up to '
+           'Every important answer must pass five hard gates and score at least ' + marks[0] + ' out of 100 '
+           f'({marks[1]} for health, legal and money). If it falls short, it is fixed and retried up to '
            f'twice. Self-learning is set to {mode.group(1) if mode else "unknown"}: it spots repeated '
            'mistakes, tests a fix blind, and keeps it only if it does better and fits with everything else.')])
     house = re.findall(r'^\d+\. (.+)$', read('1-cerebrum/conductor/part-3-brain-stem.txt')
                        .split('P3.8 HOUSE RULES', 1)[-1].split('P3.9', 1)[0], re.M)
     page('p3', '3 · Brain stem — breathing', 'home', defs.get('3', ('', ''))[1],
          [('What it is', tree('3 BRAIN STEM', part_node('3', defs, subs, [
-             ('Files', ['kernels/ — CBPR 1.5-U and ATLAS WORKS 2.0 (always on)',
-                        'HEALTH.md — green or red for every part',
-                        'CHECKUP.md — the monthly check-up',
-                        'GROWTH.md — the four growth lights'])])[1]),
+             ('Files', listing('3-brain-stem/'))])[1]),
            part_story('3', defs, subs) + ' It also keeps the two always-on kernels and the health page.'),
           ('The rules that never bend', tree('RULES', [
-              ('Hard Rules', ['1 Full utilization: use every needed part',
-                              '2 Nine-part brain: every runtime in 9 parts',
-                              '3 Compatible by build: everything new must fit',
-                              '4 Concept lock: the concept never changes without Kurt',
-                              '5 Growth duty: keep growing, with proof and Kurt\'s yes']),
+              ('Hard Rules', hard_rules()),
               ('Common gate scale', ['GREEN', 'YELLOW', 'AMBER', 'RED', 'EMERGENCY']),
               ('House rules', [short(x, 70) for x in re.findall(
                   r'^\d+\. (.+)$', read('1-cerebrum/conductor/part-3-brain-stem.txt').split('P3.8 HOUSE RULES', 1)[-1]
                   .split('P3.9', 1)[0], re.M)])]),
-           'These rules rank above everything else: five Hard Rules, one shared danger scale '
+           'These rules rank above everything else: ' + str(len(hard_rules())) + ' Hard Rules, one shared danger scale '
            f'from GREEN to EMERGENCY, and {len(house)} house rules that every answer must keep.')])
     page('p8', '8 · Hypothalamus — internal balance', 'home', defs.get('8', ('', ''))[1],
          [('What it is', tree('8 HYPOTHALAMUS', part_node('8', defs, subs, [
-             ('Files', ['AUTONOMY.md — learning mode, pass marks, limits',
-                        'GROWTH-SETPOINTS.md — every number of the Growth Engine',
-                        'how-to-use.md — menus, shortcuts, commands'])])[1]),
+             ('Files', listing('8-hypothalamus/'))])[1]),
            part_story('8', defs, subs)),
           ('How to use', tree('HOW TO USE', [
               'Ask: "Atlas Archon, [your question]"',
@@ -543,7 +705,9 @@ def build():
                                 'MLI pause / resume / stop', 'MLI status / history / report'])]),
            'Start any question with "Atlas Archon". The opening menu sets who decides, how deep '
            'to go, the approach, language, runtimes and place. Number shortcuts adjust an answer, '
-           'and the MLI commands control the challenge runs.')])
+           'and the MLI commands control the challenge runs.'),
+          ('All commands', tree('COMMANDS', command_list()),
+           'Every command ATLAS ARCHON understands, read from the Conductor.')])
     watch_real, watch_disc, dec_real, dec_disc = [], [], [], []
     for line in read('9-hippocampus/subfields/watch.md').splitlines():
         c = [x.strip() for x in line.strip().strip('|').split('|')]
@@ -565,14 +729,7 @@ def build():
     watch_rows = watch_real + watch_disc
     page('p9', '9 · Hippocampus — memory formation', 'home', defs.get('9', ('', ''))[1],
          [('What it is', tree('9 HIPPOCAMPUS', part_node('9', defs, subs, [
-             ('Files', ['lessons.md and lesson-tags.md', 'tools/ and recipes/ (one file each)',
-                        'waiting-for-kurt.md — what needs Kurt\'s yes',
-                        'subfields/ — the sub-field watch and runtime tests',
-                        'growth/ — growth register, growth map, measurements',
-                        'mli/ — results, no-repeat register, schedule',
-                        'WHATS-NEW.md and CHANGELOG.md — history',
-                        'archive/ — old versions, never used',
-                        'notion-backup/ — leftovers from the Notion days'])])[1]),
+             ('Files', listing('9-hippocampus/'))])[1]),
            part_story('9', defs, subs)),
           ('Lessons', tree(f'{len(approved) + len(auto)} ACTIVE LESSONS',
                            [short(l.split('|')[2], 80) for l in approved + auto] or ['none']),
@@ -580,8 +737,8 @@ def build():
            f'using: {len(approved)} approved by Kurt and {len(auto)} adopted on its own.'),
           ('Recipes', tree(f'{len(recipes)} RECIPES',
                            [(f'{i} {n}', [f'Lead: {lead}', f'Status: {st}']) for i, n, lead, st in recipes]),
-           f'Recipes are proven teams of runtimes for common kinds of question. There are '
-           f'{len(recipes)}; each names the runtime that leads and how far it has been tested.'),
+           f'Recipes are teams of runtimes for common kinds of question. There are {len(recipes)} '
+           f'({rwords}). Each names the runtime that leads and how far it has been tested.'),
           ('Sub-field watch', tree('WHEN A NEW SUB-FIELD GROWS (P9.14)', [
               ('Two kinds, kept apart', ['Real-world: on the official list of fields of study',
                                          'Discovered: found by ATLAS ARCHON, not on the list']),
@@ -605,7 +762,83 @@ def build():
            f'one must also be proven real by independent sources. Right now {len(watch_rows)} field{"s are" if len(watch_rows) != 1 else " is"} '
            f'being watched and {sum("READY TO BUILD" in str(w) for w in watch_rows)} '
            f'{"is" if sum("READY TO BUILD" in str(w) for w in watch_rows) == 1 else "are"} ready to build.')])
+
+    now_open = live()
+    # Every file, and what changed (Kurt, 2026-12-31: the map in full)
+    by_part = {}
+    for f in tracked():
+        by_part.setdefault(place(f), []).append(f)
+    sections = []
+    for n, name, word, _ in PARTS:
+        fs = by_part.get(n, [])
+        base = next(d for d, k in PLACES if k == n)
+        sections.append((f'{n} · {name} ({len(fs)} files)', tree(f'{n} {name.upper()} — {base}', folder_tree(fs, base)),
+                         f'Every file in the {name.lower()}, with a short line taken from the file itself.'))
+    sections.append((f'Front door ({len(by_part.get("front", []))} files)',
+                     tree('FRONT DOOR — the front page and GitHub settings', folder_tree(by_part.get('front', []))),
+                     'The front page of the repository and the settings that run the automatic jobs.'))
+    page('files', 'Every file', 'home',
+         f'All {len(tracked())} files of ATLAS ARCHON, each inside its brain part. Nothing is left out: '
+         'an automatic check stops any change that would leave a file off this page.', sections, icon='🗂️')
+    page('news', "What's new", 'home', 'The newest changes in ATLAS ARCHON, newest first.',
+         [('In plain words', tree("WHAT'S NEW", news()), 'The latest improvements, explained simply.'),
+          ('Every merge', tree('NEWEST CHANGES IN GITHUB (Manila time)', merges()),
+           'The latest changes added to the main version, straight from the GitHub history.')]
+         + ([('Open now', tree('OPEN IN GITHUB', now_open),
+              'What is waiting in GitHub at the time of this update.')] if now_open else []), icon='🆕')
     return pages
+
+
+def check(pages):
+    """Problems that would leave something off the map. Empty list = the map is full."""
+    bad = []
+    text = {p['key']: '\n'.join(t[1] for t in p['trees']) for p in pages}
+
+    def flat(t):  # tree lines joined again, so wrapped names are found
+        return re.sub(r'[\s│├└─]+', '', t)
+    lost = [f for f in tracked() if place(f) is None]
+    bad += [f'{f}: its folder has no brain part (add it to PLACES)' for f in lost]
+    whole = flat(text['files'])
+    counts = {}
+    for f in tracked():
+        if place(f) is not None:
+            counts[flat(f.rsplit('/', 1)[-1])] = counts.get(flat(f.rsplit('/', 1)[-1]), 0) + 1
+    for name, n in counts.items():
+        if whole.count(name) < n:
+            bad.append(f'{name}: not on the "Every file" page')
+    cond = flat(text['conductor'])
+    for n, name, _, slug in PARTS:
+        secs = conductor_sections(n, slug)
+        if not secs:
+            bad.append(f'Conductor part {n}: no sections found')
+        bad += [f'Conductor {x}: not on the map' for x in secs if flat(x) not in cond]
+    rt = flat('\n'.join(v for k, v in text.items() if k.startswith('rt-')))
+    known = [r['full'].split(' — ')[0] for r in runtimes()]
+    for parent, items in tools_by_parent().items():
+        bad += [f'tool {t}: parent "{parent}" has no page and the tool is on no page'
+                for t in items if flat(t) not in rt and flat(t.split()[0]) not in flat(text['tools'])]
+    for r in known:
+        if not any(p['key'].startswith('rt-') and r.startswith(p['key'][3:]) for p in pages):
+            bad.append(f'runtime {r}: no page')
+    for p in sorted(glob.glob(os.path.join(ROOT, '9-hippocampus/recipes/*.md'))):
+        rid = record(p)[1].get('Recipe ID', '')
+        if not rid or flat(rid) not in flat(text['p9']):
+            bad.append(f'recipe {os.path.basename(p)}: not on the map')
+    numbers = [int(x.split()[0]) for x in flow_steps()]
+    if len(numbers) < 10 or numbers != list(range(1, len(numbers) + 1)):
+        bad.append('Conductor P1.5: the steps of a question could not be read')
+    if len(hard_rules()) < 5:
+        bad.append('Conductor P1.0: the Hard Rules could not be read')
+    if not command_list():
+        bad.append('commands.md: the commands could not be read')
+    for p in pages:  # Notion's own limits
+        for h, t, *_ in p['trees']:
+            if len(t) > 1900 * 100 or len(json.dumps(t)) > 450000:
+                bad.append(f"{p['title']} / {h}: too long for one Notion block")
+        if len({q['title'] for q in pages if q['parent'] == p['parent']}) != \
+                len([q for q in pages if q['parent'] == p['parent']]):
+            bad.append(f"two pages under {p['parent']} share a title")
+    return sorted(set(bad))
 
 
 # ---------------------------------------------------------------- notion
@@ -630,6 +863,13 @@ class Notion:
                     time.sleep(2 * (attempt + 1))
                     continue
                 raise SystemExit(f'Notion error {e.code} on {method} {path}: {e.read()[:300]}')
+            except (urllib.error.URLError, TimeoutError) as e:
+                # reads and deletes are safe to repeat; a write may have landed, so the
+                # run stops and the next one puts the page right
+                if method in ('GET', 'DELETE') and attempt < 4:
+                    time.sleep(2 * (attempt + 1))
+                    continue
+                raise SystemExit(f'Notion could not be reached on {method} {path}: {e}')
         return {}
 
 
@@ -654,6 +894,20 @@ def blocks_for(p, sha, stamp):
         out.append({'object': 'block', 'type': 'code',
                     'code': {'language': 'plain text', 'rich_text': rich(text)}})
     return out
+
+
+def batches(blocks, most=90, size=350000):
+    """Groups of blocks small enough for one Notion request (500 KB limit)."""
+    group, total = [], 0
+    for b in blocks:
+        n = len(json.dumps(b))
+        if group and (len(group) >= most or total + n > size):
+            yield group
+            group, total = [], 0
+        group.append(b)
+        total += n
+    if group:
+        yield group
 
 
 def children(api, block_id):
@@ -692,18 +946,29 @@ def sync(pages, api, root_id):
     # 2026-12-24 22:35: "why is meridian and nexus not beside each other")
     for p in pages:
         pid = ids[p['key']]
-        for b in children(api, pid):
-            if b['type'] not in ('child_page', 'child_database'):
-                api.call('DELETE', f"/blocks/{b['id']}")
-        new_blocks = blocks_for(p, sha, stamp)
-        for i in range(0, len(new_blocks), 90):
-            api.call('PATCH', f'/blocks/{pid}/children', {'children': new_blocks[i:i + 90]})
+        old = [b['id'] for b in children(api, pid) if b['type'] not in ('child_page', 'child_database')]
+        # the new text goes in first and the old text comes out after, so a
+        # page is never left empty if a run stops half-way
+        for group in batches(blocks_for(p, sha, stamp)):
+            api.call('PATCH', f'/blocks/{pid}/children', {'children': group})
+        for b in old:
+            api.call('DELETE', f'/blocks/{b}')
         print('updated', p['title'])
     print(f'Notion map updated: {len(pages)} pages from commit {sha}.')
 
 
 def main():
     pages = build()
+    problems = check(pages)
+    if '--check' in sys.argv:
+        for b in problems:
+            print('MISSING FROM THE MAP:', b)
+        if problems:
+            raise SystemExit(1)
+        print(f'Notion map is full: {len(tracked())} files on {len(pages)} pages.')
+        return
+    for b in problems:
+        print('warning:', b, file=sys.stderr)
     if '--preview' in sys.argv:
         for p in pages:
             print(f"\n=== {p['title']} (under {p['parent']}) ===\n{p['intro']}")
