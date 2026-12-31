@@ -32,3 +32,5 @@ This GitHub repository holds the **master text** of ATLAS ARCHON, and since 2026
 - With that yes, a rule may also be **joined** with a newer one (old wording kept word for word in the archive) or **moved** to a recall file (Conductor P1.13). Challenge runs can do neither by themselves: for them, rule text still only gains lines. Safety rules and Hard Rules never move out of the always-read parts.
 - Nothing is ever deleted: old versions stay in the history, in tags and in `9-hippocampus/archive/`.
 - Conductor rules: P1.8 (library map), P3.8 rule 16, P5.4, P9.3 and P9.6.
+
+**The Notion map follows by itself** (Kurt, 2026-12-31 22:05): every change that lands on main updates the map, and the job says success only after it has read every page back from Notion. When a change replaces an older item in `9-hippocampus/WHATS-NEW.md`, start the older item with "OLD (now: ...)" or "PARTLY OLD (now: ...)". Before telling Kurt that the map is updated, check that the grey box on the live page names the newest commit.

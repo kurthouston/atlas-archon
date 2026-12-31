@@ -3,20 +3,24 @@ name: Update the Notion map
 # Kurt's request (2026-12-24): every change to main rebuilds the read-only
 # ATLAS ARCHON map in Notion (hierarchy trees), so Notion always shows the
 # GitHub version. Needs the repository secret NOTION_TOKEN; without it the
-# job does nothing and stays green.
+# job fails, so it is seen. Every page is read back from Notion before the job
+# may say success (Kurt, 2026-12-31 22:05). If it still fails after 3 tries it
+# opens one ticket; the next good update closes that ticket.
 
 on:
   push:
     branches: [main]
   issues:
-    types: [opened, closed, reopened]   # keeps the "Open now" counts fresh
+    types: [opened, closed, reopened, labeled, unlabeled]   # keeps the "Open now" counts fresh
+  pull_request_target:   # the same counts; it always runs the version on main, never a draft's code
+    types: [opened, closed, reopened]
   schedule:
     - cron: '17 21 * * *'   # 5:17 am Manila, every day: repairs a missed or failed update
   workflow_dispatch:
 
 permissions:
   contents: read
-  issues: read
+  issues: write   # only for the ticket below
   pull-requests: read
 
 concurrency:
@@ -40,3 +44,25 @@ jobs:
           NOTION_MAP_ROOT: ${{ vars.NOTION_MAP_ROOT }}
           GITHUB_TOKEN: ${{ github.token }}
         run: python 2-cerebellum/scripts/notion_map.py
+      - name: Tell Kurt when the map could not be updated
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          open=$(gh api "repos/$REPO/issues?state=open&labels=notion-map" --jq length)
+          if [ "$open" = "0" ]; then
+            gh api "repos/$REPO/issues" -f title="The Notion map could not be updated" -f "labels[]=notion-map" -f "assignees[]=$OWNER" \
+              -f body="The Notion map does not show the newest GitHub version. It was tried 3 times. It tries again at the next change and every day at 5:17 am. This ticket closes by itself when the map is right again. Details: $RUN"
+          fi
+      - name: Close the ticket when the map is right again
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          for n in $(gh api "repos/$REPO/issues?state=open&labels=notion-map" --jq '.[].number'); do
+            gh api -X PATCH "repos/$REPO/issues/$n" -f state=closed --jq .state
+          done

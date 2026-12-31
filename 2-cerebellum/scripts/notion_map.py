@@ -8,7 +8,7 @@ nobody edits the map by hand.
 Runs automatically on every change to main (.github/workflows/
 notion-map.yml). It needs the repository secret NOTION_TOKEN (a Notion
 integration key with access to the map's root page). Without it, it
-prints a notice and does nothing.
+stops with an error on GitHub (red), so a missing key is seen.
 
     python 2-cerebellum/scripts/notion_map.py            # sync to Notion
     python 2-cerebellum/scripts/notion_map.py --preview  # print the map
@@ -21,6 +21,14 @@ part, the lists on each part page are read from the folders, and the flow,
 Hard Rules, pass marks and commands are read from the master text. --check
 runs on every pull request and fails when a file, runtime, tool, recipe or
 Conductor section would be missing from the map.
+
+PROVEN (Kurt, 2026-12-31 22:05: "updated by the atlas archon github in full auto
+everytime the atlas archon github has any form of changes"): after writing, every
+page is read back from Notion and must show the GitHub text, or the update is tried
+again; a failure turns the job red and opens a ticket. A page with no new text only
+gets a new date in its grey box, so an update is quicker.
+
+    python 2-cerebellum/scripts/notion_map.py --selftest
 
 Safety: it only writes inside the root page; it never deletes a page
 (child pages and databases are never removed); it only replaces the
@@ -321,6 +329,21 @@ def news(n=15):
     return out[:n]
 
 
+def old_schedules(rows):
+    """Older items that state a challenge schedule and are not marked OLD."""
+    says = [t for _, t in rows if re.search(r'hallenges[^.]*?(every \d+ days|every night|times a month)', t)]
+    return [t for t in says[1:] if not re.match(r'(PARTLY )?OLD\b', t)]
+
+
+def latest(n=6):
+    """Newest merges in short words, without the note of who said yes."""
+    out = []
+    for m in merges(n):
+        m = re.sub(r"\s*-\s*(Kurt|full auto).*?(?=\s\([0-9a-f]{7,}\)$)", '', m)
+        out.append(re.sub(r"\((#\d+),[^()]*(\([^()]*\))?[^()]*\)", r'(\1)', m).replace('· Merge ', '· '))
+    return out
+
+
 def live():
     """Open tickets and pull requests: counts only, because anyone may write a title."""
     token, repo = os.environ.get('GITHUB_TOKEN', '').strip(), os.environ.get('GITHUB_REPOSITORY', '').strip()
@@ -499,6 +522,13 @@ def build():
          'A map of ATLAS ARCHON as it is in GitHub, drawn as trees. Open a part below '
          'to see inside it. This is a read-only explainer: ATLAS ARCHON itself lives '
          'and runs only in GitHub.', [
+             ('Latest changes', tree('NEWEST FIRST (Manila time)', latest()),
+              'What changed in GitHub most recently. This page updates by itself after every change, '
+              'and each update is read back from Notion to prove it arrived. The page "What\'s new" '
+              'explains the changes in plain words.'),
+             ('Challenge schedule now', tree('MLI CHALLENGES', [
+                 plain(when.group(1)).split(' (Kurt')[0] if when else 'not scheduled']),
+              'This is the live schedule. Older ones on "What\'s new" are marked OLD.'),
              ('The brain', home,
               f'ATLAS ARCHON is one big brain holding {len(rts)} small brains, the runtimes. '
               'The cerebrum does the thinking and holds the four lobes. The cerebellum checks '
@@ -833,6 +863,8 @@ def check(pages):
         bad.append('Conductor P1.0: the Hard Rules could not be read')
     if not command_list():
         bad.append('commands.md: the commands could not be read')
+    for t in old_schedules([(d, x[0]) for d, x in news(1000)]):
+        bad.append(f"WHATS-NEW.md: an older challenge schedule is not marked OLD: {t[:60]}")
     for p in pages:  # Notion's own limits
         for h, t, *_ in p['trees']:
             if len(t) > 1900 * 100 or len(json.dumps(t)) > 450000:
@@ -845,6 +877,8 @@ def check(pages):
 
 # ---------------------------------------------------------------- notion
 class Notion:
+    pause = 1
+
     def __init__(self, token):
         self.token = token
 
@@ -861,7 +895,7 @@ class Notion:
                     time.sleep(0.35)
                     return json.loads(r.read() or b'{}')
             except urllib.error.HTTPError as e:
-                if e.code in (429, 502, 503) and attempt < 4:
+                if e.code in (409, 429, 500, 502, 503, 504) and attempt < 4:
                     time.sleep(2 * (attempt + 1))
                     continue
                 raise SystemExit(f'Notion error {e.code} on {method} {path}: {e.read()[:300]}')
@@ -946,20 +980,136 @@ def sync(pages, api, root_id):
     # pass 2: write the text only after every page exists, so the text
     # goes below all sub-pages and sub-pages stay side by side (Kurt,
     # 2026-12-24 22:35: "why is meridian and nexus not beside each other")
+    count = {'written': 0, 'unchanged': 0}
     for p in pages:
-        pid = ids[p['key']]
-        old = [b['id'] for b in children(api, pid) if b['type'] not in ('child_page', 'child_database')]
-        # the new text goes in first and the old text comes out after, so a
-        # page is never left empty if a run stops half-way
-        for group in batches(blocks_for(p, sha, stamp)):
-            api.call('PATCH', f'/blocks/{pid}/children', {'children': group})
-        for b in old:
-            api.call('DELETE', f'/blocks/{b}')
-        print('updated', p['title'])
-    print(f'Notion map updated: {len(pages)} pages from commit {sha}.')
+        how = put_page(api, ids[p['key']], blocks_for(p, sha, stamp))
+        count[how] += 1
+        print(f"{how} and read back: {p['title']}")
+    print(f"Notion map updated and proven: {len(pages)} pages from commit {sha} "
+          f"({count['written']} rewritten, {count['unchanged']} had no new text).")
+
+
+def face(block):
+    """What a reader sees of a block: its kind and its text."""
+    kind = block.get('type', '')
+    text = ''.join(t.get('plain_text', t.get('text', {}).get('content', ''))
+                   for t in block.get(kind, {}).get('rich_text', []))
+    return kind, ' '.join(text.split())
+
+
+def own_blocks(api, pid):
+    return [b for b in children(api, pid) if b['type'] not in ('child_page', 'child_database')]
+
+
+def put_page(api, pid, want, tries=3):
+    """Write one page, then read it back from Notion. It counts only when Notion shows exactly this."""
+    faces = [face(b) for b in want]
+    how = 'unchanged'
+    for n in range(tries):
+        have = own_blocks(api, pid)
+        got = [face(b) for b in have]
+        if got[1:] == faces[1:] and got and got[0][0] == 'callout':
+            if got[0] != faces[0]:   # same text, newer commit: only the grey box changes
+                api.call('PATCH', f"/blocks/{have[0]['id']}", {'callout': {'rich_text': want[0]['callout']['rich_text']}})
+        else:
+            how = 'written'
+            # the new text goes in first and the old text comes out after, so a
+            # page is never left empty if a run stops half-way
+            for group in batches(want):
+                api.call('PATCH', f'/blocks/{pid}/children', {'children': group})
+            for b in have:
+                api.call('DELETE', f"/blocks/{b['id']}")
+        for wait in (0, 2, 5):   # Notion may need a moment before it shows a write
+            time.sleep(wait * api.pause)
+            if [face(b) for b in own_blocks(api, pid)] == faces:
+                return how
+    raise SystemExit(f'Notion page {pid} does not show the GitHub text after {tries} tries')
+
+
+def again(work, tries=3, pause=30):
+    """The whole update is safe to repeat, so a failure is tried again at once."""
+    for n in range(1, tries + 1):
+        try:
+            return work()
+        except SystemExit as e:
+            print(f'try {n} of {tries} failed: {e}', file=sys.stderr)
+            if n == tries:
+                raise
+            time.sleep(pause * n)
+
+
+class FakeNotion:
+    """A small stand-in for Notion, for the self-test only."""
+    pause = 0
+
+    def __init__(self, lose=0):
+        self.pages, self.n, self.lose, self.writes = {'root': []}, 0, lose, 0
+
+    def call(self, method, path, body=None):
+        part = path.split('?')[0].split('/')
+        if method == 'GET':
+            return {'results': [dict(b) for b in self.pages[part[2]]], 'has_more': False}
+        self.writes += 1
+        if method == 'POST':
+            self.n += 1
+            pid = f'p{self.n}'
+            title = body['properties']['title']['title'][0]['text']['content']
+            self.pages[body['parent']['page_id']].append({'id': pid, 'type': 'child_page', 'child_page': {'title': title}})
+            self.pages[pid] = []
+            return {'id': pid}
+        if method == 'PATCH' and path.endswith('/children'):
+            if self.lose:      # a write that Notion loses
+                self.lose -= 1
+                return {}
+            for b in body['children']:
+                self.n += 1
+                self.pages[part[2]].append(dict(b, id=f'b{self.n}'))
+            return {}
+        for blocks in self.pages.values():
+            for b in list(blocks):
+                if b['id'] == part[2]:
+                    if method == 'DELETE':
+                        blocks.remove(b)
+                    else:
+                        b.update({'callout': dict(b['callout'], **body['callout'])})
+        return {}
+
+
+def selftest():
+    n = 0
+    want = lambda sha, text: blocks_for({'intro': 'hello', 'trees': [('Head', text, 'story')]}, sha, 'now')
+    api = FakeNotion()
+    assert put_page(api, 'root', want('a1', 'one')) == 'written' and len(api.pages['root']) == 5; n += 1
+    before = api.writes
+    assert put_page(api, 'root', want('a2', 'one')) == 'unchanged' and api.writes == before + 1; n += 1
+    assert 'a2' in face(api.pages['root'][0])[1]; n += 1
+    assert put_page(api, 'root', want('a3', 'two')) == 'written' and len(api.pages['root']) == 5; n += 1
+    api.pages['root'].append(dict(want('x', 'y')[1], id='stray'))   # an old piece left behind
+    assert put_page(api, 'root', want('a3', 'two')) == 'written' and len(api.pages['root']) == 5; n += 1
+    lost = FakeNotion(lose=1)
+    assert put_page(lost, 'root', want('a1', 'one')) == 'written' and len(lost.pages['root']) == 5; n += 1
+    try:
+        put_page(FakeNotion(lose=99), 'root', want('a1', 'one'))
+        raise AssertionError('a page that never shows the text must fail')
+    except SystemExit:
+        n += 1
+    seen = []
+
+    def shaky():
+        seen.append(1)
+        if len(seen) < 3:
+            raise SystemExit('down')
+        return 'ok'
+    assert again(shaky, pause=0) == 'ok' and len(seen) == 3; n += 1
+    rows = [('2026-12-31', 'Challenges now run 3 times a month.'), ('2026-12-25', 'Challenges run every 5 days.')]
+    assert len(old_schedules(rows)) == 1 and not old_schedules([rows[0], ('2026-12-25', 'OLD (now: 3 times a month): ' + rows[1][1])]); n += 1
+    print(f'Notion map self-test passed ({n} cases).')
 
 
 def main():
+    if '--selftest' in sys.argv:
+        selftest()
+        return
     pages = build()
     problems = check(pages)
     if '--check' in sys.argv:
@@ -987,9 +1137,10 @@ def main():
         return
     token = os.environ.get('NOTION_TOKEN', '').strip()
     if not token:
-        print('Notion map skipped: the NOTION_TOKEN secret is not set (see 2-cerebellum/scripts/README).')
-        return
-    sync(pages, Notion(token), os.environ.get('NOTION_MAP_ROOT', '').strip() or MAP_ROOT_DEFAULT)
+        print('Notion map NOT updated: the NOTION_TOKEN secret is not set (see 2-cerebellum/scripts/README).')
+        raise SystemExit(1 if os.environ.get('GITHUB_ACTIONS') else 0)
+    root_id = os.environ.get('NOTION_MAP_ROOT', '').strip() or MAP_ROOT_DEFAULT
+    again(lambda: sync(pages, Notion(token), root_id))
 
 
 if __name__ == '__main__':
