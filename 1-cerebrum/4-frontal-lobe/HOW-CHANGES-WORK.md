@@ -9,6 +9,7 @@ This GitHub repository holds the **master text** of ATLAS ARCHON, and since 2026
 3. **Kurt's yes:** Kurt reads the short summary and says yes in the chat or in a GitHub comment. No yes, no merge, except a challenge run's own proven changes under full auto (see below).
 4. **Merge:** Claude adds the change. It is now the master text, with full history.
 5. **No Notion copy:** since the switch-over (2026-12-24 13:31), changes stay in GitHub only.
+6. **The Notion map stays in step** (Kurt 2026-12-31 14:59: "I need the map in notion to be in full and auto update for any and all changes in atlas archon github"): the read-only map is rebuilt by itself after every merge and once a day. The automatic check "Notion map shows everything" fails when a file, runtime, tool, recipe or Conductor section would be missing from it.
 
 ## Written directly, no pull request
 

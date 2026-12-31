@@ -9,7 +9,7 @@
 | `shared_rules.py` | One master copy of rule lines repeated in 3+ parts: `--build`, `--sync`, `--check` | Drift check on every change; `--build` at each check-up |
 | `subfield_watch.py` | The four-sign watch for new sub-field runtimes (Conductor P9.14) | Every MLI run; self-test on every change |
 | `../../1-cerebrum/runtimes/system/mli/mli_pick.py` | Draws each MLI challenge at random, never repeated | Every MLI run |
-| `notion_map.py` | Rebuilds the read-only Notion map: every page as hierarchy trees, from this GitHub version | Every change to main (workflow "Update the Notion map") |
+| `notion_map.py` | Rebuilds the read-only Notion map: every page as hierarchy trees, from this GitHub version, with every file listed; `--check` fails if anything would be missing | Every change to main, every ticket opened or closed, and once a day (workflow "Update the Notion map"); `--check` on every change |
 
 ## Notion map: one-time setup (Kurt)
 
