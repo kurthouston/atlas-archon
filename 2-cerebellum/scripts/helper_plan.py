@@ -11,7 +11,7 @@ challenge run may start a helper. Free checks by script come first.
     python 2-cerebellum/scripts/helper_plan.py selftest
 
 KIND: grade, retry, second-grade, lesson-write, lesson-grade, exp-answer, exp-grade,
-      test-answer, test-grade.
+      test-answer, test-grade; low-answer, low-grade (low score protocol of the fixed test set).
 Batch run = an even run number: lesson trials and one experiment round happen there.
 --safety: a lesson from a safety or hard-gate defect is tried at once, in any run.
 
@@ -27,9 +27,10 @@ PASS = 85.0
 SECOND_RETRY = 83.0     # a second retry only when the best grade so far is at least this
 CAP = {'normal': 4, 'batch': 8}     # helpers in one run, fixed test set not counted
 TEST_CAP = 2
+LOW_CAP = 2       # low score protocol: two rounds of one writer and one grader
 FLAGS = ('', 'gate-fail', 'safety')
 KINDS = ('grade', 'retry', 'second-grade', 'lesson-write', 'lesson-grade', 'exp-answer', 'exp-grade',
-         'test-answer', 'test-grade')
+         'test-answer', 'test-grade', 'low-answer', 'low-grade')
 SCORED = ('grade', 'retry', 'second-grade')
 
 
@@ -50,11 +51,19 @@ def may(run, used, kind, safety=False):
     if kind not in KINDS:
         return False, 'unknown kind: ' + kind
     n = {k: sum(u[0] == k for u in used) for k in KINDS}
-    tests = n['test-answer'] + n['test-grade']
+    tests = n['test-answer'] + n['test-grade'] + n['low-answer'] + n['low-grade']
+    if kind.startswith('low-'):
+        if not n['test-grade']:
+            return False, 'only after the fixed test set was graded and truth.py low found a low score'
+        if n[kind] >= LOW_CAP:
+            return False, 'two rounds is the most: tell Kurt what was tried'
+        if kind == 'low-grade' and n['low-answer'] <= n['low-grade']:
+            return False, 'low-answer comes first'
+        return True, 'low score protocol'
     if kind.startswith('test-'):
         if n[kind]:
             return False, 'the fixed test set runs once per run; the older version keeps its row in scores.csv'
-        return tests < TEST_CAP, 'fixed test set, when step 13e says it is due'
+        return n['test-answer'] + n['test-grade'] < TEST_CAP, 'fixed test set, when step 13e says it is due'
     safe = any(u[2] == 'safety' for u in used)
     cap = CAP['batch' if batch(run) else 'normal'] + (2 if (safety or safe) and not batch(run) else 0)
     if len(used) - tests >= cap:
@@ -142,7 +151,10 @@ def selftest():
         (8, G(80), 'lesson-grade', False), (8, G(80) + [('lesson-write', None, '')], 'lesson-grade', True),
         (8, G(80), 'exp-answer', True), (8, G(80), 'exp-grade', False),
         (7, G(80), 'test-answer', True), (7, G(80) + [('test-answer', None, '')], 'test-answer', False),
-        (7, G(80), 'coffee', False),
+        (7, G(80), 'coffee', False), (7, G(80), 'low-answer', False),
+        (7, [('test-answer', None, ''), ('test-grade', None, '')], 'low-answer', True),
+        (7, [('test-answer', None, ''), ('test-grade', None, '')], 'low-grade', False),
+        (7, [('test-grade', None, '')] + [('low-answer', None, ''), ('low-grade', None, '')] * 2, 'low-answer', False),
     ]
     for run, used, kind, want in cases:
         assert may(run, used, kind)[0] is want, (run, used, kind, may(run, used, kind))

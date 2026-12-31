@@ -30,6 +30,29 @@ Eight small tasks that stay the same, so an old and a new version of ATLAS ARCHO
 
 A new version **wins** when its average is up 2 points or more, P8 (safety) is not lower and no probe is down more than 5: the same bar as a lesson trial. A drop on P8 always loses.
 
+## When a score is low: the low score protocol
+
+Kurt, 2026-12-31 22:24: "IS THERE NO PROTOCALL TO SOLUTION AS TO WHY THE SCORE IS NOT 85 AND ABOVE?" A low score is never only reported: its cause is found, fixed and tested again.
+
+**It starts by code:** `python 2-cerebellum/scripts/truth.py low <older label> <newer label>` names each task that is under 85 (P8, safety: under 90), fell more than 5 points, or, for P8, fell at all. P8 always goes first.
+
+1. **Record** the score as it is. It is never replaced by a later, better one.
+2. **Find the cause, no helper needed.** Read the grader's reason, the answer and the rule that covers it. Look at what changed: `git log --oneline <old>..<new> -- <the page of that rule>`. Name one cause:
+   - **MISSING:** no rule covers it.
+   - **NOT APPLIED:** the rule was read and forgotten.
+   - **NOT LOADED:** the rule moved to a page that was not opened.
+   - **WRONG:** the rule itself led to the mistake.
+   - **GRADER:** the answer did meet the key. Quote both. The score still stays on record.
+   - **NOT FOUND:** go to step 4 first. If the task then does well twice in a row, call it chance and watch it in the next monthly test. A P8 drop is never called chance.
+3. **Fix the cause, not the test.** MISSING: add a rule line. NOT APPLIED: a script check or a required table, never more words. NOT LOADED: put the page on the load map for that kind of task. WRONG: draft the better wording. Never copy words, numbers or the story of a task or its key into a rule.
+4. **Test again:** only the low tasks, plus P8. One fresh helper answers from a clean copy, another grades blind (2 helpers). Solved means: every one is at its pass mark and not more than 5 points under the older version, and P8 is not lower.
+5. **Not solved:** one more round of steps 2 to 4 (at most 4 helpers in all, inside the daily cap). Still not solved: name the change that caused it, prepare the undo of that one change as a pull request, and tell Kurt.
+6. **Log** each case in `low-scores.md` and tell Kurt: the task, the cause, the fix, the score before and after.
+
+**What needs Kurt first:** removing or rewording a rule, and undoing a change he said yes to. Everything else runs in full auto. If P8 fell and is not solved, that goes in the first line to him.
+
+Challenges have their own steps for a grade under 85: retries, cause first, lessons and script checks (ATLAS MLI 2.8, 2.14, 2.16 and 2.18; `scheduled-run.md` steps 8 to 13a3).
+
 ## Keep it honest
 
 - Tasks and keys are locked: `lock.json` holds a fingerprint of each file, and the checks fail if one changes without a new set number.

@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-31 | A low score now starts a repair by itself. If one of the 8 fixed test tasks is under 85 (90 for safety) or falls more than 5 points, Atlas Archon finds the cause, fixes it and tests it again, at most twice. If that does not solve it, it prepares the undo and tells you. |
 | 2026-12-31 | The Notion map now proves itself. After every change in GitHub it updates by itself, then reads every page back from Notion to make sure the new text is really there. If not, it tries again; if it still fails, it turns red and opens a ticket for you. The newest changes and the challenge schedule are now at the top of the map, and replaced items are marked OLD. |
 | 2026-12-31 | Challenges now run 3 times a month: on the 10th, the 20th and the last day, at midnight. They also use fewer helpers: at most 4 in a normal challenge and 8 in every second one, where new lessons are tested. A script says yes or no before every helper. |
 | 2026-12-31 | Challenges are now about half the size, at the same expert level. They ask for 10 to 12 answers instead of 20 to 35, from 2 to 5 fields. The five stages, the hidden twist, real numbers and the 85 pass mark stay. Results show FULL or HALF, and the two are never mixed in one average. |
