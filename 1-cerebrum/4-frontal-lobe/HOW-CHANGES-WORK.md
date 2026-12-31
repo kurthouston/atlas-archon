@@ -6,7 +6,7 @@ This GitHub repository holds the **master text** of ATLAS ARCHON, and since 2026
 
 1. **Draft:** Claude makes the change on a new branch and opens a pull request (PR). Nothing official changes yet.
 2. **Checks:** GitHub runs the automatic checks: all 9 parts present, INSTALL & ACTIVATE last, no lost rules, links between records work, readable tables and health page up to date, and **Hard Rule 3**: anything new must fit every other part (pair rules, common gate scale, tool families, recipe status, lessons marked "compat ok").
-3. **Kurt's yes:** Kurt reads the short summary and says yes in the chat or in a GitHub comment. No yes, no merge.
+3. **Kurt's yes:** Kurt reads the short summary and says yes in the chat or in a GitHub comment. No yes, no merge, except a challenge run's own proven changes under full auto (see below).
 4. **Merge:** Claude adds the change. It is now the master text, with full history.
 5. **No Notion copy:** since the switch-over (2026-12-24 13:31), changes stay in GitHub only.
 

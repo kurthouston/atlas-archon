@@ -13,6 +13,8 @@ jobs:
       # Hard Rule 4 - CONCEPT LOCK: CONCEPT.md changes only with this label
       ATLAS_BASE: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
       ATLAS_CONCEPT_OK: ${{ contains(github.event.pull_request.labels.*.name, 'kurt-approved-concept') && '1' || '0' }}
+      # Conductor P3.8 item 5: a run's add-only concept strengthening (Kurt 2026-12-31 10:35)
+      ATLAS_CONCEPT_ADD_ONLY: ${{ contains(github.event.pull_request.labels.*.name, 'auto-concept-strengthening') && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:

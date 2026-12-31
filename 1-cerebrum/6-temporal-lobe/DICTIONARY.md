@@ -38,7 +38,7 @@ The words used in ATLAS ARCHON, in plain language.
 | MLI run | One full challenge cycle: draw, build, solve, grade, retry if needed, record results and lessons. |
 | Fingerprint | A short code for a challenge's make-up (fields, levels, time, region, problem type). Kept so no challenge repeats. It is not the challenge itself. |
 | Seed | The number that starts the random draw. Shown so the draw can be checked. |
-| Scheduled task | A run that starts by itself at the times Kurt sets, for example the MLI challenge run every 2 days at 12:00 am Manila. |
+| Scheduled task | A run that starts by itself at the times Kurt sets, for example the MLI challenge run every 5 days at 12:00 am Manila (1st, 6th, 11th, 16th, 21st and 26th). |
 | Brain layout | How the folders are arranged: like a brain, with the four lobes inside the cerebrum and each file in the part whose job it does. |
 | Compatibility matrix | A table of every pair of runtimes, saying whether they fit together and which one leads for what. |
 | Common gate scale | One shared safety scale (GREEN, YELLOW, AMBER, RED, EMERGENCY) so different runtimes' safety levels can be combined. Real danger covers the whole answer; otherwise each part of the answer takes the level of the expert it belongs to (part by part, P1.6C). |

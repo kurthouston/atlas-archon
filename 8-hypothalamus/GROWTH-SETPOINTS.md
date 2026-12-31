@@ -1,6 +1,6 @@
 # Growth set points
 
-Every number the Growth Engine uses ([GROWTH-RULES.md](../1-cerebrum/4-frontal-lobe/GROWTH-RULES.md); Conductor Hard Rule 5 and P4.14). Kurt can change any line by saying so; the change goes in as a pull request and merges after his yes (MERGE LOCK). `growth.py` reads the values from the `Value` column, so keep each one a plain number.
+Every number the Growth Engine uses ([GROWTH-RULES.md](../1-cerebrum/4-frontal-lobe/GROWTH-RULES.md); Conductor Hard Rule 5 and P4.14). Kurt can change any line by saying so; the change goes in as a pull request and merges after his yes (MERGE LOCK). `growth.py` reads the values from the `Value` column, so keep each one a plain number. Challenge runs never change this page by themselves (Conductor P3.8 SETTINGS PAGES).
 
 | Key | Setting | Value |
 | --- | --- | --- |

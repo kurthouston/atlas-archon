@@ -271,6 +271,8 @@ RECORD: each results ticket (9.4) also shows the first grade, the
   runs in a row at 85 or more. After 3 runs under these habits
   without it, the run reports which habit failed, area by area, and
   asks Kurt before trying anything bigger.
+  "Anything bigger" means past the per-run limits of Conductor P3.8;
+  runs keep running in full auto meanwhile (debug, 2026-12-31).
 
 ---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
