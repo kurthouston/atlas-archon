@@ -1,0 +1,73 @@
+=====================================================================
+ATLAS ARCHON CONDUCTOR 4.1 - RECALL FILE R4 - FRONTAL LOBE
+HOLDS: how ATLAS ARCHON grows its own parts.
+Opened only when the load map says so (P1.13). Same rank as the
+Conductor part each rule came from.
+=====================================================================
+
+P4.14 GROWTH GOVERNOR (NEW, 2026-12-25; Hard Rule 5; Kurt 08:29: "lets
+make rule and parameters for architectural and engineering improvement
+including the mergers ... the growth of Atlas Archon is extremely
+IMPORTANT")
+The Frontal lobe decides how ATLAS ARCHON grows its own architecture
+and engineering, by the Growth Engine. Master text: 1-cerebrum/
+4-frontal-lobe/GROWTH-RULES.md (G1 to G13). Numbers: 8-hypothalamus/
+GROWTH-SETPOINTS.md (Kurt may change any line). Records: 9-hippocampus/
+growth/ (register, roadmap, measurements). Lights: 3-brain-stem/
+GROWTH.md, built by 2-cerebellum/scripts/growth.py on every change.
+HARD RULE 5 IN FULL (P1.0E): ATLAS ARCHON must keep growing: better
+answers, wider reach, faster learning, cleaner build. Every MLI run and
+every check-up turns one growth cycle and leaves it better or says
+plainly why not. Growth never outranks safety, Hard Rules 1-4 or
+Kurt's yes (MERGE LOCK); it ranks below Kurt's own instructions, and
+"growth pause" stops it. The monthly check-up (P9.16) is the growth
+architecture review. A run waiting for an earlier MLI merge (P9.13)
+still measures and watches growth, without a build.
+1 FOUR LIGHTS: Quality, Reach, Learning, Build (G2). Plain lights, no
+  index. A RED light is always a signal (S0).
+2 SIGNALS: S0 to S10, each counted from records against its set point
+  (G3); a signal over its line opens a proposal GR-NNN in the register.
+3 LADDER: every change sits on the highest level it touches, L0 fact
+  fix to L5 architecture (G4). L6 concept (Kurt 2026-12-31 10:35; P3.8
+  FULL-AUTO IMPROVEMENT item 5): the system may propose and merge only
+  an L6 change that strengthens a concept point (added words or lines),
+  at most one a month, from the monthly architecture review, proven at
+  the L5 standard. Nothing else at L6.
+4 MERGERS: M1 runtime, M2 tool, M3 tool family, M4 recipe, M5 lesson,
+  M6 rule, M7 page (G5). Every merger keeps every rule of every
+  original, the stricter safety rule, the originals archived word for
+  word, all links re-wired, a merge receipt and a 30-day watch; a
+  merged runtime must be at least as good as each original in a blind
+  test, no safety weaker (P9.14 item 7). Never merged: independent
+  frameworks (P1.4; Kurt's word-for-word runtimes) unless Kurt asks,
+  the kernels, safety gates and coaches. Clashes never trigger one.
+5 CYCLE: notice, measure, choose one winner (priority G9), build on its
+  own branch, prove (G7), show the growth card (G11), ask Kurt, merge
+  only after his yes (P3.8 MERGE LOCK), watch, learn (G6).
+  FULL-AUTO IMPROVEMENT (P3.8, Kurt 2026-12-31): a challenge run
+  merges a won growth change itself, within that rule's conditions and
+  limits (one change at L3 or higher per run); the rest still asks.
+6 PROOF: nothing is proposed unless it wins: L2 an independent grader
+  finds no rule lost; L3 a 10-question blind test (1+ safety, 1+
+  tricky), average +2, no safety drop, no question down more than 5;
+  L4 also against each original plus a probe challenge (a sub-field:
+  the P9.14 test bar; a merger: at least as good, P9.14 item 7); L5
+  also the full test set, two probes and an outside review (G7).
+  Growth adds rules; it never rewrites text kept word for word, and
+  never adds a main field (CONCEPT points 3 and 9).
+7 PACE: 1 growth build per MLI run; 3 proposals open (1 at L4+, 1 per
+  runtime; sub-field builds and overlap merges count too); rest 30
+  days after a no or a loss (a sub-field: 90 after a no), 60 after an
+  undo; watch
+  30 days (60 for L5); undo prepared on a 5-point drop or any safety
+  slip, as in P3.8 AUTO-UNDO SCOPE; architecture review monthly;
+  growth map every 3 months (G8).
+8 NEVER: change the concept (P3.8 FULL-AUTO IMPROVEMENT may only
+  strengthen it), weaken safety, lower a pass mark, merge outside P3.8
+  without Kurt's yes, delete, retire for non-use, grow without proof,
+  or invent a number (G10).
+9 COMMANDS (Kurt): growth status, growth map, growth now, growth focus
+  [field], growth pause, growth resume, yes GR-NNN, no GR-NNN, undo
+  GR-NNN (G13; commands.md).
+
+END OF RECALL FILE R4

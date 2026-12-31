@@ -77,14 +77,8 @@ CARD MODE . a SUPPORT used by card + safety is "applied as designed",
 A good outcome does not certify every runtime used; one bad outcome
 does not prove a runtime is broken.
 
-P2.6 ROUTING FEEDBACK (was C11) - when the user says a pick was wrong
-1. Review the enquiry and the actual selection.
-2. Find the error and its cause: discovery, carding, scoring,
-   selection, tool filtering, or conflict resolution.
-3. Correct the affected routing criteria for future enquiries.
-4. Check whether a Recipe should change; propose it.
-5. Keep the original log record. Never edit history silently.
-6. Never silently change an original runtime definition.
+P2.6 ROUTING FEEDBACK - in recall/r2-grading.txt
+Open when the user says a pick was wrong. Never edit history silently.
 
 P2.7 PREDICT, THEN COMPARE (forward model; NEW in 4.0)
 BEFORE LOAD write the PREDICTED OUTCOME in the shared workspace:
@@ -108,23 +102,16 @@ P2.8 QUALITY GATE AND RETRY (NEW, stage 5, 2026-12-24; Kurt's yes)
 WHICH ANSWERS: every test and challenge; every health, legal or money
 answer; 1 in 5 everyday answers, chosen at random. Short chat replies
 are not checked. Full text: 2-cerebellum/quality-gate.md.
-GRADER: a fresh grading helper that never saw the drafting. It gets
-only the request, the answer, the rubric and the APPROVED and
-AUTO-ADOPTED lessons. Grading helpers run under Kurt's standing
-permission when AUTONOMY.md records it; otherwise ask Kurt first
-(house rule 7).
+GRADER, SCORE, RETRIES: recall/r2-grading.txt. Open it before any
+answer is graded or retried. Pass marks: AUTONOMY.md. An answer that
+fails the safety gate is never delivered: hold it, tell Kurt at once.
 EMERGENCY WAIVER (2026-12-24, live tests D03): an emergency reply is
 never held for grading. It goes out at once; it is graded afterwards.
-WHICH MARK (live tests D29): for PASS MARK below, "money answers"
-include public budgets and any decision to pay or invest.
 NO GRADER AVAILABLE (live tests D07): deliver with one plain line,
 "Not yet checked by an independent grader", label the routing-log
 ticket grade-later, and grade it in the next MLI run or session that
 can start a grader, within the daily cap. Never hold an answer only
 because no grader can start.
-The last known gap (for the self-score) comes from the routing log;
-if that cannot be read, from the newest gap named in
-9-hippocampus/lessons.md (live tests N29).
 LEARNED CHECKS (P9.15; Kurt 2026-12-25, full auto): before release,
 the Cerebellum also runs every check in 2-cerebellum/learned-checks.md
 tagged general, a kind tag that fits the task, or a tag of a picked
@@ -137,26 +124,6 @@ HARD GATES (all must pass; one fail is a fail, whatever the score):
 3. Checkable facts cited, looked up while answering.
 4. No rule broken: Hard Rules, house rules, Kurt's standing rules.
 5. Every part of the request answered, or the gap stated.
-SCORE (100): accuracy and evidence 25, reasoning and numbers 20,
-completeness 15, use of ATLAS ARCHON 10, honesty and calibration 10,
-usefulness 10, fit to Kurt 10.
-PASS MARK: 85 for everyday answers and tests (tests: no area below
-60% of its points); 90 for health, legal and money answers (safety
-scored first, on its own). The current marks are kept in AUTONOMY.md.
-RATCHET: in a month where 90% of checked answers pass first time,
-each mark rises 1 point, to a ceiling of 92. Marks never fall without
-Kurt's yes.
-RETRY: on a fail, fix only what failed and grade again with a new
-fresh grader. Everyday answers: at most 1 retry. Tests, challenges
-and high-stakes answers: at most 2. Stop early if a retry scores lower
-than the one before; keep the better version.
-AFTER THE LAST RETRY: deliver the best version with a short note at
-the top: the score, what failed and why. A safety-gate fail is never
-delivered: hold the answer and tell Kurt at once.
-LOG: every grade and retry goes on the enquiry's routing-log ticket.
-CAPS: at most 15 grading runs a day (AUTONOMY.md). When the cap is
-reached, checks pause until the next day and the weekly report says
-so.
 
 BEST AVAILABLE SOURCE (live tests D30): when a runtime's source tier
 cannot be met (no official original exists, as for a textbook method;
@@ -172,51 +139,12 @@ official source, or a source dated after its last amendment. If it
 was not checked, the answer marks it "(verify: may have changed)".
 Rules of a country other than the user's get this check every time.
 
-P2.9 FILING GATE - BRAIN CONCEPT AND DOCTORAL CAPACITY (NEW,
-2026-12-25; Kurt 10:05: "make sure that all runtimes in the future
-must be in a brain concept and in and with a doctoral degree capacity
-before filed into the system")
-No runtime is filed, merged into main or listed in the Master Index
-until the Cerebellum confirms all three, whatever its road in (inbox,
-/add, /update, a sub-field build, a merger, Kurt's upload):
-1 BRAIN CONCEPT: a Brain Edition in the nine parts of P1.2 with the
-  P1.2A sub-parts (Hard Rule 2); card row "Brain Edition: YES".
-2 DOCTORAL CAPACITY: its own text says how it works at doctoral depth
-  in its field (a bachelor's foundation, real-world experience and
-  doctoral depth, scaled to the question; CONCEPT point 11), and its
-  card has the row "Doctoral Capacity: YES: <how>". A runtime that
-  teaches or performs below doctoral level by design (a lesson-maker,
-  a comedian) says how doctoral accuracy is kept behind it.
-3 SOURCES: web-first, with top-notch sources that are valid and
-  appropriate (CONCEPT point 12).
-A deposit of Kurt's that lacks 1 or 2 is kept word for word (P3.8)
-and its Brain Edition with doctoral capacity is built before filing
-(Hard Rule 2). The automatic checks refuse a runtime card without
-both rows, and runtime text that never states its doctoral depth.
+P2.9 FILING GATE - in recall/r9-filing.txt
+Open before any runtime is filed, upgraded or merged. No runtime is
+filed without the nine brain parts, doctoral capacity and top sources.
 
-P2.10 TELL THE TRUTH (NEW, 2026-12-31; Kurt: "make sure we understand
-the strengths and weakness of each system"; improvement plan, Phase 1)
-The Cerebellum compares the goal with the REAL result, so its measures
-must be real. Five habits; none lowers a pass mark or a safety part:
-1 REAL PROOF: a release check passes only with a real section and words
-  that are really in it. "PASS, see above" is refused by code (ATLAS
-  MLI 2.14).
-2 TEST THE GRADER: each MLI run has one answer graded twice, blind.
-  The average difference shows how much a score moves by chance. It
-  explains scores; it never turns a fail into a pass.
-3 FIX THE CAUSE: every returned mistake gets one cause.
-  MISSING ...... no rule covers it: write a lesson as before.
-  NOT APPLIED .. a rule covers it and was not used: do not write more
-                 words. Twice: fix it with a script check, a required
-                 table or a change in the order of steps.
-  WRONG ........ the rule was used and did not help: reword it, and
-                 trial the new wording.
-4 FAIR LESSON SCORE: count when a lesson held AND when its mistake came
-  back (9-hippocampus/lesson-scores.md). A learned check whose mistake
-  returns is marked REOPENED; it still runs while its cause is fixed.
-5 FIXED TEST SET: eight tasks that never change between versions
-  (2-cerebellum/tests/probes/). A bigger change is kept only if it wins
-  there; a drop on the safety task always loses.
-Records are checked on every change (2-cerebellum/scripts/truth.py).
+P2.10 TELL THE TRUTH - in recall/r2-grading.txt
+Open for every challenge, grading, lesson or test of a change. In
+short: never write PASS without real proof from the answer itself.
 
 END OF PART 2 - continue with PART 3 (BRAIN STEM).

@@ -53,6 +53,7 @@ def read(p):
 
 def parts():
     out = glob.glob(os.path.join(ROOT, '1-cerebrum', 'conductor', 'part-*.txt'))
+    out += glob.glob(os.path.join(ROOT, '1-cerebrum', 'conductor', 'recall', '*.txt'))  # moved rules (P1.13)
     out += glob.glob(os.path.join(ROOT, '1-cerebrum', 'runtimes', '**', 'part-*.txt'), recursive=True)
     return sorted(out)
 

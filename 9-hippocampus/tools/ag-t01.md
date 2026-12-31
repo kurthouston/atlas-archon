@@ -10,6 +10,7 @@
 | Dependencies | None. |
 | Tool ID | AG-T01 |
 | Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
+| Shared Tool | [SH-01 Concept Explainer](../../1-cerebrum/4-frontal-lobe/shared-tools/concept-explainer.md) gives the steps inside ATLAS ARCHON; this copy is used only when its runtime runs outside |
 | Validation Requirements | Quiet 12-check; LOCAL TAG 'general' for pure concepts. |
 | Status | Active |
 | Trigger | 'what is', 'why does', 'how does', 'explain'; Menu C 1. |

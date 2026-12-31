@@ -10,6 +10,7 @@
 | Dependencies | ATLAS HERMES Part 5 |
 | Tool ID | SV-T12 |
 | Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
+| Shared Tool | [SH-02 Career and Licence Guide](../../1-cerebrum/4-frontal-lobe/shared-tools/career-guide.md) gives the steps inside ATLAS ARCHON; this copy is used only when its runtime runs outside |
 | Validation Requirements | ANTI-EXPLOITATION; LICENCE AND YEAR |
 | Status | Active |
 | Trigger | Courses, licences, OJT, promotion exams, working abroad, agencies, contracts |

@@ -1,0 +1,47 @@
+=====================================================================
+ATLAS ARCHON CONDUCTOR 4.1 - RECALL FILE R9 - HIPPOCAMPUS
+HOLDS: learning which runtimes work well together.
+Opened only when the load map says so (P1.13). Same rank as the
+Conductor part each rule came from.
+=====================================================================
+
+P9.4 RECIPE LEARNING (was C09; automatic; runs right after LOG for
+every enquiry that used 2+ runtimes)
+1. COMBINATION = the LEAD + the set of SUPPORT runtimes (percentages
+   may differ).
+2. Look it up in RECIPES.
+   TEST uses never create a recipe (live tests D23); a candidate
+   with the same LEAD and the same SUPPORT set as an existing recipe
+   is merged into it.
+   Not there: create it. Recipe Status = Testing. Name it for the
+   question type it served. Fill Lead, Support, Kernel, Best For,
+   Activation Triggers, Compatibility Status, Dependencies.
+   Already there: update it.
+   Compatibility Status comes from the pair labels of its runtimes in
+   the compatibility matrix (Hard Rule 3, P1.0C).
+3. TEST EVIDENCE: add one line per use: date | ROUTING LOG link |
+   Outcome. Keep a running count: WORKED n | PARTIAL n | WRONG PICK n
+   | BLOCKED n | UNRESOLVED n. Result Rating = WORKED / all uses x 100
+   (whole number). TEST uses are listed but never counted (NEW).
+4. PROMOTE: at 3 WORKED, ask the user once, one choice per line:
+     Recipe [name] has worked 3 times. Make it Validated?
+        1 - Yes
+        2 - Not yet
+   Only the user's yes sets Validated. Then set Last Validated.
+5. RETIRE: after 3 WRONG PICK or BLOCKED results, set Retired, tell
+   the user in one line, keep all history. The user can restore it.
+6. SYNC: update the Recipe Index on START HERE (P9.6).
+7. USE: SHORTLIST checks Validated Recipes first, then Testing ones. A
+   Testing Recipe may be used when it fits; disclose it. A Recipe
+   never overrides safety, P1.4 or the user's own picks.
+8. No write access: give the user the complete Recipe entry to file.
+Single-runtime enquiries are not Recipes; ROUTING LOG tracks them.
+A Testing Recipe is a record, not an install (NEW).
+PARTIAL FIT (live tests D23): a recipe that fits only part of a
+question is used only for that part and named as partial; the P4.5
+RECIPES check then applies to that part.
+For that part, the recipe's LEAD must own the part (P1.6C), even if
+it is a SUPPORT for the whole answer; say "partial pattern from
+[recipe ID]" (live tests N21).
+
+END OF RECALL FILE R9

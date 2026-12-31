@@ -125,7 +125,9 @@ def conductor_sections(n, slug):
     text = read(f'1-cerebrum/conductor/part-{n}-{slug}.txt')
     out = []
     for m in re.finditer(r'^(P\d+\.\d+[A-Z]?) ([A-Z][^\n]*)$', text, re.M):
-        out.append(f'{m.group(1)} {nice(m.group(2))}')
+        stored = re.search(r' - in recall/(r\d-[a-z-]+)\.txt', m.group(2))  # opened only when needed (P1.13)
+        name = nice(m.group(2)[:stored.start()] if stored else m.group(2))
+        out.append(f'{m.group(1)} {name}' + (f' (opened when needed: {stored.group(1)})' if stored else ''))
     return out
 
 

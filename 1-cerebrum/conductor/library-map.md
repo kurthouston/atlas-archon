@@ -1,9 +1,9 @@
 # LIBRARY MAP (Conductor P1.8 folder list)
 
-Read at boot with Conductor Part 1 (P1.8, P1.9). Moved here word for
+Opened when a file must be found (Conductor P1.8, P1.13). Moved here word for
 word from Part 1 in the 2026-12-25 tidy-up (Kurt's yes, check-up
 #94); the rules about where things go (SUB-FIELD RULE, TWO KINDS,
-BRAIN LAYOUT, NOTION) stay in Part 1.
+BRAIN LAYOUT, NOTION) are in recall/r1-library.txt (Part 1, P1.8).
 
 ```
 P1.8 LIBRARY MAP (was C02; in GitHub since stage 4, 2026-12-24)
@@ -50,6 +50,11 @@ GROWTH ENGINE ......... rules 1-cerebrum/4-frontal-lobe/GROWTH-RULES.md;
                         register, roadmap, measurements
                         9-hippocampus/growth/; lights
                         3-brain-stem/GROWTH.md (Hard Rule 5, P4.14)
+RECALL FILES .......... 1-cerebrum/conductor/recall/ (rules for special
+                        jobs; P1.13)
+LOAD MAP .............. 1-cerebrum/5-parietal-lobe/LOAD-MAP.md (P1.13)
+SHARED TOOLS .......... 1-cerebrum/4-frontal-lobe/shared-tools/ (P4.6)
+LIVE SETTINGS ......... 8-hypothalamus/LIVE-SETTINGS.md (P3.8)
 SHARED RULES .......... 1-cerebrum/runtimes/SHARED-RULES.md (P9.16)
 BRAIN LAYOUT - each file lives in the part whose job it does:
   AUTONOMY (set points) ......... 8-hypothalamus/AUTONOMY

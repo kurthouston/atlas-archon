@@ -16,7 +16,7 @@ A library of runtimes (small brains) plus the Conductor (the big brain) that pic
 - **D. Language**
 - **E. Runtime choice** (ask me each topic, or auto)
 - **F. Location** (global, detect from my question, choose a country, compare countries)
-- Examples: **1** = Autopilot · **2 1 1 1 1 2** = I'll choose · **3 1 1 2** = You decide. No reply = You decide, English, ask each topic, detect location.
+- Examples: **1** = Autopilot · **2 1 1 1 1 2** = I'll choose · **3 1 1 2** = You decide. No reply = You decide, English, Auto (it shows the pick), detect location.
 
 **Autopilot (A = 1):** it picks everything and just answers, with one line at the top showing what it used. Reply **0** to switch it off.
 

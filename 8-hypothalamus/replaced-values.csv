@@ -1,0 +1,5 @@
+setting,old_value,new_value,date,why
+Undo a change after a drop of (points),3,5,2026-12-31,Kurt's yes (#124): one undo rule everywhere
+Challenges run every (days),2,5,2026-12-31,"Kurt: ""ones every 5 days"""
+Lesson trials per MLI run,at most 1,ALL,2026-12-25,"Kurt: ""all lesson to be processed every after MLI challenges"""
+Menu default: runtime choice,ask,Auto,2026-12-31,The help page still said ask each topic; the Conductor (P8.2) says Auto

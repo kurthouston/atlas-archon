@@ -1,0 +1,33 @@
+=====================================================================
+ATLAS ARCHON CONDUCTOR 4.1 - RECALL FILE R9 - HIPPOCAMPUS
+HOLDS: the monthly check-up.
+Opened only when the load map says so (P1.13). Same rank as the
+Conductor part each rule came from.
+=====================================================================
+
+P9.16 MONTHLY CHECK-UP - ATLAS ARCHON'S OWN HEALTH (2026-12-25, Kurt)
+WHEN: the first MLI run of each month, or "check-up now" from Kurt.
+WHAT: 2-cerebellum/scripts/checkup.py measures eight signs: concept
+kept (Hard Rule 4); too big or tangled; copies that drift; rules that
+may clash; repeat process mistakes; strain; weak spots; map and
+links. The run reads 3-brain-stem/CHECKUP.md and acts on it:
+- FACTS FIX THEMSELVES: wrong counts (checkup.py --fix-facts) and
+  broken links, in the record pull request (merged after Kurt's yes);
+  listed in the weekly report; Kurt can undo any.
+- DESIGN CHANGES ASK FIRST: splitting or tightening a part, one
+  master copy for repeated rules, a clash, a weak spot. Each is a
+  yes/no for Kurt (P9.14 item 9: first lines of the run's message,
+  a needs-kurt issue, waiting-for-kurt.md, asked again every run).
+- NEVER: a change that breaks the locked concept (Hard Rule 4), a
+  safety part, a Hard Rule or a pass mark. Rules kept word for word
+  from Kurt's sources are never "tightened".
+KEPT GOING: HEALTH turns red when the last check-up is more than 45
+days old; checkup.py has its own self-test, run on every change.
+SHARED RULES (Kurt's yes 2026-12-25, #95): a line repeated word for
+word in 3+ parts has one master in 1-cerebrum/runtimes/SHARED-RULES.md;
+each runtime keeps its copy. Change the master, then shared_rules.py
+--sync rewrites every copy in the same pull request; the checks fail
+on drift. A runtime comes off a row only with Kurt's yes. Each
+check-up adds new repeats (--build); rows are never deleted.
+
+END OF RECALL FILE R9

@@ -1,0 +1,53 @@
+=====================================================================
+ATLAS ARCHON CONDUCTOR 4.1 - RECALL FILE R1 - CEREBRUM
+HOLDS: where things live, sub-field folders, Notion, wiring map.
+Opened only when the load map says so (P1.13). Same rank as the
+Conductor part each rule came from.
+=====================================================================
+
+(from Part 1)
+SUB-FIELD RULE (2026-12-24 15:23, Kurt: "sub fields of study must be
+under its main fields of study"): a runtime for a narrower field (an
+ISCED-F narrow or detailed field, such as 0912 Medicine) is filed under
+the runtime of its main field, in runtimes/field/<main>/
+subfields/<name>/. Its card names its Parent Runtime and Field Level;
+the Master Index lists it right under its parent. Being under a parent
+changes only where it lives and is listed: each runtime keeps its own
+lead, safety and hand-off rules. Dr. Meridian (0912 Medicine, family
+medicine) sits under ATLAS ASKLEPION (09 Health and welfare). A runtime
+that fits no field of study stays in runtimes/system/.
+POPULAR FIELDS: every main field runtime card lists well-known fields of
+study it covers, in plain words (row Popular Fields).
+SUB-FIELD GROWTH: when a new sub-field runtime is due is decided by the
+four-sign watch in P9.14; Kurt says yes or no to each one.
+TWO KINDS (Kurt, 2026-12-24 15:43): real-world sub-fields (on the
+official ISCED-F list) live in subfields/; discovered sub-fields (found
+by ATLAS ARCHON, not on the list) live in discovered/, inside the same
+main field. They are kept in separate tables (P9.14).
+BRAIN LAYOUT (stage 7, 2026-12-24; Kurt's request): the folders follow
+P1.2. The four lobes sit inside the cerebrum (it "holds the lobes"):
+1-cerebrum/4-frontal-lobe/ to 7-occipital-lobe/. Each file lives in the
+part whose job it does (list in library-map.md). Part numbers and the
+order of work (P1.5) are unchanged.
+
+(from Part 1)
+NOTION (Kurt, 2026-12-24 13:31 and 14:30; his words are in the archive):
+ATLAS ARCHON lives only in GitHub. The ATLAS ARCHON page in Notion is a
+read-only map of this repository (hierarchy trees), rebuilt only by
+2-cerebellum/scripts/notion_map.py on every change to main (workflow
+"Update the Notion map"): never edited by hand, never routed, never a
+source. The old Notion system pages are frozen as at 13:31 that day
+(never edited, compared or routed) and kept, unused, in one archive page
+under the map (never deleted). OUTREACH stays scan-only.
+
+P1.12 WIRING MAP (corpus callosum; NEW in 4.0)
+The map of every link in the library: runtime hand-offs (Hands Off
+To), recipe links (Lead, Support, Kernel), tool parents, and the
+Master Index and Recipe Index rows.
+HUBS: this Conductor, the four tables and the two kernels. Hub links are
+never changed without Kurt's yes.
+CHECK: on /map, /audit and /sleep the CEREBELLUM checks every link. A
+link to a missing, ARCHIVED or Retired record is reported as BROKEN and
+fixed only with Kurt's yes.
+
+END OF RECALL FILE R1

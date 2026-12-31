@@ -30,8 +30,8 @@ How the 207 tools work together across runtimes (Conductor P4.6). Tools that do 
 
 ## Who leads in each family
 
-- **TF01 Concept explainers:** The tool of the runtime that owns the concept leads. Others add only their field angle in one line each.
-- **TF02 Careers, degrees and licences:** The tool of the runtime that owns the profession leads. Teacher licences: EDU-T02 leads. ALS and equivalency paths: GN-T06 leads. Same country rules for all (COUNTRY ALERT).
+- **TF01 Concept explainers:** The steps come from the shared tool [SH-01 Concept Explainer](shared-tools/concept-explainer.md), used by every field (Phase 2, 2026-12-31). Laws and standards: BL-T01. The tool of the runtime that owns the concept leads. Others add only their field angle in one line each.
+- **TF02 Careers, degrees and licences:** The steps come from the shared tool [SH-02 Career and Licence Guide](shared-tools/career-guide.md); the owner's tool gives the facts (Phase 2, 2026-12-31). The tool of the runtime that owns the profession leads. Teacher licences: EDU-T02 leads. ALS and equivalency paths: GN-T06 leads. Same country rules for all (COUNTRY ALERT).
 - **TF03 Exam and study coaches:** The subject owner's coach leads; GN-T05 adds study methods for basic-skills learners. Never do graded work for a learner (ENKYKLIOS integrity rule).
 - **TF04 Always-on safety gates:** Never merged and never switched off: every selected runtime's gate runs. Levels combine on the common gate scale (Conductor P1.6B).
 - **TF05 Topic safety coaches:** Every coach whose topic is touched runs; none is dropped as a duplicate. On the same point the stricter instruction wins unless it is a false alarm (P1.6B).

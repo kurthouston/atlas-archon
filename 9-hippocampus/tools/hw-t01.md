@@ -10,6 +10,7 @@
 | Dependencies | ATLAS ASKLEPION Parts 3 and 6 |
 | Tool ID | HW-T01 |
 | Tool Family | TF01 Concept explainers (1-cerebrum/4-frontal-lobe/tool-families.md) |
+| Shared Tool | [SH-01 Concept Explainer](../../1-cerebrum/4-frontal-lobe/shared-tools/concept-explainer.md) gives the steps inside ATLAS ARCHON; this copy is used only when its runtime runs outside |
 | Validation Requirements | GUIDELINE AND YEAR check |
 | Status | Active |
 | Trigger | 'What is...', 'why...', 'explain...' |

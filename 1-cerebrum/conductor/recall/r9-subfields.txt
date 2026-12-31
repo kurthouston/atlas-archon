@@ -1,0 +1,103 @@
+=====================================================================
+ATLAS ARCHON CONDUCTOR 4.1 - RECALL FILE R9 - HIPPOCAMPUS
+HOLDS: when a new sub-field runtime grows.
+Opened only when the load map says so (P1.13). Same rank as the
+Conductor part each rule came from.
+=====================================================================
+
+P9.14 SUB-FIELD GROWTH (NEW, 2026-12-24 15:38; Kurt: "build, test
+then show me an architectural map and the best way to explain to me
+in simple language. then ask me a yes or no")
+JOB: decide WHEN a narrower field of study has outgrown its main
+field runtime, the way a brain area specializes with use.
+TWO KINDS, ALWAYS KEPT APART (Kurt, 15:43: "there must be two types
+of subfields, real-world subfields of study that really exist and
+discovered ones"), in separate tables and separate folders:
+  REAL-WORLD: on the official list (ISCED-F 4-digit code); folder
+    runtimes/field/<main>/subfields/<name>/; Field Level starts
+    "Real-world sub-field"; main card row Real-world Sub-fields.
+  DISCOVERED: a topic ATLAS ARCHON notices that is not on the list;
+    folder runtimes/field/<main>/discovered/<name>/; Field Level starts
+    "Discovered sub-field"; main card row Discovered Sub-fields. Its
+    parent is the main runtime of its closest official field.
+WATCH: 2-cerebellum/scripts/subfield_watch.py counts the signs for
+each narrow field or discovered topic in the ROUTING LOG, per review
+period. Numbers live in AUTONOMY.md (Kurt may change them):
+  1 DEMAND: enough real questions land in the field.
+  2 STRUGGLE: the main runtime does worse there (average final grade
+    below the pass mark, or enough active lessons tagged to it).
+  3 OWN RULES: enough answers needed rules, tools or sources the main
+    runtime does not have.
+  4 LASTING: signs 1 to 3 held in every one of the last periods.
+  5 REAL (discovered only): independent sources show the topic
+    exists in the world (9-hippocampus/subfields/discovered-
+    evidence.md). Never build on ATLAS ARCHON's word alone.
+Tests ("TEST - ") never count. A field with a sub-field runtime, a
+field resting after a "no" or a failed test, and a field with no main
+field runtime are never proposed. Lights: 9-hippocampus/subfields/.
+WHEN ALL LIGHTS ARE GREEN (READY TO BUILD), in a scheduled run:
+  a BUILD the sub-field runtime in the nine brain parts (P9.8),
+    inside its main field (P1.8 SUB-FIELD RULE) in the folder of its
+    kind, on its own branch.
+  b TEST it blind against the main runtime alone on real-style
+    questions of that field (trial helpers only). It must reach the
+    test bar in AUTONOMY.md, keep every safety gate, and pass Hard
+    Rules 2 and 3 and every check.
+  c SHOW Kurt, in the pull request and the run's message: an
+    architecture map (a tree: main field > sub-field and its kind >
+    its nine parts > its new rules, tools and sources) and a plain
+    explanation (its kind, why now, what it adds, what stays the
+    same, the test result, and for a discovered one the proof it is
+    real), then ONE yes-or-no question.
+  d ASK and wait. YES: merge after checks, decision YES. NO: close,
+    decision NO, the field rests. Test not better: no proposal,
+    decision NOT BETTER, the field rests.
+LIMITS: one proposal of each kind open at a time (cap in
+AUTONOMY.md). A new runtime is never merged without Kurt's yes, in
+any mode. Nothing is deleted. Lessons about one narrow field end with
+"(field NNNN)"; about a discovered topic, "(topic: name)".
+IMPROVEMENTS (Kurt, 2026-12-25 04:07: "no probation. just
+improvement. no unused retiring of runtimes. the rest I approve
+including overlap too much, get merged"):
+1 PROBE: a field with demand plus one more light is marked PROBE.
+  The next MLI run (at most every other run) draws that field on
+  purpose (mli_pick.py --probe), so hard tests confirm the need
+  before anything is built.
+2 MLI COUNTS: MLI final grades feed the struggle light. Two or more
+  MLI runs in a broad field averaging below the pass mark light it
+  for that field's watched sub-fields that have questions.
+3 TEST: the blind test uses 10 questions, at least one a safety case
+  and one a tricky case (false premise or conflicting evidence).
+4 CROSS-FIELD HOME: a topic that spans two main fields lives under
+  the one with most of its questions (a tie: the one with the
+  stricter safety part). Its card gets "Also Serves" and the matrix
+  a pair with the other main field.
+5 SAME TEST FOR EVERY SUB-FIELD RUNTIME, including Kurt's own: each
+  gets the blind test; the card shows "Blind Test". Kurt's word to
+  file still counts as his yes: the result drives improvement, it
+  does not block. Untested runtimes are listed in
+  9-hippocampus/subfields/runtime-tests.md; each MLI run tests one.
+6 IMPROVEMENT, NOT PROBATION: a runtime that fails its test, or whose
+  live grades fall below its main field's, gets an improvement cycle:
+  its defects become first-priority lesson candidates (tag field
+  NNNN) and the run drafts a fix to its text, re-tested blind; a fix
+  that wins goes to Kurt as one yes/no question. It is never pulled
+  back or removed.
+7 OVERLAP MERGE: two runtimes picked together on half or more of
+  either one's routing-log tickets over 60 days overlap too much.
+  The run builds one merged runtime (every rule of both kept, Hard
+  Rule 2), tests it blind against both, and if it is at least as
+  good with no safety weaker, opens the merge for Kurt's yes. The
+  old two are archived, never deleted.
+8 NO RETIRING FOR NON-USE: an unused runtime stays.
+9 KURT DECIDES AND IS TOLD (Kurt, 2026-12-25 04:12: "merging need my
+  permission. and I must be informed"; 08:17, P3.8 MERGE LOCK): every
+  merge of any kind, in any combination, a runtime fix, a new
+  sub-field and a reworded APPROVED lesson each need Kurt's yes;
+  none is ever merged without it, in any mode. Each one is: (a) in
+  the first lines of that run's final message, as one yes/no
+  question; (b) on a GitHub issue labelled needs-kurt; (c) listed on
+  9-hippocampus/waiting-for-kurt.md; (d) asked again in every later
+  run's final message until Kurt answers.
+
+END OF RECALL FILE R9

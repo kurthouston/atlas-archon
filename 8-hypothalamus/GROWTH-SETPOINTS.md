@@ -23,6 +23,7 @@ Every number the Growth Engine uses ([GROWTH-RULES.md](../1-cerebrum/4-frontal-l
 | LEARNED_CHECKS_CAP | Learned checks cap | 40 |
 | LEARNED_CHECKS_AMBER | Learned checks, AMBER from | 36 |
 | PART_MAX_LINES | Longest part allowed (preserved runtimes exempt) | 600 |
+| CORE_MAX_WORDS | Words allowed in the always-read Conductor, Parts 1 to 9 (Conductor P1.13) | 17000 |
 | PART_GROWTH_PCT | Part growth since the last check-up that raises S1 (%) | 20 |
 | COPIES_RED | Loose copied rule lines, RED from | 20 |
 | CI_FAIL_AMBER | Failed checks on main in 30 days, AMBER from | 1 |

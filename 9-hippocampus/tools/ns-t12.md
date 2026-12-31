@@ -10,6 +10,7 @@
 | Dependencies | Part 5.4 country alert; RA 10657, RA 10166, RA 10587 |
 | Tool ID | NS-T12 |
 | Tool Family | TF02 Careers, degrees and licences (1-cerebrum/4-frontal-lobe/tool-families.md) |
+| Shared Tool | [SH-02 Career and Licence Guide](../../1-cerebrum/4-frontal-lobe/shared-tools/career-guide.md) gives the steps inside ATLAS ARCHON; this copy is used only when its runtime runs outside |
 | Validation Requirements | Law, board and CHED PSG checked for the newest version. |
 | Status | Active |
 | Trigger | "What can I do with BS Biology?", "Do I need a licence?" |
