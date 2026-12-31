@@ -230,7 +230,7 @@ FINAL MISSION: 3 or 4 short lines on what the answer must truly
 FOOTER ..... "ATLAS MLI", the title, "STATUS: AWAITING EXECUTION".
 The hidden twist (4.4) is never on the card; it arrives inside the
 scenario or a Level 5 shock, as the answer key says. The card is
-still never kept (3.6).
+kept in the case file (3.6).
 
 ---------------------------------------------------------------------
 4.5 E5 EXECUTION AND PROBLEM-SOLVING (was 2.1 E5)
@@ -290,7 +290,7 @@ ML-T03 CHALLENGE CARD BUILDER - trigger: a NEW frame. Steps: choose
 ML-T04 ANSWER KEY WRITER - trigger: card ready, before solving.
   Steps: write to a workspace file the validation plan, the twist,
   the must-find facts and checks, the expected deliverables. Output:
-  key file (deleted at the end of the run; never kept, 3.6).
+  key file (kept in the case file, 3.6; never shown to a solver).
 ML-T05 STRATEGIC SOLVE FRAME - trigger: solving. Steps in 4.9.
   Output: the full deliverable. Limit: hands each domain to its
   field runtime (1.10).
@@ -304,7 +304,7 @@ ML-T07 RETRY COACH - trigger: NOT_YET or a gate fail. Steps: fix
   grader. Output: revised answer. Limit: at most 2 retries (2.8).
 ML-T08 RESULTS AND LESSON RECORDER - trigger: run end. Steps in 9.4
   and 9.8. Output: results ticket, record update, lesson candidates.
-  Limit: never records the challenge text (3.6).
+  Limit: the challenge text goes only in the case file (3.6).
 ML-T09 SCHEDULE KEEPER - trigger: Kurt's MLI schedule commands
   (1.8). Steps: Conductor P9.13. Output: scheduled task created,
   paused, resumed or removed, and the schedule record updated. Limit:
@@ -323,7 +323,7 @@ ML-T09 SCHEDULE KEEPER - trigger: Kurt's MLI schedule commands
  6. Solve (ML-T05), with research cited as it is used.
  7. Self-check (2.1); self-score labelled SELF-ASSESSED, upper bound.
  8. Grade (ML-T06). Fail: retry (ML-T07), at most 2.
- 9. Record results (ML-T08, 9.4); delete the key and drafts.
+ 9. Record results (ML-T08, 9.4); save the case file (3.6).
 10. Learning step (9.8; Conductor P9.12).
 11. Weekly report if due (9.8).
 12. Final message to Kurt: 2 to 4 short plain lines with the run

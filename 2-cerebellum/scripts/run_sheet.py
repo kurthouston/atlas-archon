@@ -10,7 +10,7 @@ them. Now the run keeps a sheet, and code decides whether it may say "done from 
 
 Each step is DONE (with its proof), NOT DUE (with the reason) or OPEN (with a reason of the list
 below, and when it is done). OPEN never blocks a pass; it blocks only the words "done from A to Z".
-The sheet holds no challenge text. It lives in the workspace and is deleted with it.
+The sheet holds no challenge text. It is kept in the run's case file (ATLAS MLI 3.6).
 """
 import re
 import sys
@@ -32,9 +32,10 @@ STEPS = [
     ('watch', 'Sub-field watch'),
     ('monthly', 'Monthly check-up and weekly report'),
     ('merge', 'Records merged, checks green on main, Notion map updated'),
-    ('clean-up', 'Challenge files deleted, ticket closed, branch deleted'),
+    ('case-file', 'Case file saved; review written when the grade is under the pass mark'),
+    ('clean-up', 'Ticket closed, branch deleted; no case file removed'),
 ]
-MUST = ('draw', 'done-first', 'answer', 'grade', 'double-grade', 'helper-plan', 'ticket', 'records')   # never OPEN
+MUST = ('draw', 'done-first', 'answer', 'grade', 'double-grade', 'helper-plan', 'ticket', 'records', 'case-file')   # never OPEN
 # the lower grade counts, so a second one after a fail changes nothing (Kurt 2026-12-31 21:21; ATLAS MLI 2.18)
 SKIP = {'double-grade': 'first grader said FAIL'}
 REASONS = {

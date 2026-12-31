@@ -14,8 +14,8 @@ deliverable says what done means, what must not happen and how it is checked,
 before any solving. The mark shows if that was changed later. Each top lesson
 (top_lessons.py --table) needs the same real proof as a release check.
 
-The card and the answer live in the run's workspace only and are never
-kept (ATLAS MLI Part 3, 3.6). This script reads them; it stores nothing.
+The card and the answer are kept in the run's case file (ATLAS MLI Part 3,
+3.6; case_file.py). This script reads them; it stores nothing.
 
     python -I mli_frame.py skeleton CARD.md ANSWER.md --lessons LESSONS.md
     python -I mli_frame.py done CARD.md ANSWER.md      # before solving: "done" is written; prints its mark

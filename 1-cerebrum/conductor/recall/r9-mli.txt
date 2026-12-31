@@ -29,8 +29,9 @@ COMMANDS (Kurt only; each one is his yes for that one action):
 After each schedule change, update 9-hippocampus/mli/schedule.md and
 confirm in one line. Never create, change or remove the MLI schedule
 without Kurt's command.
-KEEP: only results and lessons. The challenge text and the answer are
-never kept or sent (MLI Part 3, 3.6).
+KEEP: every challenge, in its case file, for the review of low scores
+(Kurt, 2026-12-31 22:33; MLI Part 3, 3.6 and Part 2, 2.19). Its text
+is never in a ticket, a message or Notion.
 CAPS: at most 3 MLI runs a day; each uses at most 3 grading runs,
 inside the daily grading cap (AUTONOMY.md).
 RECORDS: each run writes one routing-log ticket (labels challenge,

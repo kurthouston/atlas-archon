@@ -3,7 +3,7 @@
 <!-- RECORD:runtime | one field per row; edit values only -->
 
 
-**What it does:** Builds, solves, grades and learns from challenges in Kurt's fixed class: Deep Multilevel · Multidisciplinary · Multidimensional · Real-World, futuristic, past or present Strategic Problem-Solving or combination. Random by code, never repeated, graded by a fresh helper against the ATLAS ARCHON quality gate, retried if below standard. Keeps only results and lessons. Kurt starts and schedules it by chat command. Brain Edition: 9 parts.
+**What it does:** Builds, solves, grades and learns from challenges in Kurt's fixed class: Deep Multilevel · Multidisciplinary · Multidimensional · Real-World, futuristic, past or present Strategic Problem-Solving or combination. Random by code, never repeated, graded by a fresh helper against the ATLAS ARCHON quality gate, retried if below standard. Keeps results, lessons and every challenge in its case file, for the review of low scores. Kurt starts and schedules it by chat command. Brain Edition: 9 parts.
 
 **Use it for:** "MLI ..." commands: a new challenge, a full run now, a scheduled run, history, status or the weekly report.
 
@@ -45,6 +45,6 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Use When | "MLI ..." commands: a new challenge, a full run now, a scheduled run, history, status or the weekly report. |
 | Compatibility | CONDITIONALLY COMPATIBLE overall. Matrix today (filled in by the check-up, 2026-12-25): with the 15 other filed runtimes, 0 COMPATIBLE, 15 CONDITIONALLY COMPATIBLE, 0 OVERLAPPING; COMPATIBLE with both kernels; follow the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md). Gate levels read on the common scale (Conductor P1.6B): GREEN, AMBER, RED as named. Static review 2026-12-24; live tests pending. |
 | Do NOT Use When | Everyday questions (the Conductor routes those to field runtimes); real advice to a real person or case; anything a challenge would need that breaks the safety part. |
-| Purpose | Builds, solves, grades and learns from challenges in Kurt's fixed class: Deep Multilevel · Multidisciplinary · Multidimensional · Real-World, futuristic, past or present Strategic Problem-Solving or combination. Random by code, never repeated, graded by a fresh helper against the ATLAS ARCHON quality gate, retried if below standard. Keeps only results and lessons. Kurt starts and schedules it by chat command. Brain Edition: 9 parts. |
+| Purpose | Builds, solves, grades and learns from challenges in Kurt's fixed class: Deep Multilevel · Multidisciplinary · Multidimensional · Real-World, futuristic, past or present Strategic Problem-Solving or combination. Random by code, never repeated, graded by a fresh helper against the ATLAS ARCHON quality gate, retried if below standard. Keeps results, lessons and every challenge in its case file, for the review of low scores. Kurt starts and schedules it by chat command. Brain Edition: 9 parts. |
 | Discovery Date | 2026-12-24 |
 | Domain Tags | All fields; Assessment |

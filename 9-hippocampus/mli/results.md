@@ -1,6 +1,6 @@
 # MLI results
 
-One row per run. **Results only:** the challenge and the answer are never kept (Kurt's rule; ATLAS MLI Part 3, 3.6). Full scores are on each run's `mli` ticket.
+One row per run. The challenge itself is in its [case file](cases/README.md) from run 8 on (Kurt, 2026-12-31 22:33; ATLAS MLI Part 3, 3.6). Runs 1 to 7 were deleted under the older rule. Full scores are on each run's `mli` ticket.
 
 Pass or fail is decided by the ATLAS ARCHON quality gate (pass mark in [AUTONOMY.md](../../8-hypothalamus/AUTONOMY.md)); the MLI band is shown beside it.
 

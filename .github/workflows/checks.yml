@@ -36,6 +36,8 @@ jobs:
         run: python 2-cerebellum/scripts/top_lessons.py --selftest
       - name: Run sheet self-test
         run: python 2-cerebellum/scripts/run_sheet.py selftest
+      - name: Case files self-test
+        run: python 2-cerebellum/scripts/case_file.py selftest
       - name: Notion map self-test
         run: python 2-cerebellum/scripts/notion_map.py --selftest
       - name: Helper plan self-test
