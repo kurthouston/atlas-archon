@@ -28,7 +28,7 @@ MULTILEVEL ......... at least 3 nested scale levels, spanning from a
                      nation; L5 world region or bloc; L6 global or
                      planetary. And all 3 decision layers in the
                      plan: operational, tactical, strategic.
-MULTIDISCIPLINARY .. 2 to 10 core domains, each with a discipline, all
+MULTIDISCIPLINARY .. 2 to 5 core domains, each with a discipline, all
                      genuinely integrated: remove any one and the
                      answer must change.
 MULTIDIMENSIONAL ... 4 to 7 of these dimensions, each analysed:
@@ -50,6 +50,23 @@ STRATEGIC .......... a decision with goals, trade-offs, 3 or more
 PROBLEM-SOLVING .... the answer must decide and plan, not describe.
 RANDOM ............. drawn by ML-T01 with the method and seed shown.
 NOT REPEATED ....... passes 3.5 (R1 to R5 and the title hash).
+
+---------------------------------------------------------------------
+6.2A HALF SIZE, SAME LEVEL (Kurt, 2026-12-31 16:33: "have the
+     challenge half the size but same level going forward")
+---------------------------------------------------------------------
+SIZE (master: 8-hypothalamus/AUTONOMY.md; mli_frame.py refuses a card
+outside it): fields 2 to 5; required deliverables 10 to 12, at least 2
+in every stage; final submission items 5 to 8; constraints 4 to 5;
+simultaneous shocks 2 to 3; 2 checks in each validation group; front
+page at most 400 words.
+SAME LEVEL: every line of 6.2 still holds: level 4 or 5, five stages,
+real numbers and sources, the twist, the hard gates and the pass mark.
+A deliverable is never two joined into one to fit the count, and never
+an easier question. Smaller means fewer parts, each done fully.
+A size, level or field count Kurt names in a command is used as named.
+RECORD: the results row says HALF. Challenges 1 to 5 are FULL. Scores
+of different sizes are never averaged together or compared as if equal.
 
 ---------------------------------------------------------------------
 6.3 TIME FRAME RULES (NEW in 3.0)

@@ -121,7 +121,13 @@ def light(signs):
     return 'AMBER' if off else 'GREEN'
 
 
+def same_size(rows):
+    """Only runs of the newest run's size: FULL and HALF scores are never averaged (ATLAS MLI 6.2A)."""
+    return [r for r in rows if r.get('Size', 'FULL') == rows[-1].get('Size', 'FULL')] if rows else rows
+
+
 def quality_signs(sp, rows, meas, register):
+    rows = same_size(rows)
     finals = [num(r.get('Final grade')) for r in rows if num(r.get('Final grade')) is not None]
     need = int(sp.get('MIN_RUNS_FOR_QUALITY', 3))
     last = finals[-int(sp['QUALITY_RUNS']):]
@@ -420,6 +426,9 @@ def selftest():
     rows.append({'Run': '3', 'First grade': '86', 'Final grade': '87', 'Learning': 'ADOPTED'})
     q = quality_signs(sp, rows, {}, '')
     assert q[0][1] == 'G' and q[1][1] == 'G' and q[2][1] == 'N' and q[3][1] == 'G', q
+    mixed = rows + [{'Run': '4', 'First grade': '60 (FAIL)', 'Final grade': '61', 'Learning': 'x', 'Size': 'HALF'}]
+    q = quality_signs(sp, mixed, {}, '')
+    assert q[0][1] == 'N' and '1 run' in q[0][2], q      # a new size starts its own count
     # 3 table parser
     t = table('x\n| Run | Final grade |\n| --- | --- |\n| 1 | 75 (FAIL) |\n\nafter', '| Run |')
     assert t == [{'Run': '1', 'Final grade': '75 (FAIL)'}], t

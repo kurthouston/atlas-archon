@@ -19,8 +19,11 @@ kept (ATLAS MLI Part 3, 3.6). This script reads them; it stores nothing.
 
     python -I mli_frame.py skeleton CARD.md ANSWER.md --lessons LESSONS.md
     python -I mli_frame.py done CARD.md ANSWER.md      # before solving: "done" is written; prints its mark
-    python -I mli_frame.py check CARD.md ANSWER.md --done MARK [--front-max 700]
+    python -I mli_frame.py check CARD.md ANSWER.md --done MARK [--front-max 400]
     python -I mli_frame.py selftest
+
+Card size (Kurt, 2026-12-31: "half the size but same level"; ATLAS MLI 6.2A):
+skeleton refuses a card outside SIZE. A size Kurt names himself: --any-size.
 
 Card conventions (ATLAS MLI 4.4A): level deliverables are numbered
 "(1.1) text; (1.2) text" and section 7 EXECUTION REQUIREMENTS lists the
@@ -38,6 +41,9 @@ MIN_WORDS = 15
 QUOTE_WORDS = 4       # a proof quote has at least this many words
 REASON_WORDS = 4      # an N/A reason has at least this many words
 QUOTE_REUSE = 2       # one quote may prove at most this many checks
+SIZE = {'required answers': '10 to 12', 'submission items': '5 to 8', 'constraints': '4 to 5'}
+STAGE_MIN = 2         # required answers in each of the five stages, at least
+FRONT_MAX = 400       # words on the front page
 DONE_WORDS = 3        # each cell of the "Done first" table has at least this many words
 
 
@@ -71,6 +77,34 @@ def execution_items(card):
     return items
 
 
+def constraints(card):
+    """Numbered items of section 4 CRITICAL CONSTRAINTS."""
+    m = re.search(r'CRITICAL CONSTRAINTS\**\s*(.*?)(?=\n[^\n]*ASSESSMENT FRAMEWORK|\Z)', card, re.S)
+    if not m:
+        return []
+    return re.findall(r'^\s*\d{1,2}[.)]\s+(.+)$', m.group(1), re.M) or \
+        re.findall(r'(?:^|;)\s*\d{1,2}\s+([^;]+)', m.group(1))
+
+
+def size_errors(card):
+    """Half size, same level: too big and too small are both refused."""
+    d = deliverables(card)
+    have = {'required answers': len(d), 'submission items': len(execution_items(card)),
+            'constraints': len(constraints(card))}
+    errs = []
+    for k, n in have.items():
+        low, high = (int(x) for x in SIZE[k].split(' to '))
+        if not low <= n <= high:
+            errs.append(f'card size: {n} {k} (must be {SIZE[k]})')
+    for s in range(1, 6):
+        n = sum(k.startswith(f'D{s}.') for k in d)
+        if n < STAGE_MIN:
+            errs.append(f'card size: stage {s} has {n} required answers (at least {STAGE_MIN})')
+    if 'CRITICAL' not in ' '.join(constraints(card)):
+        errs.append('card: no constraint is marked CRITICAL')
+    return errs
+
+
 def checklist_ids():
     if not os.path.exists(CHECKLIST):
         return []
@@ -83,7 +117,7 @@ def skeleton(card_text, lessons=''):
          '**Completion status:** TODO (COMPLETED, or PARTIAL with each gap named)', '',
          '## FRONT', '',
          'TODO: plain summary for the owner: the decision, why, money, how sure, '
-         'the first steps. At most 700 words; abbreviations defined once; '
+         f'the first steps. At most {FRONT_MAX} words; abbreviations defined once; '
          'no internal terms.', '']
     s += ['## Done first', '',
           '| Deliverable | Done means | Must not happen | Checked by |', '| --- | --- | --- | --- |']
@@ -209,7 +243,7 @@ def proof_errors(sec, ids):
     return errs
 
 
-def check(card_text, answer, front_max=700, mark=''):
+def check(card_text, answer, front_max=FRONT_MAX, mark=''):
     errs = []
     d, e, c = deliverables(card_text), execution_items(card_text), checklist_ids()
     if not d:
@@ -319,6 +353,21 @@ def selftest():
     assert any('top lesson L1' in x for x in check(SELF_CARD, fake))
     skip = ans.replace('[D1.2] "fact9 costs 9 pesos"', 'N/A')
     assert any('top lesson L1' in x for x in check(SELF_CARD, skip))
+    def card(per_stage, limits=4, items=6):
+        s = '**3 FIVE-LEVEL**\n'
+        for n, k in enumerate(per_stage, 1):
+            s += f'- LEVEL {n}. Required deliverables: ' + '; '.join(f'({n}.{i}) part {i}' for i in range(1, k + 1)) + '.\n'
+        s += '**4 CRITICAL CONSTRAINTS**\n' + ''.join(
+            f'{i}. limit {i}{" (CRITICAL)" if i == 1 else ""}\n' for i in range(1, limits + 1))
+        s += '**5 ASSESSMENT FRAMEWORK**\n**7 EXECUTION REQUIREMENTS**\n'
+        return s + ''.join(f'{i}. item {i}\n' for i in range(1, items + 1)) + '**8 COMPLETION GATE**\n'
+    assert size_errors(card([2, 2, 2, 2, 2])) == [], size_errors(card([2, 2, 2, 2, 2]))
+    assert size_errors(card([2, 2, 3, 2, 3], 5, 8)) == []
+    assert any('20 required' in x for x in size_errors(card([4, 4, 4, 4, 4])))
+    assert any('stage 5 has 1' in x for x in size_errors(card([3, 3, 2, 2, 1])))
+    assert any('9 constraints' in x for x in size_errors(card([2] * 5, 9)))
+    assert any('12 submission' in x for x in size_errors(card([2] * 5, 4, 12)))
+    assert any('CRITICAL' in x for x in size_errors(card([2] * 5).replace(' (CRITICAL)', '')))
     print('selftest ok:', len(cases), 'bad proofs refused,', len(d), 'deliverables,', len(e), 'execution items,', len(c), 'release checks')
 
 
@@ -327,8 +376,9 @@ def main():
     ap.add_argument('cmd', choices=['skeleton', 'done', 'check', 'selftest'])
     ap.add_argument('card', nargs='?')
     ap.add_argument('answer', nargs='?')
-    ap.add_argument('--front-max', type=int, default=700)
+    ap.add_argument('--front-max', type=int, default=FRONT_MAX)
     ap.add_argument('--lessons', help='table made by top_lessons.py --table')
+    ap.add_argument('--any-size', action='store_true', help='only for a size Kurt named himself')
     ap.add_argument('--done', default='', help='the mark printed by "done"')
     a = ap.parse_args()
     if a.cmd == 'selftest':
@@ -340,6 +390,10 @@ def main():
     if a.cmd == 'skeleton':
         if not a.lessons:
             ap.error('give the top lessons: --lessons FILE (top_lessons.py --challenge --table FILE tags...)')
+        wrong = [] if a.any_size else size_errors(card)
+        if wrong:
+            print('\n'.join(['CARD NOT READY:'] + [f' - {x}' for x in wrong]))
+            return 1
         sk, d, e, c = skeleton(card, read(a.lessons))
         if os.path.exists(a.answer):
             print('answer file exists; not overwritten', file=sys.stderr)

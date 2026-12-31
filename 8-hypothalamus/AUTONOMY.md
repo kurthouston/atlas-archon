@@ -25,6 +25,13 @@ This file switches ATLAS ARCHON's self-learning on and off (Conductor P2.8 and P
 | Nightly run and Sunday report | Done at the end of every MLI run (stage 6, 2026-12-24). No separate nightly task. Weekly report: first MLI run on a Sunday, or after 7 days without one |
 | MLI runs per day (cap) | 3 (each uses 1 grade, up to 2 retries, and the trial helpers its candidates need) |
 | Learn from every MLI run | Required (Kurt, 2026-12-25 02:25: "the system has to learn every challenge"). Every run ends with a learning result: ADOPTED, NO GAIN, HELD or NOTHING TO LEARN (scheduled-run.md step 12) |
+| MLI challenge size | HALF size, same level (Kurt 2026-12-31 16:33: "have the challenge half the size but same level going forward"; ATLAS MLI 6.2A). A size Kurt names in a command is used as named |
+| MLI challenge: fields | 2 to 5 (until 2026-12-31: 2 to 10) |
+| MLI challenge: required answers | 10 to 12, at least 2 in every stage (until 2026-12-31: 4 to 7 in every stage) |
+| MLI challenge: submission items | 5 to 8 (until 2026-12-31: 10 to 15) |
+| MLI challenge: constraints | 4 to 5 (until 2026-12-31: 8 to 10) |
+| MLI challenge: shocks at the same time | 2 to 3 (until 2026-12-31: 3 to 5) |
+| MLI challenge: front page, most words | 400 (until 2026-12-31: 700) |
 | MLI schedule | Set by Kurt's chat commands; see [9-hippocampus/mli/schedule.md](../9-hippocampus/mli/schedule.md) |
 | Sub-field watch: review period | 30 days |
 | Sub-field watch: demand | 10 questions in a period, or 20% of the main runtime's questions (at least 5) |

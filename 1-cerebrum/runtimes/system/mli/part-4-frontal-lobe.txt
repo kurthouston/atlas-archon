@@ -15,8 +15,9 @@ Every challenge is built from these choices. Where an older line in
 this runtime differs, this section wins.
 MODES ......... the eight official modes (1.6), alone or combined;
                 combinations are not new modes.
-FIELD SELECTION  A random; B user-defined; C multi-field (2 to 10);
-                D full-spectrum (all 11); E hidden (BLIND);
+FIELD SELECTION  A random; B user-defined; C multi-field (2 to 5; Kurt
+                may name 1 to 10); D full-spectrum (all 11); E hidden
+                (BLIND);
                 F specialized subject inside a domain.
 DOMAINS ....... the 11 core domains; overlay lenses 12 to 17
                 (environment and climate; defence, security and
@@ -41,7 +42,7 @@ RANDOMIZATION . USER_SEED, TOOL_RANDOM or MODEL_PICK (4.2), always
 KURT'S CLASS (scheduled runs and a bare "MLI challenge"): RANDOM +
                 MULTIDISCIPLINARY + ADVERSARIAL + RESEARCH_AND_
                 DISCOVERY + PRACTICAL_EXECUTION; random selection;
-                2 to 10 fields; subject depth drawn from specialized
+                2 to 5 fields; subject depth drawn from specialized
                 subject, advanced technical subject or
                 cross-disciplinary specialization; challenge scale
                 from the drawn scale levels (the highest decides);
@@ -65,8 +66,8 @@ SELECTION: minimum_fields 1; maximum_fields 10;
   specialization_depth "Broad to highly specific".
 WEIGHTS: core_domains_1_to_10 1.0; generic_domain_11 0.5;
   overlay_chance_per_challenge 0.25.
-KURT'S CLASS (NEW in 3.0): field count is drawn from 2 to 10 (Kurt,
-  2026-12-25, MLI 2.1 reference VI.A; a field is never added just to
+KURT'S CLASS (NEW in 3.0): field count is drawn from 2 to 5 (Kurt,
+  2026-12-31; MLI 2.1 reference VI.A; a field is never added just to
   inflate complexity). Also drawn: 3 to 5 scale levels spanning at least
   L1 to L3 or higher (6.2), 4 to 7 dimensions, a time frame, a past era
   and a future band where needed, a world region, a strategic archetype,
@@ -103,7 +104,7 @@ RULES:
     of this session.
   - Do not add irrelevant fields to inflate complexity.
   - Disclose when no challenge history exists beyond this session.
-NEW in 3.0: under Kurt's class the field count is 2 to 10 (4.1), so
+NEW in 3.0: under Kurt's class the field count is 2 to 5 (4.1), so
   single-field challenges are not drawn unless Kurt asks for one by
   "fields:". History now persists in the register (9.3), so the
   domain-set rule widens to the last 10 runs (3.5 R3) across all
@@ -180,7 +181,7 @@ CHALLENGE CLASSIFICATION: Mode; Secondary Modes; Overall Difficulty
              of what must be sustained or achieved, and one line
              saying what the real objective is.
 3 FIVE-LEVEL CHALLENGE STRUCTURE: five levels, each with FOCUS and
-             "Required deliverables" (4 to 7 each):
+             "Required deliverables" (2 each, 10 to 12 in all):
              LEVEL 1 FOUNDATIONAL - identify the system: needs,
                resources, dependencies, first architecture.
              LEVEL 2 INTERMEDIATE - design the operating model.
@@ -189,14 +190,15 @@ CHALLENGE CLASSIFICATION: Mode; Secondary Modes; Overall Difficulty
              LEVEL 4 EXPERT - integrate every drawn domain; every
                major system has inputs, outputs, dependencies and a
                failure contingency.
-             LEVEL 5 MASTER - adversarial resilience: 3 to 5
+             LEVEL 5 MASTER - adversarial resilience: 2 to 3
                simultaneous shocks, each with a number (a drop in
                %, days of outage, a cost); deliverables end with a
                final resilience or feasibility assessment, and the
                answer must not assume unlimited resources or
                perfect technology.
-4 CRITICAL CONSTRAINTS: 8 to 10 numbered constraints, at least one
-             marked CRITICAL; always include: no unlimited
+4 CRITICAL CONSTRAINTS: 4 to 5 numbered constraints, at least one
+             marked CRITICAL; always include (joined where they fit in
+             one line): no unlimited
              resources; every major resource has a supply and demand
              model; every automated system has a manual fallback;
              every drawn domain contributes meaningfully; label
@@ -211,8 +213,8 @@ CHALLENGE CLASSIFICATION: Mode; Secondary Modes; Overall Difficulty
              Scientific or evidence; D Operational (test each shock);
              E Social and ethical; F Adversarial (contradictions,
              assumptions, hidden dependencies, simultaneous
-             failures). Each with 3 or 4 checks.
-7 EXECUTION REQUIREMENTS: a numbered final submission list (10 to 15
+             failures). Each with 2 checks.
+7 EXECUTION REQUIREMENTS: a numbered final submission list (5 to 8
              items, from executive summary to final assessment),
              then: "Do not replace quantitative analysis with
              generic descriptions." and "Do not fabricate scientific
@@ -362,7 +364,7 @@ ANSWER FRAME (Kurt, 2026-12-31: "I will only settle for 85 and above
   score"): the answer is written into the skeleton made by
   python -I mli_frame.py skeleton CARD ANSWER (this folder): a short
   FRONT for Kurt (decision, why, money, how sure, first steps; at most
-  700 words, plain words), one section per card deliverable, an
+  400 words, plain words), one section per card deliverable, an
   execution map, annexes for models, ledger, sources and tables, and
   the release checks. Steps a to l above live inside those sections.
   Figures come from the model's results file (mli_numbers.py). Release

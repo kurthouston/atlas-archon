@@ -129,6 +129,7 @@ TWISTS = ['false premise in the brief', 'conflicting evidence',
 # Subject depth for Kurt's class (MLI 2.1 reference VI.B, top three)
 DEPTHS = ['specialized subject', 'advanced technical subject',
           'cross-disciplinary specialization']
+FIELD_COUNT = '2 to 5'  # half size, same level (Kurt, 2026-12-31; ATLAS MLI 6.2A)
 FIELDS = ['run', 'date_manila', 'fingerprint_id', 'method', 'seed', 'level',
           'domains', 'disciplines', 'lens', 'scales', 'dimensions',
           'timeframe', 'era', 'future_band', 'region', 'archetype', 'twist',
@@ -170,7 +171,8 @@ class Picker:
 
 
 def draw(p, level=None, probe=None):
-    count = p.choice(list(range(2, 11)))  # 2-10 (Kurt, 2026-12-25)
+    low, high = (int(x) for x in FIELD_COUNT.split(' to '))
+    count = p.choice(list(range(low, high + 1)))
     ids = list(DOMAINS)
     weights = [0.5 if d == 11 else 1.0 for d in ids]
     domains = sorted(p.sample(ids, count, weights))
@@ -316,6 +318,7 @@ def main():
         'draws_rejected_as_repeats': len(rejected),
         'rules_checked': ['R1', 'R2', 'R3', 'R4', 'R5'],
         'probe': a.probe or '',
+        'size': 'HALF',
         'frame': frame,
         'register_columns': FIELDS,
         'register_row': row,

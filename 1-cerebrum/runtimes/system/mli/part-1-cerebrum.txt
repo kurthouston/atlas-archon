@@ -150,7 +150,7 @@ BOUNDARIES:
 RANDOM ............. Fields, count, and specialization drawn by E2.
 SPECIALIZED ........ User names the field(s); depth goes to specific
                      subject level.
-MULTIDISCIPLINARY .. 2-10 fields that must be genuinely integrated.
+MULTIDISCIPLINARY .. 2 to 5 fields that must be genuinely integrated.
 FULL_SPECTRUM ...... Draws across all 11 core domains over a series.
 BLIND .............. Fields hidden on the card; the solver must
                      identify them.
