@@ -4,6 +4,7 @@ Newest first, in plain words. The technical history is in [CHANGELOG.md](CHANGEL
 
 | Date | What changed |
 | --- | --- |
+| 2026-12-31 | Challenges now run 3 times a month: on the 10th, the 20th and the last day, at midnight. They also use fewer helpers: at most 4 in a normal challenge and 8 in every second one, where new lessons are tested. A script says yes or no before every helper. |
 | 2026-12-31 | Challenges are now about half the size, at the same expert level. They ask for 10 to 12 answers instead of 20 to 35, from 2 to 5 fields. The five stages, the hidden twist, real numbers and the 85 pass mark stay. Results show FULL or HALF, and the two are never mixed in one average. |
 | 2026-12-31 | Phase 3, "think better". Before a big job, Atlas Archon now writes what "done" means, what must not happen and how it will check. It has five thinking tools that every field can use, such as Red Team, which attacks its own plan first. A script picks the 8 lessons that matter most for the task, and a challenge must prove it used them. And your verdict counts: reply 10 for good or 11 for not good, and it learns from it. |
 | 2026-12-31 | Phase 2, "make the brain lighter". Atlas Archon reads about a third less before it answers. Rules for special jobs moved, word for word, into 12 files that open only when needed, and a load map says which ones. Safety rules and Hard Rules are always read. One Concept Explainer and one career guide now serve every field. Each setting has one live value, and the checks stop two pages from disagreeing. |
