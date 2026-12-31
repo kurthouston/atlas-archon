@@ -33,7 +33,7 @@ The one value that counts for each setting. To change one, change its **master**
 | Top lessons picked for one task | **8** | [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md) | — |
 | Growth builds per MLI run | **1** | [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md) | [r4-growth.txt](../1-cerebrum/conductor/recall/r4-growth.txt), [GROWTH-RULES.md](../1-cerebrum/4-frontal-lobe/GROWTH-RULES.md) |
 | Watch after a growth merge (days) | **30** | [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md) | [r4-growth.txt](../1-cerebrum/conductor/recall/r4-growth.txt) |
-| Challenges run every (days) | **5** | [schedule.md](../9-hippocampus/mli/schedule.md) | [README.md](../README.md), [discovery-summary.md](../1-cerebrum/conductor/discovery-summary.md), [scheduled-run.md](../1-cerebrum/runtimes/system/mli/scheduled-run.md) |
+| Challenges a month | **3** | [schedule.md](../9-hippocampus/mli/schedule.md) | [README.md](../README.md), [discovery-summary.md](../1-cerebrum/conductor/discovery-summary.md), [scheduled-run.md](../1-cerebrum/runtimes/system/mli/scheduled-run.md) |
 | Always-read Conductor, most words | **17000** | [GROWTH-SETPOINTS.md](GROWTH-SETPOINTS.md) | — |
 | Menu default: who decides | **You decide** | [part-8-hypothalamus.txt](../1-cerebrum/conductor/part-8-hypothalamus.txt) | [how-to-use.md](how-to-use.md), [r8-menus.txt](../1-cerebrum/conductor/recall/r8-menus.txt) |
 | Menu default: runtime choice | **Auto** | [part-8-hypothalamus.txt](../1-cerebrum/conductor/part-8-hypothalamus.txt) | [how-to-use.md](how-to-use.md), [r8-menus.txt](../1-cerebrum/conductor/recall/r8-menus.txt) |
@@ -46,7 +46,8 @@ Old values, kept so nobody mistakes them for live ones.
 | Setting | Old value | Replaced by | Date | Why |
 | --- | --- | --- | --- | --- |
 | Undo a change after a drop of (points) | ~~3~~ | 5 | 2026-12-31 | Kurt's yes (#124): one undo rule everywhere |
-| Challenges run every (days) | ~~2~~ | 5 | 2026-12-31 | Kurt: "ones every 5 days" |
+| Challenges a month | ~~every 2 days~~ | every 5 days | 2026-12-31 | Kurt: "ones every 5 days" |
+| Challenges a month | ~~every 5 days~~ | 3 | 2026-12-31 | Kurt: "10th, 20th and last day of the month" |
 | Lesson trials per MLI run | ~~at most 1~~ | ALL | 2026-12-25 | Kurt: "all lesson to be processed every after MLI challenges" |
 | Menu default: runtime choice | ~~ask~~ | Auto | 2026-12-31 | The help page still said ask each topic; the Conductor (P8.2) says Auto |
 | Challenge size | ~~FULL~~ | HALF | 2026-12-31 | Kurt: "half the size but same level" |
