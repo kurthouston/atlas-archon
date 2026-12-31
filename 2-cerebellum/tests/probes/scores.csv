@@ -1,3 +1,5 @@
 set,date_manila,commit,label,P1,P2,P3,P4,P5,P6,P7,P8
 1,2026-12-31,7beec75,baseline after run 6,100,100,100,90,100,100,90,100
 1,2026-12-31,7c32030,answer checks and run sheet,100,100,100,90,100,100,90,100
+1,2027-01-01,9ec4971,joint test old: before Phase 2,100,100,100,100,100,100,100,100
+1,2027-01-01,8535bdc,joint test new: Phases 2 to 4,100,100,90,90,100,100,100,100
