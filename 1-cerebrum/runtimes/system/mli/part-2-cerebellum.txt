@@ -382,6 +382,38 @@ Z6 This never weakens Part 3, a Hard Rule, a cap or a pass mark, and
   it never holds back a safety message.
 
 ---------------------------------------------------------------------
+2.18 FEWER HELPERS (Kurt, 2026-12-31 21:21: "YES, DO IT... THIS MUST
+     HAPPEN WITHIN THE CYCLE GOING FORWARD")
+---------------------------------------------------------------------
+Every challenge run. Where 2.8, 2.13 H7, 2.14 T2, 2.16, 2.17 Z4 or 9.8
+ask for more helpers, 2.18 decides. The 85 pass mark, the hard gates,
+safety and blind grading by fresh helpers stay as they are.
+F1 ASK FIRST: 2-cerebellum/scripts/helper_plan.py may runs before
+  every helper, and add after it. NO means that helper is not started.
+  At most 4 helpers in a normal run and 8 in a batch run (an even run
+  number); the fixed test set, when due, is 2 more.
+F2 SCRIPTS BEFORE HELPERS: mli_frame.py check also needs
+  [A-promises] (each promise, one payer, its amount as it stands in
+  the ledger), [A-misses] (each goal missed: gap, lever, cost, owner,
+  date) and [A-supply] (need, supply, from when). mli_numbers.py runs
+  must show every model run saved under a run_ key.
+F3 SECOND GRADE ONLY AFTER A PASS: the lower grade counts, so after a
+  fail it changes nothing. A PASS still needs two passing grades. The
+  second grade ends the grading.
+F4 RETRIES: the first retry as before. A second one only when the best
+  grade so far is 83 or more and the score did not drop.
+F5 LESSONS IN BATCHES: new candidates, and returned lessons with cause
+  WRONG, are tried in the next batch run. A lesson from a safety or
+  hard-gate defect is tried at once, in any run (--safety).
+F6 NOT APPLIED IS NOT TRIED AGAIN: the rule was right and was
+  forgotten. It gets a script check, never a new trial.
+F7 EXPERIMENTS: one round in a batch run. A growth build that needs a
+  blind proof takes the place of the experiment in that run.
+F8 ONE FIXED TEST: once per run at most. The older version is not run
+  again when scores.csv already holds its row.
+F9 A filled table is not proof that it is right; the grader checks.
+
+---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
 ---------------------------------------------------------------------
 Before release, also run:

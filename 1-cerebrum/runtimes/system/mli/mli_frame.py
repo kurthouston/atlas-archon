@@ -31,6 +31,11 @@ table is not proof that it is right: the grader still checks that.
 
     python -I mli_frame.py reader ANSWER.md COPY.md    # the reader's copy, without the internal tables
 
+Fewer helpers (Kurt, 2026-12-31 21:21; ATLAS MLI 2.18): three more tables for mistakes
+that graders kept naming, so a script finds them before a helper is used: [A-promises]
+(cost and payer of every promise), [A-misses] (a goal the plan misses) and [A-supply]
+(people and things: need, supply, from when).
+
 Card size (Kurt, 2026-12-31: "half the size but same level"; ATLAS MLI 6.2A):
 skeleton refuses a card outside SIZE. A size Kurt names himself: --any-size.
 
@@ -154,6 +159,19 @@ def skeleton(card_text, lessons=''):
           '## [A-range] Front page figures with their range', '',
           'Every modelled figure on the front page. The front page carries the middle result, not a better base case.', '',
           '| Figure as written on the front page | Base case | Middle run | Low to high |', '| --- | --- | --- | --- |',
+          '| TODO | TODO | TODO | TODO |', '',
+          '## [A-promises] Every promise, its cost and its payer', '',
+          'One row per promise, service, response or reserve in the answer, small and emergency ones too. '
+          'The amount stands as written in the ledger section named. No cost: write "0 (why)".', '',
+          '| Promise | One payer | Amount as written | Ledger section |', '| --- | --- | --- | --- |',
+          '| TODO | TODO | TODO | TODO: [A-?] |', '',
+          '## [A-misses] Goals of the brief that the plan misses', '',
+          'One row per goal missed in any case shown. None: write "N/A (why)" on one line instead.', '',
+          '| Goal | Gap | Lever that closes it | Cost | Owner | Date |', '| --- | --- | --- | --- | --- | --- |',
+          '| TODO | TODO | TODO | TODO | TODO | TODO |', '',
+          '## [A-supply] People and things: need and supply', '',
+          'Every kind of people, places or tools the plan needs. None: write "N/A (why)" on one line instead.', '',
+          '| What | Need | Supply | From when |', '| --- | --- | --- | --- |',
           '| TODO | TODO | TODO | TODO |', '']
     if lessons:
         s += ['## Top lessons', '', lessons.strip(), '']
@@ -308,13 +326,54 @@ def table_errors(sec, answer):
             errs.append(f'[A-range] figure is not on the front page as written: {c[0][:40]}')
         if len(re.findall(r'\d[\d,.]*', c[3])) < 2:
             errs.append(f'[A-range] needs a low and a high: {c[0][:40]}')
+    return errs + plan_errors(sec)
+
+
+def plan_errors(sec):
+    """Costs, missed goals and supply: found by code before a helper is used (ATLAS MLI 2.18)."""
+    errs, cells = [], {'A-promises': 4, 'A-misses': 6, 'A-supply': 4}
+    got = {}
+    for k, n in cells.items():
+        if k not in sec:
+            errs.append(f'[{k}] table missing')
+            continue
+        got[k] = rows(sec[k], n)
+        if not got[k]:
+            m = re.search(r'^N/A(.*)$', sec[k], re.M)
+            if k == 'A-promises' or not m or words(m.group(1)) < REASON_WORDS:
+                errs.append(f'[{k}] needs its rows' + ('' if k == 'A-promises' else ', or "N/A (why)" on one line'))
+        for c in got[k]:
+            if not all(words(x) for x in c):
+                errs.append(f'[{k}] empty cell: {c[0][:40]}')
+    for c in got.get('A-promises', []):
+        if not re.search(r'\d', c[2]):
+            errs.append(f'[A-promises] no amount: {c[0][:40]}')
+            continue
+        if re.match(r'0\b(?![.,]\d)', c[2]):
+            if words(c[2]) < REASON_WORDS:
+                errs.append(f'[A-promises] 0 needs its reason: {c[0][:40]}')
+            continue
+        at = re.search(r'\[([A-Z][\w.\-]*)\]', c[3])
+        body = plain(sec.get(at.group(1), '')) if at and at.group(1) not in cells else ''
+        if not re.search(r'(?<![\w.,])' + re.escape(plain(c[2])) + r'(?![\w]|[.,]\d)', body):
+            errs.append(f'[A-promises] amount "{c[2][:30]}" is not in the ledger section named: {c[0][:40]}')
+    for c in got.get('A-misses', []):
+        for i, name in ((1, 'gap'), (3, 'cost'), (5, 'date')):
+            if not re.search(r'\d', c[i]):
+                errs.append(f'[A-misses] {name} needs a number: {c[0][:40]}')
+    for c in got.get('A-supply', []):
+        if not re.search(r'\d', c[1]) or not re.search(r'\d', c[2]):
+            errs.append(f'[A-supply] need and supply both need a number: {c[0][:40]}')
+        if not re.search(r'\d', c[3]):
+            errs.append(f'[A-supply] "from when" needs a date or month: {c[0][:40]}')
     return errs
 
 
 def reader_copy(answer):
     """The answer without the tables that only the run and the grader need."""
     parts = re.split(r'(?=^## )', answer, flags=re.M)
-    inner = ('## Done first', '## Top lessons', '## Release checks', '## Execution map', '## [A-shared]', '## [A-range]')
+    inner = ('## Done first', '## Top lessons', '## Release checks', '## Execution map', '## [A-shared]', '## [A-range]',
+             '## [A-promises]', '## [A-supply]')
     return ''.join(p for p in parts if not p.startswith(inner))
 
 
@@ -427,13 +486,17 @@ def selftest():
     for i in range(1, len(c) + 1):
         ans = re.sub(r'TODO: PASS or N/A \(reason\) \| TODO[^|]*\|',
                      f'PASS | [D1.1] "fact{i} costs {i} pesos" |', ans, count=1)
-    empty = {k: ans.split(f'## [{k}]', 1)[1].split('\n## ', 1)[0] for k in ('A-facts', 'A-law', 'A-shared', 'A-range')}
+    empty = {k: ans.split(f'## [{k}]', 1)[1].split('\n## ', 1)[0] for k in ('A-facts', 'A-law', 'A-shared', 'A-range', 'A-promises', 'A-misses', 'A-supply')}
     full = {
         'A-facts': '| Fact | Words | Source | Opened |\n| --- | --- | --- | --- |\n' + ''.join(
             f'| f{i} | {i} pesos | [page](https://example.org/{i}) | {"YES" if i % 2 else "(verify)"} |\n' for i in range(5)),
         'A-law': 'N/A (no law governs any step here)\n',
         'A-shared': '| Assumption | Value | Sections |\n| --- | --- | --- |\n| price | 3 pesos | [D1.1] [D1.2] |\n',
-        'A-range': '| Figure | Base | Middle | Range |\n| --- | --- | --- | --- |\n| Short plain | 5 | 4 | 2 to 7 |\n'}
+        'A-range': '| Figure | Base | Middle | Range |\n| --- | --- | --- | --- |\n| Short plain | 5 | 4 | 2 to 7 |\n',
+        'A-promises': '| Promise | Payer | Amount | Ledger |\n| --- | --- | --- | --- |\n| lunch | the shop | 7 pesos | [D1.1] |\n'
+                      '| a call | the shop | 0 (staff already paid for) | [D1.1] |\n',
+        'A-misses': '| Goal | Gap | Lever | Cost | Owner | Date |\n| --- | --- | --- | --- | --- | --- |\n| ten shops | 2 | open late | 9 pesos | Ana | May 2030 |\n',
+        'A-supply': '| What | Need | Supply | From when |\n| --- | --- | --- | --- |\n| cooks | 3 | 4 | June 2030 |\n'}
     for k in full:
         ans = ans.replace(f'## [{k}]' + empty[k], f'## [{k}] table\n\n' + full[k])
     errs = check(SELF_CARD, ans)
@@ -444,6 +507,11 @@ def selftest():
         'N/A (no law governs any step here)': ('N/A', '[A-law] needs'),
         '| price | 3 pesos | [D1.1] [D1.2] |': ('| price | 33 pesos | [D1.1] [D1.2] |', 'is not in [D1.1]'),
         '| Short plain | 5 | 4 | 2 to 7 |': ('| Short plain | 5 | 4 | about 5 |', 'a low and a high'),
+        '| lunch | the shop | 7 pesos |': ('| lunch | the shop | 77 pesos |', 'not in the ledger'),
+        '| lunch | the shop | 7 pesos | [D1.1] |': ('| lunch | | 7 pesos | [D1.1] |', 'empty cell'),
+        '| 0 (staff already paid for) |': ('| 0 |', '0 needs its reason'),
+        '| ten shops | 2 | open late | 9 pesos |': ('| ten shops | 2 | open late | not known |', 'cost needs a number'),
+        '| cooks | 3 | 4 | June 2030 |': ('| cooks | 3 | enough | June 2030 |', 'both need a number'),
     }
     for a, (b, why) in old.items():
         assert a in ans, a

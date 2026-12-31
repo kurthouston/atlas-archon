@@ -151,6 +151,10 @@ After the record update, run the Conductor's learning step:
     order. The writer counts as 1 grading run in the daily cap. No
     room for both: the trials are HELD, never done the old way.
     Steps: scheduled-run.md 12a-2.
+    FEWER HELPERS (Kurt, 2026-12-31 21:21; Part 2, 2.18): trials run
+    in batch runs (even run numbers); between them the lessons wait
+    as HELD: batch run. Only new candidates and returned lessons with
+    cause WRONG are tried. A safety or hard-gate lesson never waits.
     LEARNING RESULT (every run): ADOPTED, NO GAIN, HELD (a clash, a
     cap or no permission; reason written; first in line next run)
     or NOTHING TO LEARN (final grade 92 or more, no defect named).

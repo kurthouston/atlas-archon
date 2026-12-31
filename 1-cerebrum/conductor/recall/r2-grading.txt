@@ -89,6 +89,7 @@ decision are held by 2-cerebellum/scripts/experiment.py; how-to:
 - REWORD, MOVE and REMOVE always wait for Kurt's yes, even when they
   win. Safety parts, kernels, Hard Rules, the concept and the settings
   pages can only get an ADD.
+- WHEN: one round in a batch run (even MLI run number; ATLAS MLI 2.18).
 - EVERY RESULT STAYS on record, the lost ones too. Caps as before.
 
 END OF RECALL FILE R2

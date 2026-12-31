@@ -21,6 +21,7 @@ STEPS = [
     ('answer', 'Answer released by mli_frame.py check (READY)'),
     ('grade', 'Independent grade and any retries'),
     ('double-grade', 'Second blind grade; the lower one counts'),
+    ('helper-plan', 'Helper plan asked before every helper; count on the ticket'),
     ('ticket', 'Results ticket with every grade'),
     ('records', 'Register, results row, grader checks, counts, checklist'),
     ('new-lessons', 'Every new lesson tried blind'),
@@ -33,7 +34,9 @@ STEPS = [
     ('merge', 'Records merged, checks green on main, Notion map updated'),
     ('clean-up', 'Challenge files deleted, ticket closed, branch deleted'),
 ]
-MUST = ('draw', 'done-first', 'answer', 'grade', 'double-grade', 'ticket', 'records')   # never OPEN
+MUST = ('draw', 'done-first', 'answer', 'grade', 'double-grade', 'helper-plan', 'ticket', 'records')   # never OPEN
+# the lower grade counts, so a second one after a fail changes nothing (Kurt 2026-12-31 21:21; ATLAS MLI 2.18)
+SKIP = {'double-grade': 'first grader said FAIL'}
 REASONS = {
     'CAP': 'a cap in AUTONOMY.md is used up',
     'KURT': 'only Kurt can say yes to it',
@@ -66,7 +69,7 @@ def check(text):
             continue
         if len(re.findall(r'\w+', why)) < 3 or 'TODO' in why:
             bad.append(f'{k}: give the proof or the reason (3 words or more)')
-        if state == 'NOT DUE' and k in MUST:
+        if state == 'NOT DUE' and k in MUST and not (k in SKIP and why.startswith(SKIP[k])):
             bad.append(f'{k}: this step is always due')
         if state == 'OPEN':
             still.append((k, what, why))
@@ -95,6 +98,7 @@ def selftest():
         (put('returned-lessons', 'OPEN', 'no time left today'), 'no time is not a reason'),
         (put('double-grade', 'OPEN', 'CAP: 15 of 15 used, done on 1 January'), 'cannot end with this step open'),
         (put('grade', 'NOT DUE', 'not needed this time'), 'always due'),
+        (put('double-grade', 'NOT DUE', 'not needed this time'), 'always due'),
         (put('growth', 'DONE', 'ok'), 'give the proof'),
         (full.replace('| merge |', '| marge |'), 'merge: no row'),
     ]
@@ -102,6 +106,7 @@ def selftest():
         assert any(why in x for x in check(text)[0]), (why, check(text)); n += 1
     bad, still = check(put('fixed-test', 'OPEN', 'CAP: 15 of 15 used, done on 1 January'))
     assert bad == [] and still[0][0] == 'fixed-test'; n += 1
+    assert check(put('double-grade', 'NOT DUE', 'first grader said FAIL (82.5)')) == ([], []); n += 1
     print(f'Run sheet self-test passed ({n} cases).')
 
 
