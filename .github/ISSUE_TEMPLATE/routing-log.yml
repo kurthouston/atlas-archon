@@ -121,4 +121,4 @@ body:
     id: followup
     attributes:
       label: Feedback and follow-up
-      description: User feedback and follow-up action
+      description: 'Kurt''s verdict (good or not good, with the reason in general words; Conductor P9.17), other user feedback and follow-up action'

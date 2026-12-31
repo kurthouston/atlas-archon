@@ -68,6 +68,9 @@ P9.6 LESSONS AND SYNC (NEW in 3.0)
 Only APPROVED lessons (Kurt's yes) are brought forward (P1.5 step 4).
 They live in 9-hippocampus/lessons. Lesson proposals and the sync check
 after a full scan: recall/r9-learning.txt.
+TOP LESSONS (2026-12-31, Phase 3): 2-cerebellum/scripts/top_lessons.py
+picks the lessons that fit the task, weakest first. Keep those in mind
+while working; the others still run as checks before release.
 
 LESSON SCOPE (live tests D24): the "which first", costing, ranking
 and causal-model lessons apply to decisions, plans and challenges,
@@ -168,6 +171,11 @@ Open for every MLI run and every lesson change.
 
 P9.16 MONTHLY CHECK-UP - in recall/r9-checkup.txt
 Open for the first MLI run of each month or "check-up now".
+
+P9.17 KURT'S VERDICT - in recall/r9-verdict.txt
+Open when Kurt says a real answer was good or not good (10 or 11).
+Only his own words count. It never changes a grade, a pass mark or
+safety.
 
 GOVERNING PRINCIPLE: A library that cannot discover its own contents
 is incomplete. A Conductor that cannot safely evaluate newly

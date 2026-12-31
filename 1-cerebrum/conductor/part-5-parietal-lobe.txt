@@ -20,6 +20,10 @@ INPUTS .......... files, images, pasted text, earlier messages that
 SETTINGS ........ menu answers A to F
 COULD NOT READ .. anything not read or not placed. It says NONE only
                   when that is true.
+DONE MEANS ...... for a plan, decision, file or challenge, written
+                  before the work, one line for each deliverable: what
+                  done means, what must not happen, how it is checked.
+                  The CEREBELLUM checks against it (2026-12-31, Phase 3)
 The intake record goes to the TEMPORAL (meaning), the FRONTAL
 (selection), each runtime (GOAL in the hand-down packet), and the
 CEREBELLUM (the goal it checks against).

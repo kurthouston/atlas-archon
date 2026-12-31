@@ -10,11 +10,17 @@ Short names: `r1` to `r9` are the recall files in [conductor/recall/](../conduct
 
 | Job | Open |
 | --- | --- |
-| Every question that needs a runtime | `1-cerebrum/conductor/master-index.md`, `1-cerebrum/conductor/recipe-index.md`, `9-hippocampus/lessons.md` (APPROVED lines), `2-cerebellum/learned-checks.md`; then the picked runtimes (P4.8) |
+| Every question that needs a runtime | `1-cerebrum/conductor/master-index.md`, `1-cerebrum/conductor/recipe-index.md`, the top lessons (`2-cerebellum/scripts/top_lessons.py` with the task's tags; no shell: the fitting APPROVED lines of `9-hippocampus/lessons.md`), `2-cerebellum/learned-checks.md`; then the picked runtimes (P4.8) |
 | Emergency (P3.3A) | Nothing before the urgent steps; then only the fitting runtime's safety part |
 | Two or more runtimes picked | `1-cerebrum/4-frontal-lobe/compatibility-matrix.md` (their pairs), `1-cerebrum/4-frontal-lobe/tool-families.md`; after logging: `r9-recipes` |
 | "What is", "why", "how does it work", "explain" | `1-cerebrum/4-frontal-lobe/shared-tools/concept-explainer.md` |
 | Careers, degrees, board exams, licences, work abroad | `1-cerebrum/4-frontal-lobe/shared-tools/career-guide.md` |
+| A plan, decision, price or design that would hurt if wrong; "red team this" | `1-cerebrum/4-frontal-lobe/shared-tools/red-team.md` |
+| A problem that keeps coming back; many parts that affect each other | `1-cerebrum/4-frontal-lobe/shared-tools/systems-thinking.md` |
+| Something failed: why? | `1-cerebrum/4-frontal-lobe/shared-tools/root-cause.md` |
+| "It has always been done this way", "too expensive", "impossible" | `1-cerebrum/4-frontal-lobe/shared-tools/first-principles.md` |
+| An unclear question that touches many people | `1-cerebrum/4-frontal-lobe/shared-tools/several-angles.md` |
+| Kurt says an answer was good or not good | `r9-verdict` |
 | Any answer that will be graded (health, legal, money, tests, the 1 in 5) | `r2-grading`, `2-cerebellum/quality-gate.md`, `8-hypothalamus/AUTONOMY.md` |
 | The menu: reply 0, letters A to F, or a start with no question | `r8-menus` |
 | Runtime choice: reply 6, E=1, or own percentages | `r8-menus` |
@@ -38,7 +44,7 @@ Short names: `r1` to `r9` are the recall files in [conductor/recall/](../conduct
 | Job | Open |
 | --- | --- |
 | An "MLI" command that does not start a run | `r9-mli`, `9-hippocampus/mli/schedule.md`, `9-hippocampus/mli/results.md` |
-| A full MLI run (scheduled or "MLI run now") | `1-cerebrum/runtimes/system/mli/scheduled-run.md` and what it lists, `r2-grading`, `r3-merging`, `r4-growth`, `r9-mli`, `r9-learning`, `r9-subfields`, `2-cerebellum/quality-gate.md`, `8-hypothalamus/AUTONOMY.md` |
+| A full MLI run (scheduled or "MLI run now") | `1-cerebrum/runtimes/system/mli/scheduled-run.md` and what it lists, `1-cerebrum/4-frontal-lobe/shared-tools/red-team.md`, `1-cerebrum/4-frontal-lobe/shared-tools/systems-thinking.md`, `r9-verdict`, `r2-grading`, `r3-merging`, `r4-growth`, `r9-mli`, `r9-learning`, `r9-subfields`, `2-cerebellum/quality-gate.md`, `8-hypothalamus/AUTONOMY.md` |
 | First run of a month, or "check-up now" | `r9-checkup`, `r4-growth`, `3-brain-stem/CHECKUP.md` |
 | A lesson is written, tried, reworded or retired | `r9-learning`, `r2-grading`, `r3-merging`, `9-hippocampus/lesson-tags.md` |
 | A sub-field build, test or overlap merge | `r9-subfields`, `r9-filing`, `r4-growth` |
