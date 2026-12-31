@@ -282,6 +282,32 @@ RECORD: each results ticket (9.4) also shows the first grade, the
   runs keep running in full auto meanwhile (debug, 2026-12-31).
 
 ---------------------------------------------------------------------
+2.14 TELL THE TRUTH (Kurt, 2026-12-31, improvement plan Phase 1;
+     Conductor P2.10)
+---------------------------------------------------------------------
+T1 REAL PROOF (sharpens 2.12 step 3 and H4): each PASS names one real
+  section and quotes at least 4 words that are really in it, like
+  [D1.1] "the exact words". N/A gives its reason in the same cell. One
+  quote proves at most 2 checks. mli_frame.py refuses anything else. A
+  true quote is proof that something is there, not that it is right:
+  the grader still checks that.
+T2 DOUBLE GRADE: after the last grade of the run, a second fresh
+  grading helper grades the same final answer, blind: it is not told
+  that another grade exists or what it was. Both grades go to
+  9-hippocampus/mli/grader-checks.csv. PASS needs both grades to pass;
+  the final grade recorded is the LOWER of the two. It is 1 grading
+  run. No grading run left: say "double grade held: daily cap".
+  Runs 1 to 5 had one grader, so any comparison with them (AUTO-UNDO,
+  growth lights read by hand) uses grade_a, the first of the two.
+T3 CAUSE BEFORE CURE: each defect of this run is compared with the
+  active lessons and learned checks first, and gets its cause
+  (Conductor P2.10 item 3) before any lesson is written or reworded.
+T4 COUNT BOTH WAYS: update "proven" and "back" of every lesson that
+  applied. Promotion at proven 3 also needs a score of 0.6 or more.
+T5 FIXED TEST SET: run it as its README says. The answers are written
+  before any key is opened.
+
+---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
 ---------------------------------------------------------------------
 Before release, also run:

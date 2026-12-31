@@ -34,6 +34,8 @@ Checks:
    uses, the register, Hard Rule 5 and P4.14 in the Conductor.
 10. Shared rules: every copy of a repeated rule line matches its master
    in 1-cerebrum/runtimes/SHARED-RULES.md (shared_rules.py).
+13. Truth checks (P2.10): lessons counted both ways, a cause on every
+   returned mistake, grader records, the locked test set (truth.py).
 """
 import glob
 import os
@@ -536,6 +538,12 @@ def filing_gate():
             errors.append(f'{os.path.dirname(rel)}: its parts never state its doctoral depth (P2.9 filing gate)')
 
 
+def truth_checks():
+    """Fair lesson scores, grader checks and the fixed test set (Conductor P2.10)."""
+    import truth
+    errors.extend(truth.problems())
+
+
 def shared_rules():
     """One master copy for repeated rule lines (Kurt's yes 2026-12-25, #95):
     every copy listed in 1-cerebrum/runtimes/SHARED-RULES.md must match it."""
@@ -547,6 +555,7 @@ def shared_rules():
 if __name__ == '__main__':
     structure()
     shared_rules()
+    truth_checks()
     growth_engine()
     filing_gate()
     subfield_rule()

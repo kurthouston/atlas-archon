@@ -8,6 +8,7 @@
 | [quality-gate.md](quality-gate.md) | The pass mark, hard gates and retry rules every important answer must meet |
 | [autonomy-tracker.md](autonomy-tracker.md) | Lesson decisions and automatic changes (shadow mode was skipped: AUTO since 2026-12-24) |
 | [learned-checks.md](learned-checks.md) | Checks every runtime runs before answering, promoted from proven lessons (Conductor P2.8) |
+| [tests/probes/](tests/probes/) | The fixed test set: eight tasks that stay the same, to compare an old and a new version fairly (Conductor P2.10) |
 | [tests/](tests/) | The test set: sample enquiries, what a good answer must do, and the live test results |
 | [routing-log.md](routing-log.md) | Summary of the routing log (the log itself is GitHub Issues, label `routing-log`) |
 | [scripts/](scripts/) | The automatic jobs (checks, page builder, monthly check-up, shared rules, sub-field watch, Notion map). List and setup: [scripts/README.md](scripts/README.md) |

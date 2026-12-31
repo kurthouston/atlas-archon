@@ -8,6 +8,7 @@
 | [tools-table.md](tools-table.md) and [tools/](tools/) | Every tool, one file each |
 | [recipes-table.md](recipes-table.md) and [recipes/](recipes/) | Every recipe, one file each |
 | [lessons.md](lessons.md) and [lesson-tags.md](lesson-tags.md) | Lessons and their tags; only APPROVED and AUTO-ADOPTED ones are used |
+| [lesson-scores.md](lesson-scores.md) | Which lessons really work: held and came back (built automatically) |
 | [growth/](growth/) | The growth register (every proposal GR-001 ...), the growth map and measurements (Growth Engine) |
 | [waiting-for-kurt.md](waiting-for-kurt.md) | Everything that needs Kurt's yes, and his answers |
 | [subfields/](subfields/) | The sub-field watch, evidence for discovered fields, and runtime blind tests |

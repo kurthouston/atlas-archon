@@ -2,7 +2,7 @@
 
 <!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
-Proven combinations of runtimes and tools for repeat kinds of question. Open a recipe for all its fields.
+Combinations of runtimes and tools for repeat kinds of question. The Status column says how far each is tested. Open a recipe for all its fields.
 
 | Recipe | Lead runtime | Status | Rating | Best for |
 | --- | --- | --- | --- | --- |
