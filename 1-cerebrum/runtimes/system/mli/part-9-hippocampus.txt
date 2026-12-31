@@ -176,9 +176,11 @@ rewordings that beat the old wording blind (the old line kept under
 higher are merged by the run itself while auto-merge is ON in
 8-hypothalamus/AUTONOMY.md. Every check must pass; rule text only
 gains lines; safety parts, kernels, Hard Rules, the quality gate,
-pass marks and caps only get stricter; never CONCEPT.md. Where 9.4
-to 9.8 say "after Kurt's yes", this decides first. Every auto merge
-is listed, numbered, in the final message.
+pass marks and caps only get stricter; CONCEPT.md is only ever
+strengthened (added words or lines inside a point, at most once a
+month, from the monthly review; Kurt 2026-12-31 10:35). Where 9.4 to
+9.8 say "after Kurt's yes", this decides first. Every auto merge is
+listed, numbered, in the final message.
 
 ---------------------------------------------------------------------
 9.9 RUNTIME DIRECTIVE AND FINAL PRINCIPLE (was 2.1 section 11)

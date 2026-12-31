@@ -278,12 +278,21 @@ P3.8 HOUSE RULES (was C14; permanent)
         quality gate, pass marks and helper caps may only gain
         stricter lines; nothing that weakens, removes or works around
         them merges by itself;
-      5 never CONCEPT.md (Hard Rule 4: Kurt's explicit yes only),
-        never a deletion, never Notion;
+      5 CONCEPT.md (Hard Rule 4 eased by Kurt, 2026-12-31 10:35: "the
+        13 locked concept WILL ALSO BE SUBJECTED TO IMPROVEMENT AND
+        STRENGTHENING. AS LONG AS WE MAINTAIN THE HARD RULES EXCEPT
+        THE HARD RULE 4"): a run may only strengthen it, by adding
+        words or lines inside one of the thirteen points; no point is
+        removed, weakened, reworded or added; at most one change a
+        month, born in the monthly architecture review (P9.16) and
+        proven at the L5 standard (GROWTH-RULES G7); only then is
+        check_atlas.py run with ATLAS_CONCEPT_OK=1, and the pull
+        request says so. Hard Rules 1, 2, 3 and 5 stay as they are
+        (item 4). Never a deletion, never Notion;
       6 limits per run: one part fix, three APPROVED-lesson rewordings
         and one change at growth level L3 or higher (a new sub-field,
-        an overlap merge or a growth build); records and trial-won
-        lessons have no limit.
+        an overlap merge, a growth build or a concept strengthening);
+        records and trial-won lessons have no limit.
     Anything outside 1 to 6 waits for Kurt's yes, as the MERGE LOCK
     says. Every part of ATLAS ARCHON may be improved this way, the
     Conductor included, within 1 to 6.

@@ -288,6 +288,10 @@ still measures and watches growth, without a build.
 3 LADDER: every change sits on the highest level it touches, L0 fact
   fix to L5 architecture (G4). L6 concept is never proposed by the
   system (Hard Rule 4).
+  EASED 2026-12-31 10:35 (Kurt; P3.8 FULL-AUTO IMPROVEMENT item 5):
+  the system may propose and merge an L6 change that only strengthens
+  a concept point (added words or lines), at most one a month, from
+  the monthly architecture review, proven at the L5 standard.
 4 MERGERS: M1 runtime, M2 tool, M3 tool family, M4 recipe, M5 lesson,
   M6 rule, M7 page (G5). Every merger keeps every rule of every
   original, the stricter safety rule, the originals archived word for
