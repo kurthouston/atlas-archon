@@ -49,7 +49,7 @@ NEW in 3.0: a scheduled run needs the GitHub connection (Composio)
 - Do not show runtime internals unless the user asks.
 NEW in 3.0: in a full cycle (4.8) the card is not shown either; only
   the results (3.6). "MLI challenge" alone still shows the card in
-  Kurt's chat, as in 2.1, and the card is still not kept.
+  Kurt's chat, as in 2.1. In a full cycle the card is kept (3.6).
 
 ---------------------------------------------------------------------
 8.6 TIME AND LENGTH LIMITS

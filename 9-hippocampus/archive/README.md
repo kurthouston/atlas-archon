@@ -16,6 +16,6 @@ Each file starts with a note giving its Notion page link and when it was last ed
 | Clinical | dr-meridian-3.0-rc1, dr-nexus-2.0-rc4 (original deposit of Dr. Nexus, kept word for word; added 2026-12-24) |
 | Creative | momus-khan-2.0-rc16 (original deposit of MoMus KhaN, kept word for word; added 2026-12-24) |
 | Education | ad-astra-cs-1.3 (original deposit of Ad Astra CS Engine, kept word for word; added 2026-12-24) |
-| System | mli-2.1 (pasted by Kurt, kept word for word; added 2026-12-24), mli-full-size-until-2026-12-31 (wording of the full-size challenge) |
+| System | mli-2.1 (pasted by Kurt, kept word for word; added 2026-12-24), mli-full-size-until-2026-12-31 (wording of the full-size challenge), keep-only-results-until-2026-12-31 (the old rule that deleted each challenge) |
 
 From now on, an old version stays in this repository's history and tags; a copy here is added when a runtime or Conductor part is rewritten (as above) or when Kurt asks.

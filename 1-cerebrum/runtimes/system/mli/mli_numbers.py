@@ -19,8 +19,8 @@ runs    (Kurt, 2026-12-31 21:21; ATLAS MLI 2.18) every model run is saved under 
         that starts with run_ (run_shock_all, run_low_price). Each one must be used in
         the draft, also the runs that go against the choice. One left out stops it.
 
-Workspace files only: the draft, the answer and the results are never kept
-(ATLAS MLI Part 3, 3.6).
+The draft, the answer and the results are kept in the run's case file
+(ATLAS MLI Part 3, 3.6; case_file.py).
 """
 import argparse
 import json

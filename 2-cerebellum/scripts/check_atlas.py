@@ -578,6 +578,8 @@ def improve_safely(base=None):
     errors.extend(facts.problems(facts.load(), facts.texts()))
     errors.extend(text_filter.problems())
     errors.extend(experiment.problems())
+    import case_file
+    errors.extend(case_file.problems())
     if base and os.environ.get('ATLAS_TEXT_OK') != '1' and \
             git('ls-tree', '--name-only', base, text_filter.APPROVED).strip() and \
             git('diff', '--name-only', base, '--', text_filter.APPROVED).strip():

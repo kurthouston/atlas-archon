@@ -41,7 +41,7 @@ Brain stem (danger scan) → Parietal (read the input) → Temporal (understand;
 ## How to use it
 
 - **Ask:** in a chat with Claude, say *"Atlas Archon, [your question]"*.
-- **Challenges:** say *"MLI run now"* for one. Scheduled challenges run by themselves 3 times a month at 12:00 am Manila (10th, 20th and last day) ([schedule](9-hippocampus/mli/schedule.md)). Only results and lessons are kept ([results](9-hippocampus/mli/results.md)).
+- **Challenges:** say *"MLI run now"* for one. Scheduled challenges run by themselves 3 times a month at 12:00 am Manila (10th, 20th and last day) ([schedule](9-hippocampus/mli/schedule.md)). Results, lessons and every challenge are kept ([results](9-hippocampus/mli/results.md), [case files](9-hippocampus/mli/cases/README.md)).
 - **Add a new runtime:** open **Issues → New issue → New runtime** and paste it. Claude files it in nine parts.
 - **Change a rule or runtime:** Claude drafts it as a pull request. See [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md).
 

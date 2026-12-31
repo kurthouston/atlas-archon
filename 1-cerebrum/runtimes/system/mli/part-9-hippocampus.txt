@@ -17,7 +17,7 @@ NEW in 3.0: persistent history is the GitHub repository: the
   file. If they cannot be read, say so (8.4).
 
 ---------------------------------------------------------------------
-9.2 WHAT IS KEPT AND WHAT IS NEVER KEPT (NEW in 3.0; Kurt's rule)
+9.2 WHAT IS KEPT (Kurt's rule; changed by Kurt, 2026-12-31 22:33)
 ---------------------------------------------------------------------
 KEPT:
   - results: run number, date (Manila), level, field count, time
@@ -29,10 +29,15 @@ KEPT:
   - defect lines in general words (2.9);
   - lesson candidates and lessons (9.8);
   - calibration recommendations (4.6).
-NEVER KEPT: the challenge card, scenario, objective, constraints,
-  answer key, drafts or final answer. The workspace key and drafts
-  are deleted at the end of the run. Nothing of them goes into a
-  ticket, a file, a comment, Notion or the final message.
+  - the case file (3.6): card, answer key, every graded version, every
+    grader's report, model and results, helper plan, run sheet, lesson
+    trials and experiment tasks, and the review (2.19). It is saved
+    with 2-cerebellum/scripts/case_file.py, which gives each file a
+    fingerprint; the checks fail when one is missing or changed.
+NOT IN tickets, comments, Notion or the final message: the challenge
+  text, the key and the answers. They stay in the case file.
+NOT KEPT AT ALL: private data and secrets. Runs 1 to 7 were deleted
+  under the older rule and cannot be brought back.
 
 ---------------------------------------------------------------------
 9.3 FINGERPRINT REGISTER (NEW in 3.0)
@@ -52,8 +57,7 @@ TITLE: "MLI run [n] - level [4/5] - [PASS/NOT_YET] ([final grade])"
 LABELS: routing-log, challenge, graded, mli, and the outcome label.
 BODY (P9.3 fields, filled without challenge text):
   Enquiry Summary: "TEST - ATLAS MLI run [n] (Kurt's class, level
-    [l], [k] fields, [time frame]) - challenge text not kept (Kurt's
-    rule)."
+    [l], [k] fields, [time frame]) - case file: run-[nnn] (3.6)."
   Mode; Lead (ATLAS MLI 3.0) / Support (field runtimes used) /
     Kernel (CBPR 1.5-U, ATLAS WORKS 2.0) with versions; Selected
     Tools; Stage Reached; Outcome.
@@ -96,8 +100,8 @@ DEVELOPMENT: Knowledge_Gaps, Corrective_Learning, Retest_Results,
 COMPLETION STATUS: COMPLETED, PARTIAL, BLOCKED, UNRESOLVED.
 NEW in 3.0: in a full cycle, the CHALLENGE and EXECUTION lists are
   reported as codes and counts only (no Title, no scenario, no
-  deliverable text), to keep 3.6. ASSESSMENT and DEVELOPMENT are
-  reported in full, in general words.
+  deliverable text); the full lists are in the case file (3.6).
+  ASSESSMENT and DEVELOPMENT are reported in full, in general words.
 
 ---------------------------------------------------------------------
 9.7 COMPETENCE HISTORY

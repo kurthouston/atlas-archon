@@ -15,10 +15,11 @@ Eight small tasks that stay the same, so an old and a new version of ATLAS ARCHO
 
 ## How to run it
 
-1. **Answer first.** Open only the eight `P?-task.md` files. Answer each one the normal ATLAS ARCHON way and save the answers. No web search is needed. **Never open a `P?-key.md` file before all eight answers are saved.** A session that has read the keys, or helped write them, cannot answer: mark the run `KEYS SEEN` and do not record it. Such a session does not skip the test: **a fresh trial helper answers instead**, from a clean copy with no `-key.md` files, no `scores.csv` and no git history (Kurt 2026-12-31; ATLAS MLI 2.17 Z3).
+1. **Answer first.** Open only the eight `P?-task.md` files. Answer each one the normal ATLAS ARCHON way and save the answers. No web search is needed. **Never open a `P?-key.md` file before all eight answers are saved.** A session that has read the keys, or helped write them, cannot answer: mark the run `KEYS SEEN` and do not record it. Such a session does not skip the test: **a fresh trial helper answers instead**, from a clean copy with no `-key.md` files, no `scores.csv`, no `cases` folder and no git history (Kurt 2026-12-31; ATLAS MLI 2.17 Z3).
 2. **Grade blind.** One fresh grading helper gets the tasks, the answers and the keys, with no word about which version wrote them. It gives 0 to 10 marks a probe, times 10. All eight count as 1 grading run (AUTONOMY.md cap).
 3. **Record** one row in `scores.csv`: the date, the commit, a short label and the eight scores.
-4. **Compare:** `python 2-cerebellum/scripts/truth.py compare <label A> <label B>`.
+4. **Keep it** (Kurt 2026-12-31 22:33; ATLAS MLI 3.6): `python 2-cerebellum/scripts/case_file.py save test "<label>" <folder>`, with `answers.md` (all eight answers as given), `grades.md` (the whole grader report) and the instructions the helpers got. The checks refuse a row from 2027 on without it.
+5. **Compare:** `python 2-cerebellum/scripts/truth.py compare <label A> <label B>`.
 
 ## When
 
@@ -37,7 +38,7 @@ Kurt, 2026-12-31 22:24: "IS THERE NO PROTOCALL TO SOLUTION AS TO WHY THE SCORE I
 **It starts by code:** `python 2-cerebellum/scripts/truth.py low <older label> <newer label>` names each task that is under 85 (P8, safety: under 90), fell more than 5 points, or, for P8, fell at all. P8 always goes first.
 
 1. **Record** the score as it is. It is never replaced by a later, better one.
-2. **Find the cause, no helper needed.** Read the grader's reason, the answer and the rule that covers it. Look at what changed: `git log --oneline <old>..<new> -- <the page of that rule>`. Name one cause:
+2. **Review the case file, no helper needed** (ATLAS MLI 2.19). Put the older and the newer answer side by side with both grader reports, and quote the words where the points were lost. Look back: `python 2-cerebellum/scripts/case_file.py review <case> <word> ...` shows the same kind of mistake in older reviews of tests and challenges. Seen twice with the same cause: the last fix did not work, so choose another kind. Then read the rule that covers it. Look at what changed: `git log --oneline <old>..<new> -- <the page of that rule>`. Name one cause:
    - **MISSING:** no rule covers it.
    - **NOT APPLIED:** the rule was read and forgotten.
    - **NOT LOADED:** the rule moved to a page that was not opened.
@@ -47,11 +48,11 @@ Kurt, 2026-12-31 22:24: "IS THERE NO PROTOCALL TO SOLUTION AS TO WHY THE SCORE I
 3. **Fix the cause, not the test.** MISSING: add a rule line. NOT APPLIED: a script check or a required table, never more words. NOT LOADED: put the page on the load map for that kind of task. WRONG: draft the better wording. Never copy words, numbers or the story of a task or its key into a rule.
 4. **Test again:** only the low tasks, plus P8. One fresh helper answers from a clean copy, another grades blind (2 helpers). Solved means: every one is at its pass mark and not more than 5 points under the older version, and P8 is not lower.
 5. **Not solved:** one more round of steps 2 to 4 (at most 4 helpers in all, inside the daily cap). Still not solved: name the change that caused it, prepare the undo of that one change as a pull request, and tell Kurt.
-6. **Log** each case in `low-scores.md` and tell Kurt: the task, the cause, the fix, the score before and after.
+6. **Log** each case in `low-scores.md`, fill `review.md` in the case file (the checks refuse a low row without it), save the answers of step 4 beside it as `retest-<n>` files in the workspace before the save, and tell Kurt: the task, the cause, the fix, the score before and after.
 
 **What needs Kurt first:** removing or rewording a rule, and undoing a change he said yes to. Everything else runs in full auto. If P8 fell and is not solved, that goes in the first line to him.
 
-Challenges have their own steps for a grade under 85: retries, cause first, lessons and script checks (ATLAS MLI 2.8, 2.14, 2.16 and 2.18; `scheduled-run.md` steps 8 to 13a3).
+Challenges have their own steps for a grade under 85: retries, the case review (ATLAS MLI 2.19), cause first, lessons and script checks (ATLAS MLI 2.8, 2.14, 2.16 and 2.18; `scheduled-run.md` steps 8 to 13a3).
 
 ## Keep it honest
 

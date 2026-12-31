@@ -72,8 +72,8 @@ BRAIN EDITION: YES (9 parts)
   - Random draw by code with the seed shown (ML-T01,
     mli_pick.py in this folder).
   - No-repeat guard with a fingerprint register (3.5, ML-T02).
-  - Only results and lessons are kept; the challenge text and the
-    answer are never kept (3.6, Part 9).
+  - Every challenge is kept in its case file, so a low score can
+    be reviewed (3.6, Part 9; Kurt, 2026-12-31).
   - Pass or fail by the ATLAS ARCHON quality gate (P2.8); the 2.1
     marks stay as the MLI band (2.6).
   - Independent grading under Kurt's standing permission (2.3).
@@ -240,7 +240,8 @@ NEW in 3.0 (Kurt controls; Conductor P9.13; tool ML-T09):
 "MLI resume" ............... Restart the paused schedule.
 "MLI stop" ................. Remove the scheduled task. Results and
                              lessons stay.
-"MLI history" .............. The results table (no challenge text).
+"MLI history" .............. The results table; "MLI history [n]"
+                             also opens the case file of run n (3.6).
 "MLI report" ............... The weekly report now.
 A command from Kurt is his yes for that one action only.
 
@@ -299,7 +300,8 @@ HAND-OFF MAP (NEW in 3.0): each drawn domain is solved with its
   checks, and the log says so.
 HAND-BACK PACKET to START HERE: run number, fingerprint ID, level,
   first and final grade, band, PASS or NOT_YET, retries, defects,
-  lesson candidates, completion status. Never the challenge text.
+  lesson candidates, completion status, case file (3.6). The
+  challenge text itself stays in the case file.
 
 DOCTORAL CAPACITY (Kurt, 2026-12-25 10:05; CONCEPT point 11): ATLAS
   MLI builds and grades challenges at doctoral standard (level 5 is

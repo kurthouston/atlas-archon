@@ -15,7 +15,7 @@ verification.
 Silently check: card meets Kurt's class (2.2); safety (Part 3); no
 repeat (3.5); answer key written before solving (ML-T04); every
 deliverable present; numbers re-run; facts cited; nothing invented;
-results only, no challenge text, in what is kept (3.6).
+the case file ready to be saved (3.6); no challenge text in tickets.
 Fix what fails before going on. Report only real gaps.
 
 ---------------------------------------------------------------------
@@ -339,8 +339,8 @@ K1 STALE QUOTE: every quote in "Top lessons" and "Release checks" is
   really in the section named before it, not only one of them.
 K2 TOO LONG: at most 5000 words before the annexes. mli_frame.py
   reader makes a copy without the internal tables, so the grader can
-  judge the layout a reader would see. It is a workspace file, never
-  kept or sent (3.6).
+  judge the layout a reader would see. It goes in the case file and
+  is never sent (3.6).
 K3 [A-facts]: each fact the decision rests on, the exact words or
   figure on the page, the original source link, and YES (opened) or
   (verify). At least 5 rows.
@@ -412,6 +412,30 @@ F7 EXPERIMENTS: one round in a batch run. A growth build that needs a
 F8 ONE FIXED TEST: once per run at most. The older version is not run
   again when scores.csv already holds its row.
 F9 A filled table is not proof that it is right; the grader checks.
+
+---------------------------------------------------------------------
+2.19 CASE REVIEW (Kurt, 2026-12-31 22:33: "SO THE THIS PROTOCOL
+     CAN REVEIW IT. HAVE THE PROTOCOL ADAPT TO THIS AS WELL")
+---------------------------------------------------------------------
+After the last grade of every challenge under its pass mark, and of
+every fixed test with a low task, the run reviews its own case file
+before it writes any lesson. No helper is needed.
+V1 SAVE FIRST: 2-cerebellum/scripts/case_file.py save, with every
+  graded version and every grader's report as it was given.
+V2 COMPARE THE VERSIONS: what each retry made better, what it made
+  worse, and what no version fixed. Quote the words.
+V3 FIND WHERE IT STARTED: for each defect a grader named, the first
+  version that holds it and the step of the run that let it through.
+V4 LOOK BACK: case_file.py review shows the same kind of defect in
+  older reviews. Read those cases too. Seen twice with the same
+  cause: the last fix did not work, so choose another kind of fix.
+V5 NAME THE CAUSE: MISSING, NOT APPLIED, NOT LOADED, WRONG, GRADER or
+  NOT FOUND. The fix follows from it (scheduled-run.md 12-0, 13a3).
+V6 WRITE review.md in the case file. The checks refuse a record of a
+  low score without it.
+V7 FRESH EYES: a solver, a trial helper or a grader never gets a case
+  file. No sentence, number or story of a case goes into a rule or a
+  lesson; the lesson is written in general words (2.9).
 
 ---------------------------------------------------------------------
 INHERITED LESSONS (Conductor P9.15; Kurt 2026-12-25, full auto)
