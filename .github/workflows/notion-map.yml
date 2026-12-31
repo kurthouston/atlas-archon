@@ -12,8 +12,9 @@ on:
     branches: [main]
   issues:
     types: [opened, closed, reopened, labeled, unlabeled]   # keeps the "Open now" counts fresh
-  pull_request_target:   # the same counts; it always runs the version on main, never a draft's code
-    types: [opened, closed, reopened]
+  workflow_run:   # after the checks of a draft (pull request): the same counts, always with the code on main
+    workflows: [ATLAS ARCHON checks]
+    types: [completed]
   schedule:
     - cron: '17 21 * * *'   # 5:17 am Manila, every day: repairs a missed or failed update
   workflow_dispatch:
@@ -23,12 +24,13 @@ permissions:
   issues: write   # only for the ticket below
   pull-requests: read
 
-concurrency:
-  group: notion-map
-  cancel-in-progress: false   # let a running update finish; the newest one waits its turn
-
 jobs:
   map:
+    # a push to main starts the map by itself, so only checks of drafts count here
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request'
+    concurrency:   # on the job, so a skipped run can never push a waiting update out
+      group: notion-map
+      cancel-in-progress: false   # let a running update finish; the newest one waits its turn
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
