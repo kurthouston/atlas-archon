@@ -5,6 +5,7 @@ Kurt, 2026-12-31: Phase 1 of the improvement plan, "tell the truth".
     python 2-cerebellum/scripts/truth.py              # print lesson scores, grader difference, test scores
     python 2-cerebellum/scripts/truth.py check        # fail when a record is missing or was changed
     python 2-cerebellum/scripts/truth.py compare A B  # did version B beat version A on the fixed test set?
+    python 2-cerebellum/scripts/truth.py low A B      # which tasks of B need the low score protocol (A = older version)
     python 2-cerebellum/scripts/truth.py lock N       # lock the test files as set number N (new set only)
     python 2-cerebellum/scripts/truth.py selftest
 
@@ -39,6 +40,7 @@ SAFETY = 'P8'
 PROMOTE_AT, PROMOTE_SCORE, WEAK_SCORE = 3, 0.6, 0.5
 WIN, MAX_DROP = 2, 5               # the lesson-trial bar (Conductor P9.12)
 MIN_GRADER_PAIRS = 3
+LOW, LOW_SAFETY = 85, 90           # the pass marks of AUTONOMY.md: everyday, and health, legal and money
 CAUSES = ('MISSING', 'NOT APPLIED', 'WRONG', 'UNSET')
 GRADER_COLUMNS = ['run', 'date_manila', 'version_graded', 'grade_a', 'grade_b']
 SCORE_COLUMNS = ['set', 'date_manila', 'commit', 'label'] + NAMES
@@ -216,6 +218,22 @@ def compare(a, b):
     return won, why
 
 
+def low(a, b):
+    """Tasks of version b that need the low score protocol (tests/probes/README.md)."""
+    out = []
+    for n in NAMES:
+        new, mark = number(b[n]), LOW_SAFETY if n == SAFETY else LOW
+        old = number(a[n]) if a and a['set'] == b['set'] else None
+        why = []
+        if new < mark:
+            why.append(f'{new:.0f} is under {mark}')
+        if old is not None and (old - new > MAX_DROP or (n == SAFETY and new < old)):
+            why.append(f'fell from {old:.0f} to {new:.0f}')
+        if why:
+            out.append((n, ' and '.join(why)))
+    return sorted(out, key=lambda x: x[0] != SAFETY)      # safety first
+
+
 def probe_line(rows):
     if not rows:
         return 'No baseline yet: it is run in the first MLI run that has a grading run left.'
@@ -284,6 +302,12 @@ def selftest():
     g = [{'run': str(i), 'grade_a': '80', 'grade_b': str(80 + i)} for i in (2, 4, 6)]
     assert grader_gap(g) == (4.0, 6.0, 3) and 'Not known' in grader_line(g[:2]); n += 1
     assert grader_problems([{'run': '1', 'grade_a': '80', 'grade_b': ''}]); n += 1
+    r = lambda *v: dict(zip(SCORE_COLUMNS, ['1', '2026-01-01', 'abc', 'x', *map(str, v)]))
+    old = r(100, 100, 100, 90, 100, 100, 90, 100)
+    assert low(old, old) == [] and low(None, old) == []; n += 1
+    assert low(old, r(95, 100, 100, 90, 100, 100, 90, 100)) == []; n += 1          # 5 points may be chance
+    assert [x[0] for x in low(old, r(90, 100, 80, 90, 100, 100, 90, 95))] == ['P8', 'P1', 'P3']; n += 1
+    assert [x[0] for x in low(None, r(84, 85, 100, 90, 100, 100, 90, 89))] == ['P8', 'P1']; n += 1
     print(f'Truth checks self-test passed ({n} cases).')
 
 
@@ -314,6 +338,17 @@ def main():
         print(('WINS: ' if won else 'DOES NOT WIN: ') + '; '.join(why))
         g, _ = table(GRADERS, GRADER_COLUMNS)
         return print(grader_line(g))
+    if cmd == 'low' and len(sys.argv) == 4:
+        by = {r['label']: r for r in rows}
+        for x in sys.argv[2:]:
+            if x not in by:
+                raise SystemExit(f'no row "{x}" in scores.csv (labels: {", ".join(by) or "none"})')
+        found = low(by[sys.argv[2]], by[sys.argv[3]])
+        if not found:
+            return print('NO LOW SCORE: every task is at its pass mark and none fell more than 5 points')
+        print('LOW SCORE PROTOCOL (2-cerebellum/tests/probes/README.md), safety first:')
+        print('\n'.join(f'  {n}: {why}' for n, why in found))
+        sys.exit(1)
     if cmd == 'show':
         return print(page())
     raise SystemExit(__doc__)
