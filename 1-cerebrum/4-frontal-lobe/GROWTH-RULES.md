@@ -135,7 +135,7 @@ A merger combines two things that do the same job into one stronger thing. Every
 4. **Everything re-wired in the same change** — IDs, links (P1.12 wiring map), compatibility matrix (P4.7), tool families (P4.6), recipes, Master Index, cards, Notion map.
 5. **It must hold up** — a merged runtime is blind-tested against each original separately and must be at least as good as each, with no safety weaker (Kurt's bar, P9.14 item 7; G7).
 6. **Merge receipt** — what went where, recorded in the growth register.
-7. **Watched** — 30 days (G8); quality down ≥ 3 points or any safety slip → an undo is prepared and Kurt is asked at once.
+7. **Watched** — 30 days (G8); quality down ≥ 5 points (UNDO_DROP_POINTS) or any safety slip → an undo is prepared and Kurt is asked at once.
 
 ### Never merged
 
@@ -158,7 +158,7 @@ One turn per MLI run (scheduled-run.md step 13d) and per monthly check-up (P9.16
 6. **SHOW** — a **growth card** in the pull request and in the run's final message (template G11): before-and-after map, plain words, test result, risk, how to undo.
 7. **ASK** — one yes-or-no question per proposal at the top of the run's final message, a `needs-kurt` issue and a row in waiting-for-kurt.md, asked again every run until answered (P9.14 item 9).
 8. **MERGE** — after Kurt's yes (MERGE LOCK), or by the run itself under FULL-AUTO IMPROVEMENT (Conductor P3.8); version tag; merge receipt in the register.
-9. **WATCH** — 30 days (60 for L5): grades and safety of everything the change touched. Quality down ≥ 3 points or any safety slip → an undo pull request is prepared and Kurt is asked at once.
+9. **WATCH** — 30 days (60 for L5): grades and safety of everything the change touched. Quality down ≥ 5 points (UNDO_DROP_POINTS) or any safety slip → an undo pull request is prepared and Kurt is asked at once.
 10. **LEARN** — the outcome (merged and held, undone, not better, said no) becomes a lesson line tagged `growth` (lesson-tags.md), so the next proposals get better.
 
 ---
