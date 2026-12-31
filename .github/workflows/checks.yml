@@ -36,6 +36,8 @@ jobs:
           python -I 1-cerebrum/runtimes/system/mli/mli_numbers.py selftest
       - name: Readable tables, health page and links up to date
         run: python 2-cerebellum/scripts/build_pages.py --check
+      - name: Notion map shows everything
+        run: python 2-cerebellum/scripts/notion_map.py --check
       - name: Structure checks
         if: github.event_name == 'push'
         run: python 2-cerebellum/scripts/check_atlas.py

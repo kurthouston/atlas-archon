@@ -8,17 +8,29 @@ name: Update the Notion map
 on:
   push:
     branches: [main]
+  issues:
+    types: [opened, closed, reopened]   # keeps the "Open now" counts fresh
+  schedule:
+    - cron: '17 21 * * *'   # 5:17 am Manila, every day: repairs a missed or failed update
   workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
 
 concurrency:
   group: notion-map
-  cancel-in-progress: true
+  cancel-in-progress: false   # let a running update finish; the newest one waits its turn
 
 jobs:
   map:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 100   # the "What's new" page reads the history
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -26,4 +38,5 @@ jobs:
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_MAP_ROOT: ${{ vars.NOTION_MAP_ROOT }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python 2-cerebellum/scripts/notion_map.py

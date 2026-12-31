@@ -395,7 +395,7 @@ COMMANDS (Kurt only; each one is his yes for that one action):
                        create or change the scheduled task "ATLAS MLI
                        challenge run" (Asia/Manila). Kurt approves it on
                        a card. Its prompt tells each run to follow
-                       1-cerebrum/runtimes/system/mli/ scheduled-run.md.
+                       1-cerebrum/runtimes/system/mli/scheduled-run.md.
   MLI pause, MLI resume
                        turn the scheduled task off or on.
   MLI stop ........... remove the scheduled task; records stay.

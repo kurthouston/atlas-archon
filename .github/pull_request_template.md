@@ -9,6 +9,7 @@
 ## Checks
 
 - [ ] Automatic checks passed
+- [ ] The Notion map shows the change (`python 2-cerebellum/scripts/notion_map.py --check`)
 - [ ] If a rule line is removed or changed, Kurt approved it and the PR has the label `kurt-approved-removal`
 
 ## After merge
