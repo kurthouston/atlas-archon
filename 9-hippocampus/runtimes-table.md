@@ -4,7 +4,7 @@
 
 Every runtime in the library. Open a name to see its card and its nine parts.
 
-## Runtimes in use (16)
+## Runtimes in use (17)
 
 | Runtime | ID | Version | Status | What it is for |
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@ Every runtime in the library. Open a name to see its card and its nine parts.
 | [ATLAS TECHNE 3.0](../1-cerebrum/runtimes/field/techne/README.md) | ARX-ICT-01 | 3.0 Brain Edition (RC) | RC | computers and IT |
 | [Ad Astra CS Engine 2.0 RC1](../1-cerebrum/runtimes/field/techne/subfields/ad-astra-cs/README.md) | ARX-ACS-01 | 2.0 RC1 Brain Edition | RC | college CS daily lessons |
 | [ATLAS TEKTON 3.0](../1-cerebrum/runtimes/field/tekton/README.md) | ARX-EMC-01 | 3.0 Brain Edition (RC) | RC | engineering and building |
+| [HELIOS Link 1.0](../1-cerebrum/runtimes/field/tekton/subfields/helios-link/README.md) | ARX-HEL-01 | 1.0 Brain Edition (RC) | RC | DIY solar power design |
 | [ATLAS MLI 3.0](../1-cerebrum/runtimes/system/mli/README.md) | ARX-MLI-01 | 3.0 Brain Edition (RC) | RC | intelligence challenges and grading |
 
 ## Kernels (always on) (2)

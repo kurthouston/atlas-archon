@@ -7,10 +7,10 @@ Green means the part is complete and every check passes. Red means something nee
 | Part | State |
 | --- | --- |
 | Conductor, 9 parts | GREEN |
-| Brain concept ([how it is built](../1-cerebrum/conductor/BRAIN-ARCHITECTURE.md)) | GREEN (7 of 7 looks pass; 17 brains, 13 sub-parts each) |
-| Runtimes (16), 9 parts and a card each | GREEN |
+| Brain concept ([how it is built](../1-cerebrum/conductor/BRAIN-ARCHITECTURE.md)) | GREEN (7 of 7 looks pass; 18 brains, 13 sub-parts each) |
+| Runtimes (17), 9 parts and a card each | GREEN |
 | INSTALL & ACTIVATE last everywhere | GREEN |
-| Tables: 16 runtimes, 207 tools, 15 recipes | GREEN |
+| Tables: 17 runtimes, 208 tools, 15 recipes | GREEN |
 | Links between records | GREEN |
 | Test set | 2026-12-24 (live run 2, after tidy-up steps 1-3; independent grader) |
 | Routing log and inbox | live in GitHub Issues (labels routing-log and inbox) |

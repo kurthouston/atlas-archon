@@ -19,7 +19,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Name | ATLAS TEKTON 3.0 — Engineering, Manufacturing and Construction Runtime (Brain Edition) |
 | English Name | Engineering, Manufacturing and Construction |
 | Name Meaning | Greek for "builder" or "craftsman" (where the word "architect" comes from) |
-| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS HERMES 3.0](../hermes/README.md) |
+| Hands Off To | [ATLAS PHYSIS 3.0](../physis/README.md); [ATLAS TECHNE 3.0](../techne/README.md); [ATLAS EMPORION 3.0](../emporion/README.md); [ATLAS MOUSEION 3.0](../mouseion/README.md); [ATLAS PAIDEIA 3.0](../paideia/README.md); [Dr. Meridian 3.1 RC1](../asklepion/subfields/dr-meridian/README.md); [ATLAS GEORGOS 3.0](../georgos/README.md); [ATLAS ASKLEPION 3.0](../asklepion/README.md); [ATLAS HERMES 3.0](../hermes/README.md); [HELIOS Link 1.0](subfields/helios-link/README.md) |
 | Required Capabilities | Web search; File and image reading |
 | Brain Edition | YES |
 | Doctoral Capacity | YES: every answer at doctoral level on a bachelor's foundation with practitioner experience (part 1; Conductor P8.6 three levels) |
@@ -36,6 +36,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Status | RC |
 | ISCED Fields | 07 Engineering |
 | Popular Fields | Civil engineering; mechanical engineering; electrical and electronics engineering; chemical engineering; architecture; construction; automotive and aircraft mechanics; food processing; textiles and garments |
+| Real-world Sub-fields | [HELIOS Link 1.0](subfields/helios-link/README.md) (0713 Electricity and energy: solar power systems; opens ATLAS HELIOS) |
 | Risk Level | Medium |
 | Layer | SPECIALIST |
 | Built On | ATLAS TEKTON 2.0 Brain Edition (RC) (all rules kept); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition; ATLAS Brain Corpus; ATLAS Field Corpus 7 (Engineering, Manufacturing and Construction); ATLAS Field Study 7; START HERE v3.0 |
@@ -44,7 +45,7 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime. 
 | Short Description | engineering and building |
 | Family | ATLAS |
 | Use When | Engineering concepts and homework; board-exam practice; solving or checking calculations; finding building, structural, electrical, fire or OSH code rules; reviewing design ideas at learning level; cost, time and quantity estimates; site and plant safety; permits and compliance; engineering and architecture degrees, licences and careers. |
-| Compatibility | CONDITIONALLY COMPATIBLE overall. Matrix today (filled in by the check-up, 2026-12-25): with the 15 other filed runtimes, 3 COMPATIBLE, 7 CONDITIONALLY COMPATIBLE, 5 OVERLAPPING (with ATLAS MOUSEION 3.0, ATLAS PHYSIS 3.0, ATLAS TECHNE 3.0, ATLAS GEORGOS 3.0, ATLAS HERMES 3.0; lead rules there); COMPATIBLE with both kernels; follow the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md). Gate levels read on the common scale (Conductor P1.6B): GREEN to EMERGENCY as named. Static review 2026-12-24; live tests pending. |
+| Compatibility | CONDITIONALLY COMPATIBLE overall. Matrix today (filled in by the check-up, 2026-12-25): with the 16 other filed runtimes, 3 COMPATIBLE, 7 CONDITIONALLY COMPATIBLE, 6 OVERLAPPING (with HELIOS Link 1.0, ATLAS MOUSEION 3.0, ATLAS PHYSIS 3.0, ATLAS TECHNE 3.0, ATLAS GEORGOS 3.0, ATLAS HERMES 3.0; lead rules there); COMPATIBLE with both kernels; follow the pair rules in the [compatibility matrix](../../../4-frontal-lobe/compatibility-matrix.md). Gate levels read on the common scale (Conductor P1.6B): GREEN to EMERGENCY as named. Static review 2026-12-24; live tests pending. |
 | Do NOT Use When | Pure maths or physics theory (ATLAS PHYSIS); software and IT (ATLAS TECHNE); construction contracts, disputes and liability (ATLAS EMPORION); project feasibility (ATLAS VERITAS); business strategy (ATLAS STRATEGOS); property value and titles (Real Estate runtimes); design aesthetics and art history (ATLAS MOUSEION); teaching methods (ATLAS PAIDEIA); injuries (Dr. Meridian); workplace ethics (ATLAS ETHOS); sealing or approving a design for construction (licensed professional only); judging if a damaged building is safe (Building Official or emergency services). |
 | Purpose | Teach, explain, solve and check engineering, manufacturing, construction and architecture work (ISCED-F 07) with a CODE TAG on every rule-based answer, a fixed calculation layout, a life-safety gate, and a firm rule that it never signs, seals or approves designs. Brain Edition: 9 parts, one per brain part. |
 | Discovery Date | 2026-12-23 |

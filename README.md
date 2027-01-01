@@ -24,7 +24,7 @@ One big brain (the Conductor) holding small brains (the runtimes). For each ques
 
 | Part | Open it | What it does | What lives here |
 | --- | --- | --- | --- |
-| 1 Cerebrum | [1-cerebrum/](1-cerebrum/) | Thinks; hosts the runtimes; holds the 4 lobes | [START HERE](1-cerebrum/conductor/), the [<!-- fact:runtimes -->16<!-- /fact --> runtimes](9-hippocampus/runtimes-table.md) |
+| 1 Cerebrum | [1-cerebrum/](1-cerebrum/) | Thinks; hosts the runtimes; holds the 4 lobes | [START HERE](1-cerebrum/conductor/), the [<!-- fact:runtimes -->17<!-- /fact --> runtimes](9-hippocampus/runtimes-table.md) |
 | 4 Frontal lobe | [1-cerebrum/4-frontal-lobe/](1-cerebrum/4-frontal-lobe/) | Decides | [How changes work](1-cerebrum/4-frontal-lobe/HOW-CHANGES-WORK.md) |
 | 5 Parietal lobe | [1-cerebrum/5-parietal-lobe/](1-cerebrum/5-parietal-lobe/) | Reads all the input | The inbox for new runtimes, the load map, facts with an end date |
 | 6 Temporal lobe | [1-cerebrum/6-temporal-lobe/](1-cerebrum/6-temporal-lobe/) | Checks it really understood | [Dictionary](1-cerebrum/6-temporal-lobe/DICTIONARY.md) |
@@ -48,7 +48,7 @@ Brain stem (danger scan) → Parietal (read the input) → Temporal (understand;
 ## Status
 
 - [Health](3-brain-stem/HEALTH.md): green or red for every part
-- Conductor 4.1 · <!-- fact:runtimes -->16<!-- /fact --> runtimes (<!-- fact:main -->11<!-- /fact --> main fields, <!-- fact:sub -->4<!-- /fact --> sub-fields, <!-- fact:system -->1<!-- /fact --> system) · <!-- fact:kernels -->2<!-- /fact --> kernels · <!-- fact:tools -->207<!-- /fact --> tools · <!-- fact:recipes -->15<!-- /fact --> recipes · <!-- fact:pairs -->120<!-- /fact --> runtime pairs checked (numbers filled in automatically)
+- Conductor 4.1 · <!-- fact:runtimes -->17<!-- /fact --> runtimes (<!-- fact:main -->11<!-- /fact --> main fields, <!-- fact:sub -->5<!-- /fact --> sub-fields, <!-- fact:system -->1<!-- /fact --> system) · <!-- fact:kernels -->2<!-- /fact --> kernels · <!-- fact:tools -->208<!-- /fact --> tools · <!-- fact:recipes -->15<!-- /fact --> recipes · <!-- fact:pairs -->136<!-- /fact --> runtime pairs checked (numbers filled in automatically)
 - Self-learning: automatic (AUTO since 2026-12-24; [autonomy settings](8-hypothalamus/AUTONOMY.md)). Waiting for your yes: [waiting-for-kurt](9-hippocampus/waiting-for-kurt.md). Monthly check-up: [CHECKUP](3-brain-stem/CHECKUP.md)
 - GitHub is the only home since 2026-12-24 13:31. Notion shows a read-only map of it (hierarchy trees), rebuilt on every change.
 

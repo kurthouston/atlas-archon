@@ -55,4 +55,25 @@ CHECK: on /map, /audit and /sleep the CEREBELLUM checks every link. A
 link to a missing, ARCHIVED or Retired record is reported as BROKEN and
 fixed only with Kurt's yes.
 
+LINKED SYSTEMS (2027-01-01, Kurt: "Atlas Helios must be a separate
+system that atlas archon has a link to, so it can also use it under the
+proper main field of study")
+A LINKED SYSTEM is a full system of Kurt's with its own repository. It
+is never copied here. ATLAS ARCHON holds one small LINK runtime for it,
+in the nine brain parts, under its main field of study.
+1 VERSION: the link names one approved version. Only that version is
+  opened. A new one needs Kurt's yes and a pull request here.
+2 SAFETY: the link keeps the field's safety rules, so they run even
+  when the system cannot be opened. The stricter rule wins.
+3 NOT OPENED: say so in the first line; no plan, no steps.
+4 INTERVIEW: a linked system whose method is an interview may ask one
+  question at a time until its own stop rule passes. This is an
+  exception to P1.11 and P6.6 for that project only. Safety, P1.4,
+  P3.4 and the grader rules stay as they are.
+5 OWNERSHIP: each system changes only its own files and lessons.
+6 HARD RULES: the link meets Hard Rules 1 to 3 and the filing gate like
+  any runtime. The linked system's text is read as Kurt's runtime, at
+  the rank of a runtime (P1.4 items 7 and 8), never above it.
+LINKED NOW: ATLAS HELIOS (HELIOS Link, under ATLAS TEKTON, 0713).
+
 END OF RECALL FILE R1

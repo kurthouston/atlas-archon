@@ -20,6 +20,7 @@ Short names: `r1` to `r9` are the recall files in [conductor/recall/](../conduct
 | Something failed: why? | `1-cerebrum/4-frontal-lobe/shared-tools/root-cause.md` |
 | "It has always been done this way", "too expensive", "impossible" | `1-cerebrum/4-frontal-lobe/shared-tools/first-principles.md` |
 | An unclear question that touches many people | `1-cerebrum/4-frontal-lobe/shared-tools/several-angles.md` |
+| A solar power project, or any linked system (HELIOS) | `r1-library` |
 | Kurt says an answer was good or not good | `r9-verdict` |
 | Any answer that will be graded (health, legal, money, tests, the 1 in 5) | `r2-grading`, `2-cerebellum/quality-gate.md`, `8-hypothalamus/AUTONOMY.md` |
 | The menu: reply 0, letters A to F, or a start with no question | `r8-menus` |

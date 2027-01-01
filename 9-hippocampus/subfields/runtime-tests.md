@@ -7,4 +7,5 @@ Every sub-field runtime, including Kurt's own, gets the same blind test (Conduct
 | Dr. Nexus 3.0 RC1 | ATLAS ASKLEPION 3.0 | PENDING | filed 2026-12-24 without the blind test | — |
 | MoMus KhaN 3.0 RC1 | ATLAS MOUSEION 3.0 | PENDING | filed 2026-12-24 without the blind test | — |
 | Ad Astra CS Engine 2.0 RC1 | ATLAS TECHNE 3.0 | PENDING | filed 2026-12-24 without the blind test (test the lesson content; the Google Doc step is checked separately) | — |
+| HELIOS Link 1.0 | ATLAS TEKTON 3.0 | PENDING | filed 2027-01-01 without the blind test (test the HELIOS answers; the link itself is checked separately) | — |
 | Dr. Meridian 3.1 RC1 | ATLAS ASKLEPION 3.0 | PENDING | moved under ASKLEPION 2026-12-24 without the blind test | — |
