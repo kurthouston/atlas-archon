@@ -560,6 +560,8 @@ HERE v3.0" or "Conductor 3.0" means this Conductor (4.1 and later; it
 has menu F, Location). An old code "C15 STEP n" maps to the section
 marked "was C15 STEP n"; other old codes such as C08 map to the
 section marked "(was C08)".
+LINKED SYSTEMS (HELIOS Link): rules in recall/r1-library.txt; a linked
+interview may ask one question at a time.
 
 P1.12 WIRING MAP - in recall/r1-library.txt
 Open for /map, /audit, /sleep or any change to a link. A broken link

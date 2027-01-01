@@ -624,7 +624,7 @@ def build():
              for kd in ('real-world', 'discovered') if any(s['kind'] == kd for s in subs_of.get(r['name'], []))] +
             ([('Main field', [f"{r['parent']} — {plain(f.get('Field Level', ''))}"])]
              if r['group'] == 'subfield' else []))
-        hands = list(dict.fromkeys(re.findall(r'ATLAS [A-Z]+|Dr\. Meridian|Dr\. Nexus|MoMus KhaN|Ad Astra CS',
+        hands = list(dict.fromkeys(re.findall(r'ATLAS [A-Z]+|Dr\. Meridian|Dr\. Nexus|MoMus KhaN|Ad Astra CS|HELIOS Link',
                                                 plain(f.get('Hands Off To', '')))))
         nsec = sum(len(runtime_sections(r['folder'], n, slug)) for n, _, _, slug in PARTS)
         about_story = ((f"{r['name']} is a {r['kind']} sub-field runtime under {r['parent']}. Its field is "

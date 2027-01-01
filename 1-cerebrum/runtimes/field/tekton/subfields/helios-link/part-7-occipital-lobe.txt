@@ -30,7 +30,11 @@ Look for repeats: HELIOS could not be opened, a wrong version, people
 stopping the interview early, plans left as drafts. Report the count
 and the records to the HIPPOCAMPUS. Never guess the cause.
 
-7.6 NO SUB-PART
+7.6 WHAT GOES TO HELIOS
+IMAGE KIND | TEXT AND NUMBERS SEEN | NOT CLEAR | DANGER YES OR NO. The
+picture itself goes with it, so HELIOS can look again.
+
+7.7 NO SUB-PART
 The Brain Standard gives this part no sub-part. Nothing is missing.
 
 END OF PART 7

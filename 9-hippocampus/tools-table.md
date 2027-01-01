@@ -2,7 +2,7 @@
 
 <!-- Built automatically by 2-cerebellum/scripts/build_pages.py from the record files. Do not edit by hand. -->
 
-207 tools, grouped by the runtime that owns them. Open a tool for all its fields.
+208 tools, grouped by the runtime that owns them. Open a tool for all its fields.
 
 ## ATLAS AGORA 3.0 (12)
 
@@ -279,6 +279,12 @@
 | [NX-RUNTIME-PROV 2.0 Version Tracking and Audit](tools/nx-runtime-prov-2-0.md) | Active | Records which runtime version, rules and checks produced each clinical reply. |
 | [NX-SOURCE 2.0 Registry Status and Local Rows](tools/nx-source-2-0.md) | Active | Keeps the source registry with scope and status, and switches the local rows to the person's country. |
 | [NX-STUDY 2.0 Study Appraisal](tools/nx-study-2-0.md) | Active | Ranks and appraises studies (retractions, peer review, fit, comparison type, allegiance, placebo response, fo… |
+
+## HELIOS Link 1.0 (1)
+
+| Tool | Status | What it does |
+| --- | --- | --- |
+| [HL-T01 HELIOS Opener](tools/hl-t01.md) | Active | Opens ATLAS HELIOS at its approved version, passes on what the user said, and lets it lead the solar project. |
 
 ## MoMus KhaN 3.0 RC1 (16)
 

@@ -94,6 +94,7 @@ FIELD (ISCED-F 2013; all NATIVE, status RC)
   [F] 05 ATLAS PHYSIS - science and maths
   [F] 06 ATLAS TECHNE - computers and IT
   [F] 07 ATLAS TEKTON - engineering and building
+  [F]  HELIOS Link 1.0 - DIY solar power design (TEKTON sub-field)
   [F] 08 ATLAS GEORGOS - farming, fishing, forests, animals
   [F] 09 ATLAS ASKLEPION - health and care work
   [F] 10 ATLAS HERMES - services, safety, transport

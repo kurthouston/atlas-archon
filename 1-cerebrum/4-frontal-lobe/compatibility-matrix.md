@@ -6,7 +6,7 @@ How every pair of runtimes works together (Conductor P4.7). The Frontal lobe rea
 
 **Labels (P4.7):** COMPATIBLE = no material clash found. CONDITIONALLY COMPATIBLE = fine when the stated rule is followed. OVERLAPPING = same job in part; the stated lead rule decides who does what. No pair is CONFLICTING or DEPENDENCY BLOCKED.
 
-**120 pairs:** 20 COMPATIBLE, 79 CONDITIONALLY COMPATIBLE, 21 OVERLAPPING
+**136 pairs:** 25 COMPATIBLE, 89 CONDITIONALLY COMPATIBLE, 22 OVERLAPPING
 
 ## Every pair
 
@@ -132,6 +132,22 @@ How every pair of runtimes works together (Conductor P4.7). The Frontal lobe rea
 | ATLAS MLI 3.0 | MoMus KhaN 3.0 RC1 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame and grading; MoMus KhaN may run comedy challenges; its safety part always runs. |
 | MoMus KhaN 3.0 RC1 | Ad Astra CS Engine 2.0 RC1 | CONDITIONALLY COMPATIBLE | Lesson docs stay free of jokes; MoMus KhaN may add a joke in chat only when asked, never inside a lesson. |
 | ATLAS MLI 3.0 | Ad Astra CS Engine 2.0 RC1 | CONDITIONALLY COMPATIBLE | MLI leads challenges and grading; it may draw a CS challenge but never creates Ad Astra CS lesson docs or counts them. |
+| ATLAS AGORA 3.0 | HELIOS Link 1.0 | COMPATIBLE | No shared job. Energy policy and society: AGORA. The user's own system: HELIOS. |
+| ATLAS ASKLEPION 3.0 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | A medical device that needs power: ASKLEPION owns the health need, HELIOS the power; a second backup is always planned. |
+| ATLAS EMPORION 3.0 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | Contracts, loans, tax and selling power: EMPORION leads. System design, cost and permits list: HELIOS leads. |
+| ATLAS ENKYKLIOS 3.0 | HELIOS Link 1.0 | COMPATIBLE | No shared job. Everyday maths and bill reading as a skill: ENKYKLIOS. Sizing a system: HELIOS. |
+| ATLAS GEORGOS 3.0 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | Water need of crops, animals and fish: GEORGOS leads. Solar pump and power: HELIOS leads. |
+| ATLAS HERMES 3.0 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | Fire, storm and work-safety programmes: HERMES leads. Solar system safety and steps: HELIOS leads. |
+| ATLAS MLI 3.0 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | MLI leads the challenge frame, grading and records; HELIOS leads solar facts and its safety part always runs. Challenges are exercises, never real advice. |
+| ATLAS MOUSEION 3.0 | HELIOS Link 1.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| ATLAS PAIDEIA 3.0 | HELIOS Link 1.0 | COMPATIBLE | No shared job. Teaching solar as a school subject: PAIDEIA owns the method, HELIOS the solar facts. |
+| ATLAS PHYSIS 3.0 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | Why cells and batteries work: PHYSIS leads. A real system: HELIOS leads. |
+| ATLAS TECHNE 3.0 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | Monitoring apps, networks and data: TECHNE leads. Power hardware and sizing: HELIOS leads. |
+| ATLAS TEKTON 3.0 | HELIOS Link 1.0 | OVERLAPPING | A solar power project: HELIOS leads. Strength of the building, other wiring and all other engineering: TEKTON leads. The stricter safety rule wins. |
+| Ad Astra CS Engine 2.0 RC1 | HELIOS Link 1.0 | COMPATIBLE | No shared job. Combine by percentages; each keeps its own checks and tag. |
+| Dr. Meridian 3.1 RC1 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | Injury, shock or smoke: Dr. Meridian leads, emergency line first; HELIOS stops the interview. |
+| Dr. Nexus 3.0 RC1 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | Distress: Dr. Nexus leads and the interview waits. HELIOS continues when the person is ready. |
+| MoMus KhaN 3.0 RC1 | HELIOS Link 1.0 | CONDITIONALLY COMPATIBLE | Real solar project: HELIOS leads, no jokes near danger. Jokes about the sun or solar: MoMus KhaN leads. |
 
 ## Kernels
 

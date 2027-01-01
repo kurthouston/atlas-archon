@@ -27,7 +27,7 @@ SETPOINTS = '8-hypothalamus/GROWTH-SETPOINTS.md'
 REGISTER = '9-hippocampus/growth/register.md'
 MEASURED = '9-hippocampus/growth/measurements.json'
 PAGE = '3-brain-stem/GROWTH.md'
-NAMES = re.compile(r'ATLAS [A-Z]{3,}|Dr\. Meridian|Dr\. Nexus|MoMus KhaN|Ad Astra CS')
+NAMES = re.compile(r'ATLAS [A-Z]{3,}|Dr\. Meridian|Dr\. Nexus|MoMus KhaN|Ad Astra CS|HELIOS Link')
 NOT_FIELD = {'ATLAS ARCHON', 'ATLAS MLI', 'ATLAS WORKS'}   # the library, the challenge runtime, a kernel
 CLASH = re.compile(r'\bclash(?:es|ed)?\b', re.I)
 NO_CLASH = re.compile(r'\bno clash|clash(?:es)?\s*[:=]\s*(?:none|no|0)\b|without (?:a )?clash|UNVERIFIED', re.I)
