@@ -54,7 +54,7 @@ Growth building: **ON** · outside data measured: 2026-12-31
 
 - **S0** Quality light RED: Hard-gate fails, last 10 runs (6)
 - **S0** Learning light RED: Adopted lessons whose defect came back (28)
-- **S1** 1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt grew from 205 to 457 lines since the last check-up
+- **S1** 1-cerebrum/runtimes/system/mli/part-2-cerebellum.txt grew from 205 to 461 lines since the last check-up
 - **S2** 5 rule lines repeated in 3+ parts with no master copy
 - **S5** MLI domain 1: 3 runs averaging 81.3, under the pass mark
 - **S5** MLI domain 11: 4 runs averaging 81.4, under the pass mark

@@ -4,7 +4,7 @@ Short and current. The long Notion-era history of scans is kept in [notion-backu
 
 - **Last update:** 2026-12-25, after the debug and declutter. The numbers below are counted from the records automatically on every change.
 - **Home:** GitHub only (since 2026-12-24 13:31). The old Notion pages are frozen and never edited or routed.
-- **Library:** <!-- fact:runtimes -->16<!-- /fact --> runtimes (<!-- fact:main -->11<!-- /fact --> main field, <!-- fact:sub -->4<!-- /fact --> sub-field, <!-- fact:discovered -->0<!-- /fact --> discovered sub-field, <!-- fact:system -->1<!-- /fact --> system: ATLAS MLI) + <!-- fact:kernels -->2<!-- /fact --> kernels · <!-- fact:tools -->207<!-- /fact --> tools · <!-- fact:recipes -->15<!-- /fact --> recipes · <!-- fact:retired -->15<!-- /fact --> retired cards and <!-- fact:old_versions -->38<!-- /fact --> old versions in the archive (never routed).
+- **Library:** <!-- fact:runtimes -->16<!-- /fact --> runtimes (<!-- fact:main -->11<!-- /fact --> main field, <!-- fact:sub -->4<!-- /fact --> sub-field, <!-- fact:discovered -->0<!-- /fact --> discovered sub-field, <!-- fact:system -->1<!-- /fact --> system: ATLAS MLI) + <!-- fact:kernels -->2<!-- /fact --> kernels · <!-- fact:tools -->207<!-- /fact --> tools · <!-- fact:recipes -->15<!-- /fact --> recipes · <!-- fact:retired -->15<!-- /fact --> retired cards and <!-- fact:old_versions -->39<!-- /fact --> old versions in the archive (never routed).
 - **Brain Edition:** every filed runtime is a Brain Edition (kernels exempt; checked by the automatic checks).
 - **Layout:** brain-shaped (stage 7). Where each file lives: [library map](library-map.md).
 - **Health:** see [HEALTH](../../3-brain-stem/HEALTH.md). Monthly check-up: [CHECKUP](../../3-brain-stem/CHECKUP.md).

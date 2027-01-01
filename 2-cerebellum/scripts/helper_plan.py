@@ -20,11 +20,24 @@ replaces the daily cap in AUTONOMY.md. The file holds kinds and scores, no chall
 """
 import csv
 import os
+import re
 import sys
 import tempfile
 
-PASS = 85.0
-SECOND_RETRY = 83.0     # a second retry only when the best grade so far is at least this
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def pass_mark(root=ROOT):
+    """The challenge pass mark, read from AUTONOMY.md so the two can never differ."""
+    with open(os.path.join(root, '8-hypothalamus', 'AUTONOMY.md'), encoding='utf-8') as f:
+        m = re.search(r'^\| Pass mark, MLI challenges \| (\d+) \|', f.read(), re.M)
+    if not m:
+        raise SystemExit('AUTONOMY.md has no row "Pass mark, MLI challenges"')
+    return float(m.group(1))
+
+
+PASS = pass_mark()
+NEAR = 2.0        # a second retry only when the best grade so far is at most this much under the pass mark
 CAP = {'normal': 4, 'batch': 8}     # helpers in one run, fixed test set not counted
 TEST_CAP = 2
 LOW_CAP = 2       # low score protocol: two rounds of one writer and one grader
@@ -88,7 +101,7 @@ def may(run, used, kind, safety=False):
         if g[-1][2] == 'gate-fail':
             return False, 'a hard gate still fails: hold it, record it and tell Kurt'
         best = max(u[1] for u in g)
-        return best >= SECOND_RETRY, f'best grade {best:g}; a second retry needs {SECOND_RETRY:g}'
+        return best >= PASS - NEAR, f'best grade {best:g}; a second retry needs {PASS - NEAR:g}'
     if kind == 'second-grade':
         if n['second-grade']:
             return False, 'already graded twice'
@@ -135,6 +148,8 @@ def show(run, used):
 
 
 def selftest():
+    global PASS
+    live, PASS = PASS, 85.0     # the cases below were written for a mark of 85
     n = 0
     G = lambda *s: [('grade' if i == 0 else 'retry', x, '') for i, x in enumerate(s)]
     cases = [
@@ -179,6 +194,14 @@ def selftest():
         assert run_cli(['add', p, 'second-grade', '90']) == 1 and run_cli(['add', p, 'retry']) == 2
         assert load(p) == (7, [('grade', 79.5, '')])
     n += 1
+    PASS = 80.0                 # the same rules at another mark
+    assert may(7, G(80), 'second-grade')[0] and not may(7, G(80), 'retry')[0]
+    assert may(7, G(76, 78), 'retry')[0] and not may(7, G(76, 77.5), 'retry')[0]
+    assert final(G(82) + [('second-grade', 80.0, '')]) == (80, True)
+    assert final(G(82) + [('second-grade', 79.5, '')])[1] is False
+    assert final([('grade', 82.0, 'gate-fail')])[1] is False
+    PASS = live
+    n += 5
     print(f'Helper plan self-test passed ({n} cases).')
 
 
