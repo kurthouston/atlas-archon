@@ -11,10 +11,12 @@ system for DIY solar power. It is small on purpose. The full runtime
 lives only in its own home; this link never copies it.
 Field: ISCED-F 0713 Electricity and energy, under ATLAS TEKTON.
 HOME: github.com/kurthouston/atlas-helios
-APPROVED VERSION: ATLAS HELIOS 1.0 (RC), commit
-1b3237eff41d773aa6219ad7dd367b8e24f33e34
+APPROVED VERSION: ATLAS HELIOS 1.1 (RC), commit
+a83b093415c277bef3d152ab07aa46d62458831b
 Use only this version. A newer one is used after Kurt says yes and
 this line is changed by pull request.
+EARLIER VERSION, only for going back: ATLAS HELIOS 1.0 (RC), commit
+1b3237eff41d773aa6219ad7dd367b8e24f33e34
 
 1.2 WHEN TO USE IT
 Someone wants to choose, size, plan, buy, check or install a solar
@@ -22,7 +24,7 @@ power system, or check an installer's quote. One quick solar question:
 answer it straight with the parts below, without the interview.
 
 1.3 HOW TO OPEN HELIOS
-1 Open full-runtime/ATLAS-HELIOS-1.0-FULL.txt at the approved version.
+1 Open full-runtime/ATLAS-HELIOS-1.1-FULL.txt at the approved version.
 2 Load it as the LEAD's full text (Conductor P4.8).
 3 Open its special files only when its own load map says so.
 4 Show its Start Screen, then follow its order of work.
