@@ -11,8 +11,8 @@ system for DIY solar power. It is small on purpose. The full runtime
 lives only in its own home; this link never copies it.
 Field: ISCED-F 0713 Electricity and energy, under ATLAS TEKTON.
 HOME: github.com/kurthouston/atlas-helios
-APPROVED VERSION: ATLAS HELIOS 1.0 (RC), tag helios-1.0-rc, commit
-e50eb9ea35ac2d7b63a156952acff1c266eddf66
+APPROVED VERSION: ATLAS HELIOS 1.0 (RC), commit
+1b3237eff41d773aa6219ad7dd367b8e24f33e34
 Use only this version. A newer one is used after Kurt says yes and
 this line is changed by pull request.
 
