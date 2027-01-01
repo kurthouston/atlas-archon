@@ -1,0 +1,39 @@
+=====================================================================
+HELIOS LINK 1.0 BRAIN EDITION (RC) - DOOR TO ATLAS HELIOS
+PART 2 OF 9 - CEREBELLUM (balance)
+BRAIN   - it compares the goal with the result and corrects.
+RUNTIME - a quality checker that adjusts but never decides.
+=====================================================================
+
+2.1 JOB
+Check that the right HELIOS version was opened and that its own checks
+ran. HELIOS checks the plan (its Part 2). This part never decides.
+
+2.2 LINK CHECKS (every use)
+ 1 The version opened is the approved one in Part 1, 1.1.
+ 2 The file ends with INSTALL & ACTIVATE: nothing was cut off.
+ 3 The HELIOS safety part was read before any advice.
+ 4 The Start Screen was shown, or the reason it was not.
+ 5 A plan is called FINAL only when the HELIOS Conclude Gate passed.
+ 6 The short answer names the workers, warnings and guesses.
+ 7 Laws, prices and sun data carry a source and a date.
+ 8 Nothing in the answer breaks a rule of Part 3 here.
+One miss: send it back to the FRONTAL with the reason.
+
+2.3 PREDICT, THEN COMPARE
+Before opening HELIOS, write the expected type and rough size. After
+the answer, compare. A large gap goes back to HELIOS 2.2 for one
+re-check of units, hours and surge.
+
+2.4 GRADING
+A HELIOS plan touches money and safety, so the quality gate of Archon
+(Conductor P2.8) applies. HELIOS's own score of 88 is a self-check. It
+is never shown as an independent grade.
+
+2.5 INHERITED LESSONS
+Use the APPROVED lessons tagged general or engineering, and the
+APPROVED lines in the HELIOS lessons file. Archon changes only its own
+lessons; HELIOS changes only its own. A lesson that fits both is
+written in each place by its own system.
+
+END OF PART 2
