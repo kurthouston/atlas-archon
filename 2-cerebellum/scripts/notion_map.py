@@ -189,6 +189,26 @@ def runtimes():
     return out
 
 
+# A linked system lives in its own repository; its page here is only the door to
+# it, and must say so (Kurt, 2027-01-01 20:49: two HELIOS pages are confusing).
+LINKED = {'HELIOS Link 1.0': ('ATLAS HELIOS', 'ATLAS HELIOS MAP',
+                              'https://www.notion.so/4486534054ea81a69672e7b7e2572003')}
+
+
+def door(r):
+    """Title, intro, which-is-which tree and link for the page of a linked system."""
+    if r['name'] not in LINKED:
+        return None
+    system, home, url = LINKED[r['name']]
+    m = re.search(r'APPROVED VERSION: (.+?), commit', read(os.path.relpath(r['folder'], ROOT) + '/part-1-cerebrum.txt'), re.S)
+    return {'title': f"Door to {system.replace('ATLAS ', '')} ({r['name']})",
+            'intro': f'THIS IS ONLY THE DOOR, not {system} itself. The real {system} has its own page: {home}.',
+            'tree': tree('WHICH PAGE IS WHICH?', [
+                ('This page: the door', [f'How ATLAS ARCHON opens {system}', f'It opens: {m.group(1)}, the version Kurt approved']),
+                (f'{home}: the real one', ['Everything inside, always the newest version'])]),
+            'link': (f'Open the real one: {home}', url)}
+
+
 def popular(r):
     return [x.strip()[:1].upper() + x.strip()[1:] for x in plain(r['f'].get('Popular Fields', '')).split(';') if x.strip()]
 
@@ -644,11 +664,17 @@ def build():
         parts_story = (f"Like every runtime, {r['name']} is built in the same nine brain parts, "
                        f"{nsec} sections in all. The tree shows what each part holds, from its "
                        'thinking (part 1) to its memory (part 9).')
-        page('rt-' + r['name'], r['label'],
+        d = door(r)
+        page('rt-' + r['name'], d['title'] if d else r['label'],
              'rt-' + r['parent'] if r['group'] == 'subfield' else 'runtimes',
-             short(f.get('Purpose', ''), 300), [('About', about, about_story),
-                                                ('Inside its nine parts', parts_tree, parts_story)],
-             icon='🧩', aliases=[r['name'], f"{r['english']} — {r['name']}"])
+             d['intro'] if d else short(f.get('Purpose', ''), 300),
+             ([('Which page is which?', d['tree'])] if d else []) + [
+                 ('About the door' if d else 'About', about, about_story),
+                 ('The nine parts of the door (not of the real system)' if d else 'Inside its nine parts',
+                  parts_tree, parts_story)],
+             icon='🚪' if d else '🧩', aliases=[r['name'], r['label'], f"{r['english']} — {r['name']}"])
+        if d:
+            pages[-1]['link'] = d['link']
     for n in ('4', '5', '6', '7'):
         num, name, word, slug = PARTS[int(n) - 1]
         folder = next(d for d, k in PLACES if k == n)
@@ -921,6 +947,9 @@ def blocks_for(p, sha, stamp):
                           f'(commit {sha}, {stamp} Manila). Do not edit here: '
                           f'changes are made in GitHub and this page updates by itself.')}},
            {'object': 'block', 'type': 'paragraph', 'paragraph': {'rich_text': rich(p['intro'])}}]
+    if p.get('link'):
+        out.append({'object': 'block', 'type': 'paragraph', 'paragraph': {'rich_text': [
+            {'type': 'text', 'text': {'content': p['link'][0], 'link': {'url': p['link'][1]}}}]}})
     for heading, text, *story in p['trees']:
         out.append({'object': 'block', 'type': 'heading_3',
                     'heading_3': {'rich_text': rich(heading)}})
@@ -971,7 +1000,8 @@ def sync(pages, api, root_id):
                 ids[p['key']] = found[0]
             elif old:  # an earlier title: rename it, never make a second page
                 ids[p['key']] = old[0]
-                api.call('PATCH', f'/pages/{old[0]}', {'properties': {'title': {'title': rich(p['title'])}}})
+                api.call('PATCH', f'/pages/{old[0]}', {'icon': {'type': 'emoji', 'emoji': p['icon']},
+                                                       'properties': {'title': {'title': rich(p['title'])}}})
             else:
                 new = api.call('POST', '/pages', {
                     'parent': {'page_id': parent}, 'icon': {'type': 'emoji', 'emoji': p['icon']},
