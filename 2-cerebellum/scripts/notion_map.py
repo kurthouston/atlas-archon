@@ -189,6 +189,13 @@ def runtimes():
     return out
 
 
+# A linked system lives in its own repository. Its page here shows the same text
+# as its own page, and its own job writes both (Kurt, 2027-01-01 20:55: the two
+# HELIOS pages must be the same). This map only keeps the page, its title and its
+# place; the link runtime itself is drawn on its main field's page.
+LINKED = {'HELIOS Link 1.0': ('ATLAS HELIOS', '☀️')}
+
+
 def popular(r):
     return [x.strip()[:1].upper() + x.strip()[1:] for x in plain(r['f'].get('Popular Fields', '')).split(';') if x.strip()]
 
@@ -644,11 +651,17 @@ def build():
         parts_story = (f"Like every runtime, {r['name']} is built in the same nine brain parts, "
                        f"{nsec} sections in all. The tree shows what each part holds, from its "
                        'thinking (part 1) to its memory (part 9).')
-        page('rt-' + r['name'], r['label'],
+        trees = [('About', about, about_story), ('Inside its nine parts', parts_tree, parts_story)]
+        title, icon = LINKED.get(r['name'], (r['label'], '🧩'))
+        same = r['name'] in LINKED
+        if same:
+            main = next(p for p in pages if p['key'] == 'rt-' + r['parent'])
+            main['trees'] += [(f"{r['name']}, the door to {title}: {h}", x, s) for h, x, s in trees]
+        page('rt-' + r['name'], title,
              'rt-' + r['parent'] if r['group'] == 'subfield' else 'runtimes',
-             short(f.get('Purpose', ''), 300), [('About', about, about_story),
-                                                ('Inside its nine parts', parts_tree, parts_story)],
-             icon='🧩', aliases=[r['name'], f"{r['english']} — {r['name']}"])
+             short(f.get('Purpose', ''), 300), [] if same else trees,
+             icon=icon, aliases=[r['name'], r['label'], f"{r['english']} — {r['name']}"])
+        pages[-1]['same_as_its_own_page'] = same
     for n in ('4', '5', '6', '7'):
         num, name, word, slug = PARTS[int(n) - 1]
         folder = next(d for d, k in PLACES if k == n)
@@ -971,7 +984,8 @@ def sync(pages, api, root_id):
                 ids[p['key']] = found[0]
             elif old:  # an earlier title: rename it, never make a second page
                 ids[p['key']] = old[0]
-                api.call('PATCH', f'/pages/{old[0]}', {'properties': {'title': {'title': rich(p['title'])}}})
+                api.call('PATCH', f'/pages/{old[0]}', {'icon': {'type': 'emoji', 'emoji': p['icon']},
+                                                       'properties': {'title': {'title': rich(p['title'])}}})
             else:
                 new = api.call('POST', '/pages', {
                     'parent': {'page_id': parent}, 'icon': {'type': 'emoji', 'emoji': p['icon']},
@@ -982,6 +996,9 @@ def sync(pages, api, root_id):
     # 2026-12-24 22:35: "why is meridian and nexus not beside each other")
     count = {'written': 0, 'unchanged': 0}
     for p in pages:
+        if p.get('same_as_its_own_page'):   # written by the system's own job
+            print(f"kept, its own job writes it: {p['title']}")
+            continue
         how = put_page(api, ids[p['key']], blocks_for(p, sha, stamp))
         count[how] += 1
         print(f"{how} and read back: {p['title']}")
