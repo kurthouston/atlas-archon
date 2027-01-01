@@ -40,9 +40,9 @@ Load `part-1-cerebrum.txt` to `part-9-hippocampus.txt` in order as ONE runtime, 
 | ISCED Fields | 07 Engineering |
 | Risk Level | High |
 | Layer | SPECIALIST |
-| Built On | ATLAS HELIOS 1.5 (RC); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition |
+| Built On | ATLAS HELIOS 1.12 (RC); ATLAS ARCHON Brain Standard 2.0; Conductor 4.1 Brain Edition |
 | Dependencies | The approved version of ATLAS HELIOS. Without it: general learning only, no plan (part 1, 1.4). |
-| Changelog | 2027-01-01: now opens ATLAS HELIOS 1.5 (RC), by Kurt's yes. 2027-01-01: now opens ATLAS HELIOS 1.2 (RC), by Kurt's yes. 2027-01-01: now opens ATLAS HELIOS 1.1 (RC), by Kurt's yes; the link itself did not change. 2027-01-01: 1.0 (RC) first link, by Kurt's request (HELIOS is a separate system that Archon links to). |
+| Changelog | 2027-01-01: now opens ATLAS HELIOS 1.12 (RC), by Kurt's yes. 2027-01-01: now opens ATLAS HELIOS 1.5 (RC), by Kurt's yes. 2027-01-01: now opens ATLAS HELIOS 1.2 (RC), by Kurt's yes. 2027-01-01: now opens ATLAS HELIOS 1.1 (RC), by Kurt's yes; the link itself did not change. 2027-01-01: 1.0 (RC) first link, by Kurt's request (HELIOS is a separate system that Archon links to). |
 | Short Description | DIY solar power design |
 | Family | ATLAS |
 | Use When | Choosing, sizing, planning, buying, checking or installing a solar power system (off-grid, hybrid, grid-tied, backup, pumps, vehicles and more); checking an installer's quote. |
